@@ -13,8 +13,10 @@ courier-time = { workspace = true }
 courier-ber = { workspace = true }
 courier-html = { workspace = true }
 courier-charset = { workspace = true }
+courier-tnef = { workspace = true }
 thiserror = { workspace = true }
 
 [dev-dependencies]
 proptest = { workspace = true }
 serde_json = { workspace = true }
+courier-tnef = { workspace = true, features = ["test-writer"] }

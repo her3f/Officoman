@@ -1,18 +1,17 @@
 <div align="center">
   <img src="brand/whiteoffice-wordmark.svg" alt="White Office" width="300">
-  <p><strong>Four office tools. One suite.</strong></p>
+  <p><strong>Five office tools. One suite.</strong></p>
 </div>
 
 ---
 
-**White Office** is a suite of four standalone office applications — documents, spreadsheets,
-presentations and PDF — each a full program in its own right, all written in Rust and all
-sharing one set of conventions.
+**White Office** is a suite of five standalone Rust applications for documents, spreadsheets,
+presentations, PDFs, and email and scheduling.
 
 > [!IMPORTANT]
-> **Status: early desktop builds.** All four rebranded applications have successful local
-> Windows release builds. This is not a claim that every feature or format is verified;
-> keep backups of important documents when trying a new version.
+> **Status: early desktop builds.** The download page lists packaged releases. Source updates
+> become releases after the builds are verified and packaged. Keep backups of important files
+> when trying a new version, including Courier mailboxes.
 
 ## The apps
 
@@ -22,43 +21,33 @@ sharing one set of conventions.
 | <img src="apps/tally/assets/app-icon/hicolor/64x64/apps/io.github.her3f.tally.png" width="28" alt=""> | **[Tally](apps/tally)** | Spreadsheets and data | `.xlsx`, `.xls` |
 | <img src="apps/podium/assets/app-icon/hicolor/64x64/apps/io.github.her3f.podium.png" width="28" alt=""> | **[Podium](apps/podium)** | Presentations and slide shows | `.pptx`, PDF/PNG/JPEG export |
 | <img src="apps/sheaf/assets/app-icon/hicolor/64x64/apps/io.github.her3f.sheaf.png" width="28" alt=""> | **[Sheaf](apps/sheaf)** | Reading, organizing and protecting PDFs | PDF |
+| <img src="apps/courier/assets/app-icon/hicolor/64x64/apps/io.github.her3f.courier.png" width="28" alt=""> | **[Courier](apps/courier)** | Email, calendar, contacts and tasks | `.courier`, `.eml`, `.ics`, `.vcf` |
 
 ### The launcher
 
-[`apps/whiteoffice-launcher`](apps/whiteoffice-launcher) is the suite's front end: it lists the four
-apps, installs the right build for your machine from this repository's releases, and keeps them
-up to date.
+[`apps/whiteoffice-launcher`](apps/whiteoffice-launcher) lists the five apps, installs the build
+for your machine, and keeps it up to date. The production launcher reads `release_info.json`
+from `https://whiteoffice.whitebearom.com/dl/` and verifies each package against its SHA-256 hash.
 
 ```sh
 cd apps/whiteoffice-launcher
-cargo build --release
+WHITEOFFICE_LAUNCHER_MIRROR=https://whiteoffice.whitebearom.com/dl/ cargo build --locked --release -p whiteoffice-launcher
 ```
-
-Its catalog is **our four apps only** — the upstream launcher ships seventeen. Each row points at
-`github.com/her3f/officoman`, so the four app builds have to be published as release assets named
-`<app>-<version>-windows-x64.msi` (or `-portable.zip`) with a `SHA256SUMS.txt` beside them; the
-launcher verifies every download against that file before installing it.
-
-Until those releases exist the launcher will show each app as unavailable — that is expected, not
-a bug.
 
 ## The website
 
-The project site lives in [`docs/`](docs) and is published from that folder with GitHub Pages:
+The public site is generated in [`docs/`](docs).
 
 **<https://whiteoffice.whitebearom.com>**
 
 | Page | What it covers |
 |---|---|
-| [Home](docs/index.html) | What the suite is, the four apps, what they share |
+| [Home](docs/index.html) | White Office and its five apps |
 | [Apps](docs/apps/index.html) | One page per app with its features and file formats |
 | [Downloads](docs/download.html) | Launcher and individual apps, filtered by operating system |
 
-To point GitHub Pages at it: **Settings → Pages → Source: Deploy from a branch →
-`main` / `/docs`**.
-
-The static site has no npm dependencies. Python 3.11 or newer builds seven pages in
-both English and Arabic (14 pages):
+The static site has no npm dependencies. Python 3.11 or newer builds eight pages in
+both English and Arabic (16 pages).
 
 ```sh
 python tools/build_docs.py
@@ -102,10 +91,9 @@ Arabic layout, download status messages and keyboard tab navigation support RTL.
 Download metadata is tracked in `tools/site/releases.json`, so a clean checkout renders
 the same links without local packages. After packaging new releases, run
 `python tools/build_docs.py --refresh-releases`, review the catalog, and publish the
-matching artifacts and `SHA256SUMS.txt` to the project's `/dl/` mirror before deploying
-the site. Download links use the mirror's absolute URL, including in local previews or
-GitHub Pages. Stable versions are compared numerically; packages from older versions
-are never silently mixed into the latest release.
+matching artifacts, `release_info.json`, and `SHA256SUMS.txt` to the project's `/dl/` mirror
+before deploying the site. Download links always use the mirror's absolute URL. The catalog
+selects the latest packaged version for each app.
 
 ## Repository layout
 
@@ -114,8 +102,10 @@ apps/nib/        Nib — documents          (own Cargo workspace)
 apps/tally/      Tally — spreadsheets     (own Cargo workspace)
 apps/podium/     Podium — presentations   (own Cargo workspace)
 apps/sheaf/      Sheaf — PDF              (own Cargo workspace)
+apps/courier/    Courier - email, calendar, contacts and tasks
+apps/whiteoffice-launcher/   Launcher - installs and updates the suite
 brand/           White Office marks, palette, proposal page
-docs/            The website (GitHub Pages source)
+docs/            The generated website
 tools/           The scripts that produced this tree
 NOTICE           Upstream attribution — required, read it
 ```
@@ -129,12 +119,12 @@ You need a Rust toolchain (`rustup`, stable):
 
 ```sh
 cd apps/podium
-cargo build --release
-cargo test --workspace
+cargo build --locked --release
+cargo test --locked --workspace
 ```
 
-Repeat for `apps/nib`, `apps/tally`, `apps/sheaf`. The desktop binary and the CLI are the two
-`apps/*` packages inside each workspace.
+Repeat for `apps/nib`, `apps/tally`, `apps/sheaf` and `apps/courier`. Each workspace includes
+a desktop binary and its CLI. The launcher build is shown above.
 
 ### Windows x64 builds
 
@@ -143,25 +133,18 @@ because the machine that built them has no Visual Studio C++ build tools. Both s
 [`tools/`](tools):
 
 ```sh
-pwsh -File tools/build_windows.ps1     # cargo build --release, all four apps
-pwsh -File tools/package_all.ps1       # portable folder + zip per app, into dist/
+pwsh -File tools/build_windows.ps1     # locked release builds for all five apps and the launcher
+pwsh -File tools/package_all.ps1       # portable folders and zips in dist/
 ```
 
 The zips are self-contained — no runtime DLLs to copy, nothing to install, delete the folder to
 uninstall. They are **unsigned**, so Windows SmartScreen warns on first run.
 
-| App | Version | Portable zip |
-|---|---|---|
-| Nib | 0.18.1 | `dist/nib-0.18.1-windows-x64-portable.zip` |
-| Tally | 0.19.1 | `dist/tally-0.19.1-windows-x64-portable.zip` |
-| Podium | 0.18.1 | `dist/podium-0.18.1-windows-x64-portable.zip` |
-| Sheaf | 0.21.1 | `dist/sheaf-0.21.1-windows-x64-portable.zip` |
-
-`dist/` is git-ignored; attach those zips to a GitHub release to publish them.
+`dist/` is git-ignored. Publish verified artifacts through the configured download mirror.
 
 ## How this tree was made
 
-The rebrand is scripted, not hand-edited, so it can be re-run or audited:
+These scripts document the original import and branding process.
 
 | Script | What it does |
 |---|---|
@@ -169,27 +152,20 @@ The rebrand is scripted, not hand-edited, so it can be re-run or audited:
 | [`tools/make_icons.py`](tools/make_icons.py) | Draws every app icon — PNG set, `.ico`, `.icns` and the scalable SVG |
 | [`tools/build_docs.py`](tools/build_docs.py) | Generates the website from app descriptions, templates and a tracked release catalog |
 
-Run them in that order to regenerate the tree from `_vendor/`.
+For future upgrades, prepare the upstream changes in a separate working directory and merge
+them into the existing app. The original rebrand scripts replace the destination app trees.
 
 ## Where this comes from
 
-White Office is a **fork and rebrand** of the four  *Crafting Apps* published by the
-[White Office](https://github.com/storytold) team. Those projects are dual-licensed **MIT OR Apache-2.0**,
-which permits exactly this: copying, modifying, renaming and redistributing, including
-commercially.
-
-In return the licences ask for attribution, which this project keeps in full — see
-[NOTICE](NOTICE). The upstream White Office name, the `-Craft` app family and its logos are **trademarks**
-and are explicitly *not* licensed; upstream requires forks to remove them, and White Office does
-not use them anywhere. Every upstream icon and brand asset has been deleted and replaced.
-
-Nothing here is affiliated with, endorsed by, or sponsored by the upstream White Office Team.
+Nib, Tally, Podium, Sheaf, and the launcher are adapted from [Storytold's projects](https://github.com/storytold).
+Courier is adapted from [MailCraft](https://github.com/UCSLabs/mailcraft). Upstream credits and
+license texts are in each application's files and the repository [NOTICE](NOTICE).
 
 ## License
 
 Dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
 
-Copyright (c) 2026 her3f and the White Office contributors, and the upstream White Office Team and
-Crafting App contributors. Required notices are in [NOTICE](NOTICE).
+Copyright (c) 2026 her3f and the White Office contributors. See the application license files
+for upstream copyright notices.
 
 The White Office name, wordmark and marks under `brand/` are this project's own.

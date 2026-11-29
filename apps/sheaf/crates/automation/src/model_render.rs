@@ -1,10 +1,10 @@
 //! `model_render`: a page's 3D model (ISO 32000-2 §13.6) drawn to a PNG, without a viewer.
 
+use craft_prc::PrcFile;
+use serde_json::Value;
 use sheaf_engine::model3d::Model3dKind;
-use sheaf_prc::PrcFile;
 use sheaf_prc_render::nav::{Axis, NamedView, Orbit, Upright, reach};
 use sheaf_prc_render::{Bounds, Camera, RenderOptions, WorldMesh, assemble, render};
-use serde_json::Value;
 
 use super::Automation;
 use super::dispatch::Content;

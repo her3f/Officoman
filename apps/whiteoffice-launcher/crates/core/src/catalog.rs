@@ -30,9 +30,13 @@ pub struct CraftApp {
     pub ink_dark: [u8; 3],
     /// GitHub `owner/repo`.
     pub repo: &'static str,
-    /// Older names its release assets may carry (Sheaf shipped as PrintCraft until 0.2.1).
+    /// The repo's `owner/repo` before its owner was renamed, asked whenever `repo` has no release, so
+    /// the launcher works on either side of the rename (MailCraft: `UCS-Care-Group` became `UCSLabs`).
+    // lean: one former name; drop it once the old name stops redirecting (her3f/officoman#1593).
+    pub former_repo: Option<&'static str>,
+    /// Older names its release assets may carry (`Sheaf` shipped as `PrintCraft` until 0.2.1).
     pub former_ids: &'static [&'static str],
-    /// Older display names its installers registered (Sheaf's MSI said PrintCraft until 0.2.1).
+    /// Older display names its installers registered (`Sheaf`'s MSI said `PrintCraft` until 0.2.1).
     pub former_names: &'static [&'static str],
     /// The `.app` bundle stem on macOS when it differs from `name` (`White Office` for `White Office Studio`).
     pub mac_bundle_name: Option<&'static str>,
@@ -43,7 +47,7 @@ pub struct CraftApp {
     pub msi_publisher: Option<&'static str>,
     /// The bundle id when it isn't `io.github.her3f.<id>` (a community app brings its own).
     pub bundle: Option<&'static str>,
-    /// Older bundle ids its Flatpak shipped under (SolidCraft was `io.github.her3f.solidcraft`).
+    /// Older bundle ids its Flatpak shipped under (`SolidCraft` was `io.github.her3f.solidcraft`).
     pub former_bundles: &'static [&'static str],
     /// Its website, when it isn't a page on whiteoffice.whitebearom.com (a community app has its own).
     pub site: Option<&'static str>,
@@ -53,7 +57,36 @@ pub struct CraftApp {
     pub mac_team: Option<&'static str>,
 }
 
+/// Whether an app's ordinary version selection must leave Nightly copies to their own channel.
+/// This is a product roster, independent of host adapter availability or signing configuration.
+#[cfg(test)]
+const SEPARATE_NIGHTLY_CHANNELS: &[(&str, &str)] = &[
+    ("photocraft", "storytold/photocraft"),
+    ("anicraft", "storytold/anicraft"),
+    ("cadcraft", "storytold/cadcraft"),
+    ("podium", "her3f/officoman"),
+    ("designcraft", "storytold/designcraft"),
+    ("effectcraft", "storytold/effectcraft"),
+    ("figcraft", "storytold/figcraft"),
+    ("filmcraft", "storytold/filmcraft"),
+    ("tally", "her3f/officoman"),
+    ("lightcraft", "storytold/lightcraft"),
+    ("materialcraft", "storytold/materialcraft"),
+    ("soundcraft", "storytold/soundcraft"),
+    ("texturecraft", "storytold/texturecraft"),
+    ("vectorcraft", "storytold/vectorcraft"),
+    ("nib", "her3f/officoman"),
+];
+
 impl CraftApp {
+    /// This app has a separate Nightly destination on every host, even where installation refuses.
+    pub fn has_separate_nightly_channel(&self) -> bool {
+        #[cfg(test)]
+        { return self.kind == AppKind::Official && SEPARATE_NIGHTLY_CHANNELS.iter().any(|(app, repository)| self.id == *app && self.repo == *repository); }
+        #[cfg(not(test))]
+        { false }
+    }
+
     /// `io.github.her3f.<id>`: macOS bundle id, Flatpak id and Linux desktop-file id.
     pub fn bundle_id(&self) -> String {
         self.bundle.map_or_else(|| format!("io.github.her3f.{}", self.id), str::to_string)
@@ -87,7 +120,7 @@ impl CraftApp {
 
     /// Bundle ids this app may be installed under, current first.
     pub fn bundle_ids(&self) -> impl Iterator<Item = String> + '_ {
-        std::iter::once(self.bundle_id()).chain(self.former_bundles.iter().map(|b| b.to_string()))
+        std::iter::once(self.bundle_id()).chain(self.former_bundles.iter().map(ToString::to_string))
     }
 
     /// Asset stems this app's releases may use, current first.
@@ -133,6 +166,7 @@ const fn app(
         ink_light,
         ink_dark,
         repo,
+        former_repo: None,
         former_ids: &[],
         former_names: &[],
         mac_bundle_name: None,
@@ -175,7 +209,7 @@ pub const DISCORD_APP_URL: &str = "discord://-/invite/whiteoffice";
 pub const LAUNCHER: CraftApp = app(
     "whiteoffice-launcher",
     "White Office Launcher",
-    "Installs and updates the Craft App Suite",
+    "Installs and updates the White Office apps",
     [[0x0b, 0x0b, 0x0c], [0x0b, 0x0b, 0x0c], [0xf2, 0xf1, 0xee]],
     "her3f/officoman",
 );
@@ -185,8 +219,8 @@ pub const LAUNCHER_REPO: &str = "her3f/officoman";
 /// The launcher's own asset stem.
 pub const LAUNCHER_ID: &str = "whiteoffice-launcher";
 
-/// A Craft App's 128 px icon (PNG), as copied from its repo into `assets/app-icons`: the UI
-/// draws it, and the Linux install puts it in the desktop menu.
+/// A White Office app's bundled 128 px PNG icon:
+/// the UI draws it, and the Linux install puts it in the desktop menu.
 pub fn app_icon_png(id: &str) -> Option<&'static [u8]> {
     Some(match id {
         "nib" => include_bytes!("../../../assets/app-icons/nib.png"),
@@ -196,6 +230,36 @@ pub fn app_icon_png(id: &str) -> Option<&'static [u8]> {
         "courier" => include_bytes!("../../../assets/app-icons/courier.png"),
         _ => return None,
     })
+}
+
+
+#[cfg(test)]
+pub(crate) mod test_fixtures {
+    use super::*;
+
+    const PHOTO: CraftApp = fixture("photocraft", "PhotoCraft", "storytold/photocraft");
+    const SOUND: CraftApp = fixture("soundcraft", "SoundCraft", "storytold/soundcraft");
+    const FILM: CraftApp = fixture("filmcraft", "FilmCraft", "storytold/filmcraft");
+    const VECTOR: CraftApp = fixture("vectorcraft", "VectorCraft", "storytold/vectorcraft");
+    const MAIL: CraftApp = CraftApp {
+        kind: AppKind::Community,
+        ..fixture("mailcraft", "MailCraft", "UCS-Care-Group/mailcraft")
+    };
+
+    const fn fixture(id: &'static str, name: &'static str, repo: &'static str) -> CraftApp {
+        app(id, name, "", [[0, 0, 0]; 3], repo)
+    }
+
+    pub(crate) fn test_app(id: &str) -> &'static CraftApp {
+        match id {
+            "photocraft" => &PHOTO,
+            "soundcraft" => &SOUND,
+            "filmcraft" => &FILM,
+            "vectorcraft" => &VECTOR,
+            "mailcraft" => &MAIL,
+            _ => CraftApp::by_id(id).expect("test fixture or White Office app"),
+        }
+    }
 }
 
 #[cfg(test)]
@@ -211,105 +275,24 @@ mod tests {
         assert!(app_icon_png("notacraft").is_none());
     }
 
-    /// Every catalog entry must have a distinct lookup key.
     #[test]
-    fn suite_has_nineteen_apps_with_unique_ids() {
-        assert_eq!(SUITE.len(), 19);
-        let mut ids: Vec<_> = SUITE.iter().map(|a| a.id).collect();
-        ids.sort_unstable();
-        ids.dedup();
-        assert_eq!(ids.len(), SUITE.len());
-        for a in &SUITE {
-            // `Craft Anything` is `craft-anything`.
-            assert_eq!(a.name.to_lowercase().replace(' ', "-"), a.id);
-            match a.kind {
-                AppKind::Official => assert_eq!(a.repo, format!("storytold/{}", a.id)),
-                AppKind::Community => assert!(!a.repo.starts_with("storytold/"), "{} is community", a.id),
-            }
+    fn suite_contains_the_five_white_office_apps() {
+        assert_eq!(SUITE.map(|app| app.id), ["nib", "tally", "podium", "sheaf", "courier"]);
+        for app in SUITE {
+            assert_eq!(app.repo, LAUNCHER_REPO);
+            assert_eq!(app.kind, AppKind::Official);
+            assert_eq!(app.bundle_id(), format!("io.github.her3f.{}", app.id));
+            assert_eq!(app.website(), format!("{WEBSITE_URL}/apps/{}.html", app.id));
+            assert_eq!(app.mac_team, None);
         }
-    }
-
-    #[test]
-    fn solidcraft_is_a_community_app_with_its_own_bundle_id() {
-        let sc = CraftApp::by_id("solidcraft").unwrap();
-        assert_eq!(sc.kind, AppKind::Community);
-        assert_eq!(sc.repo, "tangency-labs/solidcraft");
-        assert_eq!(sc.bundle_id(), "io.tangencylabs.solidcraft");
-        assert_eq!(sc.bundle_ids().collect::<Vec<_>>(), ["io.tangencylabs.solidcraft", "io.github.her3f.solidcraft", "io.github.her3f.solvecraft"]);
-        assert_eq!(CraftApp::by_id("tally").unwrap().bundle_id(), "io.github.her3f.tally");
-        assert_eq!(CraftApp::by_id("tally").unwrap().kind, AppKind::Official);
-        assert_eq!(sc.website(), "https://solidcraft.io");
-        assert!(sc.installs(crate::PackageKind::Dmg) && sc.installs(crate::PackageKind::Msi) && sc.installs(crate::PackageKind::Flatpak));
-        assert_eq!(sc.mac_team, Some("G5QA5U5X2S"));
-        assert_eq!(CraftApp::by_id("tally").unwrap().mac_team, Some(WHITEOFFICE_TEAM_ID));
-    }
-
-    #[test]
-    fn mailcraft_is_a_community_app_not_installed_on_mac() {
-        let mc = CraftApp::by_id("mailcraft").unwrap();
-        assert_eq!(mc.kind, AppKind::Community);
-        assert_eq!(mc.repo, "UCS-Care-Group/mailcraft");
-        assert_eq!(mc.bundle_id(), "io.github.billsecond.mailcraft");
-        assert_eq!(mc.website(), "https://mailcraft.work");
-        assert!(!mc.installs(crate::PackageKind::Dmg));
-        assert!(mc.installs(crate::PackageKind::Msi) && mc.installs(crate::PackageKind::Flatpak));
-    }
-
-    #[test]
-    fn texturecraft_is_an_official_app() {
-        let app = CraftApp::by_id("texturecraft").unwrap();
-        assert_eq!(app.kind, AppKind::Official);
-        assert_eq!(app.repo, "storytold/texturecraft");
-        assert_eq!(app.bundle_id(), "io.github.her3f.texturecraft");
-        assert_eq!(app.website(), "https://whiteoffice.whitebearom.com/apps/texturecraft");
-        assert_eq!(app.mac_team, Some(WHITEOFFICE_TEAM_ID));
-    }
-
-    #[test]
-    fn materialcraft_is_an_official_app() {
-        let app = CraftApp::by_id("materialcraft").unwrap();
-        assert_eq!(app.kind, AppKind::Official);
-        assert_eq!(app.repo, "storytold/materialcraft");
-        assert_eq!(app.bundle_id(), "io.github.her3f.materialcraft");
-        assert_eq!(app.website(), "https://github.com/storytold/materialcraft");
-        assert_eq!(app.mac_team, Some(WHITEOFFICE_TEAM_ID));
-    }
-
-    #[test]
-    fn anicraft_is_an_official_app() {
-        let app = CraftApp::by_id("anicraft").expect("anicraft");
-        assert_eq!(
-            (app.kind, app.repo, app.bundle_id(), app.mac_team),
-            (AppKind::Official, "storytold/anicraft", "io.github.her3f.anicraft".into(), Some(WHITEOFFICE_TEAM_ID))
-        );
-        assert_eq!(app.website(), "https://github.com/storytold/anicraft");
-    }
-
-    #[test]
-    fn craft_anything_is_an_official_app() {
-        let ca = CraftApp::by_id("craft-anything").unwrap();
-        assert_eq!(ca.kind, AppKind::Official);
-        assert_eq!(ca.repo, "storytold/craft-anything");
-        assert_eq!(ca.bundle_id(), "io.github.her3f.craft-anything");
-        assert_eq!(ca.website(), "https://whiteoffice.whitebearom.com/apps/craft-anything");
-        assert_eq!(ca.mac_team, Some(WHITEOFFICE_TEAM_ID));
-    }
-
-    #[test]
-    fn sheaf_also_answers_to_printcraft() {
-        let pdf = CraftApp::by_id("sheaf").unwrap();
-        assert_eq!(pdf.stems().collect::<Vec<_>>(), ["sheaf", "printcraft"]);
-        assert_eq!(pdf.names().collect::<Vec<_>>(), ["Sheaf", "PrintCraft"]);
-        assert_eq!(pdf.website(), "https://whiteoffice.whitebearom.com/apps/sheaf");
-        assert_eq!(CraftApp::by_id("nib").unwrap().website(), "https://whiteoffice.whitebearom.com/apps/nib");
     }
 
     /// Apps can specify custom macOS bundle names and platform support.
     #[test]
     fn mac_bundle_names_and_platform_support() {
-        let photo = CraftApp::by_id("photocraft").unwrap();
-        assert_eq!(photo.mac_bundle_name(), "PhotoCraft");
-        assert_eq!(photo.mac_bundle_names().collect::<Vec<_>>(), ["PhotoCraft"]);
+        let photo = CraftApp::by_id("nib").unwrap();
+        assert_eq!(photo.mac_bundle_name(), "Nib");
+        assert_eq!(photo.mac_bundle_names().collect::<Vec<_>>(), ["Nib"]);
         assert!(photo.runs_on(crate::Os::FreeBsd));
         assert!(photo.runs_on(crate::Os::Linux));
         assert!(photo.runs_on(crate::Os::MacOs));

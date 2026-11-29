@@ -30,6 +30,7 @@ pub mod mcp;
 mod measure;
 mod model3d;
 mod model_render;
+mod print_colour;
 mod printing;
 mod reading;
 mod redact;
@@ -41,10 +42,10 @@ use std::collections::{HashMap, HashSet};
 use std::path::{Path, PathBuf};
 use std::sync::Arc;
 
+use serde_json::{Value, json};
 use sheaf_engine::{BlockKey, CombineSource, DocId, Document, Edit, Session, TextBlock, block_overlapping, commands};
 use sheaf_platform::staging::{StagingName, staging_suffixes};
 use sheaf_render::{PageRenderer, PageText, RenderConfig, RenderRequest, RequestKind};
-use serde_json::{Value, json};
 
 pub use sheaf_render::Pixels;
 pub use tools::{ToolDef, tools};

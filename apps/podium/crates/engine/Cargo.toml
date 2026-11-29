@@ -9,6 +9,7 @@ description = "Podium engine: sessions, undo history, selection, the command reg
 workspace = true
 
 [dependencies]
+craft-mime = { workspace = true }
 podium-geom = { workspace = true }
 podium-color = { workspace = true }
 podium-model = { workspace = true }
@@ -18,6 +19,7 @@ podium-render = { workspace = true }
 podium-pdf = { workspace = true }
 podium-format = { workspace = true }
 podium-pptx = { workspace = true }
+podium-ppt = { workspace = true }
 podium-media = { workspace = true }
 serde = { workspace = true }
 serde_json = { workspace = true }

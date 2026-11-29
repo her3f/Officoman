@@ -39,9 +39,10 @@ fn image(doc: &mut Document, w: u32, h: u32, n: usize, jpeg: bool, smask: Option
         d.set(b"SMask".to_vec(), Object::Ref(m));
     }
     let s = if jpeg {
-        let mut out = Vec::new();
-        let ty = if n == 1 { image::ExtendedColorType::L8 } else { image::ExtendedColorType::Rgb8 };
-        image::codecs::jpeg::JpegEncoder::new_with_quality(&mut out, 98).encode(&px, w, h, ty).unwrap();
+        let layout = if n == 1 { craft_image_codecs::ChannelLayout::Gray } else { craft_image_codecs::ChannelLayout::Rgb };
+        let img = craft_image_codecs::Image::from_u8(w, h, layout, px).unwrap();
+        let opts = craft_image_codecs::EncodeOptions { jpeg_quality: 98, ..Default::default() };
+        let out = craft_image_codecs::encode(&img, craft_image_codecs::Format::Jpeg, &opts).unwrap();
         d.set(b"Filter".to_vec(), Object::name("DCTDecode"));
         Stream::from_raw(d, out)
     } else {
@@ -532,12 +533,7 @@ fn images_whose_decode_parms_are_references_come_out_as_with_them_direct() {
         let palette = vec![0, 0, 255, 255, 255, 255];
         d.set(
             b"ColorSpace".to_vec(),
-            Object::Array(vec![
-                Object::name("Indexed"),
-                Object::name("DeviceRGB"),
-                1.into(),
-                Object::String(sheaf_cos::PdfString::literal(palette)),
-            ]),
+            Object::Array(vec![Object::name("Indexed"), Object::name("DeviceRGB"), 1.into(), Object::String(sheaf_cos::PdfString::literal(palette))]),
         );
         let entries = samples_of(&bilevel(w, h, false), w, h, [&[0], &[1]], 8);
         let entries = sheaf_filters::encode(&sheaf_filters::Filter::Flate, &params, &entries).unwrap();
@@ -3886,8 +3882,9 @@ fn strip(doc: &mut Document, w: u32, v: u8, jpeg: bool) -> ObjRef {
     d.set(b"ColorSpace".to_vec(), Object::name("DeviceGray"));
     let px = vec![v; w as usize];
     let s = if jpeg {
-        let mut out = Vec::new();
-        image::codecs::jpeg::JpegEncoder::new_with_quality(&mut out, 95).encode(&px, w, 1, image::ExtendedColorType::L8).unwrap();
+        let img = craft_image_codecs::Image::from_u8(w, 1, craft_image_codecs::ChannelLayout::Gray, px).unwrap();
+        let opts = craft_image_codecs::EncodeOptions { jpeg_quality: 95, ..Default::default() };
+        let out = craft_image_codecs::encode(&img, craft_image_codecs::Format::Jpeg, &opts).unwrap();
         d.set(b"Filter".to_vec(), Object::name("DCTDecode"));
         Stream::from_raw(d, out)
     } else {
@@ -4437,6 +4434,36 @@ fn indirectly_referenced_destination_is_kept() {
     let left = named_dest_keys(&doc);
     assert!(left.contains(&b"target".to_vec()), "indirectly referenced destination was kept: {left:?}");
     assert!(!left.contains(&b"unused".to_vec()));
+}
+
+#[test]
+fn many_links_naming_one_destination_string_by_reference_keep_it() {
+    // The name string is copied once however many links name it by reference; it is still a use.
+    let mut doc = Document::new_empty();
+    let p = page(&mut doc, &[], "BT ET");
+    let s = |t: &str| Object::String(sheaf_cos::PdfString::literal(t.as_bytes().to_vec()));
+    let name_ref = Object::Ref(doc.add(s("target")));
+    let links: Vec<Object> = (0..50)
+        .map(|_| {
+            let mut link = Dict::new();
+            link.set(b"Subtype".to_vec(), Object::name("Link"));
+            link.set(b"Rect".to_vec(), Object::Array(vec![0.into(), 0.into(), 10.into(), 10.into()]));
+            link.set(b"Dest".to_vec(), name_ref.clone());
+            Object::Ref(doc.add(Object::Dict(link)))
+        })
+        .collect();
+    doc.update_dict(p, |d| d.set(b"Annots".to_vec(), Object::Array(links))).unwrap();
+    let fit = Object::Array(vec![Object::Ref(p), Object::name("Fit")]);
+    let mut tree = Dict::new();
+    tree.set(b"Names".to_vec(), Object::Array(vec![s("target"), fit.clone(), s("unused"), fit]));
+    let tree = doc.add(Object::Dict(tree));
+    let mut names = Dict::new();
+    names.set(b"Dests".to_vec(), Object::Ref(tree));
+    let root = doc.root().unwrap();
+    doc.update_dict(root, |c| c.set(b"Names".to_vec(), Object::Dict(names))).unwrap();
+    let report = optimize(&mut doc, &Settings::default()).unwrap();
+    assert_eq!(report.unreferenced_dests, 1);
+    assert_eq!(named_dest_keys(&doc), vec![b"target".to_vec()]);
 }
 
 #[test]

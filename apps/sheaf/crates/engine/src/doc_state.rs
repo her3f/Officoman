@@ -34,8 +34,7 @@ pub enum ImageEdit {
 /// Forms ▸ Merge data files into spreadsheet: the field values of each file (FDF, XFDF or a
 /// filled-in PDF form), as CSV with one row per file.
 pub fn merge_data_files(files: &[(String, Vec<u8>)]) -> Result<String, String> {
-    let rows =
-        files.iter().map(|(name, bytes)| sheaf_xfdf::data_values(bytes).map_err(|e| format!("{name}: {e}"))).collect::<Result<Vec<_>, _>>()?;
+    let rows = files.iter().map(|(name, bytes)| sheaf_xfdf::data_values(bytes).map_err(|e| format!("{name}: {e}"))).collect::<Result<Vec<_>, _>>()?;
     Ok(sheaf_xfdf::merge_csv(&rows))
 }
 
@@ -97,7 +96,7 @@ pub(crate) fn writable(cos: &sheaf_cos::Document) -> Result<std::borrow::Cow<'_,
     Ok(std::borrow::Cow::Owned(copy))
 }
 
-/// The last-resort guard (AGENTS.md §4): run `f`, turning a panic that escapes it into an error
+/// The last-resort guard (app-agents.md rule 13): run `f`, turning a panic that escapes it into an error
 /// message, so one bad file or edit can't take the app and its other documents down. It is a
 /// safety net for bugs, not a substitute for returning errors.
 pub fn guard<T>(f: impl FnOnce() -> T) -> Result<T, String> {
@@ -107,12 +106,7 @@ pub fn guard<T>(f: impl FnOnce() -> T) -> Result<T, String> {
 }
 
 /// Validate the signature fields of `cos` (written as `bytes`).
-pub(crate) fn signatures_of(
-    cos: &sheaf_cos::Document,
-    bytes: &[u8],
-    trust: &TrustStore,
-    cache: &sheaf_sign::DigestCache,
-) -> Vec<SignatureInfo> {
+pub(crate) fn signatures_of(cos: &sheaf_cos::Document, bytes: &[u8], trust: &TrustStore, cache: &sheaf_sign::DigestCache) -> Vec<SignatureInfo> {
     sheaf_sign::pdf::list_cached(cos, bytes, trust, cache)
 }
 

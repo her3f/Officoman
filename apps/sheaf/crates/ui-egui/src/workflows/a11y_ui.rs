@@ -10,7 +10,7 @@ use sheaf_engine::DocId;
 use sheaf_engine::a11y::{Category, Options, Report, Rule, Status};
 
 use crate::theme::{self, Tokens};
-use crate::{Dialog, SheafApp, PropsTab, RightPanel, icons, widgets};
+use crate::{Dialog, PropsTab, RightPanel, SheafApp, icons, widgets};
 
 /// The options dialog's settings (kept for the session, like Acrobat's).
 #[derive(Clone, Debug, PartialEq)]
@@ -543,17 +543,11 @@ fn figure_picture(ctx: &egui::Context, doc: &sheaf_engine::Document, f: &sheaf_e
         h: (h * scale).ceil().max(1.0) as u32,
     };
     // The picture is only shown in the panel, so it draws like the viewer (installed CJK faces
-    // for fonts the PDF doesn't embed); nothing is saved from it (AGENTS.md §1.4).
+    // for fonts the PDF doesn't embed); nothing is saved from it (docs/development.md "Fonts and attribution").
     let config = sheaf_render::RenderConfig { password: doc.password.as_deref().map(std::sync::Arc::from), ..Default::default() }.on_screen();
     let mut r = sheaf_render::PageRenderer::new(doc.bytes.clone(), config);
-    let out = r.render(sheaf_render::RenderRequest {
-        page,
-        kind: sheaf_render::RequestKind::Pixels,
-        tile: Some(tile),
-        scale,
-        tag: 0,
-        preview: false,
-    });
+    let out =
+        r.render(sheaf_render::RenderRequest { page, kind: sheaf_render::RequestKind::Pixels, tile: Some(tile), scale, tag: 0, preview: false });
     if out.error.is_some() || out.width == 0 {
         return None;
     }

@@ -411,6 +411,7 @@ fn link_target(i: &sheaf_render::DocInfo, target: &sheaf_render::LinkTarget) -> 
             })).collect::<Vec<_>>(),
             "preserve_rb": preserve_rb,
         }),
+        sheaf_render::LinkTarget::JavaScript(script) => json!({ "javascript": script }),
         sheaf_render::LinkTarget::RemoteGoTo { launch, file, destination, new_window } => json!({
             "action": if *launch { "Launch" } else { "GoToR" },
             "remote_document": file,

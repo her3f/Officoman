@@ -75,7 +75,7 @@ fn protected(user: &str, owner: &str) -> Vec<u8> {
 
 fn protected_with(algorithm: sheaf_cos::Algorithm, user: &str, owner: &str) -> Vec<u8> {
     let mut doc = sheaf_cos::Document::open(std::sync::Arc::new(fixture(2))).unwrap();
-    doc.set_encryption(&sheaf_cos::NewEncryption {
+    doc.set_encryption_legacy(&sheaf_cos::NewEncryption {
         algorithm,
         user_password: user,
         owner_password: owner,
@@ -1343,8 +1343,7 @@ fn flipping_quickly_ends_on_the_page_shown_and_leaving_the_tab_closes_the_previe
 #[test]
 fn space_on_a_focused_button_presses_it_and_previews_only_what_can_be_shown() {
     // Regression: with a file selected, Space opened the preview whatever had the keyboard.
-    let mut h =
-        grid_of(vec![("a.pdf", fixture(2)), ("old.pdf", protected_with(sheaf_cos::Algorithm::Rc4_128, "pw", "owner"))], vec2(1400.0, 900.0));
+    let mut h = grid_of(vec![("a.pdf", fixture(2)), ("old.pdf", protected_with(sheaf_cos::Algorithm::Rc4_128, "pw", "owner"))], vec2(1400.0, 900.0));
     h.get_by_label("a.pdf").click();
     h.run_steps(1);
     h.get_by_label("List view").focus();
@@ -1565,8 +1564,7 @@ fn dragging_a_page_moves_that_page_even_between_another_files_pages() {
     // b's page 2 dragged after c: that page alone moves; b is now in two parts.
     let (p2, c) = (card(&h, &page_card(2, "b.pdf")), card(&h, "c.pdf"));
     drag(&mut h, p2.center(), c.center() + vec2(c.width() * 0.3, 0.0));
-    let parts =
-        |h: &Harness<'static, SheafApp>| h.state().combine_parts_shown().into_iter().map(|(n, p)| format!("{n}:{p:?}")).collect::<Vec<_>>();
+    let parts = |h: &Harness<'static, SheafApp>| h.state().combine_parts_shown().into_iter().map(|(n, p)| format!("{n}:{p:?}")).collect::<Vec<_>>();
     assert_eq!(parts(&h), ["a.pdf:[0]", "b.pdf:[0, 2, 3]", "c.pdf:[0]", "b.pdf:[1]"]);
     // One undo step puts it back, as one file again.
     h.key_press_modifiers(Modifiers::COMMAND, Key::Z);
@@ -1710,8 +1708,7 @@ fn removing_pages_from_the_hover_bar_the_toolbar_and_delete_never_touches_the_fi
     let mut h = grid_of_pages(&[("a.pdf", 1), ("b.pdf", 4)]);
     let original = h.state().combine_draft[1].bytes.clone();
     expand(&mut h, "b.pdf");
-    let parts =
-        |h: &Harness<'static, SheafApp>| h.state().combine_parts_shown().into_iter().map(|(n, p)| format!("{n}:{p:?}")).collect::<Vec<_>>();
+    let parts = |h: &Harness<'static, SheafApp>| h.state().combine_parts_shown().into_iter().map(|(n, p)| format!("{n}:{p:?}")).collect::<Vec<_>>();
     // A page card's trash: that page.
     hover_card(&mut h, &page_card(2, "b.pdf"));
     h.get_by_label("Remove page").click();
@@ -1782,8 +1779,7 @@ fn pages_picked_out_of_sight_or_before_an_undo_are_let_go_of() {
     // Regression: a page picked, then hidden (its file collapsed, or the list shown) or undone,
     // stayed picked, and the trash or Delete took it.
     let mut h = grid_of_pages(&[("a.pdf", 1), ("b.pdf", 4), ("c.pdf", 1)]);
-    let parts =
-        |h: &Harness<'static, SheafApp>| h.state().combine_parts_shown().into_iter().map(|(n, p)| format!("{n}:{p:?}")).collect::<Vec<_>>();
+    let parts = |h: &Harness<'static, SheafApp>| h.state().combine_parts_shown().into_iter().map(|(n, p)| format!("{n}:{p:?}")).collect::<Vec<_>>();
     expand(&mut h, "b.pdf");
     // Collapsed from its hover bar: nothing picked, Delete takes nothing.
     h.get_by_label(&page_card(2, "b.pdf")).click();
@@ -1834,8 +1830,7 @@ fn pages_picked_out_of_sight_or_before_an_undo_are_let_go_of() {
 #[test]
 fn a_files_parts_join_when_what_was_between_them_goes_and_one_file_cannot_be_combined() {
     let mut h = grid_of_pages(&[("one.pdf", 2), ("two.pdf", 1)]);
-    let parts =
-        |h: &Harness<'static, SheafApp>| h.state().combine_parts_shown().into_iter().map(|(n, p)| format!("{n}:{p:?}")).collect::<Vec<_>>();
+    let parts = |h: &Harness<'static, SheafApp>| h.state().combine_parts_shown().into_iter().map(|(n, p)| format!("{n}:{p:?}")).collect::<Vec<_>>();
     expand(&mut h, "one.pdf");
     // one's page 2 after two: one is in two parts.
     let (p2, two) = (card(&h, &page_card(2, "one.pdf")), card(&h, "two.pdf"));

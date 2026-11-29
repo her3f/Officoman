@@ -6,7 +6,7 @@
 
 <p align="center"><b>Build the deck. Then present it.</b></p>
 
-<p align="center">Part of <a href="../../">White Office</a>, an  office suite.</p>
+<p align="center">Part of <a href="../../">White Office</a>, an office suite.</p>
 
 ---
 
@@ -23,7 +23,7 @@ Slide masters, layouts, shapes, charts, transitions and animations — with a fu
 | **Export** | PDF, PNG, JPEG, animated GIF and outlines. |
 | **Automation** | 200+ commands, a CLI, a JSON control channel and an MCP server. |
 
-**Files:** .pptx read and write · PDF, PNG, JPEG and GIF export.
+**Files:** Native `.podium` and PowerPoint `.pptx`, `.potx` and `.ppsx` read and write. Legacy `.ppt`, `.pot` and `.pps` import. PDF, PNG, JPEG and GIF export.
 
 ## Building
 
@@ -37,21 +37,9 @@ cargo test --workspace
 The desktop app and the CLI are the `podium` and `podium-cli` packages.
 A WebAssembly build of the web front end is published as a separate artifact.
 
-## Status
-
-Early. The source was imported from Podium and rebranded, but the rebranded tree has
-not been compiled or tested on this machine yet. Build it before trusting it with real work.
-
 ## Provenance and licence
 
-This is a modified fork of **Podium**, copyright (c) 2026 the White Office Team and the
-Podium contributors, dual-licensed  .
-
-Modifications: renamed, rebranded and restructured for White Office, 2026. See the repository
-[NOTICE](../../NOTICE) for the full attribution, and [BRAND.md](../../BRAND.md) for what the
-rebrand covers.
-
-The White Office, Podium and related names and logos are trademarks of the White Office Team
-and are not used by this project. White Office is not affiliated with them.
-
-White Office itself is  , at your option.
+Podium is a modified fork of [DeckCraft 0.20.0](https://github.com/storytold/deckcraft/tree/v0.20.0),
+copyright (c) 2026 the White Office Team and the Podium contributors. The MIT and Apache 2.0
+licences are included with the source. See the [NOTICE](NOTICE) and [attribution](ATTRIBUTION.md)
+for upstream material and the repository [brand documentation](../../BRAND.md) for White Office.

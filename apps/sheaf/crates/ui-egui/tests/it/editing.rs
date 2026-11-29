@@ -1962,10 +1962,8 @@ fn an_rc4_file_unlocks_with_its_owner_password_too() {
     // The engine reads RC4 files with their owner password; the inspector may not, and the
     // engine's answer is the one that counts.
     let mut h = combine_of(&[("one.pdf", 1)]);
-    h.state_mut().use_files(
-        sheaf_ui_egui::FilePurpose::Combine,
-        vec![("rc4.pdf".into(), protected_with(sheaf_cos::Algorithm::Rc4_128, "user", "boss", -1))],
-    );
+    h.state_mut()
+        .use_files(sheaf_ui_egui::FilePurpose::Combine, vec![("rc4.pdf".into(), protected_with(sheaf_cos::Algorithm::Rc4_128, "user", "boss", -1))]);
     h.run_steps(3);
     assert!(h.state_mut().combine_unlock_rows(&[1], "boss"));
     let f = &h.state().combine_draft[1];
@@ -2456,14 +2454,7 @@ fn split_at_bookmarks_with_equal_titles_keeps_every_part() {
     let mut h = organize(3);
     h.state_mut().export_dir_override = Some(dir.to_string_lossy().into_owned());
     for (index, title) in [(0, "Same"), (1, "Same"), (2, "same")] {
-        h.state_mut().apply_edit(sheaf_engine::Edit::AddBookmark {
-            parent: vec![],
-            index,
-            title: title.into(),
-            page: index,
-            left: None,
-            top: None,
-        });
+        h.state_mut().apply_edit(sheaf_engine::Edit::AddBookmark { parent: vec![], index, title: title.into(), page: index, left: None, top: None });
     }
     h.state_mut().split_draft.mode = sheaf_ui_egui::SplitMode::Bookmarks;
     h.state_mut().run_command("page.split");
@@ -2592,7 +2583,7 @@ fn protected_with(algorithm: sheaf_cos::Algorithm, user: &str, owner: &str, perm
 /// `bytes` rewritten encrypted.
 pub(crate) fn encrypted(bytes: Vec<u8>, algorithm: sheaf_cos::Algorithm, user: &str, owner: &str, permissions: i32) -> Vec<u8> {
     let mut doc = sheaf_cos::Document::open(std::sync::Arc::new(bytes)).unwrap();
-    doc.set_encryption(&sheaf_cos::NewEncryption {
+    doc.set_encryption_legacy(&sheaf_cos::NewEncryption {
         algorithm,
         user_password: user,
         owner_password: owner,
@@ -2756,10 +2747,15 @@ fn a_startup_file_after_a_protected_one_keeps_its_password_prompt() {
         if unlock {
             h.state_mut().submit_password(Some("reader".into()));
             support::wait_until(&mut h, "both files", |app| app.views.len() == 2);
-            // The other file opened while the password was being typed; the unlocked one comes
-            // after it and is the one in view.
-            assert_eq!(open_paths(h.state()), vec![other_path, locked_path]);
+            // The password retry has worker priority, so either file can finish first.
+            // Both must open exactly once; the last admitted tab is the active one.
+            let mut paths = open_paths(h.state());
+            paths.sort();
+            let mut expected = vec![other_path, locked_path];
+            expected.sort();
+            assert_eq!(paths, expected);
             assert_eq!(h.state().active_ids().map(|(i, _)| i), Some(1));
+            assert!(h.state().password_prompt.is_none(), "successful unlock leaves no stale prompt");
         } else {
             h.state_mut().submit_password(None);
             support::wait_until(&mut h, "the other file", |app| app.views.len() == 1);
@@ -6002,10 +5998,7 @@ fn an_ordinary_paragraph_drag_cannot_reuse_an_index_after_an_edit() {
     h.run_steps(2);
     assert!(h.state().views[0].block_drag.is_some());
     let id = h.state().views[0].id;
-    h.state_mut()
-        .session
-        .apply(id, sheaf_engine::Edit::EditTextBlock { page: 0, block: 0, text: String::new(), style: Default::default() })
-        .unwrap();
+    h.state_mut().session.apply(id, sheaf_engine::Edit::EditTextBlock { page: 0, block: 0, text: String::new(), style: Default::default() }).unwrap();
     let after_edit = dragged_paragraphs(&h);
     assert_eq!(after_edit.len(), 2, "the surviving paragraphs get different indexes");
     assert_eq!(after_edit[1].text, "Keep here", "the old target index now names an unrelated paragraph");
@@ -8242,11 +8235,8 @@ fn delete_on_a_selected_added_picture_deletes_it_alone() {
     h.run_steps(4);
     let doc = h.state().session.get(id).unwrap();
     assert!(doc.page_images(0).is_empty(), "the picture is deleted");
-    let texts: Vec<&str> = doc
-        .added()
-        .iter()
-        .filter_map(|a| if let sheaf_engine::AddedContent::Text(t) = &a.content { Some(t.text.as_str()) } else { None })
-        .collect();
+    let texts: Vec<&str> =
+        doc.added().iter().filter_map(|a| if let sheaf_engine::AddedContent::Text(t) = &a.content { Some(t.text.as_str()) } else { None }).collect();
     assert_eq!(texts, ["Caption"], "and the text placed after it stays");
 }
 
@@ -9647,10 +9637,8 @@ fn printer_marks_are_added_from_the_dialog_and_removed() {
 fn convert_colours_from_the_dialog() {
     let mut doc = sheaf_cos::Document::open(std::sync::Arc::new(fixture(1))).unwrap();
     let page = sheaf_model::pages(&doc).remove(0);
-    let cs = doc.add(sheaf_cos::Object::Stream(sheaf_cos::Stream::flate(
-        sheaf_cos::Dict::new(),
-        b"1 0 0 rg 10 10 50 50 re f 0 0 1 RG 0 0 m 100 100 l S",
-    )));
+    let cs =
+        doc.add(sheaf_cos::Object::Stream(sheaf_cos::Stream::flate(sheaf_cos::Dict::new(), b"1 0 0 rg 10 10 50 50 re f 0 0 1 RG 0 0 m 100 100 l S")));
     doc.update_dict(page.obj, |d| d.set(b"Contents".to_vec(), sheaf_cos::Object::Ref(cs))).unwrap();
     let bytes = sheaf_cos::write_full(&doc, &Default::default()).unwrap();
     let mut h = Harness::builder().with_size(egui::vec2(1400.0, 900.0)).build_eframe(move |_cc| {
@@ -9684,8 +9672,7 @@ fn fix_hairlines_from_the_dialog() {
     // A page with a zero-width line and a 2 pt line.
     let mut doc = sheaf_cos::Document::open(std::sync::Arc::new(fixture(1))).unwrap();
     let page = sheaf_model::pages(&doc).remove(0);
-    let cs = doc
-        .add(sheaf_cos::Object::Stream(sheaf_cos::Stream::flate(sheaf_cos::Dict::new(), b"0 w 10 10 m 100 10 l S 2 w 10 20 m 100 20 l S")));
+    let cs = doc.add(sheaf_cos::Object::Stream(sheaf_cos::Stream::flate(sheaf_cos::Dict::new(), b"0 w 10 10 m 100 10 l S 2 w 10 20 m 100 20 l S")));
     doc.update_dict(page.obj, |d| d.set(b"Contents".to_vec(), sheaf_cos::Object::Ref(cs))).unwrap();
     let bytes = sheaf_cos::write_full(&doc, &Default::default()).unwrap();
     let mut h = Harness::builder().with_size(egui::vec2(1400.0, 900.0)).build_eframe(move |_cc| {
@@ -10036,8 +10023,7 @@ fn a_paragraph_running_off_its_page_edits_without_covering_the_next_page() {
     h.run_steps(4);
     h.state_mut().views[0].fit = sheaf_ui_egui::canvas::Fit::Page;
     h.run_steps(4);
-    let rects =
-        |h: &Harness<'static, SheafApp>| (h.state().views[0].page_screen_rect(0).unwrap(), h.state().views[0].page_screen_rect(1).unwrap());
+    let rects = |h: &Harness<'static, SheafApp>| (h.state().views[0].page_screen_rect(0).unwrap(), h.state().views[0].page_screen_rect(1).unwrap());
     // The same pages without Edit text, so without the paragraph's outline: what the gap looks
     // like there, pixel by pixel (review on #3070: it isn't one colour on every platform).
     let (first, second) = rects(&h);
@@ -11087,8 +11073,7 @@ fn ungroup_in_the_artwork_menu_makes_a_forms_text_editable() {
     assert!(h.query_by_label("Ungroup").is_some(), "the artwork menu offers Ungroup");
     // The page's own menu opens over the artwork menu (#2637, fixed by #2155), so the item is
     // applied the way it queues its edit rather than clicked through the overlap.
-    h.state_mut().views[0].pending_edit =
-        Some(sheaf_engine::Edit::EditPageImage { page: 0, index: 0, change: sheaf_engine::ImageEdit::Ungroup });
+    h.state_mut().views[0].pending_edit = Some(sheaf_engine::Edit::EditPageImage { page: 0, index: 0, change: sheaf_engine::ImageEdit::Ungroup });
     h.run_steps(4);
     assert!(blocks(&h) >= 1, "the table's rows are page text now");
     let images = h.state().session.get(id).unwrap().page_images(0);
@@ -11414,8 +11399,7 @@ fn affine_review_resize_uses_press_delta_and_affine_frame() {
             let after = reopened.get(reopened_id).unwrap().page_images(0)[0].clone();
             let after_obb = sheaf_ui_egui::canvas::ImageObb::from_image(&after, &xf, &reopened.get(reopened_id).unwrap().info, 0);
             assert!(
-                after_obb.handle_pos(sheaf_ui_egui::ImageHandle::BottomLeft).distance(obb.handle_pos(sheaf_ui_egui::ImageHandle::BottomLeft))
-                    < 0.1,
+                after_obb.handle_pos(sheaf_ui_egui::ImageHandle::BottomLeft).distance(obb.handle_pos(sheaf_ui_egui::ImageHandle::BottomLeft)) < 0.1,
                 "opposite affine grip moved: {matrix:?} clip={clip:?} rotation={rotation}"
             );
             assert!(

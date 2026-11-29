@@ -1,18 +1,17 @@
-# Build the four apps for Windows x64 with the MinGW-w64 toolchain.
+# Build the apps and launcher for Windows x64 with the MinGW-w64 toolchain.
 #
 # The projects are MSVC-first upstream, but this machine has no Visual Studio build
 # tools, so the whole host toolchain is GNU (rustup toolchain
 # stable-x86_64-pc-windows-gnu) with winlibs MinGW-w64 providing the linker.
 #
-# A single CARGO_TARGET_DIR is shared by all four so the very large dependency tree
-# is compiled once instead of four times.
+# Share build output so workspaces can reuse matching dependency builds.
 #
-#   pwsh -File tools/build_windows.ps1               # all four apps
+#   pwsh -File tools/build_windows.ps1               # all apps and the launcher
 #   pwsh -File tools/build_windows.ps1 -Apps nib      # one app
 
 param(
-    [ValidateSet('podium', 'nib', 'tally', 'sheaf', 'courier')]
-    [string[]]$Apps = @('podium', 'nib', 'tally', 'sheaf', 'courier'),
+    [ValidateSet('podium', 'nib', 'tally', 'sheaf', 'courier', 'whiteoffice-launcher')]
+    [string[]]$Apps = @('podium', 'nib', 'tally', 'sheaf', 'courier', 'whiteoffice-launcher'),
     [string]$Mingw = (Join-Path $env:USERPROFILE 'tools\mingw64'),
     [string]$TargetDir = $(if ($env:CARGO_TARGET_DIR) { $env:CARGO_TARGET_DIR } else { Join-Path $env:USERPROFILE 'build\whiteoffice-target' })
 )
@@ -23,6 +22,9 @@ $env:PATH = "$mingw\bin;$env:USERPROFILE\.cargo\bin;$env:PATH"
 if (-not (Get-Command cargo -ErrorAction SilentlyContinue)) { throw 'cargo is not installed or not on PATH' }
 New-Item -ItemType Directory -Force -Path $TargetDir | Out-Null
 $env:CARGO_TARGET_DIR = (Resolve-Path -LiteralPath $TargetDir).Path
+if (-not $env:WHITEOFFICE_LAUNCHER_MIRROR) {
+    $env:WHITEOFFICE_LAUNCHER_MIRROR = 'https://whiteoffice.whitebearom.com/dl/'
+}
 
 $failed = @()
 foreach ($app in $Apps) {
@@ -31,10 +33,12 @@ foreach ($app in $Apps) {
 
     Write-Host "=== building $app ==="
     $log = Join-Path $root "_build_$app.log"
+    $packages = @('-p', $app)
+    if ($app -ne 'whiteoffice-launcher') { $packages += @('-p', "$app-cli") }
     Push-Location $dir
     $sw = [System.Diagnostics.Stopwatch]::StartNew()
     try {
-        & cargo +stable-x86_64-pc-windows-gnu build --locked --release -p $app -p "$app-cli" 2>&1 |
+        & cargo +stable-x86_64-pc-windows-gnu build --locked --release @packages 2>&1 |
             Tee-Object -FilePath $log
         $code = $LASTEXITCODE
     }

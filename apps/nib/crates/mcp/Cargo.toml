@@ -13,5 +13,6 @@ nib-doc = { workspace = true }
 nib-engine = { workspace = true }
 nib-render = { workspace = true }
 nib-control-key = { workspace = true }
+craft-mcp-server = { workspace = true }
 serde_json = { workspace = true }
 log = { workspace = true }

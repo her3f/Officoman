@@ -5,7 +5,7 @@
 //! one entry at a time, and a missing translation never fails a build, a test or a release.
 //!
 //! The catalogs live in [storytold/craft-i18n](https://github.com/storytold/craft-i18n)
-//! (`locales/<locale>/common.tsv` and `nib.tsv`), not in this repository. `build.rs` embeds
+//! (`locales/<locale>/common.tsv` and `wordcraft.tsv`), not in this repository. `build.rs` embeds
 //! them from `CRAFT_I18N_DIR` (CI and releases check out the SHA in `craft-i18n.rev`); without it
 //! the build is English only. Lookup, fallback (`pt-br` → `pt` → English, app rows over shared
 //! ones), plurals, language names and locale matching are the `craft-i18n` crate's (craft-libs).
@@ -15,12 +15,12 @@
 //! catalog for it, and English otherwise. File ▸ Options ▸ Interface language picks one by hand.
 //!
 //! # Adding or changing a translation
-//! In craft-i18n: add rows to `locales/<locale>/nib.tsv` (its `docs/integration.md`); they
+//! In craft-i18n: add rows to `locales/<locale>/wordcraft.tsv` (its `docs/integration.md`); they
 //! show here once `craft-i18n.rev` moves to a commit that has them. A feature PR here adds the
 //! English only.
 //!
 //! # Adding a language
-//! 1. craft-i18n gets `locales/<code>/nib.tsv` and the language's `@id language.name` row.
+//! 1. craft-i18n gets `locales/<code>/wordcraft.tsv` and the language's `@id language.name` row.
 //! 2. Add one row to [`LANGUAGES`]. Set its `editing_lang` only when `nib-proof` can proof
 //!    the language (Polish: `pl-PL`): new documents are then written in it.
 //!
@@ -70,7 +70,7 @@ pub struct LangInfo {
 
 /// The languages Nib offers, when their catalogs are embedded. English first: it is the
 /// fallback and the source language.
-pub static LANGUAGES: [LangInfo; 28] = [
+pub static LANGUAGES: [LangInfo; 29] = [
     LangInfo { code: "en", prefer_hans: false, editing_lang: None },
     // Simplified Chinese; `zh`, `zh-CN`, `zh-SG` and `zh-Hans-*` resolve here (the crate's matching).
     LangInfo { code: "zh-hans", prefer_hans: true, editing_lang: None },
@@ -129,6 +129,9 @@ pub static LANGUAGES: [LangInfo; 28] = [
     LangInfo { code: "ar", prefer_hans: false, editing_lang: None },
     // Slovenian; `sl`, `sl-SI` and `sl_SI.UTF-8` resolve here.
     LangInfo { code: "sl", prefer_hans: false, editing_lang: None },
+    // Bosnian, Latin script; `bs`, `bs-BA`, `bs_BA.UTF-8` and `bs-Latn-BA` resolve here. Cyrillic
+    // Bosnian (`bs-Cyrl-*`) has no catalog, so it stays in English.
+    LangInfo { code: "bs", prefer_hans: false, editing_lang: None },
 ];
 
 /// Interface languages written right to left. Their catalogs are written in typing order and
@@ -349,8 +352,15 @@ pub fn current() -> Lang {
     CURRENT.get()
 }
 
+/// The contextual tab has an existing saved/control-channel identity. Keep it separate from
+/// the source text displayed to users, so saved layouts and ui.tab calls keep working.
+fn display_source(source: &str) -> &str {
+    if source == "SmartArt Design" { "Diagram Design" } else { source }
+}
+
 /// Does `lang` have a translation for this string? (English never does: it is the source.)
 pub fn has(lang: Lang, s: &str) -> bool {
+    let s = display_source(s);
     lang.i18n().get(lang.lang, "", s).is_some()
 }
 
@@ -379,6 +389,7 @@ pub fn tc<'a>(context: &str, s: &'a str) -> &'a str {
 
 /// [`tc`] in a given language.
 pub fn trc<'a>(lang: Lang, context: &str, s: &'a str) -> &'a str {
+    let s = display_source(s);
     #[cfg(test)]
     if pseudo::on() {
         return I18N.tc(craft_i18n::Lang::PSEUDO, context, s);
@@ -390,6 +401,7 @@ pub fn trc<'a>(lang: Lang, context: &str, s: &'a str) -> &'a str {
 /// or English: for a word whose plain translation means something else here (the "Open"
 /// paragraph-spacing preset is not the file verb).
 pub fn get<'a>(context: &str, s: &'a str) -> Option<&'a str> {
+    let s = display_source(s);
     #[cfg(test)]
     if pseudo::on() {
         return I18N.get(craft_i18n::Lang::PSEUDO, context, s);
@@ -419,6 +431,7 @@ pub fn lowercase(s: &str) -> String {
 
 /// `s` in `lang`; strings without a translation come back unchanged.
 pub fn tr(lang: Lang, s: &str) -> &str {
+    let s = display_source(s);
     #[cfg(test)]
     if pseudo::on() {
         return I18N.t(craft_i18n::Lang::PSEUDO, s);

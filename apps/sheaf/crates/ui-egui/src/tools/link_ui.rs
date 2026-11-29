@@ -11,7 +11,7 @@ use crate::page_cursor::Layer;
 use crate::page_keys::PageKeys;
 use crate::page_router::{Hit, Owner};
 use crate::theme::{self, Tokens};
-use crate::{SheafApp, QuickTool, widgets};
+use crate::{QuickTool, SheafApp, widgets};
 
 const LINK_BLUE: Color32 = Color32::from_rgb(0x14, 0x73, 0xE6);
 /// How far around a link (screen points) the Link tool finds it, so a thin one can be picked.
@@ -133,6 +133,7 @@ fn target_label(info: &DocInfo, target: &LinkTarget) -> String {
         LinkTarget::Uri(u) => u.clone(),
         LinkTarget::SetLayers { .. } => tl!("Set layer visibility").to_string(),
         LinkTarget::RemoteGoTo { file, .. } => file.clone(),
+        LinkTarget::JavaScript(_) => crate::i18n::fmt(tl!("{s} action"), &[("s", "JavaScript")]),
         LinkTarget::Other(s) => crate::i18n::fmt(tl!("{s} action"), &[("s", s)]),
     }
 }

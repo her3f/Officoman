@@ -176,7 +176,7 @@ fn the_split_form_round_trips() {
     // The mailbox file is format 4 and holds no content; each content file is named by the
     // SHA-256 of what is in it, in the folder of its first two digits.
     let head = fs::read(&path).unwrap();
-    assert_eq!((&head[..16], &head[16..24]), (&b"Courier index\n"[..], &[4u8, 0, 0, 0, 0, 0, 0, 0][..]));
+    assert_eq!((&head[..16], &head[16..24]), (&b"Courier index\n\0\0"[..], &[4u8, 0, 0, 0, 0, 0, 0, 0][..]));
     assert!(saved.compacted && saved.bytes == head.len() as u64);
     let content: u64 = mb.messages.values().map(|m| m.size()).sum();
     assert!(saved.bytes < content / 4, "{} of {content}", saved.bytes);
@@ -1677,6 +1677,11 @@ fn what_a_command_reads_of_a_message_is_fetched_from_disk() {
     let made = s.run("calendar.fromMessage", &json!({"id": older})).unwrap();
     let event = made["id"].as_u64().or_else(|| made["event"].as_u64()).unwrap();
     assert_eq!(s.mailbox.event(event).unwrap().description, mb.message(older).unwrap().body.text);
+    // So does an appointment a message dropped on Calendar starts with (#873).
+    let dropped = s.run("mail.itemFromMessage", &json!({"id": older, "as": "appointment"})).unwrap();
+    let text = crate::cmd::item_from_message::text_of(&s, mb.message(older).unwrap());
+    assert_eq!(dropped["description"].as_str(), Some(text.as_str()));
+    assert!(!text.is_empty());
     // A content file that has gone is said, never written as an empty file.
     fs::remove_file(blob_file(&path, &was.attachments[index].data)).unwrap();
     clear_cache();

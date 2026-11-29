@@ -13,6 +13,18 @@ from site_builder import build, SOURCE
 from localize_site import build_locales, render, translate
 
 
+ENGLISH_ROUTES = (
+    'index.html',
+    'download.html',
+    'apps/index.html',
+    'apps/courier.html',
+    'apps/nib.html',
+    'apps/podium.html',
+    'apps/sheaf.html',
+    'apps/tally.html',
+)
+
+
 class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
@@ -39,11 +51,13 @@ class LocalizationTests(unittest.TestCase):
         cls.directory.cleanup()
 
     def test_all_pages_have_arabic_counterparts_and_reciprocal_switches(self):
-        english = [p for p in self.site.rglob('*.html') if 'ar' not in p.relative_to(self.site).parts]
-        self.assertEqual(len(english), 7)
-        self.assertEqual(len(list(self.site.rglob('*.html'))), 14)
-        for en in english:
-            ar = self.site / 'ar' / en.relative_to(self.site)
+        self.assertCountEqual(
+            (p.relative_to(self.site).as_posix() for p in self.site.rglob('*.html')),
+            (*ENGLISH_ROUTES, *(f'ar/{route}' for route in ENGLISH_ROUTES)),
+        )
+        for route in ENGLISH_ROUTES:
+            en = self.site / route
+            ar = self.site / 'ar' / route
             for current, other, lang, direction in ((en, ar, 'en', 'ltr'), (ar, en, 'ar', 'rtl')):
                 page = Page(current)
                 self.assertEqual(len(page.matching('html', lang=lang, dir=direction)), 1)
@@ -81,12 +95,18 @@ class LocalizationTests(unittest.TestCase):
         self.assertTrue(Page(self.site / 'ar/download.html').matching('code', dir='ltr'))
 
     def test_generation_is_repeatable_and_sitemap_covers_both_languages(self):
-        paths = list(self.site.rglob('*.html')) + [self.site / 'sitemap.xml']
+        pages = list(self.site.rglob('*.html'))
+        sitemap_path = self.site / 'sitemap.xml'
+        paths = [*pages, sitemap_path]
         original = {p: p.read_bytes() for p in paths}
         build_locales(self.site)
         self.assertEqual(original, {p: p.read_bytes() for p in paths})
-        sitemap = ET.parse(self.site / 'sitemap.xml')
-        self.assertEqual(len(sitemap.getroot()), 14)
+        sitemap = ET.parse(sitemap_path)
+        namespace = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
+        self.assertCountEqual(
+            (url.findtext('s:loc', namespaces=namespace) for url in sitemap.getroot()),
+            ('https://whiteoffice.whitebearom.com/' + p.relative_to(self.site).as_posix() for p in pages),
+        )
 
     def test_public_pages_keep_company_brand_without_repository_promotions(self):
         for path in self.site.rglob('*.html'):

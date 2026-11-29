@@ -777,6 +777,7 @@ pub(crate) fn editor(ctx: &egui::Context, keys: PageKeys, view: &mut DocView, in
                     .hint_text(tl!("Type text"))
                     .id(input)
                     .show(ui);
+                crate::edit_text_ui::narrow_double_click(ui, input, &t.text, &output);
                 let resp = output.response;
                 if let Some(cursor) = output.cursor_range {
                     let chars = cursor.as_sorted_char_range();
@@ -976,11 +977,7 @@ impl crate::SheafApp {
     pub(crate) fn replace_page_image_dialog(&mut self, page: usize, index: usize) {
         #[cfg(not(target_arch = "wasm32"))]
         self.pick_image(tl!("Replace image"), move |app, name, bytes| {
-            app.apply_edit(Edit::EditPageImage {
-                page,
-                index,
-                change: sheaf_engine::ImageEdit::Replace { name, bytes: std::sync::Arc::new(bytes) },
-            });
+            app.apply_edit(Edit::EditPageImage { page, index, change: sheaf_engine::ImageEdit::Replace { name, bytes: std::sync::Arc::new(bytes) } });
         });
         #[cfg(target_arch = "wasm32")]
         self.notify_fmt(

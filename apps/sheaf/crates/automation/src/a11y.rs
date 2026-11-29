@@ -1,9 +1,9 @@
 //! Accessibility tools: the full check, the accessibility report, and the automatic fixes.
 
-use sheaf_engine::DocId;
-use sheaf_engine::a11y::{Category, Options, Report, Rule, Status};
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
+use sheaf_engine::DocId;
+use sheaf_engine::a11y::{Category, Options, Report, Rule, Status};
 use std::collections::BTreeSet;
 
 use crate::{Args, Automation, Result, ToolError, child, failed, write_atomic};
@@ -217,7 +217,7 @@ impl Automation {
         let tags = self.accessibility_tags(a)?;
         let out = json!({
             "tags": tags["tags"], "count": tags["count"],
-            "note": "Text objects were tagged as paragraphs. Review heading roles, reading order and remaining accessibility findings manually.",
+            "note": "Text objects were tagged as headings (H1-H6, by size and weight against the body text) or paragraphs. Review heading roles, reading order and remaining accessibility findings manually.",
         });
         Ok(with_warnings(out, warnings))
     }
@@ -552,8 +552,7 @@ impl Automation {
         let generation = u16::try_from(a.int("generation")?)
             .map_err(|_| ToolError::InvalidArgs("generation must be a PDF object generation from accessibility_tags".into()))?;
         let id = self.doc(a)?.id;
-        let warnings =
-            self.apply_with_warnings(id, sheaf_engine::Edit::MarkTagArtifact { object: sheaf_cos::ObjRef::new(object, generation) })?;
+        let warnings = self.apply_with_warnings(id, sheaf_engine::Edit::MarkTagArtifact { object: sheaf_cos::ObjRef::new(object, generation) })?;
         Ok(with_warnings(self.accessibility_tags(a)?, warnings))
     }
 
@@ -565,9 +564,7 @@ impl Automation {
         let generation = u16::try_from(a.int("generation")?)
             .map_err(|_| ToolError::InvalidArgs("generation must be a PDF object generation from accessibility_tags".into()))?;
         let id = self.doc(a)?.id;
-        self.session
-            .apply(id, sheaf_engine::Edit::LayoutTableToBlocks { object: sheaf_cos::ObjRef::new(object, generation) })
-            .map_err(failed)?;
+        self.session.apply(id, sheaf_engine::Edit::LayoutTableToBlocks { object: sheaf_cos::ObjRef::new(object, generation) }).map_err(failed)?;
         self.accessibility_tags(a)
     }
 

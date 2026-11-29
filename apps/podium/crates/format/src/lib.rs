@@ -10,6 +10,8 @@ pub mod rtf;
 
 #[cfg(test)]
 mod chart_parts_tests;
+#[cfg(test)]
+mod golden_tests;
 
 use std::io::{Cursor, Read, Write};
 use std::sync::Arc;
@@ -20,6 +22,7 @@ use podium_model::{LayoutType, Presentation, ShapeKind, defaults};
 pub const MIMETYPE: &str = "application/vnd.storyteller.podium+zip";
 /// Files written before the SlideCraft → Podium rename (`.slidecraft`) are still read.
 pub const LEGACY_MIMETYPE: &str = concat!("application/vnd.storyteller.", "slide", "craft+zip");
+const UPSTREAM_MIMETYPE: &str = "application/vnd.storyteller.deckcraft+zip";
 pub const EXTENSION: &str = "podium";
 /// Format version written into the manifest.
 pub const VERSION: u32 = 1;
@@ -71,6 +74,10 @@ struct Manifest {
 
 /// Serialize a presentation.
 pub fn save(p: &Presentation) -> Result<Vec<u8>> {
+    save_as(p, &format!("Podium {}", env!("CARGO_PKG_VERSION")))
+}
+
+fn save_as(p: &Presentation, generator: &str) -> Result<Vec<u8>> {
     let mut buf = Cursor::new(Vec::new());
     {
         let mut z = zip::ZipWriter::new(&mut buf);
@@ -81,8 +88,7 @@ pub fn save(p: &Presentation) -> Result<Vec<u8>> {
         z.write_all(MIMETYPE.as_bytes()).map_err(|e| FormatError::Write(e.to_string()))?;
         let mut presentation = p.clone();
         let parts = chart_parts::separate(&mut presentation)?;
-        let m =
-            Manifest { format: "podium".into(), version: VERSION, generator: format!("Podium {}", env!("CARGO_PKG_VERSION")), presentation };
+        let m = Manifest { format: "podium".into(), version: VERSION, generator: generator.into(), presentation };
         let json = serde_json::to_vec(&finite::Finite(&m)).map_err(|e| FormatError::Write(e.to_string()))?;
         z.start_file("presentation.json", deflate).map_err(w)?;
         z.write_all(&json).map_err(|e| FormatError::Write(e.to_string()))?;
@@ -116,7 +122,8 @@ fn is_compressed(ct: &str) -> bool {
 
 /// Does this look like a `.podium` file?
 pub fn sniff(bytes: &[u8]) -> bool {
-    bytes.starts_with(b"PK") && [MIMETYPE, LEGACY_MIMETYPE].iter().any(|m| bytes.windows(m.len()).take(200).any(|w| w == m.as_bytes()))
+    bytes.starts_with(b"PK")
+        && [MIMETYPE, LEGACY_MIMETYPE, UPSTREAM_MIMETYPE].iter().any(|m| bytes.windows(m.len()).take(200).any(|w| w == m.as_bytes()))
 }
 
 #[cfg(test)]
@@ -177,7 +184,7 @@ fn load_within(bytes: &[u8], budget: Budget) -> Result<(Presentation, Vec<String
     }
     let json = read_entry_max(&mut z, "presentation.json", budget.manifest)?;
     let m = parse_manifest(&json)?;
-    if m.format != "podium" {
+    if !matches!(m.format.as_str(), "podium" | "deckcraft" | "slidecraft") {
         return Err(FormatError::NotOurs(m.format));
     }
     let mut p = m.presentation;

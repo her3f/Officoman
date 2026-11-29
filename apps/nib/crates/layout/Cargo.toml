@@ -13,7 +13,7 @@ nib-geom = { workspace = true, features = ["image"] }
 nib-doc = { workspace = true }
 nib-fonts = { workspace = true }
 nib-proof = { workspace = true }
-nib-metafile = { workspace = true }
+craft-metafile = { workspace = true }
 kurbo = { workspace = true }
 unicode-bidi = { workspace = true }
 unicode-linebreak = { workspace = true }

@@ -18,9 +18,6 @@ pub const MARKER: &str = "X-White Office-Launcher=true";
 
 /// The menu categories and the window class each app's own `.desktop` file declares.
 pub fn meta(app: &CraftApp) -> (&'static str, Option<&'static str>) {
-    if let Some(meta) = whiteoffice_launcher_core::hosted_catalog::metadata(app.id) {
-        return (meta.desktop_categories.as_str(), Some(meta.startup_wm_class.as_str()));
-    }
     match app.id {
         "whiteoffice" => ("Graphics;AudioVideo;2DGraphics;", Some("whiteoffice")),
         "photocraft" => ("Graphics;2DGraphics;RasterGraphics;Photography;", Some("photocraft")),
@@ -34,6 +31,7 @@ pub fn meta(app: &CraftApp) -> (&'static str, Option<&'static str>) {
         "nib" => ("Office;WordProcessor;", None),
         "podium" => ("Office;Presentation;", None),
         "tally" => ("Office;Spreadsheet;", None),
+        "courier" => ("Network;Email;Calendar;", None),
         "cadcraft" => ("Graphics;Engineering;VectorGraphics;", None),
         "soundcraft" => ("AudioVideo;Audio;Midi;Mixer;Sequencer;Recorder;", None),
         "figcraft" => ("Graphics;2DGraphics;VectorGraphics;X-Design;", Some("figcraft")),

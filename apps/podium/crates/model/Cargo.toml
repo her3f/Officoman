@@ -9,6 +9,7 @@ description = "Podium document model: presentations, masters, layouts, slides, s
 workspace = true
 
 [dependencies]
+craft-drawingml = { workspace = true }
 podium-geom = { workspace = true }
 podium-color = { workspace = true }
 serde = { workspace = true }

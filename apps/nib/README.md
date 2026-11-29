@@ -39,19 +39,13 @@ A WebAssembly build of the web front end is published as a separate artifact.
 
 ## Status
 
-Early. The source was imported from Nib and rebranded, but the rebranded tree has
-not been compiled or tested on this machine yet. Build it before trusting it with real work.
+Nib is under active development. Keep a copy of important files when trying a new build.
 
 ## Provenance and licence
 
-This is a modified fork of **Nib**, copyright (c) 2026 the White Office Team and the
-Nib contributors, dual-licensed  .
+Nib is White Office's rebrand of [WordCraft](https://github.com/storytold/wordcraft), copyright
+(c) 2026 White Office Team and the Nib contributors. The code is dual-licensed under
+[MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
 
-Modifications: renamed, rebranded and restructured for White Office, 2026. See the repository
-[NOTICE](../../NOTICE) for the full attribution, and [BRAND.md](../../BRAND.md) for what the
-rebrand covers.
-
-The White Office, Nib and related names and logos are trademarks of the White Office Team
-and are not used by this project. White Office is not affiliated with them.
-
-White Office itself is  , at your option.
+See [NOTICE](NOTICE) for third-party notices, [ATTRIBUTION.md](ATTRIBUTION.md) for asset credits,
+and the suite's [BRAND.md](../../BRAND.md) for the White Office identity.

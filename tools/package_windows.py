@@ -23,7 +23,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 
-NAMES = {"nib": "Nib", "tally": "Tally", "podium": "Podium", "sheaf": "Sheaf", "courier": "Courier"}
+NAMES = {
+    "nib": "Nib",
+    "tally": "Tally",
+    "podium": "Podium",
+    "sheaf": "Sheaf",
+    "courier": "Courier",
+    "whiteoffice-launcher": "White Office Launcher",
+}
 
 
 def version_of(app_dir: Path) -> str:
@@ -87,8 +94,10 @@ def main() -> int:
     out.mkdir(parents=True)
 
     shutil.copy2(exe, out / exe.name)
+    cli_help = ""
     if cli.exists():
         shutil.copy2(cli, out / cli.name)
+        cli_help = f"{cli.name} is the command-line companion. Try `{cli.stem} --version`.\n"
     for extra in ("NOTICE", "LICENSE-MIT", "LICENSE-APACHE", "ATTRIBUTION.md"):
         src = app_dir / extra
         if src.exists():
@@ -97,6 +106,9 @@ def main() -> int:
     for extra in (app_dir / "assets" / "app-icon" / "LICENSE-document.txt",):
         if extra.exists():
             shutil.copy2(extra, out / extra.name)
+    if slug == "whiteoffice-launcher":
+        marker = app_dir / "packaging" / "windows" / "portable.txt"
+        shutil.copy2(marker, out / marker.name)
 
     dlls = mingw_dlls(exe, Path(args.mingw))
     for dll in dlls:
@@ -106,8 +118,8 @@ def main() -> int:
         f"{name} {ver} — portable Windows build\n"
         "=====================================\n\n"
         f"Double-click {slug}.exe to start {name}.\n"
-        f"{slug}-cli.exe is the command-line companion; try `{slug}-cli --version`.\n\n"
-        "Nothing is installed and no registry keys are written: delete this folder to remove it.\n\n"
+        f"{cli_help}\n"
+        "To remove the portable copy, delete this folder.\n\n"
         "This build was produced with the MinGW-w64 toolchain for testing. It is not\n"
         "code-signed, so Windows SmartScreen may warn on first run.\n\n"
         "Licence: MIT OR Apache-2.0. See NOTICE for upstream attribution.\n",

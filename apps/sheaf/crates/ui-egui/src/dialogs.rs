@@ -5,7 +5,7 @@ use egui::{Align, Layout};
 use crate::theme::{self, Tokens};
 use sheaf_engine::Edit;
 
-use crate::{CloseRequest, Dialog, SheafApp, PropsTab, panels::human_size, widgets};
+use crate::{CloseRequest, Dialog, PropsTab, SheafApp, panels::human_size, widgets};
 
 pub(super) mod appearance;
 pub mod bookmark_styles_ui;
@@ -20,6 +20,7 @@ pub(super) mod preferences;
 pub(super) mod printer_marks_ui;
 mod prompts;
 pub(super) mod protect;
+pub(super) mod rename_ui;
 pub(super) mod standards_ui;
 pub(super) mod word_count_ui;
 
@@ -69,6 +70,7 @@ struct Pending {
     import_words: bool,
     print_go: bool,
     revert_now: bool,
+    rename_now: bool,
     overwrite_now: bool,
     overwrite_elsewhere: bool,
     lock_answer: Option<bool>,
@@ -305,6 +307,12 @@ fn dialog_body(ui: &mut egui::Ui, app: &mut SheafApp, dialog: Dialog, req: &mut 
             if !dialog_summarize_comments(ui, app, req) {
                 return false;
             }
+        }
+        Dialog::RenameFile => {
+            let (shut, go) = crate::rename_ui::body(app, ui);
+            req.close |= shut;
+            req.rename_now = go;
+            return false;
         }
         Dialog::LockSignatures => {
             if !dialog_lock_signatures(ui, app, req) {
@@ -1018,9 +1026,7 @@ fn dialog_split(ui: &mut egui::Ui, app: &mut SheafApp, req: &mut Pending) -> boo
     };
     let files = match &plan {
         crate::SplitPlan::By(by) => Some(sheaf_engine::split_ranges(n, by).len()),
-        crate::SplitPlan::Bookmarks => {
-            Some(sheaf_engine::split_ranges(n, &sheaf_engine::SplitBy::Before(marks.iter().map(|m| m.0).collect())).len())
-        }
+        crate::SplitPlan::Bookmarks => Some(sheaf_engine::split_ranges(n, &sheaf_engine::SplitBy::Before(marks.iter().map(|m| m.0).collect())).len()),
         crate::SplitPlan::Size(_) => None,
     };
     ui.add_space(8.0);
@@ -1600,7 +1606,10 @@ fn dialog_shortcuts(ui: &mut egui::Ui) -> bool {
     // keys the document view handles itself.
     let mut rows: Vec<(String, String)> = sheaf_engine::commands::COMMANDS
         .iter()
-        .filter_map(|c| c.shortcut.map(|k| (crate::commands::shortcut_label(ui.ctx(), k), tl!(c.label).trim_end_matches('…').to_string())))
+        .filter_map(|c| {
+            c.shortcut_for(crate::commands::mac_shortcuts(ui.ctx()))
+                .map(|k| (crate::commands::shortcut_label(ui.ctx(), k), tl!(c.label).trim_end_matches('…').to_string()))
+        })
         .collect();
     let key = |s: sheaf_engine::commands::Shortcut| crate::commands::shortcut_label(ui.ctx(), s);
     let pair = |a, b| format!("{} / {}", key(a), key(b));
@@ -2166,7 +2175,8 @@ fn finish_edits(app: &mut SheafApp, dialog: Dialog, req: &mut Pending) {
         && let Some((i, id)) = app.active_ids()
     {
         let count = app.session.get(id).map(|d| d.info.pages.len()).unwrap_or(0);
-        let edit = app.boxes_draft.edit(app.views[i].current, count);
+        let units = app.session.get(id).map(|d| d.page_user_units()).unwrap_or_default();
+        let edit = app.boxes_draft.edit(app.views[i].current, count, &units);
         app.apply_edit(edit);
         app.boxes_draft.seeded = None;
     }
@@ -2226,6 +2236,12 @@ fn finish_close(app: &mut SheafApp, dialog: Dialog, modal_closed: bool, req: &mu
     }
     if req.alt_now {
         app.save_alt_text();
+    }
+    // After the dialog has gone: Save and Rename may ask about a file changed on disk.
+    if req.rename_now {
+        app.rename_with_draft();
+    } else if app.dialog.is_none() {
+        app.rename_draft = None;
     }
     if req.stamp_now {
         app.save_custom_stamp();

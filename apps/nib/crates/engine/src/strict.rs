@@ -193,7 +193,13 @@ pub fn strict_report(
 /// The PDF export's options for `opts`: the one place they are built, shared by the export and
 /// its strict check.
 pub(crate) fn pdf_options(opts: &ExportOptions) -> nib_pdf::PdfOptions {
-    nib_pdf::PdfOptions { include_markup: opts.markup, comments: opts.markup && opts.comments, numeral: opts.numeral, ..Default::default() }
+    nib_pdf::PdfOptions {
+        include_markup: opts.markup,
+        comments: opts.markup && opts.comments,
+        numeral: opts.numeral,
+        bookmark_error: crate::locale::bookmark_error(),
+        ..Default::default()
+    }
 }
 
 /// What a page image shows: the display options `file.exportPng` renders with.

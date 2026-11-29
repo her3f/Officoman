@@ -46,10 +46,12 @@ const fn feature(title: &'static str, text: &'static str) -> Feature {
 
 /// Where the pictures live: one 1200 px wide, 8:5 JPEG per [`Shot`], at `<app>/<key>.jpg`.
 ///
+/// Primary host is `whiteoffice.whitebearom.com`; GitHub (`SCREENSHOTS_FALLBACK_BASE`) is the fallback.
 /// Pinned to a tag (`SCREENSHOTS_REV`) so that what a launcher fetches never changes under it, and
-/// so that a saved copy never goes stale. To change a picture, publish a new tag and bump the
-/// revision: older launchers keep working from the tag they know.
-pub const SCREENSHOTS_BASE: &str = "https://raw.githubusercontent.com/her3f/officoman-assets";
+/// so that a saved copy never goes stale.
+pub const SCREENSHOTS_BASE: &str = "https://whiteoffice.whitebearom.com/launcher-screenshots";
+/// GitHub fallback host for screenshots when `whiteoffice.whitebearom.com` is unavailable.
+pub const SCREENSHOTS_FALLBACK_BASE: &str = "https://raw.githubusercontent.com/her3f/officoman-assets";
 
 /// The tag of the pictures repository the launcher reads. Also part of the saved copies' path.
 pub const SCREENSHOTS_REV: &str = "v1";
@@ -75,7 +77,7 @@ pub fn looks_like_jpeg(bytes: &[u8]) -> bool {
 /// Reads the pixel dimensions `(width, height)` declared in a JPEG's frame header, without
 /// decoding any pixels. `None` when the bytes aren't a JPEG we can read a frame size from.
 ///
-/// It walks the marker segments to the Start-Of-Frame (SOFn) marker, whose payload begins with
+/// It walks the marker segments to the Start-Of-Frame (`SOFn`) marker, whose payload begins with
 /// `precision (1) · height (2, big-endian) · width (2)`.
 pub fn jpeg_dimensions(bytes: &[u8]) -> Option<(u16, u16)> {
     if !looks_like_jpeg(bytes) {
@@ -138,14 +140,19 @@ pub fn screenshot_within_budget(bytes: &[u8]) -> bool {
 include!(concat!(env!("OUT_DIR"), "/details.rs"));
 
 impl AppDetails {
-    /// Where the picture `key` of this app is published, or `None` if the page has no such picture.
-    /// The only way to turn a request into an address: callers never build one from their own text.
+    /// Where the picture `key` of this app is published on `whiteoffice.whitebearom.com`, or `None` if the
+    /// page has no such picture.
     pub fn screenshot_url(&self, key: &str) -> Option<String> {
         self.shots.iter().find(|s| s.key == key).map(|s| format!("{SCREENSHOTS_BASE}/{SCREENSHOTS_REV}/{}/{}.jpg", self.id, s.key))
     }
 
+    /// Fallback GitHub URL for picture `key` when `whiteoffice.whitebearom.com` is unavailable.
+    pub fn screenshot_fallback_url(&self, key: &str) -> Option<String> {
+        self.shots.iter().find(|s| s.key == key).map(|s| format!("{SCREENSHOTS_FALLBACK_BASE}/{SCREENSHOTS_REV}/{}/{}.jpg", self.id, s.key))
+    }
+
     pub fn by_id(id: &str) -> Option<&'static AppDetails> {
-        crate::hosted_catalog::details(id).or_else(|| DETAILS.iter().find(|d| d.id == id))
+        DETAILS.iter().find(|d| d.id == id)
     }
 
     pub fn paragraphs(&self) -> impl Iterator<Item = &'static str> {
@@ -156,7 +163,7 @@ impl AppDetails {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use crate::{CraftApp, SUITE};
+    use crate::CraftApp;
 
     #[test]
     fn every_page_belongs_to_a_suite_app_once() {
@@ -170,21 +177,22 @@ mod tests {
     }
 
     #[test]
-    fn every_app_has_a_page() {
-        for a in &SUITE {
-            assert!(AppDetails::by_id(a.id).is_some(), "{}", a.id);
-        }
-    }
-
-    #[test]
     fn picture_addresses_come_only_from_the_pages_own_pictures() {
-        let page = AppDetails::by_id("photocraft").unwrap();
+        const PAGE: AppDetails = AppDetails {
+            id: "nib",
+            headline: "",
+            about: "",
+            platforms: "",
+            features: &[feature("Example", "Text")],
+            shots: &[shot("demo", "Example picture")],
+        };
+        assert_eq!(PAGE.screenshot_url("demo").as_deref(), Some("https://whiteoffice.whitebearom.com/launcher-screenshots/v1/nib/demo.jpg"));
         assert_eq!(
-            page.screenshot_url("demo").as_deref(),
-            Some("https://raw.githubusercontent.com/her3f/officoman-assets/v1/photocraft/demo.jpg")
+            PAGE.screenshot_fallback_url("demo").as_deref(),
+            Some("https://raw.githubusercontent.com/her3f/officoman-assets/v1/nib/demo.jpg")
         );
         for key in ["", "nope", "../vectorcraft/neon", "demo/../masks", "demo.jpg", "/etc/passwd", "demo?x=1", "demo#"] {
-            assert_eq!(page.screenshot_url(key), None, "{key:?}");
+            assert_eq!(PAGE.screenshot_url(key), None, "{key:?}");
         }
         // Every picture of every page has an address of the one shape, with nothing to escape.
         for d in &DETAILS {

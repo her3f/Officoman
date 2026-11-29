@@ -1,15 +1,15 @@
-//! Comment tools: list, add, reply, set status, edit and delete (execution plan M5, AGENTS.md §3).
+//! Comment tools: list, add, reply, set status, edit and delete (execution plan M5, app-agents.md rule 14).
 //!
 //! Geometry follows the automation convention: points from the top-left of the displayed page,
 //! y down. It is converted to PDF user space (crop box, `/Rotate`) here.
 
 use std::collections::HashMap;
 
+use serde_json::{Value, json};
 use sheaf_engine::{
     BorderShape, Edit, LineEnding, Markup, NewAnnotation, NoteIcon, ReviewState, Rgb, Shape, StampGroup, StampKind, Style, SummarySort,
 };
 use sheaf_render::{Annotation, PageInfo};
-use serde_json::{Value, json};
 
 use crate::{Args, Automation, Content, DEFAULT_DPI, MAX_DPI, Result, ToolError, encode_png, failed};
 
@@ -856,8 +856,7 @@ impl Automation {
             Some([x, y]) => {
                 let info = self.doc(a)?.info.pages.get(page).cloned().ok_or_else(|| failed(format!("no page {}", page + 1)))?;
                 let [cx, cy] = to_user(&info, x, y);
-                let b =
-                    sheaf_engine::comments_bounds(&xfdf).ok_or_else(|| ToolError::InvalidArgs("xfdf: no comment with a rect to place".into()))?;
+                let b = sheaf_engine::comments_bounds(&xfdf).ok_or_else(|| ToolError::InvalidArgs("xfdf: no comment with a rect to place".into()))?;
                 Some([cx - (b[0] + b[2]) / 2.0, cy - (b[1] + b[3]) / 2.0])
             }
             None => None,

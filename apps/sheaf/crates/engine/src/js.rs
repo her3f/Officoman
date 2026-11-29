@@ -11,6 +11,17 @@ pub use sheaf_js::{Limits, Message, MessageButtons, MessageIcon, Outcome, Panel,
 
 use crate::{DocId, Edit, EditError, Session};
 
+/// At most this many pages a script adds or shows from templates in one run: each one copies
+/// the document, so a script looping over `spawn` must not hold the app on a large file (#1429).
+const MAX_TEMPLATE_PAGES: usize = 100;
+
+/// Whether a script run for `target` may add or show pages from templates (#1429): only a push
+/// button's may, as for field scripts (`JsOutput`), and a document-level script with no target;
+/// a target naming another field is refused that (CodeRabbit on #5332).
+fn may_change_pages(target: Option<&str>, fields: &[sheaf_forms::Field]) -> bool {
+    target.is_none_or(|t| fields.iter().any(|f| f.name == t && f.kind == sheaf_forms::FieldKind::PushButton))
+}
+
 /// Reset writeback does two full passes (preview and commit); reject amplification before either.
 const MAX_SCRIPT_RESETS: usize = sheaf_js::MAX_RESET_CALLS;
 const MAX_SCRIPT_RESET_SELECTORS: usize = 4096;
@@ -154,7 +165,7 @@ impl JsOutput {
     /// Adds what a field's own script produced: its alerts, console lines, errors and requests,
     /// except a request to print, show a side panel, open Save As, or open or save an attached
     /// file, which is noted on the console and dropped.
-    fn absorb(&mut self, o: &Outcome) {
+    pub(crate) fn absorb(&mut self, o: &Outcome) {
         self.alert(o.alerts.iter().cloned());
         self.say(o.console.iter().cloned());
         // A field's own scripts (keystroke, format, validate, calculate) run unasked: only a
@@ -172,6 +183,12 @@ impl JsOutput {
                 Request::OpenAttachment { name, .. } => {
                     notes.push(format!("A field script asked to open the attached file {name}; only a button may open an attached file"))
                 }
+                Request::SpawnTemplate { .. } | Request::SetTemplateHidden { .. } => {
+                    self.console.push("A field script asked to add or show a page from a template; only a button may change the pages".into())
+                }
+                Request::OpenDoc(path) => notes.push(format!(
+                    "A field script asked to open the document {path}; only a button, a link or the console may open another document"
+                )),
                 r => self.requests.push(r.clone()),
             }
         }
@@ -187,7 +204,8 @@ impl JsOutput {
         }
     }
 
-    pub(crate) fn append(&mut self, other: JsOutput) {
+    /// Adds what other scripts produced, telling a document script's error once.
+    pub fn append(&mut self, other: JsOutput) {
         self.alert(other.alerts);
         self.say(other.console);
         self.requests.extend(other.requests);
@@ -365,11 +383,7 @@ pub fn field_state(doc: &sheaf_cos::Document, f: &Field, geometry: &sheaf_js::Do
 }
 
 /// The changes a script made, against the fields as they were.
-fn changes(
-    before: &[sheaf_js::FieldState],
-    after: &[sheaf_js::FieldState],
-    formatted: &std::collections::BTreeSet<String>,
-) -> Vec<FieldChange> {
+fn changes(before: &[sheaf_js::FieldState], after: &[sheaf_js::FieldState], formatted: &std::collections::BTreeSet<String>) -> Vec<FieldChange> {
     if after.is_empty() {
         return Vec::new();
     }
@@ -389,10 +403,7 @@ fn changes(
             let b = if let Some(id) = a.object_id { by_id.get(&id)? } else { by_name.get(a.name.as_str())? };
             let c = FieldChange {
                 name: a.name.clone(),
-                object: a
-                    .object_id
-                    .filter(|_| duplicates.contains(a.name.as_str()))
-                    .map(|id| sheaf_cos::ObjRef::new((id >> 16) as u32, id as u16)),
+                object: a.object_id.filter(|_| duplicates.contains(a.name.as_str())).map(|id| sheaf_cos::ObjRef::new((id >> 16) as u32, id as u16)),
                 value: (a.value != b.value).then(|| a.value.clone()),
                 formatted: a.value != b.value && formatted.contains(&a.name),
                 read_only: (a.readonly != b.readonly).then_some(a.readonly),
@@ -535,6 +546,7 @@ impl JsRunner {
         let mut current = Self::new(cos, &self.doc.file_name, self.doc.runtime_highlight);
         current.doc.zoom = self.doc.zoom;
         current.doc.page = self.doc.page;
+        current.doc.layers = std::mem::take(&mut self.doc.layers);
         self.doc = current.doc;
         self.doc_scripts = current.doc_scripts;
         self.calculations = None;
@@ -552,6 +564,8 @@ impl JsRunner {
             c.set((g + 1, p));
         });
         let pages = sheaf_model::pages(cos);
+        // The page templates a script can show or add a page from (#1429).
+        let templates = sheaf_organize::templates(cos).into_iter().map(|t| (t.name, t.hidden)).collect();
         let doc = sheaf_js::DocInfo {
             file_name: file_name.to_string(),
             num_pages: pages.len(),
@@ -560,10 +574,12 @@ impl JsRunner {
             page_boxes: sheaf_organize::page_boxes(cos).unwrap_or_default(),
             page_rotations: pages.iter().map(|page| page.rotation(cos)).collect(),
             xfa,
+            templates,
             zoom: 100.0,
             runtime_highlight: highlight,
             icon_epoch: 0,
             icon_versions: Default::default(),
+            layers: Vec::new(),
         };
         // Once XFA owns the form, the PDF container's scripts belong to its fallback view.
         // Keep them in the file and in Document JavaScripts, but do not initialize an
@@ -593,7 +609,7 @@ impl JsRunner {
 }
 
 /// Index calculation sources by PDF object identity, retaining their matching snapshot positions.
-fn calculation_scripts(cos: &sheaf_cos::Document, fields: &[Field]) -> Vec<(usize, String)> {
+pub(crate) fn calculation_scripts(cos: &sheaf_cos::Document, fields: &[Field]) -> Vec<(usize, String)> {
     #[cfg(test)]
     SNAPSHOT_WORK.with(|c| {
         let (g, p) = c.get();
@@ -664,6 +680,7 @@ impl Scripts for JsRunner {
             fields: states,
             doc_scripts: self.doc_scripts.clone(),
             calculations,
+            timer: None,
         };
         #[cfg(not(target_arch = "wasm32"))]
         let remaining = self.callback_time_left();
@@ -752,6 +769,7 @@ impl Scripts for JsRunner {
                 fields: states,
                 doc_scripts: self.doc_scripts.clone(),
                 calculations: calculations.clone(),
+                timer: None,
             };
             let remaining = self.callback_time_left();
             let outcome = if remaining.is_zero() {
@@ -1100,8 +1118,7 @@ impl Session {
         }
         let Some(doc) = self.get(id).filter(|d| d.info.xfa.is_none()) else { return };
         let has_document_scripts = !doc.document_scripts().is_empty();
-        let opens =
-            doc.editor.as_ref().map(|e| sheaf_forms::document_action_scripts(&e.cos, sheaf_forms::DocumentTrigger::Open)).unwrap_or_default();
+        let opens = doc.editor.as_ref().map(|e| sheaf_forms::document_action_scripts(&e.cos, sheaf_forms::DocumentTrigger::Open)).unwrap_or_default();
         if !has_document_scripts && opens.is_empty() {
             return;
         }
@@ -1190,8 +1207,9 @@ impl Session {
         let mut runner = JsRunner::new(&cos, &doc.name, self.field_highlight);
         runner.doc.zoom = doc.js_zoom;
         runner.doc.page = doc.js_page;
+        runner.doc.layers = crate::live_scripts::js_layers(&doc.info);
         let fields = sheaf_forms::fields(&cos);
-        let states = std::sync::Arc::new(fields.iter().map(|f| field_state(&cos, f, &runner.doc)).collect::<Vec<_>>());
+        let states = std::sync::Arc::new(fields.iter().map(|f| crate::live_scripts::live_state(doc, &cos, f, &runner.doc)).collect::<Vec<_>>());
         let event = match target {
             Some(t) => sheaf_js::Event { will_commit: false, target_id, ..sheaf_js::Event::field(event_name.unwrap_or("Mouse Up"), t, "") },
             None => sheaf_js::Event::doc(event_name.unwrap_or("Console")),
@@ -1206,11 +1224,12 @@ impl Session {
                 fields: states.clone(),
                 doc_scripts: runner.doc_scripts,
                 calculations,
+                timer: None,
             },
             answers,
         );
         let discard = o.execution_refused && !o.realm_untouched;
-        let result = self.apply_script_outcome(id, &states, o, opening);
+        let result = self.apply_script_outcome(id, &states, o, opening, may_change_pages(target, &fields));
         if discard || result.is_err() {
             self.invalidate_javascript(id);
         }
@@ -1218,7 +1237,14 @@ impl Session {
     }
 
     /// Convert the worker snapshot delta and reset requests into permission-checked atomic document edits.
-    fn apply_script_outcome(&mut self, id: DocId, states: &[sheaf_js::FieldState], mut o: Outcome, opening: bool) -> Result<Outcome, EditError> {
+    pub(crate) fn apply_script_outcome(
+        &mut self,
+        id: DocId,
+        states: &[sheaf_js::FieldState],
+        mut o: Outcome,
+        opening: bool,
+        may_change_pages: bool,
+    ) -> Result<Outcome, EditError> {
         if o.execution_refused {
             o.changed.clear();
             o.requests.clear();
@@ -1253,6 +1279,32 @@ impl Session {
             let editor = doc.editor.as_ref().ok_or_else(|| EditError::ReadOnly(doc.read_only_reason.clone().unwrap_or_default()))?;
             Some(editor.cos.clone())
         };
+        // Pages from templates go in the same undo step, after the field changes (#1429). Only a
+        // push button may change the pages, as for field scripts (`JsOutput`); a target that
+        // names another field is refused that (CodeRabbit on #5332, [`may_change_pages`]).
+        let button = may_change_pages;
+        let mut pages = Vec::new();
+        let (mut over, mut overlaid, mut not_button) = (false, None, false);
+        for r in std::mem::take(&mut o.requests) {
+            match r {
+                Request::SpawnTemplate { .. } | Request::SetTemplateHidden { .. } if !button => not_button = true,
+                Request::SpawnTemplate { .. } | Request::SetTemplateHidden { .. } if pages.len() >= MAX_TEMPLATE_PAGES => over = true,
+                Request::SpawnTemplate { overlay: true, name, .. } => overlaid = overlaid.or(Some(name)),
+                Request::SpawnTemplate { name, page, rename, overlay: false } => pages.push(Edit::SpawnTemplate { name, at: page, rename }),
+                Request::SetTemplateHidden { name, hidden } => pages.push(Edit::SetTemplateHidden { name, hidden }),
+                r => o.requests.push(r),
+            }
+        }
+        // Said once, however many overlays the script asked for.
+        if let Some(name) = overlaid {
+            o.console.push(format!("Laying template {name} over an existing page isn't supported yet; ask for a new page (bOverlay false)"));
+        }
+        if not_button {
+            o.console.push("A field script asked to add or show a page from a template; only a button may change the pages".into());
+        }
+        if over {
+            o.console.push(format!("A script may add or show at most {MAX_TEMPLATE_PAGES} pages from templates at a time; the rest were left out"));
+        }
         // The calculations the script's changes set off read the field highlight it asked for.
         if let Some(on) = last_highlight(&o.requests) {
             self.field_highlight = on;
@@ -1281,12 +1333,16 @@ impl Session {
             }
         }
         let changes = changes(&baseline, &o.changed, &o.formatted);
+        let written: Vec<String> = changes.iter().filter(|c| c.display.is_some() || c.icon.is_some()).map(|c| c.name.clone()).collect();
         if !changes.is_empty() {
             edits.push(Edit::ApplyScriptChanges { changes });
         }
+        edits.extend(pages);
         if !edits.is_empty() {
             self.apply(id, Edit::Batch { label: "Run JavaScript".into(), edits })?;
         }
+        // The timers the script left, the layers it turned, and how fields show (#169).
+        self.after_script(id, &o, &written);
         Ok(o)
     }
 }
@@ -1385,8 +1441,7 @@ impl Session {
                 let own = crate::ocr::own_text(&mut r, page).ok();
                 self.detect_on_scan(id, &mut r, page, own.as_ref(), &existing, &taken)
             } else {
-                let res =
-                    r.render(sheaf_render::RenderRequest { page, kind: sheaf_render::RequestKind::Text, scale: 1.0, ..Default::default() });
+                let res = r.render(sheaf_render::RenderRequest { page, kind: sheaf_render::RequestKind::Text, scale: 1.0, ..Default::default() });
                 let words = res.text.map(|t| detection_words(&t, info)).unwrap_or_default();
                 (sheaf_forms::detect::detect(&words, &shapes, &existing, &taken), 0)
             };
@@ -1571,12 +1626,7 @@ mod review_tests {
         let actual = changes(&before, std::slice::from_ref(&second), &formatted);
         assert_eq!(
             actual,
-            vec![FieldChange {
-                name: "duplicate".into(),
-                value: Some(second.value),
-                display: Some(sheaf_js::DISPLAY_HIDDEN),
-                ..Default::default()
-            }]
+            vec![FieldChange { name: "duplicate".into(), value: Some(second.value), display: Some(sheaf_js::DISPLAY_HIDDEN), ..Default::default() }]
         );
         let outcome = sheaf_js::run_shared(
             "event.value = getField('duplicate').value; getField('duplicate').value = 'updated';",
@@ -1626,12 +1676,129 @@ mod caption_tests {
     }
 }
 
+/// A failed link action commits nothing: its field changes, requests and layer changes are
+/// dropped (the realm put its timers back), its alerts, console lines and error kept (#2081).
+fn drop_failed_link_effects(o: &mut Outcome) {
+    if o.error.is_some() {
+        o.changed.clear();
+        o.formatted.clear();
+        o.requests.clear();
+        o.layers.clear();
+    }
+}
+
+impl Session {
+    /// A read-only document takes none of a link's field changes or resets, but its other
+    /// requests (go to a page, say) still apply: the changes are dropped and, if there were any,
+    /// the outcome says why, as an edit there would (#2081).
+    fn keep_read_only_link_requests(&self, id: DocId, states: &[sheaf_js::FieldState], o: &mut Outcome) {
+        let Some(doc) = self.get(id).filter(|d| d.editor.is_none()) else { return };
+        let resets = o.requests.iter().any(|r| matches!(r, Request::Reset(_)));
+        let edited = resets || !changes(states, &o.changed, &o.formatted).is_empty();
+        o.changed.clear();
+        o.formatted.clear();
+        o.requests.retain(|r| !matches!(r, Request::Reset(_)));
+        if edited && o.error.is_none() {
+            o.error = Some(EditError::ReadOnly(doc.read_only_reason.clone().unwrap_or_default()).to_string());
+        }
+    }
+
+    /// The job for link `index` (its raw annotation index) on page `page` (both 0-based) when
+    /// its action is JavaScript: event "Link"/"Mouse Up" with the document as its target, on
+    /// the link's page.
+    fn link_job(
+        &self,
+        id: DocId,
+        page: usize,
+        index: usize,
+    ) -> Result<(sheaf_js::session::Job, std::sync::Arc<Vec<sheaf_js::FieldState>>), EditError> {
+        if self.js_off {
+            return Err(EditError::Invalid("JavaScript is turned off (Preferences ▸ JavaScript)".into()));
+        }
+        let doc = self.get(id).ok_or(EditError::NoDocument)?;
+        let link = doc.info.links.iter().find(|l| l.page == page && l.index == index).ok_or_else(|| EditError::Invalid("link not found".into()))?;
+        let sheaf_render::LinkTarget::JavaScript(script) = &link.target else {
+            return Err(EditError::Invalid("the link has no JavaScript action".into()));
+        };
+        // A read-only document's links run too (#2081): a script that changes a field then fails
+        // to commit, as an edit there does, while its requests (go to a page, say) still apply.
+        let cos = match &doc.editor {
+            Some(editor) => editor.cos.clone(),
+            None => {
+                sheaf_cos::Document::open_with_password(doc.bytes.clone(), doc.password.as_deref()).map_err(|e| EditError::Invalid(e.to_string()))?
+            }
+        };
+        let cos = &cos;
+        let mut runner = JsRunner::new(cos, &doc.name, self.field_highlight);
+        runner.doc.zoom = doc.js_zoom;
+        runner.doc.page = page;
+        // As a button's script: the document's layers, and the fields as page actions and timers
+        // show them (#169).
+        runner.doc.layers = crate::live_scripts::js_layers(&doc.info);
+        let fields = sheaf_forms::fields(cos);
+        let states = std::sync::Arc::new(fields.iter().map(|f| crate::live_scripts::live_state(doc, cos, f, &runner.doc)).collect::<Vec<_>>());
+        let job = sheaf_js::session::Job {
+            script: script.clone(),
+            event: sheaf_js::Event { kind: "Link".into(), ..sheaf_js::Event::doc("Mouse Up") },
+            doc: runner.doc,
+            fields: states.clone(),
+            doc_scripts: runner.doc_scripts,
+            calculations: calculation_scripts(cos, &fields),
+            timer: None,
+        };
+        Ok((job, states))
+    }
+
+    /// Run link `index` on page `page` (0-based; the index is the link's place in the page's
+    /// annotations) in the document's script realm, answering its prompts from `answers` in
+    /// order (none: cancelled). Field changes and `resetForm` are applied as one undoable step,
+    /// unless the script failed: then nothing is committed and its requests are dropped. In a
+    /// read-only document the requests apply and the changes are refused.
+    pub fn run_link_javascript(&mut self, id: DocId, page: usize, index: usize, answers: &[Option<String>]) -> Result<Outcome, EditError> {
+        let (job, states) = self.link_job(id, page, index)?;
+        let runtime = self.get(id).ok_or(EditError::NoDocument)?.js_runtime.clone();
+        let mut o = runtime.lock().map_err(|_| EditError::Invalid("document script runtime is unavailable".into()))?.run(job, answers);
+        drop_failed_link_effects(&mut o);
+        self.keep_read_only_link_requests(id, &states, &mut o);
+        let discard = o.execution_refused && !o.realm_untouched;
+        // A link's script has the document as its target, as a document script does.
+        let result = self.apply_script_outcome(id, &states, o, false, may_change_pages(None, &[]));
+        if discard || result.is_err() {
+            self.invalidate_javascript(id);
+        }
+        result
+    }
+}
+
+/// The local file `app.openDoc` names, resolved as a link to another PDF is
+/// ([`crate::resolve_remote_document_path`], relative to the document `source`'s folder). No
+/// file is touched. On Windows, Acrobat's device-independent `/C/dir/file.pdf` (and `/C:/…`)
+/// reads as `C:/dir/file.pdf` (#2081).
+pub fn resolve_javascript_document_path(source: Option<&std::path::Path>, raw: &str) -> Result<std::path::PathBuf, crate::RemoteDocumentPathError> {
+    #[cfg(windows)]
+    let normalized = {
+        let b = raw.as_bytes();
+        match (b.first(), b.get(1), b.get(2), b.get(3)) {
+            (Some(b'/'), Some(d), Some(b'/'), _) if d.is_ascii_alphabetic() => raw.get(2..).map(|rest| format!("{}:{rest}", char::from(*d))),
+            (Some(b'/'), Some(d), Some(b':'), Some(b'/')) if d.is_ascii_alphabetic() => raw.get(1..).map(str::to_string),
+            _ => None,
+        }
+    };
+    #[cfg(windows)]
+    let raw = normalized.as_deref().unwrap_or(raw);
+    crate::resolve_remote_document_path(source, raw)
+}
+
 #[cfg(not(target_arch = "wasm32"))]
 pub struct PendingScript {
     pub id: DocId,
+    /// A link action's: a failed one commits nothing.
+    link: bool,
     generation: u64,
     runtime: Runtime,
     states: std::sync::Arc<Vec<sheaf_js::FieldState>>,
+    /// Whether the script may add or show pages from templates ([`may_change_pages`]).
+    may_change_pages: bool,
     pub receiver: std::sync::mpsc::Receiver<sheaf_js::interaction::InteractiveEvent>,
 }
 #[cfg(not(target_arch = "wasm32"))]
@@ -1660,9 +1827,10 @@ impl Session {
         let mut runner = JsRunner::new(cos, &doc.name, self.field_highlight);
         runner.doc.zoom = doc.js_zoom;
         runner.doc.page = doc.js_page;
+        runner.doc.layers = crate::live_scripts::js_layers(&doc.info);
         let fields = sheaf_forms::fields(cos);
         validate_script_target(target, target_id, &fields)?;
-        let states = std::sync::Arc::new(fields.iter().map(|f| field_state(cos, f, &runner.doc)).collect::<Vec<_>>());
+        let states = std::sync::Arc::new(fields.iter().map(|f| crate::live_scripts::live_state(doc, cos, f, &runner.doc)).collect::<Vec<_>>());
         let job = sheaf_js::session::Job {
             script: script.into(),
             event: target.map_or_else(
@@ -1673,10 +1841,23 @@ impl Session {
             fields: states.clone(),
             doc_scripts: runner.doc_scripts,
             calculations: calculation_scripts(cos, &fields),
+            timer: None,
         };
         let receiver =
             doc.js_runtime.lock().map_err(|_| EditError::Invalid("script runtime unavailable".into()))?.start(job).map_err(EditError::Invalid)?;
-        Ok(PendingScript { id, generation: doc.generation, runtime: doc.js_runtime.clone(), states, receiver })
+        let may_change_pages = may_change_pages(target, &fields);
+        Ok(PendingScript { id, link: false, generation: doc.generation, runtime: doc.js_runtime.clone(), states, may_change_pages, receiver })
+    }
+    /// Start link `index` on page `page` as [`Session::run_link_javascript`] runs it, without
+    /// blocking on its prompts; [`Session::finish_javascript`] commits nothing if it failed.
+    pub fn start_link_javascript(&mut self, id: DocId, page: usize, index: usize) -> Result<PendingScript, EditError> {
+        let (job, states) = self.link_job(id, page, index)?;
+        let doc = self.get(id).ok_or(EditError::NoDocument)?;
+        let receiver =
+            doc.js_runtime.lock().map_err(|_| EditError::Invalid("script runtime unavailable".into()))?.start(job).map_err(EditError::Invalid)?;
+        // A link's script has the document as its target, as a document script does.
+        let may_change_pages = may_change_pages(None, &[]);
+        Ok(PendingScript { id, link: true, generation: doc.generation, runtime: doc.js_runtime.clone(), states, may_change_pages, receiver })
     }
     /// Discard only the captured runtime, preserving a newer realm created by an intervening edit.
     pub fn discard_javascript(&mut self, p: &PendingScript) {
@@ -1698,14 +1879,20 @@ impl Session {
     }
 
     /// Apply a current worker result, or discard it and reset the realm when the document changed.
-    pub fn finish_javascript(&mut self, p: PendingScript, out: Outcome) -> Result<Outcome, EditError> {
+    pub fn finish_javascript(&mut self, p: PendingScript, mut out: Outcome) -> Result<Outcome, EditError> {
+        if p.link {
+            drop_failed_link_effects(&mut out);
+        }
         if !self.script_pending_current(&p) {
             self.discard_javascript(&p);
             return Err(EditError::Invalid("document changed while the script was running".into()));
         }
         p.runtime.lock().map_err(|_| EditError::Invalid("script runtime unavailable".into()))?.acknowledge_completion();
+        if p.link {
+            self.keep_read_only_link_requests(p.id, &p.states, &mut out);
+        }
         let discard = out.execution_refused && !out.realm_untouched;
-        let result = self.apply_script_outcome(p.id, &p.states, out, false);
+        let result = self.apply_script_outcome(p.id, &p.states, out, false, p.may_change_pages);
         if discard || result.is_err() {
             self.invalidate_javascript(p.id);
         }
@@ -2008,6 +2195,7 @@ mod widget_budget_review_tests {
             rotation: 0,
             caption: None,
             mouse_up_script: None,
+            mouse_down: false,
             list: None,
             round: false,
         };
@@ -2049,14 +2237,7 @@ mod icon_mixed_review_tests {
             let fields = vec![before.clone()];
             let script =
                 if icon.is_some() { "getField('go').buttonSetIcon(getField('go').buttonGetIcon());" } else { "getField('go').buttonSetIcon(null);" };
-            let out = sheaf_js::run(
-                script,
-                &sheaf_js::Event::doc("Test"),
-                &sheaf_js::DocInfo::default(),
-                &fields,
-                &[],
-                sheaf_js::Limits::default(),
-            );
+            let out = sheaf_js::run(script, &sheaf_js::Event::doc("Test"), &sheaf_js::DocInfo::default(), &fields, &[], sheaf_js::Limits::default());
             assert_eq!(out.error, None);
             assert_eq!(changes(&[before.clone()], &out.changed, &out.formatted)[0].icon, Some(icon));
             assert!(changes(&[before.clone()], &[before], &Default::default()).is_empty());

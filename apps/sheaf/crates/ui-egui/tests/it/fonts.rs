@@ -201,8 +201,7 @@ fn devanagari_ui_text_uses_craft_fonts() {
     let defs = theme::font_definitions();
     for family in [FontFamily::Proportional, FontFamily::Monospace] {
         let stack = &defs.families[&family];
-        let first =
-            stack.iter().position(|n| sheaf_fonts::ui_devanagari_fonts().iter().any(|f| f.name() == *n)).expect("a Deva face is a fallback");
+        let first = stack.iter().position(|n| sheaf_fonts::ui_devanagari_fonts().iter().any(|f| f.name() == *n)).expect("a Deva face is a fallback");
         let own = stack.iter().position(|n| n == "Inter" || n == "JetBrainsMono").expect("the app's own font");
         assert!(own < first, "{family:?}: {stack:?}");
     }
@@ -424,8 +423,12 @@ fn primary_ui_fonts_cover_latin_and_cyrillic_catalogs() {
             "áčďéěíňóřšťúůýžÁČĎÉĚÍŇÓŘŠŤÚŮÝŽãõçâêôàÃÕÇÂÊÔÀñÑüÜäÄöÖőűßæøåÆØÅ„“¿¡«»…ґҐєЄіІїЇәғқңөұүһӘҒҚҢӨҰҮҺđĐạảấầẩẫậắằẳẵặếềểễệọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ",
         );
         for line in catalog.lines().filter(|l| !l.starts_with('#')) {
-            if let Some(translation) = line.split('\t').nth(2) {
-                text.extend(translation.chars().filter(|c| !c.is_whitespace()));
+            let mut columns = line.split('\t').skip(1);
+            if let (Some(source), Some(translation)) = (columns.next(), columns.next()) {
+                // Every letter is checked. A symbol the row's English text has too (the menu path
+                // arrow `▸`, say) is drawn however English draws it, so it is not this catalog's
+                // to cover.
+                text.extend(translation.chars().filter(|c| !c.is_whitespace() && (c.is_alphanumeric() || !source.contains(*c))));
             }
         }
         for name in ["Inter", "Inter-Medium", "Inter-SemiBold", "JetBrainsMono"] {

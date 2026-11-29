@@ -8,7 +8,7 @@
 //! itself; for the other values, callers that hold the document follow references first
 //! (`draw::with_direct_values`).
 //!
-//! The note icons are Sheaf's own drawings (AGENTS.md §1). Text boxes use a standard text
+//! The note icons are Sheaf's own drawings (clean-room.md and licences.md). Text boxes use a standard text
 //! font with WinAnsi encoding: Helvetica, or the face their `/DA` or `/DS` asks for
 //! ([`crate::text_style`]), and draw Thai from the craft-fonts Thai face as Type 3 glyphs
 //! (`sheaf_fonts::shaped_text`, the writer Add text uses); lines break at that face's
@@ -307,8 +307,7 @@ fn nums(d: &Dict, key: &[u8]) -> Option<Vec<f64>> {
 /// when none is usable.
 fn quads(context: &AppearanceContext<'_>) -> Option<Vec<[f64; 8]>> {
     let doc = context.doc;
-    let q =
-        sheaf_geom::quad_points::usable_quads(doc.resolve(context.dict.get(b"QuadPoints")?).as_array()?.iter().map(|x| doc.resolve(x).as_f64()));
+    let q = sheaf_geom::quad_points::usable_quads(doc.resolve(context.dict.get(b"QuadPoints")?).as_array()?.iter().map(|x| doc.resolve(x).as_f64()));
     (!q.is_empty()).then_some(q)
 }
 

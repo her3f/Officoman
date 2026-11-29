@@ -202,9 +202,7 @@ pub fn first_undrawable(t: &AddedText) -> Option<char> {
         return first_undrawable(&rest);
     }
     // Arabic or Hebrew that nothing can draw: there's no face, or the face lacks it.
-    if let Some(c) =
-        t.text.chars().find(|c| (shaped_arabic(*c) && !sheaf_fonts::arabic_has(*c)) || (is_hebrew(*c) && !sheaf_fonts::hebrew_has(*c)))
-    {
+    if let Some(c) = t.text.chars().find(|c| (shaped_arabic(*c) && !sheaf_fonts::arabic_has(*c)) || (is_hebrew(*c) && !sheaf_fonts::hebrew_has(*c))) {
         return Some(c);
     }
     if !shaped_by_a_face(t) {
@@ -299,6 +297,10 @@ pub(super) fn shaped_layout(t: &AddedText, line: &str, rtl: bool) -> Result<(Vec
                     ShapedScript::Arabic => shape_arabic(&s, run_rtl).map_err(|e| arabic_error(e, &s))?,
                     ShapedScript::Hebrew => shape_hebrew(&s, run_rtl).map_err(|e| hebrew_error(e, &s))?,
                     ShapedScript::Thai => shape_thai(&s).map_err(|e| thai_error(e, &s))?,
+                    // Not a script this layout splits out; shaped as such all the same.
+                    ShapedScript::Latin => {
+                        sheaf_fonts::shape_latin(&s).map_err(|e| EditError::Invalid(sheaf_fonts::shaped_text::latin_message(e, &s)))?
+                    }
                 };
                 Piece::Shaped(shaped)
             } else if run_rtl {

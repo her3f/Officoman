@@ -543,7 +543,7 @@ impl SheafApp {
             if !self.still_pick_target(target) {
                 continue;
             }
-            // Last-resort guard (AGENTS.md §4), as for desktop picks and commands.
+            // Last-resort guard (app-agents.md rule 13), as for desktop picks and commands.
             let used = sheaf_engine::guard(|| {
                 if dropped {
                     self.add_dropped_to_combine(files.into_iter().map(|(name, bytes)| crate::combine_ui::Incoming::new(name, bytes)).collect());
@@ -668,13 +668,8 @@ impl SheafApp {
             };
             match self.session.insert_source_inline(id, &name, &Arc::new(bytes)) {
                 Ok((pages, bytes)) => {
-                    if self.apply_edit(Edit::InsertPagesFrom {
-                        name,
-                        bytes,
-                        pages: None,
-                        at,
-                        field_conflicts: sheaf_engine::FieldConflicts::Rename,
-                    }) {
+                    if self.apply_edit(Edit::InsertPagesFrom { name, bytes, pages: None, at, field_conflicts: sheaf_engine::FieldConflicts::Rename })
+                    {
                         at = at.saturating_add(pages);
                     }
                 }
@@ -1249,11 +1244,7 @@ mod font_scan_tests {
         cache.finish(Vec::new());
         assert!(!cache.begin(false), "reuse a finished scan until explicitly reloaded");
         assert!(cache.begin(true), "an empty or failed scan can be retried");
-        cache.finish(vec![sheaf_engine::text_fonts::FontFile {
-            path: "installed.ttf".into(),
-            family: "Installed".into(),
-            face: "Installed".into(),
-        }]);
+        cache.finish(vec![sheaf_engine::text_fonts::FontFile { path: "installed.ttf".into(), family: "Installed".into(), face: "Installed".into() }]);
         assert!(cache.begin(true), "a populated scan can discover newly installed fonts");
         assert!(cache.files.is_none());
     }

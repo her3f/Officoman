@@ -5,12 +5,7 @@ use egui::ImageSource;
 /// The 128 px icon of a Craft App ([`catalog::app_icon_png`](whiteoffice_launcher_core::catalog::app_icon_png)).
 pub fn app(id: &str) -> Option<ImageSource<'static>> {
     let png = whiteoffice_launcher_core::catalog::app_icon_png(id)?;
-    let revision = icon_revision(id);
-    Some(ImageSource::Bytes { uri: format!("bytes://app-icons/{id}/{revision}.png").into(), bytes: png.into() })
-}
-
-fn icon_revision(id: &str) -> &'static str {
-    whiteoffice_launcher_core::hosted_catalog::metadata(id).map_or("bundled", |m| m.icon_sha256.as_str())
+    Some(ImageSource::Bytes { uri: format!("bytes://app-icons/{id}/bundled.png").into(), bytes: png.into() })
 }
 
 /// A Craft App's icon: in colour, or in greys for an app that is not installed. The grey copy is
@@ -25,7 +20,7 @@ pub fn app_image(ctx: &egui::Context, id: &str, in_colour: bool) -> Option<egui:
     if let Some(colour) = &colour {
         let _ = colour.load_for_size(ctx, egui::Vec2::splat(64.0));
     }
-    let key = egui::Id::unique(("grey-app-icon", id, icon_revision(id)));
+    let key = egui::Id::unique(("grey-app-icon", id));
     if let Some(texture) = ctx.data(|d| d.get_temp::<egui::TextureHandle>(key)) {
         return Some(egui::Image::new(&texture));
     }
@@ -77,9 +72,33 @@ pub fn social(service: &str) -> Option<ImageSource<'static>> {
     })
 }
 
+/// The header's Settings gear (Lucide, white, for tinting).
+pub fn settings() -> ImageSource<'static> {
+    egui::include_image!("../../../assets/ui-icons/settings.svg")
+}
+
+/// The header's announcements bell (Lucide, white, for tinting).
+pub fn bell() -> ImageSource<'static> {
+    egui::include_image!("../../../assets/ui-icons/bell.svg")
+}
+
 /// The White Office "A" mark in blue, as supplied: the launcher's app icon and whiteoffice.whitebearom.com's favicon.
 pub fn whiteoffice_mark() -> ImageSource<'static> {
     egui::include_image!("../../../docs/brand/whiteoffice-mark.svg")
+}
+
+/// Deep-background nightly artwork for every bundled official catalog app.
+/// Community or future unknown brands retain their supplied artwork, never a runtime tint.
+fn nightly_app(id: &str) -> Option<ImageSource<'static>> {
+    app(id)
+}
+
+/// Nightly-only artwork; the explicit translated Developer Build tag stays beside the title.
+/// Stable cards and the ordinary Launcher's Settings hero never use these sources.
+pub(crate) fn nightly_icon(ui: &mut egui::Ui, id: &str, name: &str, size: f32) {
+    let Some(source) = nightly_app(id) else { return };
+    let name = format!("{name} · {}", tl!("Developer Build"));
+    ui.add(egui::Image::new(source).fit_to_exact_size(egui::Vec2::splat(size)).alt_text(crate::i18n::fmt(tl!("{name} icon"), &[("name", &name)])));
 }
 
 #[cfg(test)]

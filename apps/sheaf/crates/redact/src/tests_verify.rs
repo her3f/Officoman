@@ -2,9 +2,9 @@
 
 use std::sync::Arc;
 
+use sha2::Digest;
 use sheaf_annot::{Meta, NewAnnotation, Shape, Style, add_annotation, rect_quad};
 use sheaf_cos::{Algorithm, Dict, Document, NewEncryption, Object, SaveOptions, Stream, write_full, write_incremental};
-use sha2::Digest;
 
 use super::*;
 use crate::verify::tests_support::{self, count_text_operators, survivor_encodings};
@@ -1309,7 +1309,7 @@ fn a_nonempty_user_password_document_is_proven_with_those_credentials() {
         let mut doc = marked(Spec::default());
         let mut snap = Snapshot::capture(&doc, None).unwrap();
         applied(&mut doc, &mut snap).unwrap();
-        doc.set_encryption(&NewEncryption {
+        doc.set_encryption_legacy(&NewEncryption {
             algorithm: alg,
             user_password: "pw-secret",
             owner_password: "owner-secret",

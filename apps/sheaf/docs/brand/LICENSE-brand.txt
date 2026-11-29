@@ -1,2 +1,3 @@
-White Office brand assets — the project's own mark, not upstream's.
- , at your option.
+White Office brand artwork created for Sheaf.
+Licensed under the MIT License or the Apache License, Version 2.0, at your option.
+See LICENSE-MIT and LICENSE-APACHE at the root of the Sheaf workspace.

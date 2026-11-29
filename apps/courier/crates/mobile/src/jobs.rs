@@ -123,11 +123,16 @@ impl SyncHost {
         if answer.stopped_early {
             errors.insert(0, words("The calendar couldn't be brought up to date: the job stopped unexpectedly").to_string());
         }
+        // Somebody else's sign-in: the host refused the answer whole (nothing of what it brought is
+        // this account's calendar, and its token is not kept); the engine takes it as a job that
+        // failed, and waits before the next.
+        if answer.foreign.is_some() {
+            errors.push(words("That sign-in is for somebody else's mailbox, not this account's. Nothing was kept.").to_string());
+        }
         if let Some(tokens) = answer.result.tokens.take()
             && !self.keep_refresh(inner, session, account, &tokens, &mut errors)
         {
-            // Somebody else's sign-in: nothing of what it brought is this account's calendar (the
-            // engine takes it as a job that failed, and waits before the next).
+            // (Judged again as Send/Receive keeps it, and said there: nothing of it is taken in.)
             answer.result = GraphResult { account, ..Default::default() };
         }
         if answer.result.sign_in_refused {
@@ -148,6 +153,11 @@ impl SyncHost {
         let mut errors = answer.errors;
         if answer.stopped_early {
             errors.insert(0, words("The to-dos couldn't be kept in step: the job stopped unexpectedly").to_string());
+        }
+        // Somebody else's sign-in: the host refused the answer whole before the engine saw it
+        // (nothing of it was taken in, and there is no token to keep).
+        if answer.foreign.is_some() {
+            errors.push(words("That sign-in is for somebody else's mailbox, not this account's. Nothing was kept.").to_string());
         }
         if let Some(tokens) = &answer.tokens {
             let _ = self.keep_refresh(inner, session, answer.account, tokens, &mut errors);
@@ -205,6 +215,9 @@ impl SyncHost {
         for dropped in look.dropped.iter().filter(|d| !d.message.is_empty()).take(20) {
             self.job_error(inner, session, dropped.message.clone());
         }
+        for (_, line) in look.said.iter().take(20) {
+            self.job_error(inner, session, line.clone());
+        }
         for plan in &look.plans {
             // (Only an account of the owner's own: a shared mailbox's calendars take a permission of their own.)
             if !inner.sr.eligible(session, plan.account) || session.mailbox.account(plan.account).is_none_or(|a| a.is_shared()) {
@@ -214,7 +227,8 @@ impl SyncHost {
             let Some(refresh) = inner.sr.refresh_for(session, &ctx, plan.account) else { continue };
             let auth = CalendarAuth { oauth: effective_oauth(oauth, &ctx.ids), refresh, access: String::new(), favorites: false };
             let run = runners.calendar.clone();
-            let launch = |req: GraphRequest| Some(self.host.run_job("courier-calendar", move |_| run(req), || {}));
+            let wake = self.pacer.clone();
+            let launch = |req: GraphRequest| Some(self.host.run_job("courier-calendar", move |_| run(req), move || wake.poke()));
             if inner.jobs.calendar.start(session, plan, auth, now, launch) {
                 return 1;
             }
@@ -231,7 +245,8 @@ impl SyncHost {
             }
             let refresh = refreshes.get(&account).cloned();
             let run = runners.tasks.clone();
-            let launch = |job: TasksJob| Some(self.host.run_job("courier-tasks", move |_| run(job), || {}));
+            let wake = self.pacer.clone();
+            let launch = |job: TasksJob| Some(self.host.run_job("courier-tasks", move |_| run(job), move || wake.poke()));
             if inner.jobs.tasks.start(session, account, |_| refresh, |o| effective_oauth(o, &ctx.ids), now, launch) {
                 return 1;
             }

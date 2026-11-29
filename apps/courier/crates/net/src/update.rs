@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: Courier contributors
 // SPDX-License-Identifier: MIT OR Apache-2.0
 //! Whether a new version of Courier is out: one question to GitHub's API about the newest
-//! release of the repository the build names (`CARGO_PKG_REPOSITORY`), and nothing else.
+//! release of the repository this build names in its Cargo metadata.
 //!
 //! The request is a GET over HTTPS with the crate's fixed `User-Agent` (`Courier`, no version)
 //! and an `Accept` header: no account, address, mailbox detail, identifier or version of this
@@ -34,6 +34,8 @@ pub const RELEASE_KEYS: [&str; 2] = ["Mu5RF5oJpFhDGfa5wpgznC39tDC8vbUbyNkiAMdluP
 
 /// The repository this build came from: `https://github.com/{owner}/{repo}`.
 pub const REPOSITORY: &str = env!("CARGO_PKG_REPOSITORY");
+/// What [`latest_at`] says when GitHub has no such repository or no release of it.
+const NO_RELEASE: &str = "GitHub has no release of Courier";
 /// GitHub's API.
 const API: &str = "https://api.github.com";
 /// How long connecting may take, and so may the answer: ten seconds together at most.
@@ -47,8 +49,8 @@ const MAX_NAME: usize = 100;
 const MAX_ASSETS: usize = 200;
 
 /// The newest release of this build's repository, when GitHub says there is one that this
-/// build could run. `pre_releases`: the running build is a pre-release itself, so one is not
-/// passed over. Blocks for ten seconds at most.
+/// build could run. A pre-release is accepted when the running build is a pre-release.
+/// Blocks for at most ten seconds.
 pub fn latest(pre_releases: bool) -> Result<Release, NetError> {
     latest_at(API, REPOSITORY, pre_releases)
 }
@@ -64,7 +66,7 @@ pub fn latest_at(api: &str, repository: &str, pre_releases: bool) -> Result<Rele
         .map_err(|e| without_address(&e))?;
     match reply.status {
         200 => release(&reply.body, owner, repo, pre_releases),
-        404 => Err(said("GitHub has no release of Courier")),
+        404 => Err(said(NO_RELEASE)),
         403 | 429 => Err(said("GitHub asked to be asked later")),
         status => Err(said(&format!("GitHub answered {status}"))),
     }
@@ -369,9 +371,9 @@ mod tests {
         assert_eq!(ask(&server, false).unwrap().page, made);
         // The repository's name in another case is the same page.
         let mut release = release_of("v0.9.0");
-        release["html_url"] = Value::String("https://github.com/her3f/Courier/releases/tag/v0.9.0".into());
+        release["html_url"] = Value::String("https://github.com/Her3f/Officoman/releases/tag/v0.9.0".into());
         let server = FakeHttp::answering(answer(&release));
-        assert_eq!(ask(&server, false).unwrap().page, "https://github.com/her3f/Courier/releases/tag/v0.9.0");
+        assert_eq!(ask(&server, false).unwrap().page, "https://github.com/Her3f/Officoman/releases/tag/v0.9.0");
     }
 
     #[test]
@@ -413,7 +415,7 @@ mod tests {
             {"name": "SHA256SUMS.txt.sig", "size": 89, "browser_download_url": download("SHA256SUMS.txt.sig")},
             {"name": "courier-0.9.0-linux-x86_64.AppImage", "size": 40_000_000u64, "browser_download_url": download("courier-0.9.0-linux-x86_64.AppImage")},
             // Another case of the repository's name is the same repository.
-            {"name": "courier-0.9.0-windows-x64.msi", "size": 9, "browser_download_url": "https://github.com/her3f/Courier/releases/download/v0.9.0/courier-0.9.0-windows-x64.msi"},
+            {"name": "courier-0.9.0-windows-x64.msi", "size": 9, "browser_download_url": "https://github.com/Her3f/Officoman/releases/download/v0.9.0/courier-0.9.0-windows-x64.msi"},
             // Left out: another host, another repository, another tag, another name, no size, a bad name.
             {"name": "evil.msi", "size": 9, "browser_download_url": "https://evil.example/her3f/officoman/releases/download/v0.9.0/evil.msi"},
             {"name": "other.msi", "size": 9, "browser_download_url": "https://github.com/someone/courier/releases/download/v0.9.0/other.msi"},

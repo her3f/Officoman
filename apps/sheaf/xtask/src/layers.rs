@@ -287,7 +287,7 @@ mod tests {
     fn current_graph_shape_passes() {
         let g = [
             c("sheaf-geom", &[]),
-            c("sheaf-render", &[("hayro", Normal, false), ("lopdf", Normal, false)]),
+            c("sheaf-render", &[("craft-pdf", Normal, false), ("lopdf", Normal, false)]),
             c("sheaf-engine", &[("sheaf-render", Normal, true)]),
             c("sheaf-ui-egui", &[("sheaf-engine", Normal, true), ("egui", Normal, false), ("egui_kittest", Dev, false)]),
             c("sheaf", &[("sheaf-ui-egui", Normal, true)]),

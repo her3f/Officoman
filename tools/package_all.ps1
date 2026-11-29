@@ -1,14 +1,14 @@
 # Package every built app into dist/ and refresh the download page.
 #
-#   pwsh -File tools/package_all.ps1            # all four
+#   pwsh -File tools/package_all.ps1            # all apps and the launcher
 #   pwsh -File tools/package_all.ps1 podium     # one
 #
 # Assumes tools/build_windows.ps1 has already produced the executables in the
 # shared CARGO_TARGET_DIR.
 
 param(
-    [ValidateSet('nib', 'tally', 'podium', 'sheaf', 'courier')]
-    [string[]]$Apps = @('nib', 'tally', 'podium', 'sheaf', 'courier'),
+    [ValidateSet('nib', 'tally', 'podium', 'sheaf', 'courier', 'whiteoffice-launcher')]
+    [string[]]$Apps = @('nib', 'tally', 'podium', 'sheaf', 'courier', 'whiteoffice-launcher'),
     [string]$Python = 'python',
     [string]$ReleaseDir = $(if ($env:CARGO_TARGET_DIR) { Join-Path $env:CARGO_TARGET_DIR 'release' } else { Join-Path $env:USERPROFILE 'build\whiteoffice-target\release' })
 )

@@ -1,0 +1,22 @@
+[package]
+name = "podium-ppt"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Podium legacy PowerPoint 97-2003 (.ppt/.pot/.pps) import, written from the public [MS-PPT], [MS-ODRAW] and [MS-CFB] Open Specifications"
+
+[lints]
+workspace = true
+
+[dependencies]
+podium-model = { workspace = true }
+podium-geom = { workspace = true }
+podium-color = { workspace = true }
+miniz_oxide = { workspace = true }
+thiserror = { workspace = true }
+log = { workspace = true }
+
+[dev-dependencies]
+podium-engine = { workspace = true }
+serde_json = { workspace = true }
+image = { workspace = true }

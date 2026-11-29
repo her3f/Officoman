@@ -15,6 +15,8 @@ pub(crate) fn check_permission(edit: &Edit, p: &sheaf_cos::Permissions) -> Resul
         | Edit::ReversePages { .. }
         | Edit::InsertBlankPage { .. }
         | Edit::DuplicatePages { .. }
+        | Edit::SpawnTemplate { .. }
+        | Edit::SetTemplateHidden { .. }
         | Edit::ReplacePages { .. }
         | Edit::SetPageBox { .. }
         | Edit::SetTransition { .. }
@@ -193,6 +195,30 @@ fn note_skipped(doc: &mut sheaf_cos::Document, report: &sheaf_xfdf::Report) {
         if report.skipped.len() == 1 { "" } else { "s" },
         if report.skipped.len() == 1 { "it" } else { "them" },
         shown.join("; ")
+    ));
+}
+
+/// Up to the first five of `names`, quoted and joined, then how many more there are.
+fn listed_names(names: &[String]) -> String {
+    let shown: Vec<String> = names.iter().take(5).map(|n| format!("\"{}\"", skipped_text(n))).collect();
+    match names.len().saturating_sub(shown.len()) {
+        0 => shown.join(", "),
+        more => format!("{}; and {more} more", shown.join(", ")),
+    }
+}
+
+/// What a form-data import took from a file that also gave values the form refused (a value its
+/// field can't hold, such as an option it doesn't list): the repair log names the fields, so a
+/// partial import is said, not slipped in.
+fn note_rejected(doc: &mut sheaf_cos::Document, report: &sheaf_xfdf::Report) {
+    if report.rejected.is_empty() {
+        return;
+    }
+    let count = report.rejected.len();
+    doc.note_repair(format!(
+        "imported form data without the value{} the form refused for {}",
+        if count == 1 { "" } else { "s" },
+        listed_names(&report.rejected)
     ));
 }
 
@@ -387,12 +413,9 @@ fn run_edit_page_image(doc: &mut sheaf_cos::Document, page: usize, index: usize,
                 .ok_or_else(|| EditError::Edit(sheaf_edit::EditError::Invalid("the rotation angle must be a finite number".into())))?;
             sheaf_edit::ImageChange::Transform(t)
         }
-        ImageEdit::Flip { horizontal } => sheaf_edit::ImageChange::Transform(sheaf_edit::turn_about_centre(
-            img.visible_rect.unwrap_or(img.rect),
-            0,
-            *horizontal,
-            !*horizontal,
-        )),
+        ImageEdit::Flip { horizontal } => {
+            sheaf_edit::ImageChange::Transform(sheaf_edit::turn_about_centre(img.visible_rect.unwrap_or(img.rect), 0, *horizontal, !*horizontal))
+        }
         ImageEdit::Replace { name, bytes } => {
             if img.is_form {
                 return Err(EditError::Edit(sheaf_edit::EditError::Invalid("grouped Form artwork cannot be replaced with a bitmap".into())));
@@ -546,6 +569,10 @@ pub(crate) fn run_edit(doc: &mut sheaf_cos::Document, edit: &Edit, cx: &mut Edit
             }
             sheaf_organize::duplicate_pages(doc, pages, *at)?
         }
+        Edit::SpawnTemplate { name, at, rename } => {
+            sheaf_organize::spawn_template(doc, name, *at, *rename)?;
+        }
+        Edit::SetTemplateHidden { name, hidden } => sheaf_organize::set_template_hidden(doc, name, *hidden)?,
         Edit::ReplacePages { pages, name, bytes, src_pages } => {
             let src = crate::sources::open_source_into(name, bytes, doc)?;
             sheaf_organize::replace_pages(doc, pages, &src, src_pages)?;
@@ -581,7 +608,7 @@ pub(crate) fn run_edit(doc: &mut sheaf_cos::Document, edit: &Edit, cx: &mut Edit
         Edit::BookmarksFromStructure => {
             let entries: Vec<_> = sheaf_a11y::headings(doc)
                 .into_iter()
-                .map(|h| sheaf_organize::OutlineEntry { level: h.level, title: h.title, page: h.page, element: h.obj, top: None })
+                .map(|h| sheaf_organize::OutlineEntry { level: h.level, title: h.title, page: h.page, element: h.obj, left: None, top: None })
                 .collect();
             sheaf_organize::add_bookmark_tree(doc, "Untitled", &entries)?;
         }
@@ -796,8 +823,8 @@ pub(crate) fn run_edit(doc: &mut sheaf_cos::Document, edit: &Edit, cx: &mut Edit
             // for image fields (a laid-out one carries its SOM path; a static form's field name
             // is its path).
             let is_xfa = sheaf_xfa::read_packets(doc).ok().flatten().is_some();
-            let image_field = is_xfa
-                && sheaf_forms::fields(doc).iter().any(|f| f.name == *name && f.button == Some(sheaf_forms::af::ButtonAction::ImportIcon));
+            let image_field =
+                is_xfa && sheaf_forms::fields(doc).iter().any(|f| f.name == *name && f.button == Some(sheaf_forms::af::ButtonAction::ImportIcon));
             if image_field {
                 let Some(content_type) = image_content_type(image) else {
                     return Err(EditError::Invalid(format!("{name}: an XFA form keeps a PNG, JPEG, GIF, BMP or TIFF picture; choose one of those")));
@@ -808,8 +835,7 @@ pub(crate) fn run_edit(doc: &mut sheaf_cos::Document, edit: &Edit, cx: &mut Edit
                     Some(tpl) => sheaf_xfa::data_path(tpl, &som),
                     None => sheaf_xfa::som_to_path(&som),
                 };
-                let r =
-                    sheaf_xfa::write_data_image(doc, &path, content_type, image, cx.xfa_datasets).map_err(|e| EditError::Write(e.to_string()))?;
+                let r = sheaf_xfa::write_data_image(doc, &path, content_type, image, cx.xfa_datasets).map_err(|e| EditError::Write(e.to_string()))?;
                 if !r.written && r.warnings.is_empty() {
                     return Err(EditError::Write(format!("{name}: the picture could not be written into the form's data")));
                 }
@@ -1048,8 +1074,8 @@ pub(crate) fn run_edit(doc: &mut sheaf_cos::Document, edit: &Edit, cx: &mut Edit
             match text {
                 Some(Ok(text)) if is_xfa_data_file(&text) => {
                     let expect_root = cx.xfa.as_ref().and_then(|t| t.root.common.name.clone());
-                    let r = sheaf_xfa::import_data(doc, &text, expect_root.as_deref(), cx.xfa_datasets)
-                        .map_err(|e| EditError::Write(e.to_string()))?;
+                    let r =
+                        sheaf_xfa::import_data(doc, &text, expect_root.as_deref(), cx.xfa_datasets).map_err(|e| EditError::Write(e.to_string()))?;
                     cx.xfa_datasets = r.stream.or(cx.xfa_datasets);
                     cx.xfa_out.errors.extend(r.warnings);
                     cx.xfa_out.console.push(format!("Imported XFA data: {} node(s)", r.nodes));
@@ -1063,7 +1089,14 @@ pub(crate) fn run_edit(doc: &mut sheaf_cos::Document, edit: &Edit, cx: &mut Edit
                     let mut data = doc.clone();
                     match sheaf_xfdf::import(&mut data, bytes) {
                         Ok(report) => {
+                            // The importer hands back what the form refused. When that is all the
+                            // file gave, nothing was imported: say so, and leave the document
+                            // (and its Undo and Redo) as it was.
+                            if report.fields == 0 && report.comments == 0 && !report.rejected.is_empty() {
+                                return Err(sheaf_xfdf::DataError::Refused(listed_names(&report.rejected)).into());
+                            }
                             note_skipped(&mut data, &report);
+                            note_rejected(&mut data, &report);
                             *doc = data;
                         }
                         Err(e) if bytes[..bytes.len().min(1024)].windows(5).any(|w| w == b"%PDF-") => match comment_source(bytes) {
@@ -1125,7 +1158,13 @@ pub(crate) fn run_edit(doc: &mut sheaf_cos::Document, edit: &Edit, cx: &mut Edit
                 encrypt_metadata: p.encrypt_metadata,
                 seed,
             };
-            doc.set_encryption(&params).map_err(|e| EditError::Protection(e.to_string()))?;
+            // RC4-40 and RC4-128 are refused by `set_encryption` (RFC 7465); the legacy
+            // entry point is only for a file that must stay readable by a reader without AES.
+            if params.algorithm.is_legacy() {
+                doc.set_encryption_legacy(&params).map_err(|e| EditError::Protection(e.to_string()))?;
+            } else {
+                doc.set_encryption(&params).map_err(|e| EditError::Protection(e.to_string()))?;
+            }
         }
         Edit::RemoveProtection => {
             if doc.output_handler().is_none() {

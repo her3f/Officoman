@@ -5,7 +5,7 @@
 //! of writing everything again.
 //!
 //! ```text
-//! header   16 bytes  "Courier index\n" (crate::io::INDEX_MAGIC)
+//! header   16 bytes  "Courier index\n\0\0" (crate::io::INDEX_MAGIC)
 //!           4 bytes  the format number, little-endian: 4 (or 3)
 //!           4 bytes  0
 //! record    4 bytes  n, the length of the payload, little-endian (at most MAX_RECORD)

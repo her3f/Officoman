@@ -13,7 +13,7 @@ nib-geom = { workspace = true, features = ["image"] }
 nib-doc = { workspace = true }
 nib-fonts = { workspace = true }
 nib-layout = { workspace = true }
-nib-metafile = { workspace = true }
+craft-metafile = { workspace = true }
 vello_cpu = { workspace = true }
 image = { workspace = true }
 log = { workspace = true }
