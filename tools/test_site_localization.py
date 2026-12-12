@@ -59,6 +59,35 @@ class LocalizationTests(unittest.TestCase):
                 if route == 'apps/courier.html':
                     self.assertNotIn('class="pdf-preview"', markup)
 
+    def test_homepage_opens_each_product_and_exposes_matching_tabs(self):
+        for directory in (self.site, self.site / 'ar'):
+            page = Page(directory / 'index.html')
+            satellites = [a['href'] for a in page.matching('a') if 'satellite' in a.get('class', '').split()]
+            self.assertCountEqual(satellites, [f"apps/{app['slug']}.html" for app in APPS])
+            tabs = page.matching('button', role='tab')
+            self.assertEqual(len(tabs), len(APPS))
+            self.assertEqual(sum(tab['aria-selected'] == 'true' for tab in tabs), 1)
+            for tab in tabs:
+                panel = page.matching('div', role='tabpanel', id=tab['aria-controls'])
+                self.assertEqual(panel[0]['aria-labelledby'], tab['id'])
+                self.assertEqual('hidden' in panel[0], tab['aria-selected'] == 'false')
+            self.assertEqual(len(page.matching('details')), len(page.matching('summary')))
+            self.assertTrue(page.matching('summary'))
+
+    def test_download_availability_follows_included_packages(self):
+        catalog = {'tally': {'version': '1.0', 'assets': {
+            'linux-x86_64.tar.gz': {'name': 'tally-1.0-linux-x86_64.tar.gz', 'size': 10}
+        }}}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            build(APPS, root, catalog)
+            for path in (root / 'download.html', root / 'ar/download.html'):
+                page = path.read_text(encoding='utf-8')
+                notice = page.split('class="availability">', 1)[1].split('</div>', 1)[0]
+                self.assertIn('Linux', notice)
+                self.assertNotIn('Windows', notice)
+                self.assertNotIn('macOS', notice)
+
     def test_app_names_follow_page_language_and_keep_package_ids(self):
         labels = {
             'nib': ('Tansiq', 'تنسيق'),

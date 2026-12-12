@@ -70,15 +70,17 @@ app descriptions in `tools/build_docs.py`, and CSS/JavaScript in `tools/site/`;
 files under `docs/` are generated. The generator leaves application
 READMEs untouched. No build or preview command publishes the site.
 
-The website follows the White Bear company palette: navy framing, cyan actions,
-and light surfaces for product information. Readex Pro (Arabic) and Manrope
+The website pairs the White Office folded W with navy type and teal controls.
+The original hero illustration in `tools/site/fold.webp` is listed in
+`tools/site/BRAND-ASSETS.json`. Readex Pro (Arabic) and Manrope
 (English) are bundled locally in `tools/site/fonts/` and copied into the site.
 Their OFL-1.1 licence files, source URLs and SHA-256 hashes are included alongside
 the fonts. App icons retain their individual colours.
 
-The presentation uses a centered hero with layered document illustrations, an
-interactive app explorer, an illustrated app collection, full product pages and
-platform-filtered download cards. Illustrations are labelled and are not screenshots.
+The home page links the five floating icons to the apps and includes a keyboard-accessible
+explorer and FAQ. The catalog and product pages share illustrated work samples styled in
+`tools/site/previews.css`. The download page reads platform availability and package sizes
+from the release catalog. The samples are labelled as illustrations.
 Layouts adapt to mobile screens and RTL, and animation respects reduced-motion settings.
 The existing static generation keeps every route available without a client framework.
 

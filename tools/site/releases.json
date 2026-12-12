@@ -1,79 +1,79 @@
 {
   "whiteoffice-launcher": {
-    "version": "0.20.4",
+    "version": "0.20.5",
     "assets": {
       "windows-x64-portable.zip": {
-        "name": "whiteoffice-launcher-0.20.4-windows-x64-portable.zip",
-        "size": 20991548
+        "name": "whiteoffice-launcher-0.20.5-windows-x64-portable.zip",
+        "size": 20991554
       },
       "windows-x64.msi": {
-        "name": "whiteoffice-launcher-0.20.4-windows-x64.msi",
-        "size": 17412096
+        "name": "whiteoffice-launcher-0.20.5-windows-x64.msi",
+        "size": 17408000
       }
     }
   },
   "nib": {
-    "version": "0.19.1",
+    "version": "0.19.2",
     "assets": {
       "windows-x64-portable.zip": {
-        "name": "nib-0.19.1-windows-x64-portable.zip",
-        "size": 71777793
+        "name": "nib-0.19.2-windows-x64-portable.zip",
+        "size": 71768499
       },
       "windows-x64.msi": {
-        "name": "nib-0.19.1-windows-x64.msi",
-        "size": 52178944
+        "name": "nib-0.19.2-windows-x64.msi",
+        "size": 52183040
       }
     }
   },
   "tally": {
-    "version": "0.19.1",
+    "version": "0.19.2",
     "assets": {
       "windows-x64-portable.zip": {
-        "name": "tally-0.19.1-windows-x64-portable.zip",
-        "size": 29661279
+        "name": "tally-0.19.2-windows-x64-portable.zip",
+        "size": 29660380
       },
       "windows-x64.msi": {
-        "name": "tally-0.19.1-windows-x64.msi",
-        "size": 22630400
+        "name": "tally-0.19.2-windows-x64.msi",
+        "size": 22622208
       }
     }
   },
   "podium": {
-    "version": "0.20.0",
+    "version": "0.20.1",
     "assets": {
       "windows-x64-portable.zip": {
-        "name": "podium-0.20.0-windows-x64-portable.zip",
-        "size": 48464484
+        "name": "podium-0.20.1-windows-x64-portable.zip",
+        "size": 48465551
       },
       "windows-x64.msi": {
-        "name": "podium-0.20.0-windows-x64.msi",
+        "name": "podium-0.20.1-windows-x64.msi",
         "size": 36450304
       }
     }
   },
   "sheaf": {
-    "version": "0.22.0",
+    "version": "0.22.1",
     "assets": {
       "windows-x64-portable.zip": {
-        "name": "sheaf-0.22.0-windows-x64-portable.zip",
-        "size": 65326131
+        "name": "sheaf-0.22.1-windows-x64-portable.zip",
+        "size": 65322442
       },
       "windows-x64.msi": {
-        "name": "sheaf-0.22.0-windows-x64.msi",
+        "name": "sheaf-0.22.1-windows-x64.msi",
         "size": 51064832
       }
     }
   },
   "courier": {
-    "version": "0.15.0",
+    "version": "0.15.1",
     "assets": {
       "windows-x64-portable.zip": {
-        "name": "courier-0.15.0-windows-x64-portable.zip",
-        "size": 43433932
+        "name": "courier-0.15.1-windows-x64-portable.zip",
+        "size": 43431535
       },
       "windows-x64.msi": {
-        "name": "courier-0.15.0-windows-x64.msi",
-        "size": 33009664
+        "name": "courier-0.15.1-windows-x64.msi",
+        "size": 33013760
       }
     }
   }

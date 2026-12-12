@@ -4,5 +4,11 @@
     "source": "https://whitebearom.com/images/whitebear-logo.png",
     "usage": "Company trademark, used unmodified in the footer at the project owner's request. Not covered by the software license.",
     "sha256": "50045b8196f0e91fa18eae488453efdb5bbcfd01b4fd921812b0f9fe62ac0154"
+  },
+  "fold.webp": {
+    "author": "White Office contributors",
+    "source": "Original illustration generated from brand/whiteoffice-mark.svg for this site.",
+    "usage": "Dimensional White Office logo on the home page.",
+    "sha256": "e4a5de1eab4aac7b5f2c8c432b5ec5dbab27f52a68da9636d8c8c87e8d8dc014"
   }
 }

@@ -1,0 +1,238 @@
+/* Work samples size to the artwork window in the gallery, explorer and product pages. */
+.artwork > :is(.document-preview,.sheet-preview,.slide-preview,.pdf-preview,.mail-preview) {
+  flex: 1 1 0;
+  min-height: 0;
+  container-type: size;
+  overflow: hidden;
+  color: #17354c;
+  font-size: clamp(10px, 2.7cqi, 14px);
+  line-height: 1.5;
+  letter-spacing: normal;
+  text-align: start;
+}
+.artwork .sample-lines {
+  height: 1.55em;
+  background: linear-gradient(#dfe6ed 0 0) 0 0 / 100% 2px no-repeat,
+              linear-gradient(#dfe6ed 0 0) 0 50% / 96% 2px no-repeat,
+              linear-gradient(#dfe6ed 0 0) 0 100% / 70% 2px no-repeat;
+}
+.artwork:dir(rtl) .sample-lines, .artwork:dir(rtl) .slide-preview svg { transform: scaleX(-1) }
+.artwork :is(.journal-kicker,.slide-preview > span,.pdf-page > span,.pdf-page small) {
+  font-size: clamp(9px, 2cqi, 11px);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.artwork:dir(ltr) :is(.journal-kicker,.slide-preview > span,.pdf-page > span,.pdf-page small) { letter-spacing: .13em }
+
+/* Tansiq · journal spread */
+.document-preview { display: flex; padding: min(3.7cqi, 19px) 8cqi 0; background: #e9eff8 }
+.journal-page {
+  background: white;
+  padding: clamp(12px, 5cqh, 20px) 7cqi;
+  font-size: min(1em, 4.6cqh);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 14px #2b47641a;
+}
+.journal-kicker {
+  color: #10687f;
+  display: flex;
+  justify-content: space-between;
+  padding-block-end: .6em;
+  border-bottom: 1px solid #a9c8cc;
+}
+.journal-page > strong {
+  font-size: clamp(18px, 7.4cqi, min(10cqh, 34px));
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: .32em;
+}
+.journal-page > strong:dir(ltr) { font: 500 clamp(19px, 8.6cqi, min(11cqh, 39px))/1.15 Georgia, serif; letter-spacing: -.045em }
+.journal-page p { margin: .45em 0 0; font-size: 1em; line-height: 1.6; color: #485d6f }
+.harbour {
+  position: relative;
+  flex: 1;
+  margin-block: 1em;
+  background: linear-gradient(#9cd6ea, #ffddb4 68%);
+}
+.harbour::before {
+  content: "";
+  position: absolute;
+  left: 53%;
+  bottom: 38%;
+  width: min(11%, 15cqh);
+  aspect-ratio: 1;
+  background: #fff7d2;
+  border-radius: 50%;
+}
+.harbour svg, .slide-preview svg { position: absolute; inset: 0; width: 100%; height: 100% }
+
+/* Khanat · budget with in-cell data bars */
+.sheet-preview { display: flex; flex-direction: column; gap: 1em; padding: min(3.5cqi, 16px); background: #f9fdfb }
+.sheet-preview .formula {
+  display: flex;
+  align-items: center;
+  gap: 1.2em;
+  padding: .55em 1em;
+  border: 1px solid #dae8e2;
+  border-radius: 5px;
+  background: white;
+  color: #174f3d;
+  font: 500 .95em/1.2 Consolas, monospace;
+}
+.sheet-preview .formula i { border-left: 1px solid #dae8e2; padding-left: 1em; font: italic 1.2em Georgia, serif }
+.sheet-preview code { font: inherit; color: inherit; background: transparent; padding: 0 }
+.sheet-preview table {
+  width: 100%;
+  height: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  font-size: min(.94em, 5cqh);
+  background: white;
+}
+.sheet-preview caption { text-align: start; padding-bottom: .7em; font-size: 1.08em; font-weight: 700; color: #225a4c }
+.sheet-preview :is(td,th) { border: 1px solid #dae8e2; padding: .18em 1.8cqi; text-align: start }
+.sheet-preview thead { background: #096650; color: white }
+.sheet-preview thead th { border-color: #208069; font-weight: 600 }
+.sheet-preview tbody th { font-weight: 500 }
+.sheet-preview tbody tr:nth-child(even) { background: #f2faf6 }
+.sheet-preview :is(td,th):nth-child(2) { text-align: end }
+.sheet-preview :is(td,th):last-child { width: 41% }
+.sheet-preview tbody td:last-child::before {
+  content: "";
+  display: inline-block;
+  width: max(1px, calc(var(--share) * 1.5));
+  height: .8em;
+  background: linear-gradient(90deg, #18b78b, #87e0b8);
+  border-radius: 2px;
+  margin-inline-end: .5em;
+}
+.sheet-preview tfoot { font-weight: 750; background: #d9f5e7; color: #0c563d }
+.sheet-preview tfoot td:nth-child(2) { outline: 2px solid #0ba378; outline-offset: -1px }
+
+/* Minbar · an illustrated opening slide */
+.slide-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(158deg, #fff2cb, #ffbc75 68%);
+  padding: clamp(18px, 5.4cqi, 25px) 6.5cqi;
+}
+.slide-preview svg, .slide-sun { z-index: -1 }
+.slide-sun {
+  position: absolute;
+  width: min(33cqi, 48cqh, 144px);
+  aspect-ratio: 1;
+  inset-inline-end: 12%;
+  bottom: 39%;
+  border-radius: 50%;
+  background: #fff6c5;
+  box-shadow: 0 0 0 3cqi #ffebac50, 0 0 0 6cqi #ffebac38, 0 0 0 9cqi #ffebac22;
+}
+.slide-preview > span { color: #803f27 }
+.slide-preview > strong {
+  color: #482033;
+  font-size: clamp(23px, 9cqi, min(12.8cqh, 45px));
+  line-height: 1.19;
+  font-weight: 700;
+  margin-top: .25em;
+  padding-bottom: .22em;
+}
+.slide-preview > strong:dir(ltr) { letter-spacing: -.055em; line-height: .99; font-weight: 800 }
+.slide-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5em;
+  margin-top: auto;
+  width: 100%;
+  font-size: .96em;
+  font-weight: 600;
+  color: #fff5dc;
+}
+
+/* Masfufa · annotated brief with miniature page thumbnails */
+.pdf-preview { display: flex; padding: clamp(12px, 3.6cqi, 18px); gap: 4cqi; background: #eeedf6 }
+.pdf-thumbs { display: flex; flex-direction: column; gap: 1.2em; align-items: center; justify-content: center }
+.pdf-thumbs span {
+  width: clamp(36px, 13cqi, min(21cqh, 56px));
+  aspect-ratio: .8;
+  color: #564e79;
+  font-size: clamp(7px, 2cqi, 9px);
+  text-align: center;
+  padding-top: .25em;
+  box-shadow: 0 1px 3px #413d6020;
+  background: linear-gradient(95deg, #a194ef, #604ab5) 50% 42% / 76% 18% no-repeat,
+    repeating-linear-gradient(#d9d5ec 0 2px, transparent 2px 5px) 50% 89% / 76% 35% no-repeat, white;
+}
+.pdf-thumbs span:first-child { outline: 2px solid #7657d3; outline-offset: 2px }
+.pdf-thumbs span:nth-child(2) { background-size: 76% 5%, 76% 48%; background-position: 50% 33%, 50% 84% }
+.pdf-thumbs span:last-child { background-size: 76% 39%, 76% 11%; background-position: 50% 52%, 50% 90% }
+.pdf-page {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  flex: 1;
+  position: relative;
+  padding: clamp(12px, 5.8cqh, 20px) 5cqi;
+  font-size: min(1em, 5cqh);
+  background: white;
+  color: #493080;
+  box-shadow: 0 3px 7px #413d6010;
+}
+.pdf-page::after {
+  content: "";
+  position: absolute;
+  inset-inline-end: 5cqi;
+  top: 0;
+  width: 4%;
+  height: 12%;
+  background: #7952d8;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 76%, 0 100%);
+}
+.pdf-page > strong { font-size: clamp(17px, 5.6cqi, min(10cqh, 30px)); margin-top: .25em; line-height: 1.25 }
+.pdf-print { width: 100%; flex: 1; display: flex; margin-block: 1em; background: #eee9ff }
+.pdf-print i { flex: 1; background: #8363e4; border-radius: 0 90% 0 90% }
+.pdf-print i:nth-child(2) { background: #5337b1; border-radius: 90% 0 90% 0 }
+.pdf-print i:nth-child(3) { background: #b5acf8; border-radius: 50% }
+.pdf-print i:last-child { background: #492e89; border-radius: 0 100% 0 0 }
+.pdf-page mark { background: #fff09d; padding: .12em .4em; color: #3c304a; font-weight: 600 }
+.pdf-page .sample-lines { width: 100%; margin-block: 1em }
+.pdf-page small { color: #756f8a }
+
+/* Barid · three sample messages */
+.mail-preview { display: grid; grid-template-rows: .8fr repeat(3,1fr); padding: 0 5% 4%; background: white }
+.mail-heading, .mail-row { display: flex; align-items: center; gap: 2.6cqi }
+.mail-heading { justify-content: space-between; font-size: 1.56em }
+.mail-heading span { color: #9f1740; background: #ffedf2; border-radius: 16px; font-size: .61em; padding: .45em 1em }
+.mail-row { padding-inline: 4%; border-block-end: 1px solid #edf0f3 }
+.mail-row > span {
+  border-radius: 50%;
+  background: #e2f4ee;
+  color: #126154;
+  display: grid;
+  place-items: center;
+  width: 3em;
+  aspect-ratio: 1;
+  flex: none;
+  font-weight: 700;
+}
+.mail-row div { margin-inline-end: auto }
+.mail-row:last-child > span { background: #eceaff; color: #6153a4 }
+.mail-row p { font-size: .95em; line-height: 1.45; margin: .3em 0 0; color: #526478 }
+.mail-row small, .mail-row svg { font-size: .87em; color: #59677b }
+.mail-row svg { width: 1.35em; flex-shrink: 0 }
+.mail-new { background: #fff4f6; border-inline-start: 3px solid #c10e42; border-radius: 7px }
+.mail-new > span { background: #ffd9e3; color: #a81142 }
+
+@container (max-width: 335px) {
+  .document-preview { padding: 5cqi 4cqi 0 }
+  .pdf-preview { padding-inline: 3cqi; gap: 3cqi }
+  .pdf-page { padding-inline: 4cqi }
+  .mail-row { padding-inline: 2% }
+  .mail-row svg { display: none }
+  .sheet-preview tbody td:last-child::before { width: var(--share) }
+}

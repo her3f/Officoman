@@ -9,6 +9,7 @@ from pathlib import Path
 
 from release_assets import latest_assets
 from localize_site import build_locales
+from site_icons import icon
 from site_design import home, app_page, apps_page, downloads
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -23,36 +24,53 @@ def esc(value: object) -> str:
 def page(title: str, body: str, path: str, description: str) -> str:
     root = "../" if path.startswith("apps/") else ""
     if path.startswith("apps/") and path != "apps/index.html":
-        icon, icon_type = f"icons/{Path(path).stem}.png", "image/png"
+        favicon, icon_type = f"icons/{Path(path).stem}.png", "image/png"
     else:
-        icon, icon_type = "whiteoffice-mark.svg", "image/svg+xml"
+        favicon, icon_type = "whiteoffice-mark.svg", "image/svg+xml"
     active = "apps" if path.startswith("apps/") else path.removesuffix(".html")
-    current = ' aria-current="page"'
-    nav = "".join(f'<a href="{root}{href}"'
-                  f'{current if active == key else ""}>{label}</a>'
-                  for key, href, label in (("apps", "apps/index.html", "The apps"),
-                                          ("download", "download.html", "Download ↗")))
+
+    def link(key, href, label):
+        current = ' aria-current="page"' if active == key else ''
+        return f'<a href="{root}{href}"{current}>{label}</a>'
+
+    nav = "".join((
+        link("index", "index.html", "Home"),
+        link("apps", "apps/index.html", "Apps"),
+        link("features", "index.html#features", "Features"),
+        link("faq", "index.html#faq", "FAQ"),
+    ))
+    download_state = ' aria-current="page"' if active == "download" else ""
     return f'''<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b1422">
+<meta name="theme-color" content="#ffffff">
 <title>{esc(title)}</title><meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{SITE_URL}/{path}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}">
 <meta property="og:type" content="website"><meta property="og:url" content="{SITE_URL}/{path}">
-<link rel="icon" href="{root}assets/{icon}" type="{icon_type}">
-<link rel="stylesheet" href="{root}assets/style.css"><script src="{root}assets/site.js" defer></script>
+<link rel="icon" href="{root}assets/{favicon}" type="{icon_type}">
+<link rel="stylesheet" href="{root}assets/style.css"><link rel="stylesheet" href="{root}assets/previews.css">
+<script src="{root}assets/site.js" defer></script>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap header-inner">
-<div class="brand-lockup"><a class="brand" href="{root}index.html"><img src="{root}assets/whiteoffice-mark.svg" width="34" height="34" alt="">White Office<span class="brand-dot" aria-hidden="true">.</span></a><a class="parent-brand" href="https://whitebearom.com/">A White Bear product</a></div>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu <span aria-hidden="true">☰</span></button>
-<nav id="navigation" aria-label="Main navigation">{nav}</nav>
+<a class="brand" href="{root}index.html"><img src="{root}assets/whiteoffice-wordmark.svg" width="180" height="48" alt="White Office"></a>
+<button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navigation" hidden>{icon("menu")}{icon("close")}</button>
+<nav id="navigation" aria-label="Main navigation"><div class="main-links">{nav}</div></nav>
+<a class="btn header-download" href="{root}download.html"{download_state}>{icon("download")} Download</a>
 </div></header>
 <main id="main">{body}</main>
-<footer class="site"><div class="wrap footer-main"><div class="footer-identity"><a class="brand footer-brand" href="{root}index.html"><img src="{root}assets/whiteoffice-mark.svg" width="30" height="30" alt="">White Office</a><p>A little more room for your work.</p><a class="company-logo" href="https://whitebearom.com/"><img src="{root}assets/whitebear-logo.png" width="190" height="67" alt="White Bear Development"></a></div>
-<div class="footer-links"><a href="{root}apps/index.html">Explore the apps</a><a href="https://whitebearom.com/">White Bear Development ↗</a></div></div>
-<div class="wrap footer-bottom"><span>© 2026 White Office contributors</span><span>Built in Rust. Made for your desktop.</span></div></footer>
+<footer class="site"><div class="wrap">
+<div class="footer-main">
+<div class="footer-brand"><a class="brand" href="{root}index.html"><img src="{root}assets/whiteoffice-wordmark-white.svg" alt="White Office" width="180" height="48"></a>
+<p>Five desktop apps for documents, spreadsheets, presentations, PDFs and email.</p></div>
+<div class="footer-col"><strong>White Office</strong><a href="{root}apps/index.html">Apps</a><a href="{root}index.html#features">Features</a><a href="{root}index.html#faq">FAQ</a></div>
+<div class="footer-col"><strong>Download</strong><a href="{root}download.html#whiteoffice-launcher">Launcher</a>
+<a href="{root}download.html">All platforms</a><a href="{root}download.html#setup">Installation guide</a></div>
+<a class="company-logo" href="https://whitebearom.com/"><img src="{root}assets/whitebear-logo.png" width="153" height="54" alt="White Bear Development"></a>
+</div>
+<div class="footer-bottom"><span>© 2026 White Office contributors</span><a href="#main">Back to top {icon("down")}</a></div>
+</div></footer>
 </body></html>'''
 
 
@@ -68,14 +86,14 @@ def release_catalog(dist: Path) -> dict:
 def build(apps: list[dict], site: Path, catalog: dict) -> None:
     (site / "apps").mkdir(parents=True, exist_ok=True)
     (site / "assets" / "icons").mkdir(parents=True, exist_ok=True)
-    for name in ("style.css", "site.js", "whitebear-logo.png"):
+    for name in ("style.css", "previews.css", "site.js", "whitebear-logo.png", "fold.webp"):
         shutil.copyfile(SOURCE / name, site / "assets" / name)
     shutil.copytree(SOURCE / 'fonts', site / 'assets' / 'fonts', dirs_exist_ok=True)
-    for name in ("whiteoffice-mark.svg", "whiteoffice-wordmark.svg"):
+    for name in ("whiteoffice-mark.svg", "whiteoffice-wordmark.svg", "whiteoffice-wordmark-white.svg"):
         shutil.copyfile(ROOT / "brand" / name, site / "assets" / name)
     for a in apps:
         shutil.copyfile(ROOT / "apps" / a['slug'] / "assets" / "app-icon" / "hicolor" / "256x256" / "apps" / f"io.github.her3f.{a['slug']}.png", site / "assets" / "icons" / f"{a['slug']}.png")
-    pages = [("index.html", "White Office — A little more room for your work", home(apps), "Five independent apps for documents, spreadsheets, presentations, PDF and mail. Explore White Office and download builds for Windows, macOS and Linux."),
+    pages = [("index.html", "White Office — Five apps. One workspace.", home(apps), "Five independent apps for documents, spreadsheets, presentations, PDF and mail. Explore White Office and download builds for Windows, macOS and Linux."),
              ("apps/index.html", "The apps — White Office", apps_page(apps), "Meet Tansiq, Khanat, Minbar, Masfufa and Barid from White Office."),
              ("download.html", "Download — White Office", downloads(apps, catalog), "Choose White Office packages for Windows, macOS and Linux, with installers and portable downloads.")]
     pages += [(f'apps/{a["slug"]}.html', f'{a["name"]} — White Office', app_page(a, apps), a['tagline']) for a in apps]

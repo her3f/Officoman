@@ -12,6 +12,8 @@ from pathlib import Path, PurePosixPath
 import re
 from urllib.parse import urlsplit
 
+from site_icons import icon
+
 SITE_URL = "https://whiteoffice.whitebearom.com"
 TRANSLATIONS = {
     " ".join(key.split()): value
@@ -95,6 +97,10 @@ class LocalizedPage(HTMLParser):
         attrs = dict(attrs)
         if tag == 'link' and attrs.get('rel') == 'canonical':
             return  # A single language-specific canonical is emitted at the end of head.
+        if tag == "svg":
+            for attribute in ("viewBox", "preserveAspectRatio"):
+                if attribute.lower() in attrs:
+                    attrs[attribute] = attrs.pop(attribute.lower())
         if tag == "html":
             attrs.update(lang=self.lang, dir="rtl" if self.lang == "ar" else "ltr")
         if self.lang == "ar":
@@ -129,7 +135,7 @@ class LocalizedPage(HTMLParser):
             root = '../' * (len(PurePosixPath(self.path).parts) - 1)
             target = root + ('../' if self.lang == 'ar' else 'ar/') + self.path
             lang, label = ('en', 'English') if self.lang == 'ar' else ('ar', 'العربية')
-            self.output.append(f'<!-- locale-links --><a class="language-switch" href="{target}" lang="{lang}" hreflang="{lang}" dir="{"ltr" if lang == "en" else "rtl"}">{label}</a><!-- /locale-links -->')
+            self.output.append(f'<!-- locale-links --><a class="language-switch" href="{target}" lang="{lang}" hreflang="{lang}" dir="{"ltr" if lang == "en" else "rtl"}">{icon("globe")} {label}</a><!-- /locale-links -->')
         self.output.append(f'</{tag}>')
         if self.stack and self.stack[-1] == tag:
             self.stack.pop()

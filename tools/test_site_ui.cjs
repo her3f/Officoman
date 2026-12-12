@@ -17,8 +17,9 @@ function element(attrs = {}) {
 }
 
 function setup(lang) {
-  const tabs = ['nib', 'tally', 'podium', 'sheaf'].map(id => element({ 'aria-controls': id }));
-  const panels = Object.fromEntries(['nib', 'tally', 'podium', 'sheaf'].map(id => [id, element()]));
+  const ids = ['nib', 'tally', 'podium', 'sheaf', 'courier'];
+  const tabs = ids.map(id => element({ 'aria-controls': id }));
+  const panels = Object.fromEntries(ids.map(id => [id, element()]));
   const buttons = ['all', 'windows', 'macos', 'linux'].map(os => Object.assign(element(), { dataset: { os } }));
   const cells = ['windows', 'macos', 'linux'].map(platform => Object.assign(element(), { dataset: { platform } }));
   const filters = Object.assign(element(), { querySelectorAll: () => buttons });
@@ -53,5 +54,11 @@ for (const lang of ['ar', 'en']) {
     assert.equal(ui.tabs[1].focused, true);
     assert.equal(ui.panels.tally.hidden, false);
     assert.equal(ui.panels.nib.hidden, true);
+    ui.tabs[1].events.keydown({ key: 'End', preventDefault() {} });
+    assert.equal(ui.panels.courier.hidden, false);
+    assert.equal(ui.panels.tally.hidden, true);
+    ui.tabs[4].events.keydown({ key: lang === 'ar' ? 'ArrowLeft' : 'ArrowRight', preventDefault() {} });
+    assert.equal(ui.panels.nib.hidden, false);
+    assert.equal(ui.panels.courier.hidden, true);
   });
 }

@@ -24,6 +24,28 @@ if (header && menu) {
     }
   });
   header.querySelectorAll("nav a").forEach((link) => link.addEventListener("click", closeMenu));
+  const closeOutside = (event) => {
+    if (!header.contains(event.target)) closeMenu();
+  };
+  document.addEventListener("pointerdown", closeOutside);
+  document.addEventListener("focusin", closeOutside);
+  window.matchMedia("(max-width: 820px)").addEventListener("change", closeMenu);
+
+  // Keep the same section when switching languages, including a selected download.
+  const language = header.querySelector(".language-switch");
+  const links = Array.from(header.querySelectorAll(".main-links a"));
+  const current = links.find((link) => link.hasAttribute("aria-current"));
+  const syncSection = () => {
+    const hash = window.location.hash;
+    const target = hash && document.getElementById(hash.slice(1));
+    language.hash = target ? hash : "";
+    const active = target && links.find((link) => link.hash === hash);
+    links.forEach((link) => link.removeAttribute("aria-current"));
+    if (active) active.setAttribute("aria-current", "location");
+    else if (current) current.setAttribute("aria-current", "page");
+  };
+  window.addEventListener("hashchange", syncSection);
+  syncSection();
 }
 
 const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
