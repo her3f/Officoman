@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1472 1472" width="64" height="64" role="img" aria-labelledby="whiteoffice-title">
+  <title id="whiteoffice-title">White Office</title>
+  <g transform="translate(36 148)">
+    <path fill="#000000" d="M67 220H259Q293 220 306 253L471 667 349 956H331Q302 956 291 927L33 270Q15 220 67 220Z"/>
+    <path fill="#000000" d="M615 326H796Q824 326 836 355L962 660 847 956H838Q812 956 801 929L655 575Z"/>
+    <path fill="#000000" d="M305 947L565 357Q579 326 610 326H794Q810 326 820 335L546 923Q531 956 499 956H331Q316 956 305 947Z"/>
+    <path fill="#000000" d="M810 946L1096 251Q1109 220 1140 220H1333Q1388 220 1366 272L1099 921Q1085 956 1052 956H837Q820 956 810 946Z"/>
+  </g>
+</svg>

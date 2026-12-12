@@ -210,7 +210,7 @@ pub(super) fn outlining(app: &mut WordApp, ui: &mut Ui) {
 /// The other Nib windows by title; picking one runs `id` with it.
 fn window_list(ui: &mut Ui, app: &mut WordApp, others: &[nib_engine::cmd::view::OtherWindow], id: &str) {
     if others.is_empty() {
-        ui.add_enabled(false, egui::Label::new(tl!("No other Nib windows are open.")));
+        ui.add_enabled(false, egui::Label::new(crate::i18n::branded("No other Nib windows are open.")));
     }
     for o in others {
         if ui.add(egui::Button::new(o.title.as_str()).min_size(vec2(200.0, 0.0))).clicked() {

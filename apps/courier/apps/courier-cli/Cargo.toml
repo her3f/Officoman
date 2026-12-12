@@ -4,7 +4,7 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 publish = false
-description = "Courier command line: inspect, import, export, convert, run commands, Send/Receive, MCP server"
+description = "Barid command line: inspect, import, export, convert, run commands, Send/Receive, MCP server"
 
 [[bin]]
 name = "courier-cli"

@@ -12,7 +12,7 @@ use courier_model::Mailbox;
 use serde_json::{Value, json};
 
 const USAGE: &str = "\
-courier-cli — Courier from the command line
+courier-cli — Barid from the command line
 
 USAGE:
   courier-cli info <mailbox>                  accounts and counts (JSON)
@@ -625,7 +625,7 @@ fn run(args: &[String]) -> Result<(), Failure> {
             let backend: Box<dyn courier_mcp::Backend> = match arg_value(&rest, "--connect") {
                 Some(addr) => Box::new(
                     courier_mcp::Remote::connect(&addr)
-                        .map_err(|e| format!("mcp: can't reach the Courier app at {addr}: {e}"))?
+                        .map_err(|e| format!("mcp: can't reach the Barid app at {addr}: {e}"))?
                         .with_allow(allow.clone()),
                 ),
                 None => {

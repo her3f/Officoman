@@ -11,7 +11,7 @@ from site_builder import main
 APPS = [
     {
         "slug": "nib",
-        "name": "Nib",
+        "name": "Tansiq",
         "role": "Documents",
         "accent": "#33439B",
         "tagline": "Word processing, without the waiting.",
@@ -19,7 +19,7 @@ APPS = [
             "A full word processor with styles, references, review tools and mail merge — "
             "written from scratch in Rust, native on macOS, Windows, Linux and BSD, and in the browser."
         ),
-        "upstream": "Nib",
+        "upstream": "Tansiq",
         "features": [
             ("Writing", "IME input, smart quotes, AutoCorrect, list autoformat, regex find and replace."),
             ("Formatting", "Fonts, styles, character and paragraph spacing, tabs with leaders, borders."),
@@ -32,7 +32,7 @@ APPS = [
     },
     {
         "slug": "tally",
-        "name": "Tally",
+        "name": "Khanat",
         "role": "Spreadsheets",
         "accent": "#1F7A6B",
         "tagline": "Numbers that keep up with you.",
@@ -40,7 +40,7 @@ APPS = [
             "A spreadsheet built for real data work: styled tables, totals rows, conditional "
             "formatting, sparklines and live charts, in pure Rust."
         ),
-        "upstream": "Tally",
+        "upstream": "Khanat",
         "features": [
             ("Tables", "Styled tables with banded rows, totals rows, filter buttons and data bars."),
             ("Formatting", "Conditional formatting, arrow icon sets, sparklines inside cells."),
@@ -53,7 +53,7 @@ APPS = [
     },
     {
         "slug": "podium",
-        "name": "Podium",
+        "name": "Minbar",
         "role": "Presentations",
         "accent": "#B4502E",
         "tagline": "Build the deck. Then present it.",
@@ -61,7 +61,7 @@ APPS = [
             "Slide masters, layouts, shapes, charts, transitions and animations — with a "
             "full-screen presenter view and PDF export."
         ),
-        "upstream": "Podium",
+        "upstream": "Minbar",
         "features": [
             ("Slides", "Masters, eleven layouts, themes, sections, speaker notes and comments."),
             ("Drawing", "150+ preset shapes, glued connectors, freeform, merge shapes, gradient fills."),
@@ -74,7 +74,7 @@ APPS = [
     },
     {
         "slug": "sheaf",
-        "name": "Sheaf",
+        "name": "Masfufa",
         "role": "PDF",
         "accent": "#6B4E9E",
         "tagline": "Read it, rearrange it, lock it.",
@@ -82,7 +82,7 @@ APPS = [
             "A PDF workbench: read, search, reorganize, combine, split and protect documents "
             "without handing them to a server."
         ),
-        "upstream": "Sheaf",
+        "upstream": "Masfufa",
         "features": [
             ("Read", "Fast rendering, text selection, search, bookmarks and threaded comments."),
             ("Find", "Search across a document, select and copy text exactly as it is drawn."),
@@ -95,7 +95,7 @@ APPS = [
     },
     {
         "slug": "courier",
-        "name": "Courier",
+        "name": "Barid",
         "role": "Mail",
         "accent": "#B03E58",
         "tagline": "Every message, where you expect it.",

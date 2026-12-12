@@ -8,6 +8,7 @@ use craft_update::updater::{Action, Status, Updater};
 use crate::SheetApp;
 
 const VERSION: &str = env!("CARGO_PKG_VERSION");
+const RESULT_DIALOG_APP: craft_update::app::App = craft_update::app::App { name: crate::PRODUCT_NAME, ..crate::UPDATE_APP };
 
 pub(crate) struct Runtime {
     updater: Updater,
@@ -69,7 +70,7 @@ pub(crate) fn show(app: &mut SheetApp, ctx: &egui::Context) {
     }
     let rt = &mut app.updates_rt;
     if result_window_shows(rt.updater.status(), rt.updater.prompt_open()) {
-        match craft_update::CheckResultDialog::new(&crate::UPDATE_APP, VERSION).show(ctx, rt.updater.status()) {
+        match craft_update::CheckResultDialog::new(&RESULT_DIALOG_APP, VERSION).show(ctx, rt.updater.status()) {
             CheckResultResponse::Close => rt.updater.dismiss_status(),
             CheckResultResponse::CheckAgain => rt.updater.check_now(ctx),
             // The next `show_if` asks the window to close once nothing is unsaved.

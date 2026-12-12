@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/app-icon/hicolor/128x128/apps/io.github.her3f.sheaf.png" width="88" height="88" alt="Sheaf">
+  <img src="assets/app-icon/hicolor/128x128/apps/io.github.her3f.sheaf.png" width="88" height="88" alt="Masfufa">
 </p>
 
-<h1 align="center">Sheaf</h1>
+<h1 align="center">Masfufa · مصفوفة</h1>
 
 <p align="center"><b>Read it, rearrange it, lock it.</b></p>
 

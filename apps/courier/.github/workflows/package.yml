@@ -301,10 +301,12 @@ jobs:
           $dir = Join-Path $env:ProgramFiles 'Courier'
           foreach ($f in 'courier.exe', 'courier-cli.exe') { if (-not (Test-Path (Join-Path $dir $f))) { throw "$f missing in $dir" } }
           & (Join-Path $dir 'courier-cli.exe') --version
-          $entry = Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*' | Where-Object { $_.DisplayName -eq 'Courier' }
-          if (-not $entry) { throw 'no installed-programs entry named Courier' }
+          $entry = Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*' | Where-Object { $_.DisplayName -eq 'Barid' -and $_.Publisher -eq 'White Office' }
+          if (-not $entry) { throw 'no installed-programs entry for Barid from White Office' }
           $entry | Format-List DisplayName, DisplayVersion, Publisher, PSChildName
-          if (-not (Get-ItemProperty 'HKLM:\SOFTWARE\RegisteredApplications').Courier) { throw 'Courier is not offered as a mail program' }
+          $capabilities = (Get-ItemProperty 'HKLM:\SOFTWARE\RegisteredApplications').Courier
+          if ($capabilities -ne 'Software\Courier\Capabilities') { throw 'missing Barid mail registration' }
+          if ((Get-ItemProperty "HKLM:\$capabilities").ApplicationName -ne 'Barid') { throw 'wrong Barid display name' }
           $p = Start-Process msiexec.exe -ArgumentList @('/x', $entry.PSChildName, '/qn', '/norestart') -Wait -PassThru
           if ($p.ExitCode -ne 0) { throw "uninstall failed ($($p.ExitCode))" }
           if (Test-Path (Join-Path $dir 'courier.exe')) { throw 'uninstall left courier.exe behind' }
@@ -435,6 +437,8 @@ jobs:
             exit 1
           fi
           plutil -p "$app/Contents/Info.plist" | grep -E "CFBundleIdentifier|CFBundleIconFile|CFBundleShortVersionString"
+          test "$(plutil -extract CFBundleDisplayName raw -o - "$app/Contents/Info.plist")" = Barid
+          test "$(plutil -extract CFBundleDisplayName raw -o - "$app/Contents/Resources/ar.lproj/InfoPlist.strings")" = بريد
           lipo -info "$app/Contents/MacOS/Courier"
           "$app/Contents/MacOS/Courier" --version
           hdiutil detach "$mnt"
@@ -496,6 +500,8 @@ jobs:
           sudo apt-get install -y ./dist/release/*.deb
           courier-cli --version
           desktop-file-validate /usr/share/applications/*courier.desktop
+          grep -Fxq 'Name=Barid' /usr/share/applications/io.github.her3f.courier.desktop
+          grep -Fxq 'Name[ar]=بريد' /usr/share/applications/io.github.her3f.courier.desktop
           COURIER_NO_PREFS=1 timeout 20 xvfb-run -a courier --sample >"$RUNNER_TEMP/window.log" 2>&1 || code=$?
           # Still running when the time was up (124) is what a window that started looks like.
           if [ "${code:-0}" != 124 ]; then cat "$RUNNER_TEMP/window.log"; echo "::error::the window did not stay up (exit ${code:-0})"; exit 1; fi

@@ -168,11 +168,11 @@ fn german_switches_persists_and_keeps_install_actions() {
     assert_eq!(restored.language, "de");
     h.get_by_label("Fertig").click();
     h.run_steps(3);
-    h.get_by_label("Nib");
+    h.get_by_label("Tansiq");
     h.get_by_label_contains("Zuletzt geprüft: vor 3 Min. · über White Office API");
     h.get_by_label("Auf 0.5.0 aktualisieren");
     // Product names stay in English.
-    assert!(h.query_by_label("Launcher").is_none());
+    h.get_by_label("Launcher");
     snapshot(&mut h, "grid-de-dark");
     h.get_by_label("Alle aktualisieren (2)").click();
     h.run_steps(2);
@@ -198,7 +198,7 @@ fn german_switches_persists_and_keeps_install_actions() {
     let (mut retry, _) = harness_language(ViewMode::Table, egui::Theme::Light, true, &restored.language, kept.into());
     retry.run_steps(6);
     let slot = retry.query_all_by_label("Installieren").next().unwrap().rect().width();
-    for app in ["Nib", "Courier"] {
+    for app in ["Tansiq", "Barid"] {
         let menu = retry.get_by_label(&format!("Weitere Aktionen für {app}")).rect();
         let main = main_button_in_line(&retry, menu, app);
         assert!(main.right() > menu.left() - 20.0, "{app}: {main:?} isn't beside the menu {menu:?}");
@@ -213,8 +213,8 @@ fn german_switches_persists_and_keeps_install_actions() {
         for label in ["Show apps as cards", "Show apps as a table", "Settings", "Check for updates"] {
             let rect = web.get_by_label(whiteoffice_launcher_ui_egui::i18n::t(label)).rect();
             assert!(rect.left() >= 0.0 && rect.right() <= width, "{width}: {label} {rect:?}");
-            if let Some(text) = web.query_by_label("Craft App Suite") {
-                assert!(!rect.intersects(text.rect()), "{width}: Craft App Suite overlaps {label} {rect:?}");
+            if let Some(text) = web.query_by_label("Launcher") {
+                assert!(!rect.intersects(text.rect()), "{width}: Launcher overlaps {label} {rect:?}");
             }
         }
     }
@@ -225,7 +225,7 @@ fn german_switches_persists_and_keeps_install_actions() {
 }
 
 /// German's "ÖFFNEN | AKTUALISIEREN" doesn't fit side by side in the table's action slot, so
-/// Nib's row stacks them: Open, naming its version, above Update, both clear of the `⋯`
+/// Tansiq's row stacks them: Open, naming its version, above Update, both clear of the `⋯`
 /// menu, in a row tall enough for both. Open only opens. Called from the one test above: the UI
 /// language is process-wide, so the German checks share a test.
 fn a_table_update_too_narrow_to_sit_side_by_side_stacks() {
@@ -234,20 +234,20 @@ fn a_table_update_too_narrow_to_sit_side_by_side_stacks() {
     let keep = "0.4.1 ohne Aktualisierung öffnen. 0.5.0 bleibt verfügbar.";
     let open = h.get_by_label(keep).rect();
     let update = h.get_by_label("Auf 0.5.0 aktualisieren").rect();
-    let menu = h.get_by_label("Weitere Aktionen für Nib").rect();
+    let menu = h.get_by_label("Weitere Aktionen für Tansiq").rect();
     assert!(open.bottom() <= update.top() && (open.left() - update.left()).abs() < 0.5, "Open above Update: {open:?} {update:?}");
     assert!(open.right() <= menu.left() && update.right() <= menu.left(), "both clear of the menu {menu:?}: {open:?} {update:?}");
     assert!(open.top() < menu.center().y && update.bottom() > menu.center().y, "the menu sits beside the pair: {menu:?}");
-    // Up-to-date Tally keeps a one-line row.
-    let light = h.get_by_label("Weitere Aktionen für Tally").rect();
-    assert!(update.bottom() - open.top() > light.height() * 1.5, "Nib's row grew for two buttons");
+    // Up-to-date Khanat keeps a one-line row.
+    let light = h.get_by_label("Weitere Aktionen für Khanat").rect();
+    assert!(update.bottom() - open.top() > light.height() * 1.5, "Tansiq's row grew for two buttons");
     // The pair stays inside its own row: the next row's controls start below it.
     let next = h
         .query_all_by_label_contains("Weitere Aktionen für")
         .map(|n| n.rect())
         .filter(|r| r.top() > menu.top())
         .min_by(|a, b| a.top().total_cmp(&b.top()))
-        .expect("a row below Nib's");
+        .expect("a row below Tansiq's");
     assert!(update.bottom() < next.top(), "Update {update:?} runs into the next row {next:?}");
 
     sent.borrow_mut().clear();
@@ -290,7 +290,7 @@ fn main_buttons_fit_the_narrowest_window(language: &str) {
         h.set_size(egui::vec2(720.0, 1600.0));
         h.run_steps(8);
         let slot = h.query_all_by_label(t("Install")).next().unwrap().rect().width();
-        for app in ["Nib", "Courier", "Sheaf"] {
+        for app in ["Tansiq", "Barid", "Masfufa"] {
             let menu = h.get_by_label(&fmt(t("More actions for {name}"), &[("name", app)])).rect();
             let main = main_button_in_line(&h, menu, &format!("{language} {view:?} {app}"));
             assert!(main.width() <= slot + 0.5, "{language} {view:?} {app}: {main:?} wider than Install ({slot})");

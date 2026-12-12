@@ -18,10 +18,12 @@ TRANSLATIONS = {
     for filename in ('ar.json', 'ar-ui.json')
     for key, value in json.loads((Path(__file__).parent / "site" / filename).read_text(encoding="utf-8")).items()
 }
-NAMES = {"Nib", "Tally", "Podium", "Sheaf", "Courier", "Nib", "Tally", "Podium", "Sheaf",
-         "Windows", "Windows x64", "macOS", "Linux", "Linux x86_64",
-         "White Office, Podium, Tally, Sheaf, Nib", ".msi", ".zip", ".tar.gz",
-         "x64", "x86_64", "ƒx", "=SUM(B2:B5)"}
+APP_NAMES = {
+    "Tansiq": "تنسيق", "Minbar": "مِنبر", "Khanat": "خانات",
+    "Masfufa": "مصفوفة", "Barid": "بريد",
+}
+NAMES = {"Windows", "Windows x64", "macOS", "Linux", "Linux x86_64",
+         ".msi", ".zip", ".tar.gz", "x64", "x86_64", "ƒx", "=SUM(B2:B5)"}
 TECHNICAL = re.compile(r"(?<!\w)\.?[A-Za-z][A-Za-z0-9_./*+-]*(?:[ \t]+[A-Za-z][A-Za-z0-9_./*+-]*)*")
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 
@@ -30,34 +32,36 @@ def translate(text: str) -> str:
     key = " ".join(text.split())
     if not key:
         return text
+    if key in APP_NAMES:
+        return APP_NAMES[key]
     if key in TRANSLATIONS:
         return TRANSLATIONS[key]
     if key in NAMES or re.fullmatch(r"[\d\s.,·—–()/←→↓↗●☰]+", key):
         return key
     if re.fullmatch(r"[\d.]+ MB", key):
         return key.removesuffix(" MB") + " ميغابايت"
-    for name in ("Nib", "Tally", "Podium", "Sheaf", "Courier"):
+    for name, arabic in APP_NAMES.items():
         if key == f"Meet {name}":
-            return f"تعرّف إلى {name}"
+            return f"تعرّف إلى {arabic}"
         if key == f"Get {name} ↗":
-            return f"نزّل {name} ↗"
+            return f"نزّل {arabic} ↗"
         if key == f"White Office / {name}":
-            return f"وايت أوفيس / {name}"
+            return f"وايت أوفيس / {arabic}"
         if key == f"{name} — White Office":
-            return f"{name} — وايت أوفيس"
+            return f"{arabic} — وايت أوفيس"
         if key.startswith(f"{name}: "):
-            return name + ": " + translate(key[len(name) + 2:])
+            return arabic + ": " + translate(key[len(name) + 2:])
     match = re.fullmatch(r"is derived from (Nib|Tally|Podium|Sheaf|Courier)\. The source is imported in this repository under", key)
     if match:
         return f"مشتق من {match[1]}. توجد الشيفرة المصدرية في هذا المستودع ضمن"
-    match = re.fullmatch(r"Download (Launcher|Nib|Tally|Podium|Sheaf|Courier) ([\d.]+) (windows|macos|linux) (Installer|Portable ZIP|Universal archive|Linux archive)", key)
-    if match:
-        name = 'مشغّل الحزمة' if match[1] == 'Launcher' else match[1]
+    match = re.fullmatch(r"Download (\w+) ([\d.]+) (windows|macos|linux) (Installer|Portable ZIP|Universal archive|Linux archive)", key)
+    if match and (match[1] == 'Launcher' or match[1] in APP_NAMES):
+        name = 'مشغّل الحزمة' if match[1] == 'Launcher' else APP_NAMES[match[1]]
         os = {'windows': 'Windows', 'macos': 'macOS', 'linux': 'Linux'}[match[3]]
         return f"تنزيل {name} {match[2]} لنظام {os} — {translate(match[4])}"
-    match = re.fullmatch(r"(Nib|Tally|Podium|Sheaf|Courier) is an independent fork of (Nib|Tally|Podium|Sheaf|Courier)\. Desktop packages are listed on the download page when available\. Compatibility and features continue to evolve; keep a copy of important files when trying a new build\.", key)
-    if match:
-        return f"{match[1]} مشروع مستقل مشتق من {match[2]}. تجد حزم سطح المكتب في صفحة التنزيل عند توفرها. يجري تطوير التوافق والمزايا باستمرار؛ احتفظ بنسخة من ملفاتك المهمة عند تجربة إصدار جديد."
+    match = re.fullmatch(r"(\w+) is an independent fork of (Nib|Tally|Podium|Sheaf|Courier)\. Desktop packages are listed on the download page when available\. Compatibility and features continue to evolve; keep a copy of important files when trying a new build\.", key)
+    if match and match[1] in APP_NAMES:
+        return f"{APP_NAMES[match[1]]} مشروع مستقل مشتق من {match[2]}. تجد حزم سطح المكتب في صفحة التنزيل عند توفرها. يجري تطوير التوافق والمزايا باستمرار؛ احتفظ بنسخة من ملفاتك المهمة عند تجربة إصدار جديد."
     raise ValueError(f"Missing Arabic translation: {key}")
 
 

@@ -166,12 +166,12 @@ fn open_other(name: &str, bytes: &[u8]) -> Result<(Presentation, Vec<String>, Ve
         return Ok((p, lost_slides, warnings));
     }
     if podium_pptx::is_encrypted(bytes) {
-        return Err(EngineError::Other(format!("{name} is password-protected. Podium can't open password-protected presentations yet.")));
+        return Err(EngineError::Other(format!("{name} is password-protected. Minbar can't open password-protected presentations yet.")));
     }
     if podium_ppt::sniff(bytes) {
         let (mut p, lost) = podium_ppt::import_checked(bytes).map_err(|e| match e {
             podium_ppt::PptError::Encrypted => {
-                EngineError::Other(format!("{name} is password-protected. Podium can't open password-protected presentations yet."))
+                EngineError::Other(format!("{name} is password-protected. Minbar can't open password-protected presentations yet."))
             }
             other => EngineError::Other(format!("{name}: {other}")),
         })?;
@@ -195,7 +195,7 @@ fn open_other(name: &str, bytes: &[u8]) -> Result<(Presentation, Vec<String>, Ve
         }
         return Ok((p, vec![], vec![]));
     }
-    Err(EngineError::Other(format!("{name}: not a presentation Podium can read")))
+    Err(EngineError::Other(format!("{name}: not a presentation Minbar can read")))
 }
 
 /// Fill in each audio and video clip's length and picture size from its bytes: a `.pptx` doesn't

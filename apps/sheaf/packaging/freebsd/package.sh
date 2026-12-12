@@ -48,7 +48,7 @@ if [[ -n "${CARGO_BUILD_TARGET:-}" ]] && [[ "$(uname -s)" != FreeBSD ]]; then
 fi
 BASENAME="sheaf-$VERSION-freebsd-$ARCH"
 
-echo "==> Sheaf $VERSION for FreeBSD $ARCH"
+echo "==> Masfufa $VERSION for FreeBSD $ARCH"
 
 if [[ "$SKIP_BUILD" = 0 ]]; then
   (cd "$ROOT" && cargo build --release --locked ${CARGO_BUILD_TARGET:+--target "$CARGO_BUILD_TARGET"} -p sheaf -p sheaf-cli)

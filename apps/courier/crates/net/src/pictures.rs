@@ -987,7 +987,7 @@ pub fn unsubscribe(url: &str) -> Result<(), String> {
 
 /// [`unsubscribe`], with the reach and the limits said (and so to a test's plain `http` server).
 fn unsubscribe_with(url: &str, reach: &Reach<'_>, limits: &Limits) -> Result<(), String> {
-    let at = address(url).map_err(|_| "its address isn't one Courier sends to".to_string())?;
+    let at = address(url).map_err(|_| "its address isn't one Barid sends to".to_string())?;
     let deadline = Instant::now() + limits.patience;
     match ask(&at, reach, limits, limits.max_bytes, deadline, Some("List-Unsubscribe=One-Click"), &Cancel::new()) {
         Ok(answer) if (200..300).contains(&answer.status) => Ok(()),

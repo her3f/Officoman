@@ -220,7 +220,11 @@ pub fn show(app: &mut WordApp, ctx: &egui::Context) {
         Dialog::Layout(d) => d.title(),
     };
     let id = egui::Id::unique(("dialog", title));
-    let window = crate::window_close::window(ctx, egui::Window::new(tl!(title)).id(id).collapsible(false).resizable(false));
+    let display_title = match &d {
+        Dialog::About { .. } | Dialog::SaveChanges { .. } => crate::i18n::branded(title),
+        _ => tl!(title).to_owned(),
+    };
+    let window = crate::window_close::window(ctx, egui::Window::new(display_title).id(id).collapsible(false).resizable(false));
     // A file browser or Colors dialog it opened is above it and takes the keys: Escape or Enter
     // there doesn't also cancel or OK this one.
     let held = (app.file_browser_open() || app.colors.is_some()).then(|| ctx.input_mut(|i| std::mem::take(&mut i.events)));

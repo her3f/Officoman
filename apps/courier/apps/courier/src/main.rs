@@ -279,8 +279,8 @@ impl eframe::App for App {
             if let Some(what) = self.0.update_on_exit() {
                 let verified = updates.verified.lock().map(|v| v.clone()).unwrap_or_else(|e| e.into_inner().clone());
                 match self_update::on_exit(&updates.folders, updates.install, what, verified, self.0.session.path.as_deref()) {
-                    Ok(()) => log::info!("the new version of Courier is being installed"),
-                    Err(e) => log::error!("the new version of Courier couldn't be installed: {e}"),
+                    Ok(()) => log::info!("the new version of Barid is being installed"),
+                    Err(e) => log::error!("the new version of Barid couldn't be installed: {e}"),
                 }
             }
         }
@@ -399,7 +399,7 @@ fn read_prefs(path: &std::path::Path) -> (Option<UiState>, Option<SettingsUnread
     match set_aside(path) {
         Ok(aside) => {
             let name = aside.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
-            log::warn!("the settings file couldn't be read ({at}); set aside as {name}, started with Courier's own settings");
+            log::warn!("the settings file couldn't be read ({at}); set aside as {name}, started with Barid's own settings");
             (None, Some(SettingsUnread::SetAside(name)))
         }
         Err(_) => {
@@ -678,7 +678,7 @@ fn run_window(options: eframe::NativeOptions, creator: eframe::AppCreator<'_>, c
             seen.store(true, std::sync::atomic::Ordering::Relaxed);
             creator(cc)
         });
-        let mut app = WithTokens(eframe::create_native("Courier", options, creator, &event_loop));
+        let mut app = WithTokens(eframe::create_native("Barid", options, creator, &event_loop));
         event_loop.run_app(&mut app)?;
         if started.load(std::sync::atomic::Ordering::Relaxed) {
             Ok(())
@@ -689,7 +689,7 @@ fn run_window(options: eframe::NativeOptions, creator: eframe::AppCreator<'_>, c
     #[cfg(not(any(target_os = "linux", target_os = "freebsd")))]
     {
         let _ = close_to_tray;
-        eframe::run_native("Courier", options, creator)
+        eframe::run_native("Barid", options, creator)
     }
 }
 
@@ -1284,7 +1284,7 @@ fn services(
         read_ahead: Some(Box::new(move |path: PathBuf, progress: std::sync::Arc<courier_engine::io::OpenProgress>| {
             background(&ahead_ctx, "opening a mailbox", move || {
                 std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| courier_engine::store::open_ahead(&path, &progress)))
-                    .unwrap_or_else(|_| Err("Courier stopped reading it before it was done.".to_string()))
+                    .unwrap_or_else(|_| Err("Barid stopped reading it before it was done.".to_string()))
             })
         })),
         // A picture a message keeps on the web, once the owner asked for that message's pictures.
@@ -1407,7 +1407,7 @@ fn update_download(
         let updates = updates.clone();
         background(&ctx, "update download", move || {
             if wipe::begun() {
-                return Err("Courier's data was removed from this computer".to_string());
+                return Err("Barid's data was removed from this computer".to_string());
             }
             let dir = updates.folders.updates();
             // The SHA-256 noted is the signed list's, not the file's read back: what is
@@ -1503,8 +1503,8 @@ fn content_later(
 fn already_open() {
     let _ = rfd::MessageDialog::new()
         .set_level(rfd::MessageLevel::Warning)
-        .set_title("Courier")
-        .set_description("Courier already has this mailbox open, but it isn't answering. Close that window (or end Courier in the system's task list) and start Courier again.")
+        .set_title("Barid")
+        .set_description("Barid already has this mailbox open, but it isn't answering. Close that window (or end Barid in the system's task list) and start Barid again.")
         .show();
 }
 
@@ -1606,7 +1606,7 @@ fn main() -> eframe::Result {
             single_instance::Start::First(guard) => Some(guard),
             single_instance::Start::Handed => return Ok(()),
             single_instance::Start::Unreachable(why) => {
-                log::error!("Courier already has {} open and can't be reached: {why}", path.display());
+                log::error!("Barid already has {} open and can't be reached: {why}", path.display());
                 already_open();
                 return Ok(());
             }
@@ -1620,7 +1620,7 @@ fn main() -> eframe::Result {
     if let Some(logger) = logger {
         match log_dir().filter(|_| prefs_enabled()) {
             Some(dir) => match logger.attach_dir(&dir) {
-                Ok(path) => log::info!("Courier {} ({}), log file {}", env!("CARGO_PKG_VERSION"), build_sha(), path.display()),
+                Ok(path) => log::info!("Barid {} ({}), log file {}", env!("CARGO_PKG_VERSION"), build_sha(), path.display()),
                 Err(e) => log::warn!("no log file: {e}"),
             },
             None => logger.no_file(),
@@ -1628,7 +1628,7 @@ fn main() -> eframe::Result {
     }
     let mut options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
-            .with_title("Courier")
+            .with_title("Barid")
             .with_app_id(APP_ID)
             .with_inner_size([1440.0, 920.0])
             .with_min_inner_size([760.0, 480.0])
@@ -1811,7 +1811,7 @@ fn main() -> eframe::Result {
                 Ok(bar) => Some(bar),
                 Err(e) => {
                     log::warn!("the menu bar couldn't be set up: {e}");
-                    if let Err(e) = quit_macos::install_app_menu(&cc.egui_ctx, "Courier") {
+                    if let Err(e) = quit_macos::install_app_menu(&cc.egui_ctx, "Barid") {
                         log::warn!("the app menu couldn't be set up, so Quit won't ask about unsaved work: {e}");
                     }
                     None

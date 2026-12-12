@@ -69,7 +69,8 @@ if [[ "$FLATPAK_ID" != "$APP_ID" ]]; then
   # (`$APP_ID.nightly-v1`) that every other Linux format's desktop entry is renamed to, so
   # StartupWMClass names the window id: that is what ties this launcher to the running window.
   sed -e "s|^Icon=$APP_ID$|Icon=$FLATPAK_ID|" \
-      -e "s|^Name=Podium$|Name=Podium Nightly|" \
+      -e "s|^Name=Minbar$|Name=Minbar Nightly|" \
+      -e 's|^Name\[ar\]=مِنبر$|Name[ar]=مِنبر (نسخة ليلية)|' \
       -e "s#^Exec=podium\\([[:space:]]\\|$\\)#Exec=podium-nightly\\1#" \
       -e "s|^TryExec=podium$|TryExec=podium-nightly|" \
       -e 's|^StartupWMClass=.*|StartupWMClass=io.github.her3f.podium.nightly-v1|' \
@@ -77,7 +78,8 @@ if [[ "$FLATPAK_ID" != "$APP_ID" ]]; then
       "$WORK/stage/share/applications/$APP_ID.desktop" >"$WORK/stage/share/applications/$FLATPAK_ID.desktop"
   rm -f "$WORK/stage/share/applications/$APP_ID.desktop"
   sed -e "s|<id>$APP_ID</id>|<id>$FLATPAK_ID</id>|g" \
-      -e "s|<name>Podium</name>|<name>Podium Nightly</name>|g" \
+      -e "s|<name>Minbar</name>|<name>Minbar Nightly</name>|g" \
+      -e 's|<name xml:lang="ar">مِنبر</name>|<name xml:lang="ar">مِنبر (نسخة ليلية)</name>|g' \
       -e "s|<launchable type=\"desktop-id\">$APP_ID.desktop</launchable>|<launchable type=\"desktop-id\">$FLATPAK_ID.desktop</launchable>|g" \
       -e "s|<icon type=\"stock\">$APP_ID</icon>|<icon type=\"stock\">$FLATPAK_ID</icon>|g" \
       -e '/<mediatype>/d' \

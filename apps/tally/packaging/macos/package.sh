@@ -114,7 +114,7 @@ notarize() {
 # ---- Tally.app ----------------------------------------------------------------------------
 echo "==> assembling $APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
-# Executable and icon carry the display name (CFBundleExecutable / CFBundleIconFile).
+# Keep the executable and icon filenames used by CFBundleExecutable and CFBundleIconFile.
 cp "$WORK/bin/tally" "$APP/Contents/MacOS/Tally"
 cp "$ROOT/assets/app-icon/tally.icns" "$APP/Contents/Resources/Tally.icns"
 # Bundled dependency font notices are installed before the app is signed.
@@ -125,6 +125,7 @@ sed -e "s/@VERSION@/$VERSION/g" -e "s/@SHORT_VERSION@/$SHORT_VERSION/g" \
   -e "s/@BUILD_SHA@/${TALLY_BUILD_SHA:-unknown}/g" \
   "$HERE/Info.plist.in" >"$APP/Contents/Info.plist"
 plutil -lint "$APP/Contents/Info.plist"
+cp -R "$HERE/en.lproj" "$HERE/ar.lproj" "$APP/Contents/Resources/"
 printf 'APPL????' >"$APP/Contents/PkgInfo"
 
 # Sign inside-out: nested code first, then the bundle itself (no --deep on the final signature).

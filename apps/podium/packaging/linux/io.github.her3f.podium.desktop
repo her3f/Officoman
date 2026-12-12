@@ -1,6 +1,7 @@
 [Desktop Entry]
 Type=Application
-Name=Podium
+Name=Minbar
+Name[ar]=مِنبر
 GenericName=Presentation
 Comment=Create and present slide decks
 Exec=podium %F

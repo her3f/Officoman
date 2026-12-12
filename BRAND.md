@@ -1,17 +1,51 @@
-# Brand
+# White Office identity
 
-Everything in this file is original to White Office. No White Office asset — logo, wordmark, icon,
-name or font — was copied, traced or recoloured.
+Use **White Office** for the suite and the launcher. Use each application’s Arabic spelling on Arabic surfaces and its Latin spelling on English surfaces. The [logo gallery](brand/preview.html) shows the five application marks and their meanings.
 
-## The name
+| Application | Arabic | English | Symbol | Stable ID |
+|---|---|---|---|---|
+| Documents | تنسيق | Tansiq | Blue page and fountain pen nib | `nib` |
+| Presentations | مِنبر | Minbar | Orange presentation screen and play button | `podium` |
+| Spreadsheets | خانات | Khanat | Green grid with a selected cell | `tally` |
+| PDF reader | مصفوفة | Masfufa | Violet pages and bookmark | `sheaf` |
+| Mail | بريد | Barid | Crimson folded envelope | `courier` |
 
-**White Office** · repo `whiteoffice` · words: *White Office*, *White Office Nib*, *White Office Tally*.
+Keep the kasra in **مِنبر**. Launcher search also accepts **منبر**.
+Use stable IDs for binaries, package names, site routes, file associations and data directories.
+Preserve previous install names in updater and detection metadata so existing installations continue to be found.
 
-Why this one:
+## Suite mark
 
-- **Free.** A search found no software, product, company or package using the name.
-- **Coined.** It describes the category without borrowing anyone's family naming pattern.
-- **Umbrella-shaped.** It reads as a suite, so four sub-apps sit under it naturally.
+The [White Office mark](brand/whiteoffice-mark.svg) forms a W from folded paper.
+Its gradients run from deep navy `#021838` through teal `#009AA9` to turquoise `#03F1BA`.
+The [horizontal logo](brand/whiteoffice-wordmark.svg) uses outlined Manrope lettering in navy `#10233C`.
+Use the [white lettering](brand/whiteoffice-wordmark-white.svg) on dark backgrounds.
+Use the W alone for the launcher, browser tab and tray. Keep the original proportions and transparency.
+
+## Logo exports
+
+The five 1024 × 1024 transparent PNG masters are in `apps/<id>/assets/app-icon/<id>-1024.png`.
+They were created with generative assistance. Their SVG exports embed PNGs.
+The suite mark and its lettering are vector paths. Edit the standalone W and the lettering group in the horizontal logo to update the suite.
+
+```sh
+python tools/make_icons.py
+python tools/make_launcher_icon.py
+python tools/build_docs.py
+python tools/check_site.py
+```
+
+Both exporters need Pillow. The suite exporter also needs `resvg` on PATH. Use `--app nib` to export just Tansiq, for example.
+The app exporter produces Windows ICO, macOS ICNS, Linux hicolor assets, 128 px launcher images and Android mipmaps for Barid.
+The site builder copies 256 px images from the application directories.
+Update Masfufa's `ATTRIBUTION.toml` hashes after changing its assets and verify with `cargo xtask assets`.
+Make sure the provenance and licence of each new asset are recorded.
+
+## Provenance
+
+Retain upstream notices, author credits and historical references. The archived import tools
+replace their destination trees and are unsuitable for regenerating logos or updating display names.
+The historic name review below is separate from the current identity and provides no trademark clearance.
 
 ### Names considered and rejected
 
@@ -25,64 +59,6 @@ Why this one:
 
 A search finding nothing is **not** trademark clearance. If this ever ships commercially,
 run a real clearance and register the mark.
-
-## The mark
-
-A document tile with a folded page corner; the fold doubles as the counter of the **O**.
-
-- Geometric, so it survives at 16 px and in one colour.
-- No lettering, so it does not depend on a font being installed.
-- The amber fold is the one constant across the suite — every app icon carries it.
-
-```
-brand/whiteoffice-mark.svg        64×64, primary
-brand/whiteoffice-wordmark.svg    270×80, horizontal lockup
-brand/preview.html              both options, side by side
-```
-
-**Known limitation:** the wordmark sets *White Office* as live text in `Segoe UI`. That is fine
-for a README or a GitHub page, but convert it to outlines in a chosen typeface before it goes
-on anything printed or shipped.
-
-## Palette
-
-| Name | Hex | Use |
-|---|---|---|
-| Ink Navy | `#0F1433` | Primary text, dark surfaces |
-| Indigo | `#33439B` | Mark gradient top, primary accent |
-| Amber | `#F2B33D` | The fold — the one warm accent |
-| Paper | `#F7F5EF` | Page background |
-
-Each app takes one saturated colour so the four are told apart at a glance:
-
-| App | Colour |
-|---|---|
-| Nib — documents | Indigo `#33439B` |
-| Tally — spreadsheets | Teal `#1F7A6B` |
-| Podium — presentations | Rust `#B4502E` |
-| Sheaf — PDF | Violet `#6B4E9E` |
-
-## App names
-
-| Role | Name | Why |
-|---|---|---|
-| Documents | **Nib** | The writing end of a pen |
-| Spreadsheets | **Tally** | A running count |
-| Presentations | **Podium** | Where you stand to present |
-| PDF | **Sheaf** | A bundle of loose pages |
-
-An Arabic set exists if the suite is ever aimed at an Arabic-first audience:
-**Safha** (صفحة) · **Jadwal** (جدول) · **Ard** (عرض) · **Wathiq** (وثيق).
-
-## House rules
-
-1. Never use *White Office*, *Crafting Apps*, *Podium*, *Tally*, *Sheaf* or *Nib*
-   in any product-facing string, icon, package name or store listing.
-2. Naming upstream in `NOTICE`, `README` provenance and the site's About page is fine and
-   required — that is nominative use, describing where the code came from. It is not branding.
-3. Never say or imply White Office is made by, endorsed by, or affiliated with the White Office Team.
-4. Do not reuse White Office's app icons, `docs/brand/` assets, bundle identifiers or the
-   `ai.storyteller.*` reverse-DNS prefix.
 
 ## Import record
 
@@ -110,24 +86,4 @@ The four upstream repositories were imported by `tools/rebrand.py` and the resul
 | `craft-*` crate names inside the tree | Internal code identifiers of those dependencies. |
 | Historical dev notes in `docs/` that mention sibling Crafting Apps | Records of how the upstream code evolved; they name other projects, they do not brand this one. |
 | Test fixture fonts whose internal name table says `Podium Legacy` | Binary `.ttf` fixtures; rewriting a font's name table safely needs a font tool, and they are test-only. |
-| `docs/brand/` under `apps/sheaf` | Recreated with **our** mark, because Sheaf's About dialog `include_bytes!`s it. The files are White Office's own artwork, not upstream's. |
-
-## Regenerating
-
-```sh
-python tools/rebrand.py       # _vendor/<upstream>  ->  apps/<product>
-python tools/scrub_vendor.py  # upstream legal entity + stale attribution rows
-python tools/make_icons.py    # draws every icon
-python tools/build_docs.py    # website + per-app READMEs
-```
-
-`_vendor/` is git-ignored. Re-running the whole chain is idempotent: `apps/<product>` is
-deleted and recopied from `_vendor/` each time.
-
-One step is not covered by those three: the macOS DMG layout blob is a binary Finder file, so
-`tools/rebrand.py` cannot rewrite it as text. After a re-run, regenerate it per app:
-
-```sh
-pip install ds_store==1.3.3 mac_alias==2.2.3
-python apps/<app>/packaging/macos/dmg/generate.py   # also needs resvg, for background.tiff
-```
+| `docs/brand/` under `apps/sheaf` | Recreated with **our** mark, because Masfufa's About dialog `include_bytes!`s it. The files are White Office's own artwork, not upstream's. |

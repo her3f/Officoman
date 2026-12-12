@@ -875,7 +875,7 @@ fn the_version_dialog_wont_install_a_version_the_install_would_refuse() {
     assert!(!sent.borrow().iter().any(|c| matches!(c, Command::Install { .. })), "{:?}", sent.borrow());
 }
 
-/// Windows, with Nib as Windows Installer registered it: `v` holds only what the registry has.
+/// Windows, with Tansiq as Windows Installer registered it: `v` holds only what the registry has.
 fn windows_with_msi_nib(v: &str) -> Machine {
     let installed = Installed {
         version: version::parse(v),
@@ -898,7 +898,7 @@ fn windows_nib(version: &str) -> Release {
     release_with("nib", version, &[("windows-x64.msi", 120), ("windows-x64-portable.zip", 90)])
 }
 
-/// Simulated Nib Windows releases: a release candidate and the latest stable release.
+/// Simulated Tansiq Windows releases: a release candidate and the latest stable release.
 fn rc_and_latest() -> (Release, Release) {
     let mut rc = windows_nib("0.24.0-rc.1");
     rc.prerelease = true;
@@ -934,13 +934,13 @@ fn a_chosen_version_that_cant_go_back_keeps_open_on_the_card() {
         .versions
         .insert("nib".into(), whiteoffice_launcher_core::protocol::VersionTrack::Pinned("v0.24.0-rc.1".into()));
     h.run_steps(8);
-    h.get_by_label("More actions for Nib").scroll_to_me();
+    h.get_by_label("More actions for Tansiq").scroll_to_me();
     h.run_steps(3);
     let install = h.get_by_label("Install version v0.24.0-rc.1");
     assert!(install.accesskit_node().is_disabled(), "going back would be refused");
     install.hover();
     h.run_steps(4);
-    h.get_by_label_contains("Nib 0.24.0 isn't published any more");
+    h.get_by_label_contains("Tansiq 0.24.0 isn't published any more");
     sent.borrow_mut().clear();
     h.get_by_label("Open 0.24.0").click();
     h.run_steps(3);
@@ -986,7 +986,7 @@ fn a_stuck_copy_goes_back_to_the_latest_release_after_a_warning() {
     h.run_steps(4);
     queue.borrow_mut().extend([
         Event::GoBackFallback { app: "nib".into(), installed: "0.24.0".into(), chosen: "v0.23.1".into(), fallback: "v0.24.0-rc.1".into() },
-        Event::JobFinished { app: "nib".into(), result: Err("Nib 0.24.0 isn't published, so going back waits for your answer.".into()) },
+        Event::JobFinished { app: "nib".into(), result: Err("Tansiq 0.24.0 isn't published, so going back waits for your answer.".into()) },
     ]);
     h.run_steps(6);
     h.get_by_label_contains("if going back to 0.23.1 fails, the launcher reinstalls 0.24.0-rc.1 instead");
@@ -1028,7 +1028,7 @@ fn a_connection_caused_pause_keeps_the_agreed_version() {
     h.run_steps(4);
     queue.borrow_mut().extend([
         Event::GoBackFallback { app: "nib".into(), installed: "0.24.0".into(), chosen: "v0.23.1".into(), fallback: "v0.24.0-rc.1".into() },
-        Event::JobFinished { app: "nib".into(), result: Err("Nib 0.24.0 isn't published, so going back waits for your answer.".into()) },
+        Event::JobFinished { app: "nib".into(), result: Err("Tansiq 0.24.0 isn't published, so going back waits for your answer.".into()) },
     ]);
     h.run_steps(6);
     sent.borrow_mut().clear();
@@ -1679,7 +1679,7 @@ fn only_a_waiting_update_splits_the_main_button() {
     let splits: Vec<String> = h.query_all_by_label_contains("without updating").filter_map(|n| n.accesskit_node().label()).collect();
     assert_eq!(splits.len(), 2, "PhotoCraft and EffectCraft wait for updates: {splits:?}");
     assert!(splits.iter().any(|l| l == "Open 0.5.0 without updating. 0.6.0 stays available."), "{splits:?}");
-    // LightCraft and Nib are up to date: each still has one plain Open.
+    // LightCraft and Tansiq are up to date: each still has one plain Open.
     assert!(h.query_all_by_label("Open").count() >= 2);
     h.get_by_label("Retry install");
 
@@ -2002,7 +2002,7 @@ fn keeps_working_with_no_window_then_draws_in_a_new_one() {
 }
 
 /// The shipped catalog on Windows with two updates, one current and one available app,
-/// and no release for Courier.
+/// and no release for Barid.
 fn white_office_windows_events() -> Vec<Event> {
     let releases = [("nib", "0.5.0", Some("0.4.1")), ("tally", "0.6.0", Some("0.5.0")), ("podium", "0.4.0", Some("0.4.0")), ("sheaf", "0.4.0", None)];
     let mut events = Vec::new();
@@ -2178,8 +2178,8 @@ fn a_kept_update_installs_on_retry_and_an_up_to_date_app_is_not_downloaded_again
     h.get_by_label("Retry update to 0.6.0").click();
     h.run_steps(2);
     assert_eq!(*sent.borrow(), [Command::Install { app: "effectcraft".into() }]);
-    // Nib is up to date: its menu offers Reinstall, which uses the kept file.
-    let row = h.get_by_role_and_label(egui::accesskit::Role::Label, "Nib").rect().center().y;
+    // Tansiq is up to date: its menu offers Reinstall, which uses the kept file.
+    let row = h.get_by_role_and_label(egui::accesskit::Role::Label, "Tansiq").rect().center().y;
     h.get_all_by_label_contains("More actions").find(|n| (n.rect().center().y - row).abs() < 25.0).unwrap().click();
     h.run_steps(3);
     h.get_by_label("Reinstall");
@@ -2415,7 +2415,7 @@ fn grid_shows_pinned_section_header() {
 fn a_pinned_table_row_keeps_its_buttons_in_line() {
     let (mut h, _) = harness(ViewMode::Table, egui::Theme::Dark, true);
     h.run_steps(6);
-    // LightCraft and Nib are both installed and up to date: each row offers Open.
+    // LightCraft and Tansiq are both installed and up to date: each row offers Open.
     h.state_mut().as_mut().unwrap().settings.pin_app("lightcraft");
     h.run_steps(4);
     let grip = h.get_all_by_label_contains("Reorder LightCraft").next().expect("pinned row has a grip").rect();
@@ -2423,7 +2423,7 @@ fn a_pinned_table_row_keeps_its_buttons_in_line() {
         let row = menu.y_range();
         h.query_all_by_label("Open").map(|n| n.rect()).find(|r| row.contains(r.center().y)).expect("an Open button in the row")
     };
-    let (pinned_menu, other_menu) = (h.get_by_label("More actions for LightCraft").rect(), h.get_by_label("More actions for Nib").rect());
+    let (pinned_menu, other_menu) = (h.get_by_label("More actions for LightCraft").rect(), h.get_by_label("More actions for Tansiq").rect());
     let (pinned_open, other_open) = (open_in_row(pinned_menu), open_in_row(other_menu));
     assert!(grip.right() <= pinned_open.left(), "grip {grip:?} leads the row's Open {pinned_open:?}");
     assert!((pinned_open.width() - other_open.width()).abs() < 0.5, "pinned {pinned_open:?} vs unpinned {other_open:?}");
@@ -2440,10 +2440,10 @@ fn pin_drag_ignores_targets_clipped_by_the_scroll_viewport() {
         h.state_mut().as_mut().unwrap().settings.pinned = pins.clone();
         h.run_steps(4);
         let grip = h.get_by_label("Reorder PhotoCraft").rect().center();
-        let target = h.get_by_label("Nib details").rect();
+        let target = h.get_by_label("Tansiq details").rect();
         let at = match view {
             ViewMode::Grid => egui::pos2(target.right() - 10.0, target.bottom() - 20.0),
-            ViewMode::Table => egui::pos2(h.get_by_label("Reorder Nib").rect().center().x, target.bottom() - 10.0),
+            ViewMode::Table => egui::pos2(h.get_by_label("Reorder Tansiq").rect().center().x, target.bottom() - 10.0),
         };
         h.hover_at(grip);
         h.run_steps(2);
@@ -2471,7 +2471,7 @@ fn pin_drag_accepts_the_table_grip_column() {
     h.state_mut().as_mut().unwrap().settings.pinned = vec!["photocraft".into(), "lightcraft".into(), "nib".into()];
     h.run_steps(4);
     let from = h.get_by_label("Reorder PhotoCraft").rect().center();
-    let target = h.get_by_label("Reorder Nib").rect();
+    let target = h.get_by_label("Reorder Tansiq").rect();
     h.hover_at(from);
     h.run_steps(2);
     h.drag_at(from);
@@ -2491,15 +2491,15 @@ fn pin_drag_accepts_the_table_grip_column() {
 fn pin_toggle_button_pins_and_unpins() {
     let (mut h, _) = harness(ViewMode::Grid, egui::Theme::Dark, true);
     h.run_steps(6);
-    h.get_by_label("Pin Nib to top").click();
+    h.get_by_label("Pin Tansiq to top").click();
     h.run_steps(4);
     assert_eq!(h.state().as_ref().unwrap().settings.pinned, vec!["nib".to_string()]);
     h.get_by_label("Pinned");
-    assert!(h.query_by_label("Pin Nib to top").is_none());
-    h.get_by_label("Unpin Nib").click();
+    assert!(h.query_by_label("Pin Tansiq to top").is_none());
+    h.get_by_label("Unpin Tansiq").click();
     h.run_steps(4);
     assert!(h.state().as_ref().unwrap().settings.pinned.is_empty());
-    h.get_by_label("Pin Nib to top");
+    h.get_by_label("Pin Tansiq to top");
 }
 
 #[test]
@@ -2510,10 +2510,10 @@ fn hidden_app_has_no_pin_toggle_button() {
     h.state_mut().as_mut().unwrap().settings.hidden.insert("nib".into());
     h.state_mut().as_mut().unwrap().settings.filter = whiteoffice_launcher_ui_egui::settings::Filter::Hidden;
     h.run_steps(4);
-    h.get_by_role_and_label(egui::accesskit::Role::Label, "Nib");
-    assert!(h.query_by_label("Pin Nib to top").is_none());
-    assert!(h.query_by_label("Unpin Nib").is_none());
-    h.get_by_label("More actions for Nib").click();
+    h.get_by_role_and_label(egui::accesskit::Role::Label, "Tansiq");
+    assert!(h.query_by_label("Pin Tansiq to top").is_none());
+    assert!(h.query_by_label("Unpin Tansiq").is_none());
+    h.get_by_label("More actions for Tansiq").click();
     h.run_steps(3);
     assert!(h.query_by_label("Pin to top").is_none());
 }
@@ -2534,7 +2534,7 @@ fn hiding_an_app_removes_it_until_it_is_unhidden() {
     h.get_by_label("Hidden Apps 1").click();
     h.run_steps(4);
     h.get_by_role_and_label(egui::accesskit::Role::Label, "PhotoCraft");
-    assert!(h.query_by_role_and_label(egui::accesskit::Role::Label, "Nib").is_none());
+    assert!(h.query_by_role_and_label(egui::accesskit::Role::Label, "Tansiq").is_none());
     let row = h.get_by_role_and_label(egui::accesskit::Role::Label, "PhotoCraft").rect().center().y;
     h.get_all_by_label_contains("More actions").find(|n| (n.rect().center().y - row).abs() < 25.0).unwrap().click();
     h.run_steps(3);
@@ -2552,7 +2552,7 @@ fn launch_options_are_saved_per_app_and_passed_when_it_opens() {
     let (mut h, sent) = harness(ViewMode::Table, egui::Theme::Dark, true);
     h.run_steps(6);
     let menu = |h: &mut Harness<'static, Option<LauncherUi>>| {
-        h.get_by_label("More actions for Nib").click();
+        h.get_by_label("More actions for Tansiq").click();
         h.run_steps(3);
     };
     menu(&mut h);
@@ -2580,7 +2580,7 @@ fn launch_options_with_an_unclosed_quote_are_not_saved_or_launched() {
     use egui::accesskit::Role;
     let (mut h, sent) = harness(ViewMode::Table, egui::Theme::Dark, true);
     h.run_steps(6);
-    h.get_by_label("More actions for Nib").click();
+    h.get_by_label("More actions for Tansiq").click();
     h.run_steps(3);
     h.get_by_label("Launch options…").click();
     h.run_steps(3);
@@ -2598,7 +2598,7 @@ fn launch_options_with_an_unclosed_quote_are_not_saved_or_launched() {
     // Flags edited by hand in the settings file: the app isn't opened with half of them.
     h.state_mut().as_mut().unwrap().settings.launch_flags.insert("nib".into(), "'oops".into());
     sent.borrow_mut().clear();
-    h.get_by_label("More actions for Nib").click();
+    h.get_by_label("More actions for Tansiq").click();
     h.run_steps(3);
     h.get_all_by_label("Open").last().unwrap().click(); // the menu's
     h.run_steps(3);
@@ -2615,7 +2615,7 @@ fn switching_views() {
     h.run_steps(4);
     assert_eq!(h.state().as_ref().unwrap().settings.view, ViewMode::Table);
     h.get_by_role_and_label(egui::accesskit::Role::Label, "PhotoCraft");
-    h.get_by_role_and_label(egui::accesskit::Role::Label, "Nib");
+    h.get_by_role_and_label(egui::accesskit::Role::Label, "Tansiq");
     // The row icon is decorative; the wordmark carries the name exactly once.
     assert_eq!(h.query_all_by_role_and_label(egui::accesskit::Role::Image, "PhotoCraft").count(), 0, "the table icon must not repeat the wordmark");
     assert_eq!(
@@ -2680,13 +2680,13 @@ fn every_table_column_sorts_both_ways() {
     h.get_by_label("Status").click();
     h.run_steps(3);
     let o = order(&h);
-    assert_eq!(&o[..4], ["PhotoCraft", "EffectCraft", "LightCraft", "Nib"], "{o:?}");
+    assert_eq!(&o[..4], ["PhotoCraft", "EffectCraft", "LightCraft", "Tansiq"], "{o:?}");
     // Reversed: the apps not installed first, then up to date, then the updates last. The table
     // keeps its column's order; only the grid puts installed apps above the rest.
     h.get_by_label("Status").click();
     h.run_steps(3);
     let o = order(&h);
-    assert_eq!(&o[o.len().saturating_sub(4)..], ["LightCraft", "Nib", "PhotoCraft", "EffectCraft"], "{o:?}");
+    assert_eq!(&o[o.len().saturating_sub(4)..], ["LightCraft", "Tansiq", "PhotoCraft", "EffectCraft"], "{o:?}");
     // The old Installed and Latest columns are gone; Version shows the number, and from and to for an update.
     assert!(h.query_by_label("Latest").is_none());
     h.get_by_label("Version");
@@ -2700,7 +2700,7 @@ fn every_table_column_sorts_both_ways() {
     h.get_by_label("App").click();
     h.run_steps(3);
     let o = order(&h);
-    assert_eq!(o.first().map(String::as_str), Some("Nib"), "{o:?}");
+    assert_eq!(o.first().map(String::as_str), Some("Tansiq"), "{o:?}");
 }
 
 /// The first close to the tray is explained once, by a system notification (#45, #215).
@@ -3731,7 +3731,7 @@ fn clicking_a_card_opens_its_details_drawer() {
     h.run_steps(8);
     // Every app has a page: a card of each generation opens one.
     h.get_by_label("VectorCraft details");
-    h.get_by_label("Nib details");
+    h.get_by_label("Tansiq details");
     h.get_by_label("PhotoCraft details").click();
     h.run_steps(10);
     h.check_accessibility();
@@ -3806,9 +3806,9 @@ fn opening_a_page_asks_for_its_pictures_once_and_only_while_it_lacks_some() {
     assert_eq!(fetches(&sent, "vectorcraft"), 1);
     h.key_press(egui::Key::Escape);
     h.run_steps(10);
-    h.get_by_label("Sheaf details").scroll_to_me();
+    h.get_by_label("Masfufa details").scroll_to_me();
     h.run_steps(3);
-    h.get_by_label("Sheaf details").click();
+    h.get_by_label("Masfufa details").click();
     h.run_steps(10);
     assert_eq!(fetches(&sent, "sheaf"), 0);
 }
@@ -3883,10 +3883,10 @@ fn the_enlarged_view_shows_a_frame_for_a_picture_still_missing() {
 fn a_page_without_pictures_has_no_gallery() {
     let (mut h, _sent) = harness(ViewMode::Grid, egui::Theme::Dark, true);
     h.run_steps(8);
-    // Sheaf's screenshots still show its old name (PrintCraft), so its page has none for now.
-    h.get_by_label("Sheaf details").scroll_to_me();
+    // Masfufa's screenshots still show its old name (PrintCraft), so its page has none for now.
+    h.get_by_label("Masfufa details").scroll_to_me();
     h.run_steps(3);
-    h.get_by_label("Sheaf details").click();
+    h.get_by_label("Masfufa details").click();
     h.run_steps(10);
     snapshot(&mut h, "details-no-pictures-dark");
     h.get_all_by_label_contains("The  PDF workbench.").last().unwrap();
@@ -3925,7 +3925,7 @@ fn the_lead_picture_can_be_enlarged() {
     assert_eq!(h.query_all_by_label_contains("The image editor you already know").count(), 1);
 }
 
-/// Every page, whatever it holds: no pictures (Sheaf), one (DesignCraft) or several. The arrow keys are
+/// Every page, whatever it holds: no pictures (Masfufa), one (DesignCraft) or several. The arrow keys are
 /// pressed more often than there are pictures, both ways, to wrap around the list and to do nothing on a
 /// page that has one or none; the enlarged view is opened wherever there is a picture to enlarge.
 #[test]
@@ -4144,8 +4144,8 @@ fn assert_header_at_width(h: &mut Harness<'_, Option<LauncherUi>>, bar: whiteoff
     for label in ["Show apps as cards", "Show apps as a table", "Settings", "Check for updates"] {
         let rect = h.get_by_label(label).rect();
         assert!(rect.left() >= 0.0 && rect.right() <= width, "{bar:?} {width}: {label} {rect:?}");
-        if let Some(text) = h.query_by_label("Craft App Suite") {
-            assert!(!rect.intersects(text.rect()), "{bar:?} {width}: Craft App Suite overlaps {label} {rect:?}");
+        if let Some(text) = h.query_by_label("Launcher") {
+            assert!(!rect.intersects(text.rect()), "{bar:?} {width}: Launcher overlaps {label} {rect:?}");
         }
     }
     if bar == whiteoffice_launcher_ui_egui::TitleBar::Custom {
@@ -4155,8 +4155,8 @@ fn assert_header_at_width(h: &mut Harness<'_, Option<LauncherUi>>, bar: whiteoff
         }
     }
     if width == 1180.0 {
-        assert!(h.query_by_label("Launcher").is_none());
-        h.get_by_label("Craft App Suite");
+        h.get_by_label("Launcher");
+        assert!(h.query_by_label("Craft App Suite").is_none());
     }
     if [720.0, 800.0, 1180.0].contains(&width) {
         snapshot(h, &format!("header-{theme:?}-{bar:?}-{width}"));
@@ -4768,12 +4768,12 @@ fn opening_an_app_counts_and_frequently_used_puts_the_most_opened_first() {
     // Installed apps in name order: Effect (updates), Light (Open), Photo (updates), Word (Open).
     let opens: Vec<_> = h.get_all_by_label("Open").collect();
     assert_eq!(opens.len(), 2);
-    opens[1].click(); // Nib
+    opens[1].click(); // Tansiq
     h.run_steps(3);
     assert!(sent.borrow().contains(&Command::Launch { app: "nib".into(), args: vec![] }));
     assert_eq!(h.state().as_ref().unwrap().settings.launches.get("nib"), Some(&1));
     h.run_steps(4);
-    let word = h.get_by_label("Nib details").rect();
+    let word = h.get_by_label("Tansiq details").rect();
     let light = h.get_by_label("LightCraft details").rect();
     assert!(word.min.y < light.min.y || (word.min.y == light.min.y && word.min.x < light.min.x), "{word:?} {light:?}");
 }

@@ -1,7 +1,7 @@
 name: Release
 
 # A pushed version tag vX.Y.Z builds and signs every platform (package.yml) and makes ONE draft
-# GitHub release, "Courier vX.Y.Z" on that tag, holding all the files plus SHA256SUMS.txt
+# GitHub release, "Barid vX.Y.Z" on that tag, holding all the files plus SHA256SUMS.txt
 # (`sha256sum` format) and SHA256SUMS.txt.sig (Courier's own ed25519 signature over it, which
 # a copy of Courier checks before it takes an update): the layout of the Craft apps' releases,
 # so White Office Launcher and anything else that reads those releases finds Courier's files by
@@ -314,7 +314,7 @@ jobs:
           PRERELEASE: ${{ needs.version.outputs.prerelease }}
         run: |
           tag="v$VERSION"
-          title="Courier v$VERSION"
+          title="Barid v$VERSION"
           pre=()
           if [ "$PRERELEASE" = "true" ]; then pre=(--prerelease); fi
           # The notes name the repository they are published in (a fork's point at the fork).

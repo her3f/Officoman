@@ -324,7 +324,7 @@ fn a_plain_courier_name_keeps_its_columns() {
     let html = "<p style=\"font-family:Courier\">+--+  |  |</p>";
     families(&ctx, html);
     pass(&ctx, |_| {});
-    assert_eq!(families(&ctx, html), vec![family_of("liberation mono", false)], "Courier keeps a fixed family (#1493)");
+    assert_eq!(families(&ctx, html), vec![family_of("liberation mono", false)], "Barid keeps a fixed family (#1493)");
 }
 
 #[test]

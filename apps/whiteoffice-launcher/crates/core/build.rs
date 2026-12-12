@@ -11,6 +11,7 @@ struct Manifest {
 struct App {
     id: String,
     name: String,
+    arabic_name: Option<String>,
     tagline: String,
     color: [u8; 3],
     ink_light: [u8; 3],
@@ -22,6 +23,7 @@ struct App {
     kind: String,
     publisher: String,
     msi_publisher: Option<String>,
+    msi_folder_name: Option<String>,
     bundle: Option<String>,
     former_bundles: Vec<String>,
     site: Option<String>,
@@ -69,9 +71,10 @@ fn main() -> Result<(), Box<dyn Error>> {
         };
         writeln!(
             apps,
-            "CraftApp {{ id: {:?}, name: {:?}, tagline: {:?}, color: {:?}, ink_light: {:?}, ink_dark: {:?}, repo: {:?}, former_repo: {}, former_ids: {}, former_names: {}, kind: AppKind::{kind}, publisher: {:?}, msi_publisher: {}, bundle: {}, former_bundles: {}, site: {}, mac_team: {}, mac_bundle_name: {} }},",
+            "CraftApp {{ id: {:?}, name: {:?}, arabic_name: {}, tagline: {:?}, color: {:?}, ink_light: {:?}, ink_dark: {:?}, repo: {:?}, former_repo: {}, former_ids: {}, former_names: {}, kind: AppKind::{kind}, publisher: {:?}, msi_publisher: {}, msi_folder_name: {}, bundle: {}, former_bundles: {}, site: {}, mac_team: {}, mac_bundle_name: {} }},",
             app.id,
             app.name,
+            optional(&app.arabic_name),
             app.tagline,
             app.color,
             app.ink_light,
@@ -82,6 +85,7 @@ fn main() -> Result<(), Box<dyn Error>> {
             slice(&app.former_names),
             app.publisher,
             optional(&app.msi_publisher),
+            optional(&app.msi_folder_name),
             optional(&app.bundle),
             slice(&app.former_bundles),
             optional(&app.site),

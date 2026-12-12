@@ -198,6 +198,10 @@ impl Lang {
         self.i18n().code(self.lang)
     }
 
+    pub fn app_name(self) -> &'static str {
+        crate::brand::display_name(self.code())
+    }
+
     /// A language by its exact code (any case): one of [`LANGUAGES`] whose catalogs are embedded.
     pub fn from_code(code: &str) -> Option<Lang> {
         let info = LANGUAGES.iter().find(|l| l.code.eq_ignore_ascii_case(code))?;

@@ -1,40 +1,41 @@
-# Courier app icon
+# Barid app icon
 
-An **envelope that is also a calendar page**, with two ring tabs at its top, in front of two
-tilted sheets, on a rounded tile, in blue: mail, calendar and the rest of the program in one mark.
+<img src="hicolor/128x128/apps/io.github.her3f.courier.png" alt="Barid, a red folded envelope" width="128" height="128">
 
-The design is Martin Ball's. The SVG was drawn by hand as vectors for Courier (not traced, and
-nothing in it comes from any other product's icon). It is original work of the Courier
-contributors, under the project's licence (MIT OR Apache-2.0).
+The Barid (بريد) icon is original artwork by White Office contributors, created with
+generative assistance and licensed under MIT OR Apache-2.0. The transparent master is
+[`courier-1024.png`](courier-1024.png). The `courier` filenames and `io.github.her3f.courier`
+identifier stay stable across upgrades.
 
-## Files
+## Export the White Office icons
 
-| Path | What |
-|---|---|
-| `source/courier.svg` | The source: everything else here is written from it |
-| `alternates/calmail-{teal,violet,sunset,green,graphite}.svg` | The same drawing in other colour schemes, kept for the future and not used yet |
-| `alternates/gen.py` | Writes every scheme, blue included, from one template and a palette per scheme |
-| `hicolor/` | Linux: PNGs from 16 to 512 px, and the SVG as the scalable icon |
-| `courier.ico` | Windows: 16 to 256 px |
-| `courier.icns`, `courier-macos-512.png` | macOS, on Apple's 824/1024 grid |
-| `courier-1024.png` | The icon at 1024 px |
-
-## Geometry
-
-The tile is fitted to the canvas, whatever margin the SVG keeps round it (the bounding box of
-what it draws, made square about its centre); the scalable icon's `viewBox` is set to the same
-square. The macOS files keep Apple's margin (an 824 px body on a 1024 px canvas). The 16, 24, 32
-and 48 px files show the drawing a little closer inside the same rounded tile (1.14, 1.08, 1.08
-and 1.04 times), so the page and its envelope still read.
-
-## Changing it
-
-Edit `source/courier.svg` (or the template in `alternates/gen.py`, then copy its blue output
-there), then:
+Update the 1024 x 1024 RGBA master and run this command from the White Office repository root
+with Python 3 and Pillow installed.
 
 ```sh
-cargo xtask icon
+python tools/make_icons.py --app courier
 ```
 
-It renders the SVG with `resvg`, a pure-Rust renderer that only xtask depends on, and writes every
-file above. Commit what changed; each file has its row in `ATTRIBUTION.md`.
+From the Barid workspace, `cargo xtask icon` and `packaging/icons.sh` use the same exporter.
+Set `PYTHON` to the interpreter path if needed. A failed export leaves the PNG master intact.
+
+| Platform | Export |
+|---|---|
+| Windows | `courier.ico` with sizes from 16 to 256 px |
+| macOS | `courier.icns` and `courier-macos-512.png` |
+| Linux and BSD | `hicolor/` PNGs from 16 to 512 px and an SVG containing the 512 px PNG |
+| Android | `apps/courier-android/app/src/main/res/mipmap-*/ic_launcher.png` in five densities from mdpi to xxxhdpi |
+| White Office Launcher | `apps/whiteoffice-launcher/assets/app-icons/courier.png` in the suite, copied from the 128 px export |
+
+Run `python tools/build_docs.py` from the suite root to refresh the website's 256 px icon.
+The Barid asset records are in [ATTRIBUTION.md](../../ATTRIBUTION.md).
+
+## Archived Courier artwork
+
+Martin Ball designed the original blue envelope and calendar. The Courier contributors
+drew the [SVG](source/courier.svg) by hand under MIT OR Apache-2.0. Its five colour
+variants and [palette generator](alternates/gen.py) remain in `alternates/`.
+
+In a standalone Courier checkout outside the suite layout, `cargo xtask icon` uses
+the original Rust SVG renderer. That command regenerates the legacy desktop icons,
+including `courier-1024.png`. Use the White Office checkout to export Barid artwork.

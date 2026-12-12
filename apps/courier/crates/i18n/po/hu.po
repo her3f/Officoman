@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Courier\n"
 "PO-Revision-Date: 2026-11-14 21:30+0100\n"
-"Last-Translator: Courier contributors\n"
+"Last-Translator: Barid contributors\n"
 "Language-Team: Hungarian\n"
 "Language: hu\n"
 "MIME-Version: 1.0\n"
@@ -339,8 +339,8 @@ msgstr "2 év"
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
 #, fuzzy
-msgid "2. When they have approved Courier, come back here and sign in again."
-msgstr "2. Ha jóváhagyták a Courierot, jöjjön vissza ide, és jelentkezzen be újra."
+msgid "2. When they have approved Barid, come back here and sign in again."
+msgstr "2. Ha jóváhagyták a Baridot, jöjjön vissza ide, és jelentkezzen be újra."
 
 #. android, interface, name
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/SettingsModel.kt crates/model/src/offline.rs crates/ui-egui/src/keep_offline.rs
@@ -466,7 +466,7 @@ msgstr "A postafiók egy példányát már elmentették egy kapcsolóra: várjon
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
 msgid "A copy of your whole mailbox is saved next to it first, as always. Mail in the Outbox isn't left behind: it is sent through Microsoft Graph."
-msgstr "A Courier először biztonsági másolatot ment a teljes postafiók mellé. A Postázandó üzenetek mappában várakozó leveleket a Microsoft Graphon keresztül küldi el."
+msgstr "A Barid először biztonsági másolatot ment a teljes postafiók mellé. A Postázandó üzenetek mappában várakozó leveleket a Microsoft Graphon keresztül küldi el."
 
 #. interface
 #: crates/ui-egui/src/reminder_dialog.rs
@@ -477,8 +477,8 @@ msgstr "Egy dátum"
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "A desktop alert for the mail this rule acts on as it arrives, while Courier isn't the window in front, even when the one for new mail is off in File › Options"
-msgstr "Asztali értesítés azokról az érkező levelekről, amelyekre ez a szabály hat, amíg nem a Courier az előtérben lévő ablak, akkor is, ha az új levelek értesítése ki van kapcsolva a Fájl › Beállítások menüben"
+msgid "A desktop alert for the mail this rule acts on as it arrives, while Barid isn't the window in front, even when the one for new mail is off in File › Options"
+msgstr "Asztali értesítés azokról az érkező levelekről, amelyekre ez a szabály hat, amíg nem a Barid az előtérben lévő ablak, akkor is, ha az új levelek értesítése ki van kapcsolva a Fájl › Beállítások menüben"
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/ShareLoad.kt
@@ -603,8 +603,8 @@ msgstr "A leiratkozást kérő üzenet {from} címről {to} címre megy a Postá
 #. interface
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
-msgid "A new version is downloaded in the background, kept only when Courier's own release signature says it is ours, and installed when you restart to update or quit."
-msgstr "A Courier a háttérben letölti az új verziót. Csak akkor tartja meg, ha a kiadás aláírása érvényes. A frissítés újraindításkor vagy kilépéskor települ."
+msgid "A new version is downloaded in the background, kept only when Barid's own release signature says it is ours, and installed when you restart to update or quit."
+msgstr "A Barid a háttérben letölti az új verziót. Csak akkor tartja meg, ha a kiadás aláírása érvényes. A frissítés újraindításkor vagy kilépéskor települ."
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs crates/ui-egui/src/meeting_dialogs.rs crates/ui-egui/src/reading/invitation.rs
@@ -633,8 +633,8 @@ msgstr "A felül"
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "A part of this key is RSA (a subkey for encryption, perhaps), which Courier doesn't use by itself: keep the key in GnuPG, whose agent Courier signs with, and leave it out of here."
-msgstr "Ennek a kulcsnak egy része az RSA (a titkosító kulcs talán alkulcsa), amit Courier nem használ önmagában: tartsa meg a kulcsot GnuPG-ben, akinek az ügynöke Courier jelt ad, és hagyja ki innen."
+msgid "A part of this key is RSA (a subkey for encryption, perhaps), which Barid doesn't use by itself: keep the key in GnuPG, whose agent Barid signs with, and leave it out of here."
+msgstr "Ennek a kulcsnak egy része az RSA (a titkosító kulcs talán alkulcsa), amit Barid nem használ önmagában: tartsa meg a kulcsot GnuPG-ben, akinek az ügynöke Barid jelt ad, és hagyja ki innen."
 
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
@@ -717,8 +717,8 @@ msgstr "A kiszolgálón tárolt sorozat innen nem helyezhető át másik naptár
 #. what a command says
 #: crates/engine/src/cmd/auto_replies.rs
 #, fuzzy
-msgid "A shared mailbox's automatic replies are set by whoever manages it; Courier sets only your own account's"
-msgstr "A megosztott postafiók automatikus válaszait az irányítja; Courier csak a saját fiókját állítja be"
+msgid "A shared mailbox's automatic replies are set by whoever manages it; Barid sets only your own account's"
+msgstr "A megosztott postafiók automatikus válaszait az irányítja; Barid csak a saját fiókját állítja be"
 
 #. interface
 #: crates/ui-egui/src/ribbon.rs
@@ -741,8 +741,8 @@ msgstr "Megosztott postafiók a következő fiókkal megnyitva: {account}"
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "A short note with the link to that page, to paste into mail or chat. Courier sends nothing itself."
-msgstr "Rövid üzenet az oldal hivatkozásával, e-mailbe vagy csevegésbe illesztéshez. A Courier maga nem küld semmit."
+msgid "A short note with the link to that page, to paste into mail or chat. Barid sends nothing itself."
+msgstr "Rövid üzenet az oldal hivatkozásával, e-mailbe vagy csevegésbe illesztéshez. A Barid maga nem küld semmit."
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -773,16 +773,16 @@ msgstr "Névjegy"
 #, fuzzy
 msgid ""
 "About\n"
-"Courier"
+"Barid"
 msgstr ""
-"A Courier\n"
+"A Barid\n"
 "névjegye"
 
 #. interface, name
 #: crates/ui-egui/src/backstage.rs crates/ui-egui/src/dialogs.rs crates/ui-egui/src/menubar.rs
 #, fuzzy
-msgid "About Courier"
-msgstr "A Courier névjegye"
+msgid "About Barid"
+msgstr "A Barid névjegye"
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -1182,8 +1182,8 @@ msgstr "Hozzáadás a naptárhoz"
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Added by a newer version of Courier: send and receive with it there"
-msgstr "Hozzáadva egy újabb verziója Courier: küldje el és fogadja ott"
+msgid "Added by a newer version of Barid: send and receive with it there"
+msgstr "Hozzáadva egy újabb verziója Barid: küldje el és fogadja ott"
 
 #. interface
 #: crates/ui-egui/src/address_book.rs
@@ -1372,6 +1372,18 @@ msgstr "Minden feltételnek teljesülnie kell"
 msgid "Allow"
 msgstr "Engedélyezés"
 
+#. interface
+#: crates/ui-egui/src/server_sync.rs
+#, fuzzy
+msgid "Allow Barid to keep this mailbox in step with Outlook on the page that opened in your browser…"
+msgstr "Engedélyezze a böngészőben megnyílt oldalon, hogy a Barid szinkronban tartsa ezt a postafiókot az Outlookkal…"
+
+#. interface
+#: crates/ui-egui/src/shared_mailboxes.rs
+#, fuzzy
+msgid "Allow Barid to read shared mailboxes on the page that opened in your browser…"
+msgstr "Hagyja, hogy Barid elolvassa a megosztott postafiókákat az oldalon, amely megnyílt a böngésző…"
+
 #. command label
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
@@ -1389,18 +1401,6 @@ msgstr "A szabályok megtartása a kiszolgálón"
 #, fuzzy
 msgid "Allow Keeping Tasks in Step with Microsoft To Do"
 msgstr "A feladatok folyamatos elvégzése a Microsoft segítségével"
-
-#. interface
-#: crates/ui-egui/src/server_sync.rs
-#, fuzzy
-msgid "Allow Courier to keep this mailbox in step with Outlook on the page that opened in your browser…"
-msgstr "Engedélyezze a böngészőben megnyílt oldalon, hogy a Courier szinkronban tartsa ezt a postafiókot az Outlookkal…"
-
-#. interface
-#: crates/ui-egui/src/shared_mailboxes.rs
-#, fuzzy
-msgid "Allow Courier to read shared mailboxes on the page that opened in your browser…"
-msgstr "Hagyja, hogy Courier elolvassa a megosztott postafiókákat az oldalon, amely megnyílt a böngésző…"
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -1585,8 +1585,8 @@ msgstr "Egy megbízható személyhez vezető út nem teszi lehetővé, hogy a ta
 #. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
-msgid "An https:// or webcal:// address. Nothing is read until you press Subscribe. The calendar is listed under Other Calendars, read-only, and brought up to date from the web every hour and when you press Send/Receive; you can choose another time in File › Info. Its address is asked for over an encrypted connection, with nothing that says who you are. A private address holds a secret: it is kept like a password, in your system's credential store when you let Courier remember sign-ins, and otherwise until you quit."
-msgstr "Egy https:// vagy webcal:// cím. Semmi nem töltődik le, amíg nem nyomja meg az Előfizetés gombot. A naptár az Egyéb naptárak között jelenik meg, csak olvasható, és óránként, illetve a Küldés/fogadás megnyomásakor frissül a webről; más időt a Fájl › Információ alatt választhat. A címet titkosított kapcsolaton kérjük le, semmivel, ami elárulná, kicsoda Ön. A privát cím titkot tartalmaz: jelszóként kezeljük, a rendszer hitelesítőadat-tárában, ha engedi, hogy a Courier megjegyezze a bejelentkezéseket, különben kilépésig."
+msgid "An https:// or webcal:// address. Nothing is read until you press Subscribe. The calendar is listed under Other Calendars, read-only, and brought up to date from the web every hour and when you press Send/Receive; you can choose another time in File › Info. Its address is asked for over an encrypted connection, with nothing that says who you are. A private address holds a secret: it is kept like a password, in your system's credential store when you let Barid remember sign-ins, and otherwise until you quit."
+msgstr "Egy https:// vagy webcal:// cím. Semmi nem töltődik le, amíg nem nyomja meg az Előfizetés gombot. A naptár az Egyéb naptárak között jelenik meg, csak olvasható, és óránként, illetve a Küldés/fogadás megnyomásakor frissül a webről; más időt a Fájl › Információ alatt választhat. A címet titkosított kapcsolaton kérjük le, semmivel, ami elárulná, kicsoda Ön. A privát cím titkot tartalmaz: jelszóként kezeljük, a rendszer hitelesítőadat-tárában, ha engedi, hogy a Barid megjegyezze a bejelentkezéseket, különben kilépésig."
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -1623,8 +1623,8 @@ msgstr[1] "És még {n} hasonló hivatkozás."
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
 #, fuzzy
-msgid "Android closed Courier while Microsoft's page was open, so that sign-in could not be finished. Nothing was added."
-msgstr "Az Android bezárta a Courierot, miközben a Microsoft oldala nyitva volt, ezért a bejelentkezés nem fejeződhetett be. Semmi nem lett hozzáadva."
+msgid "Android closed Barid while Microsoft's page was open, so that sign-in could not be finished. Nothing was added."
+msgstr "Az Android bezárta a Baridot, miközben a Microsoft oldala nyitva volt, ezért a bejelentkezés nem fejeződhetett be. Semmi nem lett hozzáadva."
 
 #. command label, interface
 #: crates/ui-egui/src/backstage.rs crates/ui-egui/src/lib.rs
@@ -1689,8 +1689,8 @@ msgstr "Más levelezési kiszolgáló"
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
-msgid "Anything still waiting to go to the server goes first: mail in the Outbox, and flags and moves made while you were offline. If Courier can't reach the server, the switch waits until it can."
-msgstr "Bármi, ami még vár a szerverre, az az első: a postafiókban, a zászlók és a mozdulatok, amíg offline. Ha Courier nem éri el a szervert, a kapcsoló vár, amíg nem."
+msgid "Anything still waiting to go to the server goes first: mail in the Outbox, and flags and moves made while you were offline. If Barid can't reach the server, the switch waits until it can."
+msgstr "Bármi, ami még vár a szerverre, az az első: a postafiókban, a zászlók és a mozdulatok, amíg offline. Ha Barid nem éri el a szervert, a kapcsoló vár, amíg nem."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -2057,8 +2057,8 @@ msgstr "A naptár frissítése a fiók kiszolgálójáról az értekezlet körü
 #. interface
 #: crates/ui-egui/src/reading/unsubscribe.rs
 #, fuzzy
-msgid "Ask the list to stop sending you its mail. Courier asks first and says how."
-msgstr "Kérje meg a listát, hogy ne küldjön több levelet. A Courier előbb rákérdez, és elmondja, hogyan történik."
+msgid "Ask the list to stop sending you its mail. Barid asks first and says how."
+msgstr "Kérje meg a listát, hogy ne küldjön több levelet. A Barid előbb rákérdez, és elmondja, hogyan történik."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -2315,8 +2315,8 @@ msgstr "Az automatikus válaszok be vannak kapcsolva ehhez a fiókhoz: {address}
 #. what a command says
 #: crates/engine/src/cmd/auto_replies.rs
 #, fuzzy
-msgid "Automatic replies are kept on the mail server, and Courier can set them only for accounts that sign in with Microsoft so far: IMAP has no standard way to set them (Sieve vacation replies may come later)"
-msgstr "Automatikus válaszok a postaszerveren maradnak, és a Courier csak olyan fiókokra tudja beállítani őket, amelyek eddig a Microsoftnál jelentkeztek: IMAP nem tudja a szokásos módon beállítani azokat (a Sieve nyaralási válaszok később is bekövetkezhetnek)"
+msgid "Automatic replies are kept on the mail server, and Barid can set them only for accounts that sign in with Microsoft so far: IMAP has no standard way to set them (Sieve vacation replies may come later)"
+msgstr "Automatikus válaszok a postaszerveren maradnak, és a Barid csak olyan fiókokra tudja beállítani őket, amelyek eddig a Microsoftnál jelentkeztek: IMAP nem tudja a szokásos módon beállítani azokat (a Sieve nyaralási válaszok később is bekövetkezhetnek)"
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -2339,14 +2339,14 @@ msgstr "Automatikus válaszok vannak beállítva a kiválasztott időtartományh
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
-msgid "Automatic replies: Courier may change them"
-msgstr "Automatikus válaszok: a Courier módosíthatja őket"
+msgid "Automatic replies: Barid may change them"
+msgstr "Automatikus válaszok: a Barid módosíthatja őket"
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
-msgid "Automatic replies: Courier needs you to sign in again to read them"
-msgstr "Automatikus válasz: Courier kell, hogy jelentkezzen be újra olvasni őket"
+msgid "Automatic replies: Barid needs you to sign in again to read them"
+msgstr "Automatikus válasz: Barid kell, hogy jelentkezzen be újra olvasni őket"
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -2417,8 +2417,8 @@ msgstr "Automatikus válasz: olvasás…"
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
-msgid "Automatic replies: your organisation doesn't let Courier change them"
-msgstr "Automatikus válasz: a szervezet nem engedi, hogy a Courier megváltoztassa azokat"
+msgid "Automatic replies: your organisation doesn't let Barid change them"
+msgstr "Automatikus válasz: a szervezet nem engedi, hogy a Barid megváltoztassa azokat"
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
@@ -2429,8 +2429,8 @@ msgstr "Automatikus beállítás (autodiscover)"
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "Automatic setup can't sign in to this server. Type its address in Server settings and Courier will sign in with NTLM."
-msgstr "Automatikus beállítás nem tud bejelentkezni a szerverre. Írja be a címét a szerver beállításaiba, és a Courier bejelentkezik az NTLM-hez."
+msgid "Automatic setup can't sign in to this server. Type its address in Server settings and Barid will sign in with NTLM."
+msgstr "Automatikus beállítás nem tud bejelentkezni a szerverre. Írja be a címét a szerver beállításaiba, és a Barid bejelentkezik az NTLM-hez."
 
 #. interface
 #: crates/ui-egui/src/meeting_dialogs/share.rs
@@ -2473,6 +2473,314 @@ msgstr "Vissza a fiókbeállításokhoz"
 #, fuzzy
 msgid "Bar on the Left"
 msgstr "Sáv a bal oldalon"
+
+#. interface
+#: crates/ui-egui/src/graph_switch.rs
+#, fuzzy
+msgid "Barid can now keep {account} in step with Microsoft through Microsoft Graph, the way Outlook on the web does, instead of IMAP. Your folders, flags, categories and drafts then match what you see in Outlook, and your mail keeps coming even where your organisation has turned IMAP off."
+msgstr "Barid most tartsa {account} lépést Microsoft keresztül Microsoft Graph, ahogy az Outlook az interneten csinál, ahelyett, hogy IMAP. A mappák, zászlók, kategóriák és vázlatok majd egyezni, amit látsz az Outlook, és a posta folyamatosan jön, még ott is, ahol a szervezet kikapcsolta IMAP ki."
+
+#. name
+#: crates/engine/src/cmd/rules.rs
+#, fuzzy
+msgid "Barid can't keep this account's rules on its server"
+msgstr "A Barid nem tudja a fiók szabályait a kiszolgálón tárolni"
+
+#. interface
+#: crates/ui-egui/src/account_setup/exchange.rs
+#, fuzzy
+msgid "Barid can't sign in to this server this way yet (it wants Kerberos). Ask your administrator whether it can take a user name and password over an encrypted connection."
+msgstr "A Barid még nem tud bejelentkezni erre a szerverre (a Kerberos-t akarja). Kérdezze meg a rendszergazdát, hogy képes-e felhasználónevet és jelszót felvenni egy titkosított kapcsolaton keresztül."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
+#, fuzzy
+msgid "Barid carries the software below. The Rust libraries of its core are listed with their versions in the source repository."
+msgstr "A Barid az alábbi szoftvereket tartalmazza. A mag Rust-könyvtárai a verziószámukkal együtt a forráskód-tárolóban vannak felsorolva."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+#, fuzzy
+msgid "Barid couldn't open a browser for Microsoft's page."
+msgstr "A Barid nem tudott böngészőt megnyitni a Microsoft oldalához."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+#, fuzzy
+msgid "Barid couldn't open a browser for Microsoft's page. Install or enable a browser, then try again."
+msgstr "A Barid nem tudott böngészőt megnyitni a Microsoft oldalához. Telepítsen vagy engedélyezzen egy böngészőt, majd próbálja újra."
+
+#. interface
+#: crates/ui-egui/src/approval.rs
+#, fuzzy
+msgid "Barid couldn't open your browser for Microsoft's approval page. Copy the message instead: the link in it opens the same page."
+msgstr "Barid nem tudta megnyitni a böngészőt a Microsoft jóváhagyási oldalára. Másold le helyette az üzenetet: a benne lévő link ugyanazt az oldalt nyitja meg."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
+#, fuzzy
+msgid "Barid couldn't save your latest changes yet. It will try again; if the app closes first they may be lost."
+msgstr "A Barid még nem tudta elmenteni a legutóbbi módosításokat. Újra megpróbálja; ha az alkalmazás előbb bezárul, elveszhetnek."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
+#, fuzzy
+msgid "Barid couldn't set aside the saved mailbox it couldn't read, so changes aren't saved this time. Free up space and restart the app."
+msgstr "A Barid nem tudta félretenni az olvashatatlan mentett postafiókot, ezért ezúttal a módosítások nem kerülnek mentésre. Szabadítson fel helyet, és indítsa újra az alkalmazást."
+
+#. what a command says
+#: crates/model/src/mailbox.rs
+#, fuzzy
+msgid "Barid doesn't delete a JMAP account's folders yet: the next Send/Receive would bring them back"
+msgstr "A Barid még nem törli JMAP fiók mappáit: a következő Küldés/fogadó visszahozná őket"
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs
+#, fuzzy
+msgid "Barid doesn't know the settings for this address. The servers below are only a guess made from its domain: check them with your provider or administrator before you connect."
+msgstr "A Barid nem ismeri a cím beállításait. Az alábbi szerverek csak találgatások, melyek a domain-ről származnak: ellenőrizze őket a szolgáltatóval vagy az adminisztrátorral, mielőtt csatlakozna."
+
+#. what a command says
+#: crates/model/src/mailbox.rs
+#, fuzzy
+msgid "Barid doesn't rename or move a JMAP account's folders yet: its server wouldn't be told"
+msgstr "A Barid még nem nevezi át vagy mozgatja át a JMAP fiók mappáit: a szerverét nem mondták el"
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs
+#, fuzzy
+msgid "Barid doesn't support POP yet. Use your provider's IMAP server instead (usually imap.<your domain>, port 993)."
+msgstr "Barid még nem támogatja a POP-t. Használja a szolgáltató IMAP szerverét helyette (általában az imap. < domain>, port 993)."
+
+#. interface
+#: crates/ui-egui/src/software.rs
+#, fuzzy
+msgid "Barid is drawing without the graphics card, which uses a lot of processor time. Installing or updating the graphics driver usually fixes this."
+msgstr "A Barid a grafikus kártya nélkül rajzol, amely sok időt használ a processzorok számára. A grafikus illesztőprogram telepítése vagy frissítése általában ezt javítja."
+
+#. interface
+#: crates/ui-egui/src/ribbon.rs
+#, fuzzy
+msgid "Barid is open source (MIT or Apache-2.0). Every button here runs a command that scripts and agents can run too: see Search Commands."
+msgstr "A Barid nyílt forráskódú (MIT vagy Apache-2.0). Minden gomb olyan parancsot futtat, amit a szkriptek és ügynökök is futhatnak: lásd a Search Commands-ot."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
+#, fuzzy
+msgid "Barid is open source, under the MIT and Apache 2.0 licences."
+msgstr "A Barid nyílt forráskódú, MIT és Apache 2.0 licenc alatt."
+
+#. interface
+#: crates/ui-egui/src/credits.rs
+#, fuzzy
+msgid "Barid is tested on real mail, by people who use it every day and tell us what goes wrong. Thank you."
+msgstr "A Barid fejlesztését azok segítik, akik a saját leveleikkel használják nap mint nap, és jelzik a hibákat. Köszönjük!"
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid is up to date ({version})."
+msgstr "Barid naprakész ({version})."
+
+#. interface
+#: crates/ui-egui/src/open_shared.rs crates/ui-egui/src/shared_permission.rs
+#, fuzzy
+msgid "Barid isn't allowed to read other people's calendars yet."
+msgstr "Barid még nem olvashatja el mások naptárát."
+
+#. interface
+#: crates/ui-egui/src/security.rs
+#, fuzzy
+msgid "Barid keeps at most {n} keys imported here, and has that many: remove one you don't use, then import this one."
+msgstr "Barid tartja a legtöbb {n} kulcsok importált itt, és ennyi: távolítsa el egyet nem használ, majd importálni ezt."
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs crates/ui-egui/src/dialogs.rs
+#, fuzzy
+msgid "Barid keeps it in memory until you close the app. It is never written to disk."
+msgstr "Barid tartja emlékezetben, amíg nem zárja be az alkalmazást. Ez soha nem íródott lemezre."
+
+#. interface
+#: crates/ui-egui/src/security.rs
+#, fuzzy
+msgid "Barid keeps the file, still protected by its passphrase, in the system's credential store. Only an ECDSA certificate (P-256 or P-384) is kept this way: an RSA one belongs on a smartcard or token (PKCS#11)."
+msgstr "A Barid a fájlt továbbra is a jelmondata által védett formában tartja a rendszer hiteles boltjában. Csak egy ECDSA tanúsítvány (P-256 vagy P-384) marad így: egy RSA egy okoskártyán vagy zsetononon (PKCS#11) található."
+
+#. interface
+#: crates/ui-egui/src/forms.rs
+#, fuzzy
+msgid "Barid keeps this account's rules on this computer: the rule runs while Barid is open."
+msgstr "A Barid a fiók szabályait ezen a számítógépen tárolja. A szabály akkor fut le, amikor a Barid nyitva van."
+
+#. what a command says
+#: crates/model/src/mailbox.rs crates/model/src/mailbox_bulk.rs
+#, fuzzy
+msgid "Barid moves a JMAP account's mail only between the folders its server has: the next Send/Receive would bring it back"
+msgstr "Barid csak a szerverének mappái között mozgatja a JMAP fiókját: a következő Küldés/fogadó visszahozná"
+
+#. interface
+#: crates/ui-egui/src/auto_replies.rs
+#, fuzzy
+msgid "Barid needs you to sign in again to read your automatic replies: Microsoft's page opens in your browser. Mail and your calendar work as they are meanwhile."
+msgstr "A Barid szeretné, ha újra bejelentkeznél, hogy elolvasd az automatikus válaszaidat: A Microsoft oldala megnyílik a böngésződben. A posta és a naptárad közben is."
+
+#. interface
+#: crates/ui-egui/src/auto_replies.rs
+#, fuzzy
+msgid "Barid needs your permission to change your automatic replies first: File › Info › Ask again."
+msgstr "Barid szüksége van az engedély, hogy változtasson az automatikus válaszok először: Fájl › Info › Kérdezze újra."
+
+#. interface
+#: crates/ui-egui/src/account_setup/help.rs
+#, fuzzy
+msgid "Barid needs your system browser to sign in. You can also use a Google app password."
+msgstr "A Barid-nak szüksége van a rendszerböngészőjére, hogy bejelentkezzen. A Google alkalmazás jelszót is használhatja."
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid now installs its updates itself. Turn this off in File › About."
+msgstr "A Barid mostantól automatikusan telepíti a frissítéseit. Ezt a Fájl › Névjegy alatt kapcsolhatja ki."
+
+#. name
+#: crates/engine/src/cmd/rules.rs
+#, fuzzy
+msgid "Barid reaches this account's rules on the server once it switches to Microsoft Graph"
+msgstr "Barid eléri a fiók szabályait a szerveren, amint átvált a Microsoft Graph-ra"
+
+#. interface
+#: crates/ui-egui/src/security.rs
+#, fuzzy
+msgid "Barid reads the key without its passphrase and keeps the file, still protected by it, in the system's credential store. The key must have a passphrase and sign with Ed25519 or ECDSA; Barid asks for the passphrase when you sign."
+msgstr "Barid a kulcsot jelszó nélkül olvassa, és a fájlt, még mindig védi, a rendszer hiteles boltjában. A kulcsnak lennie kell egy jelszónak és alá kell írnia Ed25519 vagy ECDSA; Kiw kéri a jelszót, amikor aláírja."
+
+#. interface
+#: crates/ui-egui/src/reading/unsubscribe.rs
+#, fuzzy
+msgid "Barid sends {host} the address this list gave for unsubscribing, which may identify you to it, and nothing else: no cookies, no sign-in. Like any connection, it also shows your internet address."
+msgstr "A Barid {host} számára elküldi a lista által a leiratkozáshoz megadott címet, amely azonosíthatja Önt, és semmi mást: sem sütiket, sem bejelentkezést. Mint minden kapcsolat, ez is felfedi az internetcímét."
+
+#. interface
+#: crates/ui-egui/src/opening.rs
+#, fuzzy
+msgid "Barid starts with an empty mailbox and leaves the file as it is."
+msgstr "A Barid üres postafiókával kezdi, és így hagyja el az aktát."
+
+#. interface
+#: crates/ui-egui/src/opening.rs
+#, fuzzy
+msgid "Barid stopped reading it before it was done."
+msgstr "Barid már nem olvassa, mielőtt befejezné."
+
+#. what a command says
+#: crates/engine/src/import_pst.rs
+#, fuzzy
+msgid "Barid stopped reading the .pst file before it was done: what came in is kept"
+msgstr "Barid már nem olvassa a .pst fájlt, mielőtt megtörtént volna: ami bejött, azt megtartják"
+
+#. interface
+#: crates/ui-egui/src/account_setup/exchange.rs
+#, fuzzy
+msgid "Barid tries the usual places for your address."
+msgstr "Barid a szokásos helyeket keresi a címéhez."
+
+#. interface
+#: crates/ui-egui/src/lib.rs
+#, fuzzy
+msgid "Barid was started with {n} thing that isn't a mail link or a file it opens: it was left alone"
+msgid_plural "Barid was started with {n} things that aren't mail links or files it opens: they were left alone"
+msgstr[0] "A Barid indításkor {n} olyan elemet kapott, amelyet nem tud megnyitni. Ezeket nem módosította."
+msgstr[1] "A Barid indításkor {n} olyan elemet kapott, amelyet nem tud megnyitni. Ezeket nem módosította."
+
+#. interface
+#: crates/ui-egui/src/server_sync.rs
+#, fuzzy
+msgid "Barid wasn't allowed to keep this mailbox in step with Outlook: {error}"
+msgstr "A Barid nem kapott engedélyt a postafiók szinkronban tartására az Outlookkal: {error}"
+
+#. interface
+#: crates/ui-egui/src/dialogs.rs
+#, fuzzy
+msgid "Barid will have no account afterwards: File › Add Account sets one up again."
+msgstr "Ezután nem marad fiók a Baridban. Újat a Fájl › Fiók hozzáadása menüpontban állíthat be."
+
+#. interface
+#: crates/ui-egui/src/close_to_tray.rs
+#, fuzzy
+msgid "Barid will keep running"
+msgstr "Barid tovább fut"
+
+#. interface
+#: crates/ui-egui/src/dialogs.rs
+#, fuzzy
+msgid "Barid will make one appointment called \"Barid connection check\" in the calendar of {account}, a year from today. It reads it back, changes its time twice (the second time said in this computer's time zone), reads it back each time, and deletes it again. Nothing else in your calendar is read or changed, nobody is invited or written to, and no reminder is set. Afterwards you see what the server answered at each step, and whether what was sent is what the server has."
+msgstr "Barid a mai naphoz képest egy \"Barid-kapcsolat ellenőrzés\" nevű időpontot tesz közzé a {account} naptárában. Visszaolvasza, kétszer megváltoztatja az idejét (a második alkalommal a számítógép időzónájában), minden alkalommal visszaolvassa és újra törli. A naptáradban semmi mást nem olvasunk vagy változtatunk, senki sem hív meg vagy írunk, és nincs emlékeztető beállítva. Ezután láthatod, hogy mit válaszolt a szerver minden lépésben, és hogy mi van a kiszolgálón."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+#, fuzzy
+msgid "Barid will read and change the shared mailboxes you have access to. Microsoft's page opens in your browser to ask you."
+msgstr "A Barid olvasni és módosítani fogja azokat a megosztott postafiókokat, amelyekhez hozzáfér. A Microsoft oldala megnyílik a böngészőben, hogy megkérdezze Önt."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+#, fuzzy
+msgid "Barid will read and change your Microsoft To Do lists and tasks. Microsoft's page opens in your browser to ask you. Until you say yes, your tasks stay on this phone."
+msgstr "A Barid olvasni és módosítani fogja a Microsoft To Do listáit és feladatait. A Microsoft oldala megnyílik a böngészőben, hogy megkérdezze Önt. Amíg nem mond igent, a feladatai ezen a telefonon maradnak."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+#, fuzzy
+msgid "Barid will send mail from a shared mailbox, as it or on its behalf. Microsoft's page opens in your browser to ask you."
+msgstr "A Barid megosztott postafiókból fog levelet küldeni, a postafiók nevében vagy annak képviseletében. A Microsoft oldala megnyílik a böngészőben, hogy megkérdezze Önt."
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid {version} didn't start."
+msgstr "Barid {version} nem kezdte el."
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid {version} is available"
+msgstr "Barid {version} elérhető"
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid {version} is available and fixes a security problem"
+msgstr "Barid {version} elérhető és megoldja a biztonsági problémát"
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid {version} wasn't installed: this version is still the one here."
+msgstr "Barid {version} nem volt telepítve: ez a verzió még mindig az egyik itt."
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs
+#, fuzzy
+msgid "Barid's Google Desktop registration is not yet configured for this build."
+msgstr "A Barid Google Desktop regisztrációja még nincs beállítva ehhez az épülethez."
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Barid's data has been removed already"
+msgstr "Barid adatait már eltávolították."
+
+#. interface
+#: crates/ui-egui/src/lib.rs
+#, fuzzy
+msgid "Barid's data has been removed: nothing is sent or received"
+msgstr "A Barid adatai eltűntek: nem küldtünk vagy kaptunk semmit"
+
+#. interface
+#: crates/ui-egui/src/security.rs
+#, fuzzy
+msgid "Barid's search for your keys stopped without an answer. Try again."
+msgstr "Barid válasz nélkül megállt a kulcsaid keresése."
 
 #. interface
 #: crates/ui-egui/src/ews_setup.rs
@@ -2895,8 +3203,8 @@ msgstr "Kategóriák a(z) {address} kiszolgálójáról. Engedély kérése a m�
 #. interface
 #: crates/ui-egui/src/category_sync.rs
 #, fuzzy
-msgid "Categories from {address}'s server. Checking whether Courier may change them…"
-msgstr "Kategóriák a(z) {address} kiszolgálójáról. Annak ellenőrzése, hogy a Courier módosíthatja-e őket…"
+msgid "Categories from {address}'s server. Checking whether Barid may change them…"
+msgstr "Kategóriák a(z) {address} kiszolgálójáról. Annak ellenőrzése, hogy a Barid módosíthatja-e őket…"
 
 #. interface
 #: crates/ui-egui/src/category_sync.rs
@@ -2919,8 +3227,8 @@ msgstr "Kategóriák a(z) {address} kiszolgálójáról. Nincs engedély a módo
 #. interface
 #: crates/ui-egui/src/category_sync.rs
 #, fuzzy
-msgid "Categories from {address}'s server. Read-only here until Courier can check whether it may change them"
-msgstr "Kategóriák a(z) {address} kiszolgálójáról. Itt csak olvashatók, amíg a Courier nem tudja ellenőrizni, hogy módosíthatja-e őket"
+msgid "Categories from {address}'s server. Read-only here until Barid can check whether it may change them"
+msgstr "Kategóriák a(z) {address} kiszolgálójáról. Itt csak olvashatók, amíg a Barid nem tudja ellenőrizni, hogy módosíthatja-e őket"
 
 #. what a command says
 #: crates/engine/src/cmd/tasks/status.rs
@@ -2955,8 +3263,8 @@ msgstr "Kategóriák: szinkronban az Outlookkal"
 #. interface
 #: crates/ui-egui/src/category_sync.rs
 #, fuzzy
-msgid "Categories: read-only here (Courier may not change them)"
-msgstr "Kategóriák: itt csak olvashatók (a Courier nem módosíthatja őket)"
+msgid "Categories: read-only here (Barid may not change them)"
+msgstr "Kategóriák: itt csak olvashatók (a Barid nem módosíthatja őket)"
 
 #. interface
 #: crates/ui-egui/src/category_sync.rs
@@ -2967,8 +3275,8 @@ msgstr "Kategóriák: itt csak olvashatók ({why})"
 #. interface
 #: crates/ui-egui/src/category_sync.rs
 #, fuzzy
-msgid "Categories: read-only here until Courier can check whether it may change them"
-msgstr "Kategóriák: itt csak olvashatók, amíg a Courier nem tudja ellenőrizni, hogy módosíthatja-e őket"
+msgid "Categories: read-only here until Barid can check whether it may change them"
+msgstr "Kategóriák: itt csak olvashatók, amíg a Barid nem tudja ellenőrizni, hogy módosíthatja-e őket"
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/RowActionsSheet.kt
@@ -3231,8 +3539,8 @@ msgstr "Csatlakozás előtt ellenőrizze mindkét kiszolgálót."
 #. interface
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
-msgid "Check daily for new versions of Courier, and download and install them when you quit? Only GitHub is asked; nothing about you or your mail is sent."
-msgstr "A Courier naponta ellenőrizze, van-e új verzió, és kilépéskor telepítse a letöltött frissítéseket? Az ellenőrzés csak a GitHubot éri el. Sem személyes adatot, sem levelet nem küld."
+msgid "Check daily for new versions of Barid, and download and install them when you quit? Only GitHub is asked; nothing about you or your mail is sent."
+msgstr "A Barid naponta ellenőrizze, van-e új verzió, és kilépéskor telepítse a letöltött frissítéseket? Az ellenőrzés csak a GitHubot éri el. Sem személyes adatot, sem levelet nem küld."
 
 #. command label
 #: crates/ui-egui/src/lib.rs
@@ -3510,17 +3818,17 @@ msgstr "Vágólap"
 msgid "Close"
 msgstr "Bezárás"
 
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Close Barid, install the new version and start it again. Otherwise it is installed when you quit."
+msgstr "Zárd be a Barid-t, telepítsd az új verziót és indítsd újra. Ellenkező esetben a kilépéskor telepítve van."
+
 #. command label
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
 msgid "Close Dialog"
 msgstr "A párbeszédablak bezárása"
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Close Courier, install the new version and start it again. Otherwise it is installed when you quit."
-msgstr "Zárd be a Courier-t, telepítsd az új verziót és indítsd újra. Ellenkező esetben a kilépéskor telepítve van."
 
 #. command label
 #: crates/engine/src/cmd/compose.rs
@@ -3821,8 +4129,8 @@ msgstr "Kimásolva. Illessze be e-mailbe vagy csevegésbe a rendszergazdájának
 #. name
 #: crates/engine/src/sync_driver/favorites.rs
 #, fuzzy
-msgid "Copies a short message with the address of Microsoft's page where an administrator of your organisation approves Courier, once for everybody. Nothing is sent: paste it into mail or chat yourself."
-msgstr "Kimásol egy rövid üzenetet annak a Microsoft-oldalnak a címével, ahol a rendszergazda az egész szervezet számára jóváhagyhatja a Courier használatát. A másolás nem küld üzenetet. A szöveget e-mailbe vagy csevegésbe illesztheti."
+msgid "Copies a short message with the address of Microsoft's page where an administrator of your organisation approves Barid, once for everybody. Nothing is sent: paste it into mail or chat yourself."
+msgstr "Kimásol egy rövid üzenetet annak a Microsoft-oldalnak a címével, ahol a rendszergazda az egész szervezet számára jóváhagyhatja a Barid használatát. A másolás nem küld üzenetet. A szöveget e-mailbe vagy csevegésbe illesztheti."
 
 #. command label, interface, name, ribbon
 #: crates/engine/src/cmd/format.rs crates/ui-egui/src/calendar_view.rs crates/ui-egui/src/dialogs.rs crates/ui-egui/src/lib.rs crates/ui-egui/src/menubar.rs crates/ui-egui/src/ribbon.rs crates/ui-egui/src/view_source.rs
@@ -3927,8 +4235,8 @@ msgstr "Másold a kijelölt elemeket a mappába:"
 #. interface
 #: crates/ui-egui/src/chrome.rs
 #, fuzzy
-msgid "Copy the version, the platform and the end of Courier's own record, to paste into a problem report. No message, address, password or token is in it, and nothing is sent."
-msgstr "Másold le a verziót, a platformot és a Courier saját rekordjának végét, hogy beleillessz egy hibajelentésbe. Nincs benne üzenet, cím, jelszó vagy zseton, és nincs küldve."
+msgid "Copy the version, the platform and the end of Barid's own record, to paste into a problem report. No message, address, password or token is in it, and nothing is sent."
+msgstr "Másold le a verziót, a platformot és a Barid saját rekordjának végét, hogy beleillessz egy hibajelentésbe. Nincs benne üzenet, cím, jelszó vagy zseton, és nincs küldve."
 
 #. command label, interface
 #: crates/engine/src/cmd/mail.rs crates/ui-egui/src/ribbon.rs
@@ -4628,8 +4936,8 @@ msgstr "Asztali értesítések"
 #. interface
 #: crates/ui-egui/src/alerts.rs
 #, fuzzy
-msgid "Desktop alerts are turned off for Courier in System Settings."
-msgstr "Az asztali riasztásokat kikapcsoljuk a Courier-nál a Rendszerbeállításokban."
+msgid "Desktop alerts are turned off for Barid in System Settings."
+msgstr "Az asztali riasztásokat kikapcsoljuk a Barid-nál a Rendszerbeállításokban."
 
 #. interface
 #: crates/ui-egui/src/alerts.rs
@@ -4994,8 +5302,8 @@ msgstr "Automatikusan letöltve"
 #. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
-msgid "Downloaded pictures and opened attachments can't be told apart by account: File › Info › Remove Courier's data from this computer clears them."
-msgstr "Letöltött képek és megnyitott mellékleteket nem lehet külön-külön a fiók: File › Info › Távolítsa el Courier adatait ebből a számítógépből."
+msgid "Downloaded pictures and opened attachments can't be told apart by account: File › Info › Remove Barid's data from this computer clears them."
+msgstr "Letöltött képek és megnyitott mellékleteket nem lehet külön-külön a fiók: File › Info › Távolítsa el Barid adatait ebből a számítógépből."
 
 #. interface
 #: crates/ui-egui/src/attachment_open.rs crates/ui-egui/src/files.rs
@@ -5564,8 +5872,8 @@ msgstr "Minden más, ami benne van, úgy nyílik, mint mindig."
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "Everything else is gone. Courier quits when you close this."
-msgstr "A többi eltűnt, és a Courier kiszáll, ha ezt lezárod."
+msgid "Everything else is gone. Barid quits when you close this."
+msgstr "A többi eltűnt, és a Barid kiszáll, ha ezt lezárod."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -5886,8 +6194,8 @@ msgstr "Ujjlenyomat:"
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountDialogs.kt
 #, fuzzy
-msgid "Finish on Microsoft's page in your browser. Courier is waiting."
-msgstr "Fejezze be a Microsoft oldalán a böngészőben. A Courier várakozik."
+msgid "Finish on Microsoft's page in your browser. Barid is waiting."
+msgstr "Fejezze be a Microsoft oldalán a böngészőben. A Barid várakozik."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/ComposeHost.kt
@@ -5904,8 +6212,8 @@ msgstr "Befejezni a bejelentkezést (a böngészője várakozik)"
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
 #, fuzzy
-msgid "Finish signing in on Microsoft's page in your browser. Courier is waiting."
-msgstr "Fejezze be a bejelentkezést a Microsoft oldalán a böngészőben. A Courier várakozik."
+msgid "Finish signing in on Microsoft's page in your browser. Barid is waiting."
+msgstr "Fejezze be a bejelentkezést a Microsoft oldalán a böngészőben. A Barid várakozik."
 
 #. interface
 #: crates/ui-egui/src/credits.rs
@@ -6110,8 +6418,8 @@ msgstr "IMAP fiókok. Microsoft és Exchange szerver fiókok vezetnek posta Mail
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "For a mail server your organisation runs itself. Courier looks for the server from your address, or you can type its address in Server settings. Nothing is sent until you press Connect."
-msgstr "A postaszerverhez a szervezet fut. A Courier a szervert a címéről keresi, vagy beírhatja a címét a szerver beállításaiba. A Connect megnyomásáig semmi sem kerül elküldésre."
+msgid "For a mail server your organisation runs itself. Barid looks for the server from your address, or you can type its address in Server settings. Nothing is sent until you press Connect."
+msgstr "A postaszerverhez a szervezet fut. A Barid a szervert a címéről keresi, vagy beírhatja a címét a szerver beállításaiba. A Connect megnyomásáig semmi sem kerül elküldésre."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -6122,8 +6430,8 @@ msgstr "Olyan továbbítószerverhez, amely jelszó nélkül fogadja a leveleket
 #. interface
 #: crates/ui-egui/src/favorites_sync.rs
 #, fuzzy
-msgid "For an account that signs in with Microsoft: the folders you keep under Favorites in Outlook, in the same order. They are read from the server and never changed there. Without this, the favourites you mark in Courier are shown."
-msgstr "Egy Microsoft-nál bejelentkező fiókhoz: az Outlook kedvencei alatt található mappák ugyanabból a sorrendben kerülnek bemutatásra. A szerverről olvasnak, és soha nem változtattak meg ott. Enélkül a Courier-ban található kedvencek jelennek meg."
+msgid "For an account that signs in with Microsoft: the folders you keep under Favorites in Outlook, in the same order. They are read from the server and never changed there. Without this, the favourites you mark in Barid are shown."
+msgstr "Egy Microsoft-nál bejelentkező fiókhoz: az Outlook kedvencei alatt található mappák ugyanabból a sorrendben kerülnek bemutatásra. A szerverről olvasnak, és soha nem változtattak meg ott. Enélkül a Barid-ban található kedvencek jelennek meg."
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
@@ -6474,14 +6782,14 @@ msgstr "GitHub oldala annyi van, amennyit egy link elbír: másold le a többit 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "GitHub's page is open: attach the diagnostics file there, then submit. Courier sent nothing."
-msgstr "GitHub oldala nyitva van: csatolja oda a diagnosztikai fájlt, majd nyújtsa be. Courier nem küldött semmit."
+msgid "GitHub's page is open: attach the diagnostics file there, then submit. Barid sent nothing."
+msgstr "GitHub oldala nyitva van: csatolja oda a diagnosztikai fájlt, majd nyújtsa be. Barid nem küldött semmit."
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "GitHub's page is open: check it, then submit. Courier sent nothing."
-msgstr "GitHub oldala nyitva van: ellenőrizze, majd adja be. Courier nem küldött semmit."
+msgid "GitHub's page is open: check it, then submit. Barid sent nothing."
+msgstr "GitHub oldala nyitva van: ellenőrizze, majd adja be. Barid nem küldött semmit."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -6540,8 +6848,8 @@ msgstr "Gmail-címke: {label}"
 #, fuzzy
 msgid "Gmail refused to move {n} message between its categories; it is asked again at the next run"
 msgid_plural "Gmail refused to move {n} messages between its categories; they are asked again at the next run"
-msgstr[0] "A Gmail elutasította {n} üzenet áthelyezését a kategóriák között. A Courier a következő szinkronizáláskor újra próbálkozik."
-msgstr[1] "A Gmail elutasította {n} üzenet áthelyezését a kategóriák között. A Courier a következő szinkronizáláskor újra próbálkozik."
+msgstr[0] "A Gmail elutasította {n} üzenet áthelyezését a kategóriák között. A Barid a következő szinkronizáláskor újra próbálkozik."
+msgstr[1] "A Gmail elutasította {n} üzenet áthelyezését a kategóriák között. A Barid a következő szinkronizáláskor újra próbálkozik."
 
 #. what a command says
 #: crates/engine/src/cmd/account.rs
@@ -6620,8 +6928,8 @@ msgstr "Cél: {host}"
 #. interface
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
-msgid "Going back to Courier {version} didn't happen: this version is still the one here."
-msgstr "Visszamenni Courier {version}-ba nem történt meg: ez a verzió még mindig itt van."
+msgid "Going back to Barid {version} didn't happen: this version is still the one here."
+msgstr "Visszamenni Barid {version}-ba nem történt meg: ez a verzió még mindig itt van."
 
 #. interface
 #: crates/ui-egui/src/ribbon.rs
@@ -6656,14 +6964,14 @@ msgstr "A Google OAuth hozzáférési tokens csak a Google Gmail IMAP és SMTP s
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Google blocked access to Courier"
-msgstr "A Google blokkolta a Courier-hozzáférést"
+msgid "Google blocked access to Barid"
+msgstr "A Google blokkolta a Barid-hozzáférést"
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Google did not authorize Courier. Your mailbox was not changed. You can retry or choose an app password."
-msgstr "A Google nem adott hozzáférést a Courier számára. A postafiók változatlan. Újra próbálkozhat, vagy választhat alkalmazásjelszót."
+msgid "Google did not authorize Barid. Your mailbox was not changed. You can retry or choose an app password."
+msgstr "A Google nem adott hozzáférést a Barid számára. A postafiók változatlan. Újra próbálkozhat, vagy választhat alkalmazásjelszót."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -6680,8 +6988,8 @@ msgstr "A Google nem erősítette meg ezt a változatlan fiókot. Korábbi bejel
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Google did not return to Courier. If you saw Error 403 or Access blocked because the app is in testing, ask the developer to add you as a test user. If your organization blocked it, ask its Workspace administrator. Otherwise, retry. Mail and settings are unchanged."
-msgstr "A Google nem irányította vissza a Courier alkalmazásba. Ha 403-as hibát látott, vagy a Google az alkalmazás tesztelése miatt blokkolta a hozzáférést, kérje a fejlesztőtől, hogy vegye fel tesztfelhasználóként. Ha a szervezete tiltotta le a hozzáférést, forduljon a Workspace rendszergazdájához. Egyébként próbálkozzon újra. A levelek és a beállítások változatlanok."
+msgid "Google did not return to Barid. If you saw Error 403 or Access blocked because the app is in testing, ask the developer to add you as a test user. If your organization blocked it, ask its Workspace administrator. Otherwise, retry. Mail and settings are unchanged."
+msgstr "A Google nem irányította vissza a Barid alkalmazásba. Ha 403-as hibát látott, vagy a Google az alkalmazás tesztelése miatt blokkolta a hozzáférést, kérje a fejlesztőtől, hogy vegye fel tesztfelhasználóként. Ha a szervezete tiltotta le a hozzáférést, forduljon a Workspace rendszergazdájához. Egyébként próbálkozzon újra. A levelek és a beállítások változatlanok."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -6722,8 +7030,8 @@ msgstr "A Google bejelentkezés nem erre a konstrukcióra van beállítva. App j
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "Google sign-in is open only to invited testers while Google reviews Courier."
-msgstr "A Google-bejelentkezés csak a meghívott tesztelők számára elérhető, míg a Google Courier-t értékeli."
+msgid "Google sign-in is open only to invited testers while Google reviews Barid."
+msgstr "A Google-bejelentkezés csak a meghívott tesztelők számára elérhető, míg a Google Barid-t értékeli."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -6753,7 +7061,7 @@ msgstr "Grafit"
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/PicturesSettings.kt crates/ui-egui/src/sender_images.rs
 #, fuzzy
 msgid "Gravatar is asked for the sender's picture and told a hash of their address; else favicon.im, then Google, are asked for their website's icon and told the sender's domain. This tells those services whose pictures you look at. Only for the people you know (your contacts, and whoever you have written to) and the mail whose pictures you download, never for Junk E-mail, and a sender's picture only when your mail server confirms the mail is from them."
-msgstr "A Courier a Gravatartól kéri le a feladó képét, és ehhez elküldi neki a feladó e-mail-címének hash-értékét. Ha ott nincs kép, a favicon.im-től, majd a Google-tól kéri le a feladó webhelyének ikonját, és ehhez elküldi nekik a feladó e-mail-címének domainnevét. Ezek a szolgáltatások így megtudják, kiknek a képét nézi meg. Ez csak a névjegyeire és azokra vonatkozik, akiknek már írt, és csak azokra a levelekre, amelyekben letölti a képeket. Levélszemét esetén nem történik ilyen lekérés. A feladó képe csak akkor jelenik meg, ha a levelezőszerver megerősíti, hogy a levél valóban tőle érkezett."
+msgstr "A Barid a Gravatartól kéri le a feladó képét, és ehhez elküldi neki a feladó e-mail-címének hash-értékét. Ha ott nincs kép, a favicon.im-től, majd a Google-tól kéri le a feladó webhelyének ikonját, és ehhez elküldi nekik a feladó e-mail-címének domainnevét. Ezek a szolgáltatások így megtudják, kiknek a képét nézi meg. Ez csak a névjegyeire és azokra vonatkozik, akiknek már írt, és csak azokra a levelekre, amelyekben letölti a képeket. Levélszemét esetén nem történik ilyen lekérés. A feladó képe csak akkor jelenik meg, ha a levelezőszerver megerősíti, hogy a levél valóban tőle érkezett."
 
 #. interface
 #: crates/ui-egui/src/ribbon.rs
@@ -6845,7 +7153,7 @@ msgstr "Várakozik:"
 msgid ""
 "Hello,\n"
 "\n"
-"I would like to use Courier with my work account. Courier is an open-source mail and calendar program that runs on my own computer. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
+"I would like to use Barid with my work account. Barid is an open-source mail and calendar program that runs on my own computer. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
 "\n"
 "{link}\n"
 "\n"
@@ -6855,7 +7163,7 @@ msgid ""
 msgstr ""
 "Üdvözlöm!\n"
 "\n"
-"Szeretném a munkahelyi fiókommal használni a Courier nyílt forráskódú levelező- és naptáralkalmazást, amely a saját számítógépemen fut. A szervezetünkben új alkalmazást csak rendszergazda hagyhat jóvá. A jóváhagyást egyszer kell megadni, az egész szervezet számára. A Microsoft jóváhagyási oldala:\n"
+"Szeretném a munkahelyi fiókommal használni a Barid nyílt forráskódú levelező- és naptáralkalmazást, amely a saját számítógépemen fut. A szervezetünkben új alkalmazást csak rendszergazda hagyhat jóvá. A jóváhagyást egyszer kell megadni, az egész szervezet számára. A Microsoft jóváhagyási oldala:\n"
 "\n"
 "{link}\n"
 "\n"
@@ -6869,7 +7177,7 @@ msgstr ""
 msgid ""
 "Hello,\n"
 "\n"
-"I would like to use Courier with my work account. Courier is an open-source mail and calendar program that runs on my own phone. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
+"I would like to use Barid with my work account. Barid is an open-source mail and calendar program that runs on my own phone. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
 "\n"
 "{link}\n"
 "\n"
@@ -6879,7 +7187,7 @@ msgid ""
 msgstr ""
 "Tisztelt Rendszergazda!\n"
 "\n"
-"Szeretném a Courierot használni a munkahelyi fiókommal. A Courier egy nyílt forráskódú levelező- és naptárprogram, amely a saját telefonomon fut. A szervezetünkben új programot csak rendszergazda hagyhat jóvá, ezért az Ön jóváhagyására van szükség, egyszer, az egész szervezet számára. A Microsoft erre szolgáló oldala itt található:\n"
+"Szeretném a Baridot használni a munkahelyi fiókommal. A Barid egy nyílt forráskódú levelező- és naptárprogram, amely a saját telefonomon fut. A szervezetünkben új programot csak rendszergazda hagyhat jóvá, ezért az Ön jóváhagyására van szükség, egyszer, az egész szervezet számára. A Microsoft erre szolgáló oldala itt található:\n"
 "\n"
 "{link}\n"
 "\n"
@@ -6899,6 +7207,12 @@ msgstr "Súgó"
 msgid "Hide"
 msgstr "Elrejtőzve"
 
+#. interface
+#: crates/ui-egui/src/menubar.rs
+#, fuzzy
+msgid "Hide Barid"
+msgstr "Barid elrejtése"
+
 #. command label
 #: crates/engine/src/cmd/calendar_opened.rs
 #, fuzzy
@@ -6916,12 +7230,6 @@ msgstr "Másolat és titkos másolat elrejtése"
 #, fuzzy
 msgid "Hide Details"
 msgstr "Részletek elrejtése"
-
-#. interface
-#: crates/ui-egui/src/menubar.rs
-#, fuzzy
-msgid "Hide Courier"
-msgstr "Courier elrejtése"
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
@@ -7046,8 +7354,8 @@ msgstr "Hány üzenet van minden mappában és a hely, amit elvesznek"
 #. command label
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
-msgid "I'm an Administrator: Approve Courier for My Organisation"
-msgstr "Felelős vagyok: jóváhagyja Courier az én szervezetem számára"
+msgid "I'm an Administrator: Approve Barid for My Organisation"
+msgstr "Felelős vagyok: jóváhagyja Barid az én szervezetem számára"
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
@@ -7064,14 +7372,14 @@ msgstr "Ikonok"
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "If Google says the app is in testing, ask the developer to add your email as a test user. If your organization blocks Courier, ask its Workspace administrator. Those pages may not return here: cancel, then retry when access is granted or use an app password if allowed."
-msgstr "Ha a Google azt mondja, hogy az alkalmazás tesztelés alatt áll, kérje meg a fejlesztőt, hogy tesztfelhasználóként adja hozzá e-mailjét. Ha szervezete blokkolja a Courier-t, kérdezze meg a Workspace-kezelőjét. Ezek az oldalak nem térhetnek vissza ide: töröljék, majd újra próbálkozzanak, ha a hozzáférés engedélyezett, vagy ha engedélyezett, használja az alkalmazás jelszavát."
+msgid "If Barid is still in Google's testing mode, ask its developer to add this address to the Test users list. If your organization blocked access, ask your Google Workspace administrator. Your mailbox was not changed."
+msgstr "Ha a Barid még mindig a Google vizsgálati módjában van, kérje meg a fejlesztőt, hogy ezt a címet adja hozzá a Test felhasználói listához. Ha a szervezet blokkolta a hozzáférést, kérdezze meg a Google Workspace adminisztrátorát."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "If Courier is still in Google's testing mode, ask its developer to add this address to the Test users list. If your organization blocked access, ask your Google Workspace administrator. Your mailbox was not changed."
-msgstr "Ha a Courier még mindig a Google vizsgálati módjában van, kérje meg a fejlesztőt, hogy ezt a címet adja hozzá a Test felhasználói listához. Ha a szervezet blokkolta a hozzáférést, kérdezze meg a Google Workspace adminisztrátorát."
+msgid "If Google says the app is in testing, ask the developer to add your email as a test user. If your organization blocks Barid, ask its Workspace administrator. Those pages may not return here: cancel, then retry when access is granted or use an app password if allowed."
+msgstr "Ha a Google azt mondja, hogy az alkalmazás tesztelés alatt áll, kérje meg a fejlesztőt, hogy tesztfelhasználóként adja hozzá e-mailjét. Ha szervezete blokkolja a Barid-t, kérdezze meg a Workspace-kezelőjét. Ezek az oldalak nem térhetnek vissza ide: töröljék, majd újra próbálkozzanak, ha a hozzáférés engedélyezett, vagy ha engedélyezett, használja az alkalmazás jelszavát."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
@@ -7354,8 +7662,8 @@ msgstr "Importált {what}, {count} után leállt: az aktában egynél több impo
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Imported: Courier keeps it in the system's credential store, still protected by its passphrase."
-msgstr "Importált: A Courier a rendszer hiteles boltjában tartja, még mindig védi a jelmondata."
+msgid "Imported: Barid keeps it in the system's credential store, still protected by its passphrase."
+msgstr "Importált: A Barid a rendszer hiteles boltjában tartja, még mindig védi a jelmondata."
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -7684,8 +7992,8 @@ msgstr "A következő Küldés/Értékelés az Outboxból küldött levélben je
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "It goes to the server once Courier may change the server's rules (File › Info › Ask again); until then it runs on this computer, while Courier is open."
-msgstr "A szerverre kerül, amint a Courier megváltoztathatja a szerver szabályait (File › Info › Kérj újra); addig ezen a számítógépen fut, amíg Courier nyitva van."
+msgid "It goes to the server once Barid may change the server's rules (File › Info › Ask again); until then it runs on this computer, while Barid is open."
+msgstr "A szerverre kerül, amint a Barid megváltoztathatja a szerver szabályait (File › Info › Kérj újra); addig ezen a számítógépen fut, amíg Barid nyitva van."
 
 #. interface
 #: crates/ui-egui/src/reading/unsubscribe.rs
@@ -7696,8 +8004,8 @@ msgstr "A következő Küldés/fogadással megy el; a lista ezután levesz Önt 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "It is an identifier, not a secret. Courier keeps it in its settings (File › Options)."
-msgstr "Ez egy azonosító, nem egy titok. Courier tartja a beállításokat (File › Options)."
+msgid "It is an identifier, not a secret. Barid keeps it in its settings (File › Options)."
+msgstr "Ez egy azonosító, nem egy titok. Barid tartja a beállításokat (File › Options)."
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -7744,26 +8052,26 @@ msgstr "A postaszerverből is eltávolítják, és ezt nem lehet visszacsinálni
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "It is the same for an installed and a portable copy. Courier quits afterwards."
-msgstr "Ugyanez vonatkozik egy beépített és hordozható másolatra is. A Courier utána kilép."
+msgid "It is the same for an installed and a portable copy. Barid quits afterwards."
+msgstr "Ugyanez vonatkozik egy beépített és hordozható másolatra is. A Barid utána kilép."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "It runs on this computer, while Courier is open."
-msgstr "Ezen a számítógépen fut, míg a Courier nyitva van."
+msgid "It runs on this computer, while Barid is open."
+msgstr "Ezen a számítógépen fut, míg a Barid nyitva van."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "It runs there whether Courier is open or not, and shows in Outlook on the web and on your phone."
-msgstr "Ott fut, hogy a Courier nyitva van-e vagy sem, és megjelenik az Outlook-ban az interneten és a telefonodon."
+msgid "It runs there whether Barid is open or not, and shows in Outlook on the web and on your phone."
+msgstr "Ott fut, hogy a Barid nyitva van-e vagy sem, és megjelenik az Outlook-ban az interneten és a telefonodon."
 
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
 #, fuzzy
-msgid "It uses an algorithm Courier doesn't know."
-msgstr "Egy algoritmust használ, amit Courier nem tud."
+msgid "It uses an algorithm Barid doesn't know."
+msgstr "Egy algoritmust használ, amit Barid nem tud."
 
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
@@ -7972,6 +8280,12 @@ msgid "KB"
 msgstr "KB"
 
 #. interface
+#: crates/ui-egui/src/backstage.rs
+#, fuzzy
+msgid "Keep Barid running for mail and reminders when you close its window. Click its icon beside the clock to show it again, or choose Quit from the icon's menu. If no system tray is available, closing exits Barid."
+msgstr "A Barid fut a levelek és emlékeztetők, amikor bezárja az ablakot. Kattintson az ikonra az óra mellett, hogy megmutassa újra, vagy válassza ki a Kilépés az ikon menüből. Ha nincs rendszertálca, zárja ki a Barid."
+
+#. interface
 #: crates/ui-egui/src/open_shared.rs
 #, fuzzy
 msgid "Keep Both"
@@ -7982,12 +8296,6 @@ msgstr "Tartsd meg mindkettőt"
 #, fuzzy
 msgid "Keep Mail Within This Device's Limits"
 msgstr "Levelek megtartása az eszköz korlátain belül"
-
-#. interface
-#: crates/ui-egui/src/backstage.rs
-#, fuzzy
-msgid "Keep Courier running for mail and reminders when you close its window. Click its icon beside the clock to show it again, or choose Quit from the icon's menu. If no system tray is available, closing exits Courier."
-msgstr "A Courier fut a levelek és emlékeztetők, amikor bezárja az ablakot. Kattintson az ikonra az óra mellett, hogy megmutassa újra, vagy válassza ki a Kilépés az ikon menüből. Ha nincs rendszertálca, zárja ki a Courier."
 
 #. command label
 #: crates/engine/src/cmd/rules.rs
@@ -8058,14 +8366,14 @@ msgstr "Tartsd meg ezt."
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "Keep this rule on an account's server: choose which. It then runs there whether Courier is open or not, for that account's mail"
-msgstr "Válassza ki, melyik fiók kiszolgálóján tárolja a szabályt. A szabály akkor is lefut a fiók üzenetein, ha a Courier nincs megnyitva."
+msgid "Keep this rule on an account's server: choose which. It then runs there whether Barid is open or not, for that account's mail"
+msgstr "Válassza ki, melyik fiók kiszolgálóján tárolja a szabályt. A szabály akkor is lefut a fiók üzenetein, ha a Barid nincs megnyitva."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "Keep this rule on the server of {address}: it then runs there whether Courier is open or not, for that account's mail"
-msgstr "Tartsd ezt a szabályt a {address} szerverén: akkor ott fut, hogy Courier nyitva van-e vagy sem, a fiók postafiókjában"
+msgid "Keep this rule on the server of {address}: it then runs there whether Barid is open or not, for that account's mail"
+msgstr "Tartsd ezt a szabályt a {address} szerverén: akkor ott fut, hogy Barid nyitva van-e vagy sem, a fiók postafiókjában"
 
 #. interface
 #: crates/ui-egui/src/updates.rs
@@ -8076,8 +8384,8 @@ msgstr "A változat elmentése"
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
-msgid "Keep waiting, and the switch goes ahead by itself once Courier can reach the server. Or switch without them, if the server can't be reached any more (for example, your organisation has turned IMAP off):"
-msgstr "Várjanak, és a kapcsoló magától megy tovább, amint a Courier eléri a szervert. Vagy kapcsoljanak ki nélkülük, ha a szerver nem érhető el többé (például a szervezetük kikapcsolta IMAPt):"
+msgid "Keep waiting, and the switch goes ahead by itself once Barid can reach the server. Or switch without them, if the server can't be reached any more (for example, your organisation has turned IMAP off):"
+msgstr "Várjanak, és a kapcsoló magától megy tovább, amint a Barid eléri a szervert. Vagy kapcsoljanak ki nélkülük, ha a szerver nem érhető el többé (például a szervezetük kikapcsolta IMAPt):"
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
@@ -8112,8 +8420,8 @@ msgstr "Tárolás helye"
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Kept in the system's credential store, never in the mailbox or its settings. Without it you sign in again each time Courier starts."
-msgstr "A rendszer hiteles boltjában maradt, soha nem a postafiókában vagy annak beállításaiban. Enélkül minden alkalommal újra bejelentkezünk, amikor a Courier elkezdődik."
+msgid "Kept in the system's credential store, never in the mailbox or its settings. Without it you sign in again each time Barid starts."
+msgstr "A rendszer hiteles boltjában maradt, soha nem a postafiókában vagy annak beállításaiban. Enélkül minden alkalommal újra bejelentkezünk, amikor a Barid elkezdődik."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -8125,7 +8433,7 @@ msgstr "A böngésző tárhelyében tárolt, mentett útközben. Nyitott & Expor
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
 msgid "Kept in {path}, saved as you go."
-msgstr "Helye: {path}. A módosításokat a Courier automatikusan menti."
+msgstr "Helye: {path}. A módosításokat a Barid automatikusan menti."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -8556,8 +8864,8 @@ msgstr "A hozzászólók készítik:"
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "Made in another program or on the web, with parts Courier can't show"
-msgstr "Készült egy másik program vagy a weben, alkatrészek Courier nem mutat"
+msgid "Made in another program or on the web, with parts Barid can't show"
+msgstr "Készült egy másik program vagy a weben, alkatrészek Barid nem mutat"
 
 #. android, command label, interface, name, ribbon location
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/MainActivity.kt apps/courier-android/app/src/main/kotlin/work/courier/android/Navigation.kt crates/engine/src/cmd/compose.rs crates/engine/src/cmd/graph_send.rs crates/engine/src/cmd/mail.rs crates/engine/src/cmd/send_later.rs crates/engine/src/cmd/view.rs crates/engine/src/session.rs crates/ui-egui/src/backstage.rs crates/ui-egui/src/lib.rs
@@ -8574,8 +8882,8 @@ msgstr "Az eszközön tartott levelek"
 #. interface
 #: crates/ui-egui/src/close_to_tray.rs
 #, fuzzy
-msgid "Mail and reminders will keep running. To bring the window back, click Courier's system tray icon and choose Show Courier. On Windows, the icon may be under the arrow for hidden icons beside the clock. On macOS, use the menu-bar icon or click Courier in the Dock. Choose Quit Courier from the icon's menu to exit."
-msgstr "A levél és emlékeztetők folyamatosan futnak. Az ablak visszahozásához kattintson a Courier rendszertálca ikonra, és válassza a Show Courier-t. A Windows-on az ikon lehet a nyíl alatt az óra melletti rejtett ikonok számára. A macOS-on használja a menüsáv ikonját, vagy kattintson a Courier gombra a Dock-ban. Válassza a Quit Courier-t az ikon menüjéből a kilépésig."
+msgid "Mail and reminders will keep running. To bring the window back, click Barid's system tray icon and choose Show Barid. On Windows, the icon may be under the arrow for hidden icons beside the clock. On macOS, use the menu-bar icon or click Barid in the Dock. Choose Quit Barid from the icon's menu to exit."
+msgstr "A levél és emlékeztetők folyamatosan futnak. Az ablak visszahozásához kattintson a Barid rendszertálca ikonra, és válassza a Show Barid-t. A Windows-on az ikon lehet a nyíl alatt az óra melletti rejtett ikonok számára. A macOS-on használja a menüsáv ikonját, vagy kattintson a Barid gombra a Dock-ban. Válassza a Quit Barid-t az ikon menüjéből a kilépésig."
 
 #. what a command says
 #: crates/engine/src/io.rs
@@ -8696,314 +9004,6 @@ msgstr "Levél, naptár, emberek és feladatok, a semmiből íródott Rustban."
 #, fuzzy
 msgid "Mail, calendar, people and tasks, written from scratch in Rust. It runs natively on macOS, Windows, Linux and BSD, and in the browser."
 msgstr "Mail, calendar, people and tasks, written from screw in Rust. Ez fut natively on macOS, Windows, Linux and BSD, and the browser."
-
-#. interface
-#: crates/ui-egui/src/graph_switch.rs
-#, fuzzy
-msgid "Courier can now keep {account} in step with Microsoft through Microsoft Graph, the way Outlook on the web does, instead of IMAP. Your folders, flags, categories and drafts then match what you see in Outlook, and your mail keeps coming even where your organisation has turned IMAP off."
-msgstr "Courier most tartsa {account} lépést Microsoft keresztül Microsoft Graph, ahogy az Outlook az interneten csinál, ahelyett, hogy IMAP. A mappák, zászlók, kategóriák és vázlatok majd egyezni, amit látsz az Outlook, és a posta folyamatosan jön, még ott is, ahol a szervezet kikapcsolta IMAP ki."
-
-#. name
-#: crates/engine/src/cmd/rules.rs
-#, fuzzy
-msgid "Courier can't keep this account's rules on its server"
-msgstr "A Courier nem tudja a fiók szabályait a kiszolgálón tárolni"
-
-#. interface
-#: crates/ui-egui/src/account_setup/exchange.rs
-#, fuzzy
-msgid "Courier can't sign in to this server this way yet (it wants Kerberos). Ask your administrator whether it can take a user name and password over an encrypted connection."
-msgstr "A Courier még nem tud bejelentkezni erre a szerverre (a Kerberos-t akarja). Kérdezze meg a rendszergazdát, hogy képes-e felhasználónevet és jelszót felvenni egy titkosított kapcsolaton keresztül."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
-#, fuzzy
-msgid "Courier carries the software below. The Rust libraries of its core are listed with their versions in the source repository."
-msgstr "A Courier az alábbi szoftvereket tartalmazza. A mag Rust-könyvtárai a verziószámukkal együtt a forráskód-tárolóban vannak felsorolva."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-#, fuzzy
-msgid "Courier couldn't open a browser for Microsoft's page."
-msgstr "A Courier nem tudott böngészőt megnyitni a Microsoft oldalához."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-#, fuzzy
-msgid "Courier couldn't open a browser for Microsoft's page. Install or enable a browser, then try again."
-msgstr "A Courier nem tudott böngészőt megnyitni a Microsoft oldalához. Telepítsen vagy engedélyezzen egy böngészőt, majd próbálja újra."
-
-#. interface
-#: crates/ui-egui/src/approval.rs
-#, fuzzy
-msgid "Courier couldn't open your browser for Microsoft's approval page. Copy the message instead: the link in it opens the same page."
-msgstr "Courier nem tudta megnyitni a böngészőt a Microsoft jóváhagyási oldalára. Másold le helyette az üzenetet: a benne lévő link ugyanazt az oldalt nyitja meg."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
-#, fuzzy
-msgid "Courier couldn't save your latest changes yet. It will try again; if the app closes first they may be lost."
-msgstr "A Courier még nem tudta elmenteni a legutóbbi módosításokat. Újra megpróbálja; ha az alkalmazás előbb bezárul, elveszhetnek."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
-#, fuzzy
-msgid "Courier couldn't set aside the saved mailbox it couldn't read, so changes aren't saved this time. Free up space and restart the app."
-msgstr "A Courier nem tudta félretenni az olvashatatlan mentett postafiókot, ezért ezúttal a módosítások nem kerülnek mentésre. Szabadítson fel helyet, és indítsa újra az alkalmazást."
-
-#. what a command says
-#: crates/model/src/mailbox.rs
-#, fuzzy
-msgid "Courier doesn't delete a JMAP account's folders yet: the next Send/Receive would bring them back"
-msgstr "A Courier még nem törli JMAP fiók mappáit: a következő Küldés/fogadó visszahozná őket"
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs
-#, fuzzy
-msgid "Courier doesn't know the settings for this address. The servers below are only a guess made from its domain: check them with your provider or administrator before you connect."
-msgstr "A Courier nem ismeri a cím beállításait. Az alábbi szerverek csak találgatások, melyek a domain-ről származnak: ellenőrizze őket a szolgáltatóval vagy az adminisztrátorral, mielőtt csatlakozna."
-
-#. what a command says
-#: crates/model/src/mailbox.rs
-#, fuzzy
-msgid "Courier doesn't rename or move a JMAP account's folders yet: its server wouldn't be told"
-msgstr "A Courier még nem nevezi át vagy mozgatja át a JMAP fiók mappáit: a szerverét nem mondták el"
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs
-#, fuzzy
-msgid "Courier doesn't support POP yet. Use your provider's IMAP server instead (usually imap.<your domain>, port 993)."
-msgstr "Courier még nem támogatja a POP-t. Használja a szolgáltató IMAP szerverét helyette (általában az imap. < domain>, port 993)."
-
-#. interface
-#: crates/ui-egui/src/software.rs
-#, fuzzy
-msgid "Courier is drawing without the graphics card, which uses a lot of processor time. Installing or updating the graphics driver usually fixes this."
-msgstr "A Courier a grafikus kártya nélkül rajzol, amely sok időt használ a processzorok számára. A grafikus illesztőprogram telepítése vagy frissítése általában ezt javítja."
-
-#. interface
-#: crates/ui-egui/src/ribbon.rs
-#, fuzzy
-msgid "Courier is open source (MIT or Apache-2.0). Every button here runs a command that scripts and agents can run too: see Search Commands."
-msgstr "A Courier nyílt forráskódú (MIT vagy Apache-2.0). Minden gomb olyan parancsot futtat, amit a szkriptek és ügynökök is futhatnak: lásd a Search Commands-ot."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
-#, fuzzy
-msgid "Courier is open source, under the MIT and Apache 2.0 licences."
-msgstr "A Courier nyílt forráskódú, MIT és Apache 2.0 licenc alatt."
-
-#. interface
-#: crates/ui-egui/src/credits.rs
-#, fuzzy
-msgid "Courier is tested on real mail, by people who use it every day and tell us what goes wrong. Thank you."
-msgstr "A Courier fejlesztését azok segítik, akik a saját leveleikkel használják nap mint nap, és jelzik a hibákat. Köszönjük!"
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier is up to date ({version})."
-msgstr "Courier naprakész ({version})."
-
-#. interface
-#: crates/ui-egui/src/open_shared.rs crates/ui-egui/src/shared_permission.rs
-#, fuzzy
-msgid "Courier isn't allowed to read other people's calendars yet."
-msgstr "Courier még nem olvashatja el mások naptárát."
-
-#. interface
-#: crates/ui-egui/src/security.rs
-#, fuzzy
-msgid "Courier keeps at most {n} keys imported here, and has that many: remove one you don't use, then import this one."
-msgstr "Courier tartja a legtöbb {n} kulcsok importált itt, és ennyi: távolítsa el egyet nem használ, majd importálni ezt."
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Courier keeps it in memory until you close the app. It is never written to disk."
-msgstr "Courier tartja emlékezetben, amíg nem zárja be az alkalmazást. Ez soha nem íródott lemezre."
-
-#. interface
-#: crates/ui-egui/src/security.rs
-#, fuzzy
-msgid "Courier keeps the file, still protected by its passphrase, in the system's credential store. Only an ECDSA certificate (P-256 or P-384) is kept this way: an RSA one belongs on a smartcard or token (PKCS#11)."
-msgstr "A Courier a fájlt továbbra is a jelmondata által védett formában tartja a rendszer hiteles boltjában. Csak egy ECDSA tanúsítvány (P-256 vagy P-384) marad így: egy RSA egy okoskártyán vagy zsetononon (PKCS#11) található."
-
-#. interface
-#: crates/ui-egui/src/forms.rs
-#, fuzzy
-msgid "Courier keeps this account's rules on this computer: the rule runs while Courier is open."
-msgstr "A Courier a fiók szabályait ezen a számítógépen tárolja. A szabály akkor fut le, amikor a Courier nyitva van."
-
-#. what a command says
-#: crates/model/src/mailbox.rs crates/model/src/mailbox_bulk.rs
-#, fuzzy
-msgid "Courier moves a JMAP account's mail only between the folders its server has: the next Send/Receive would bring it back"
-msgstr "Courier csak a szerverének mappái között mozgatja a JMAP fiókját: a következő Küldés/fogadó visszahozná"
-
-#. interface
-#: crates/ui-egui/src/auto_replies.rs
-#, fuzzy
-msgid "Courier needs you to sign in again to read your automatic replies: Microsoft's page opens in your browser. Mail and your calendar work as they are meanwhile."
-msgstr "A Courier szeretné, ha újra bejelentkeznél, hogy elolvasd az automatikus válaszaidat: A Microsoft oldala megnyílik a böngésződben. A posta és a naptárad közben is."
-
-#. interface
-#: crates/ui-egui/src/auto_replies.rs
-#, fuzzy
-msgid "Courier needs your permission to change your automatic replies first: File › Info › Ask again."
-msgstr "Courier szüksége van az engedély, hogy változtasson az automatikus válaszok először: Fájl › Info › Kérdezze újra."
-
-#. interface
-#: crates/ui-egui/src/account_setup/help.rs
-#, fuzzy
-msgid "Courier needs your system browser to sign in. You can also use a Google app password."
-msgstr "A Courier-nak szüksége van a rendszerböngészőjére, hogy bejelentkezzen. A Google alkalmazás jelszót is használhatja."
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier now installs its updates itself. Turn this off in File › About."
-msgstr "A Courier mostantól automatikusan telepíti a frissítéseit. Ezt a Fájl › Névjegy alatt kapcsolhatja ki."
-
-#. name
-#: crates/engine/src/cmd/rules.rs
-#, fuzzy
-msgid "Courier reaches this account's rules on the server once it switches to Microsoft Graph"
-msgstr "Courier eléri a fiók szabályait a szerveren, amint átvált a Microsoft Graph-ra"
-
-#. interface
-#: crates/ui-egui/src/security.rs
-#, fuzzy
-msgid "Courier reads the key without its passphrase and keeps the file, still protected by it, in the system's credential store. The key must have a passphrase and sign with Ed25519 or ECDSA; Courier asks for the passphrase when you sign."
-msgstr "Courier a kulcsot jelszó nélkül olvassa, és a fájlt, még mindig védi, a rendszer hiteles boltjában. A kulcsnak lennie kell egy jelszónak és alá kell írnia Ed25519 vagy ECDSA; Kiw kéri a jelszót, amikor aláírja."
-
-#. interface
-#: crates/ui-egui/src/reading/unsubscribe.rs
-#, fuzzy
-msgid "Courier sends {host} the address this list gave for unsubscribing, which may identify you to it, and nothing else: no cookies, no sign-in. Like any connection, it also shows your internet address."
-msgstr "A Courier {host} számára elküldi a lista által a leiratkozáshoz megadott címet, amely azonosíthatja Önt, és semmi mást: sem sütiket, sem bejelentkezést. Mint minden kapcsolat, ez is felfedi az internetcímét."
-
-#. interface
-#: crates/ui-egui/src/opening.rs
-#, fuzzy
-msgid "Courier starts with an empty mailbox and leaves the file as it is."
-msgstr "A Courier üres postafiókával kezdi, és így hagyja el az aktát."
-
-#. interface
-#: crates/ui-egui/src/opening.rs
-#, fuzzy
-msgid "Courier stopped reading it before it was done."
-msgstr "Courier már nem olvassa, mielőtt befejezné."
-
-#. what a command says
-#: crates/engine/src/import_pst.rs
-#, fuzzy
-msgid "Courier stopped reading the .pst file before it was done: what came in is kept"
-msgstr "Courier már nem olvassa a .pst fájlt, mielőtt megtörtént volna: ami bejött, azt megtartják"
-
-#. interface
-#: crates/ui-egui/src/account_setup/exchange.rs
-#, fuzzy
-msgid "Courier tries the usual places for your address."
-msgstr "Courier a szokásos helyeket keresi a címéhez."
-
-#. interface
-#: crates/ui-egui/src/lib.rs
-#, fuzzy
-msgid "Courier was started with {n} thing that isn't a mail link or a file it opens: it was left alone"
-msgid_plural "Courier was started with {n} things that aren't mail links or files it opens: they were left alone"
-msgstr[0] "A Courier indításkor {n} olyan elemet kapott, amelyet nem tud megnyitni. Ezeket nem módosította."
-msgstr[1] "A Courier indításkor {n} olyan elemet kapott, amelyet nem tud megnyitni. Ezeket nem módosította."
-
-#. interface
-#: crates/ui-egui/src/server_sync.rs
-#, fuzzy
-msgid "Courier wasn't allowed to keep this mailbox in step with Outlook: {error}"
-msgstr "A Courier nem kapott engedélyt a postafiók szinkronban tartására az Outlookkal: {error}"
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Courier will have no account afterwards: File › Add Account sets one up again."
-msgstr "Ezután nem marad fiók a Courierban. Újat a Fájl › Fiók hozzáadása menüpontban állíthat be."
-
-#. interface
-#: crates/ui-egui/src/close_to_tray.rs
-#, fuzzy
-msgid "Courier will keep running"
-msgstr "Courier tovább fut"
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Courier will make one appointment called \"Courier connection check\" in the calendar of {account}, a year from today. It reads it back, changes its time twice (the second time said in this computer's time zone), reads it back each time, and deletes it again. Nothing else in your calendar is read or changed, nobody is invited or written to, and no reminder is set. Afterwards you see what the server answered at each step, and whether what was sent is what the server has."
-msgstr "Courier a mai naphoz képest egy \"Courier-kapcsolat ellenőrzés\" nevű időpontot tesz közzé a {account} naptárában. Visszaolvasza, kétszer megváltoztatja az idejét (a második alkalommal a számítógép időzónájában), minden alkalommal visszaolvassa és újra törli. A naptáradban semmi mást nem olvasunk vagy változtatunk, senki sem hív meg vagy írunk, és nincs emlékeztető beállítva. Ezután láthatod, hogy mit válaszolt a szerver minden lépésben, és hogy mi van a kiszolgálón."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-#, fuzzy
-msgid "Courier will read and change the shared mailboxes you have access to. Microsoft's page opens in your browser to ask you."
-msgstr "A Courier olvasni és módosítani fogja azokat a megosztott postafiókokat, amelyekhez hozzáfér. A Microsoft oldala megnyílik a böngészőben, hogy megkérdezze Önt."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-#, fuzzy
-msgid "Courier will read and change your Microsoft To Do lists and tasks. Microsoft's page opens in your browser to ask you. Until you say yes, your tasks stay on this phone."
-msgstr "A Courier olvasni és módosítani fogja a Microsoft To Do listáit és feladatait. A Microsoft oldala megnyílik a böngészőben, hogy megkérdezze Önt. Amíg nem mond igent, a feladatai ezen a telefonon maradnak."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-#, fuzzy
-msgid "Courier will send mail from a shared mailbox, as it or on its behalf. Microsoft's page opens in your browser to ask you."
-msgstr "A Courier megosztott postafiókból fog levelet küldeni, a postafiók nevében vagy annak képviseletében. A Microsoft oldala megnyílik a böngészőben, hogy megkérdezze Önt."
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier {version} didn't start."
-msgstr "Courier {version} nem kezdte el."
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier {version} is available"
-msgstr "Courier {version} elérhető"
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier {version} is available and fixes a security problem"
-msgstr "Courier {version} elérhető és megoldja a biztonsági problémát"
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier {version} wasn't installed: this version is still the one here."
-msgstr "Courier {version} nem volt telepítve: ez a verzió még mindig az egyik itt."
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs
-#, fuzzy
-msgid "Courier's Google Desktop registration is not yet configured for this build."
-msgstr "A Courier Google Desktop regisztrációja még nincs beállítva ehhez az épülethez."
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-#, fuzzy
-msgid "Courier's data has been removed already"
-msgstr "Courier adatait már eltávolították."
-
-#. interface
-#: crates/ui-egui/src/lib.rs
-#, fuzzy
-msgid "Courier's data has been removed: nothing is sent or received"
-msgstr "A Courier adatai eltűntek: nem küldtünk vagy kaptunk semmit"
-
-#. interface
-#: crates/ui-egui/src/security.rs
-#, fuzzy
-msgid "Courier's search for your keys stopped without an answer. Try again."
-msgstr "Courier válasz nélkül megállt a kulcsaid keresése."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs crates/ui-egui/src/folder_properties.rs crates/ui-egui/src/nav.rs
@@ -9368,8 +9368,8 @@ msgstr "Microsoft 365"
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "Microsoft 365 mail is added as a Microsoft account: you sign in on Microsoft's own page in your browser, and Courier never sees your password."
-msgstr "A Microsoft 365 mail Microsoft-fiókként kerül hozzáadásra: beiratkozik a Microsoft saját oldalára a böngészőjében, és Courier soha nem látja a jelszavát."
+msgid "Microsoft 365 mail is added as a Microsoft account: you sign in on Microsoft's own page in your browser, and Barid never sees your password."
+msgstr "A Microsoft 365 mail Microsoft-fiókként kerül hozzáadásra: beiratkozik a Microsoft saját oldalára a böngészőjében, és Barid soha nem látja a jelszavát."
 
 #. command label
 #: crates/ui-egui/src/lib.rs
@@ -9428,8 +9428,8 @@ msgstr "A Microsoft már nem veszi be a bejelentkezést. Jelentkezzen be újra, 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "Microsoft only lets a registered application show its sign-in page, and this build of Courier has no registration of its own yet."
-msgstr "A Microsoft csak regisztrált alkalmazást enged beiratkozási oldalának megjelenítésére, és a Courier felépítésének még nincs saját regisztrációja."
+msgid "Microsoft only lets a registered application show its sign-in page, and this build of Barid has no registration of its own yet."
+msgstr "A Microsoft csak regisztrált alkalmazást enged beiratkozási oldalának megjelenítésére, és a Barid felépítésének még nincs saját regisztrációja."
 
 #. interface
 #: crates/ui-egui/src/shared_mailboxes.rs
@@ -9862,8 +9862,8 @@ msgstr "A címem nincs a Címzett mezőben"
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "My organisation has to approve Courier first: what to do"
-msgstr "A szervezetemnek előbb jóvá kell hagynia a Courier használatát. Mi a teendő?"
+msgid "My organisation has to approve Barid first: what to do"
+msgstr "A szervezetemnek előbb jóvá kell hagynia a Barid használatát. Mi a teendő?"
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -10982,8 +10982,8 @@ msgstr "Ne most."
 #. interface
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
-msgid "Not now: it is installed when you quit Courier."
-msgstr "Most nem. A frissítés a Courier bezárásakor települ."
+msgid "Not now: it is installed when you quit Barid."
+msgstr "Most nem. A frissítés a Barid bezárásakor települ."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -11288,8 +11288,8 @@ msgstr "Be"
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "On Wayland, restart Courier after enabling this option. A reachable X11/XWayland server and a system tray are required."
-msgstr "Wayland alatt a beállítás bekapcsolása után indítsa újra a Courierot. A funkcióhoz elérhető X11/XWayland-kiszolgáló és értesítési terület szükséges."
+msgid "On Wayland, restart Barid after enabling this option. A reachable X11/XWayland server and a system tray are required."
+msgstr "Wayland alatt a beállítás bekapcsolása után indítsa újra a Baridot. A funkcióhoz elérhető X11/XWayland-kiszolgáló és értesítési terület szükséges."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -11541,7 +11541,7 @@ msgstr "Csak a találkozó szervezője tudja megváltoztatni az idejét."
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
 msgid "Only this certificate is trusted, and only for this account. If the server shows another one later, you are asked again."
-msgstr "A jóváhagyás csak erre a tanúsítványra és erre a fiókra vonatkozik. Ha a kiszolgáló később másik tanúsítványt küld, a Courier újra rákérdez."
+msgstr "A jóváhagyás csak erre a tanúsítványra és erre a fiókra vonatkozik. Ha a kiszolgáló később másik tanúsítványt küld, a Barid újra rákérdez."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/CalendarEditor.kt
@@ -11582,8 +11582,8 @@ msgstr "Csak kérésre"
 #. interface
 #: crates/ui-egui/src/alerts.rs
 #, fuzzy
-msgid "Only while Courier isn't the window in front, and only for the Inboxes of your own accounts."
-msgstr "Csak akkor, amikor a Courier ablaka nincs előtérben, és csak a saját fiókok Beérkezett üzenetek mappáihoz."
+msgid "Only while Barid isn't the window in front, and only for the Inboxes of your own accounts."
+msgstr "Csak akkor, amikor a Barid ablaka nincs előtérben, és csak a saját fiókok Beérkezett üzenetek mappáihoz."
 
 #. android, interface, ribbon
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AttachmentsView.kt apps/courier-android/app/src/main/kotlin/work/courier/android/ReadingScreen.kt crates/ui-egui/src/attachment_open.rs crates/ui-egui/src/calendar_view.rs crates/ui-egui/src/dialogs.rs crates/ui-egui/src/reading.rs crates/ui-egui/src/ribbon.rs
@@ -11613,6 +11613,12 @@ msgstr "Megnyitás és exportálás"
 msgid "Open Attachment"
 msgstr "A csatolás megnyitása"
 
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Open Barid's data folder"
+msgstr "A Barid adatmappájának megnyitása"
+
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
 #, fuzzy
@@ -11636,12 +11642,6 @@ msgstr "A párbeszédablak megnyitása"
 #, fuzzy
 msgid "Open Draft"
 msgstr "A tervezet megnyitása"
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-#, fuzzy
-msgid "Open Courier's data folder"
-msgstr "A Courier adatmappájának megnyitása"
 
 #. command label
 #: crates/engine/src/cmd/file.rs crates/ui-egui/src/lib.rs
@@ -11832,8 +11832,8 @@ msgstr "Megnyitotta a {name} naptárát, és csak ezen a számítógépen van a 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
-msgid "Opened with {owner}'s sign-in. It needs Full Access to the mailbox, which your organisation's administrator gives. Microsoft asks you once to let Courier read and change shared mailboxes. What you change in it goes to it. Mail you write in it is from its address, and sending as it needs Send As or Send on Behalf permission: Microsoft asks you once more at your first send."
-msgstr "Megnyitva {owner} bejelentkezéssel. Teljes hozzáférést igényel a postafiókához, amit a szervezet ad. A Microsoft egyszer kéri, hogy hagyja Courier-t olvasni és megváltoztatni a megosztott postafiókákat. Mit változtat meg benne. A levélben a címéről ír, és küld, ahogy kell Küldés As vagy Küldés Befel engedély: A Microsoft az első elküldésekor még egyszer kéri."
+msgid "Opened with {owner}'s sign-in. It needs Full Access to the mailbox, which your organisation's administrator gives. Microsoft asks you once to let Barid read and change shared mailboxes. What you change in it goes to it. Mail you write in it is from its address, and sending as it needs Send As or Send on Behalf permission: Microsoft asks you once more at your first send."
+msgstr "Megnyitva {owner} bejelentkezéssel. Teljes hozzáférést igényel a postafiókához, amit a szervezet ad. A Microsoft egyszer kéri, hogy hagyja Barid-t olvasni és megváltoztatni a megosztott postafiókákat. Mit változtat meg benne. A levélben a címéről ír, és küld, ahogy kell Küldés As vagy Küldés Befel engedély: A Microsoft az első elküldésekor még egyszer kéri."
 
 #. interface
 #: crates/ui-egui/src/attachment_open.rs
@@ -11880,8 +11880,8 @@ msgstr "Megnyitja GitHub oldalát a böngészőjében, kitöltve: ellenőrzi és
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Opens Microsoft's approval page in your browser. Sign in there with an administrator account and accept; Courier carries on by itself."
-msgstr "Megnyitja a Microsoft jóváhagyási oldalát a böngészőben. Jelentkezzen be ott rendszergazdai fiókkal, és fogadja el; a Courier ezután magától folytatja."
+msgid "Opens Microsoft's approval page in your browser. Sign in there with an administrator account and accept; Barid carries on by itself."
+msgstr "Megnyitja a Microsoft jóváhagyási oldalát a böngészőben. Jelentkezzen be ott rendszergazdai fiókkal, és fogadja el; a Barid ezután magától folytatja."
 
 #. interface
 #: crates/ui-egui/src/reading/sharing.rs
@@ -12024,8 +12024,8 @@ msgstr "Az Outlook kedvencei"
 #. interface
 #: crates/ui-egui/src
 #, fuzzy
-msgid "Outlook's Favorites are now read through Microsoft Graph. To show Courier's own instead, turn them off in File › Options."
-msgstr "Az Outlook kedvencei most a Microsoft Graphon keresztül olvashatók. Ha a Courier sajátját szeretnéd megmutatni, kapcsold ki őket a File › Options-ban."
+msgid "Outlook's Favorites are now read through Microsoft Graph. To show Barid's own instead, turn them off in File › Options."
+msgstr "Az Outlook kedvencei most a Microsoft Graphon keresztül olvashatók. Ha a Barid sajátját szeretnéd megmutatni, kapcsold ki őket a File › Options-ban."
 
 #. interface
 #: crates/ui-egui/src/favorites_sync.rs
@@ -12036,8 +12036,8 @@ msgstr "Az Outlook kedvencei ki vannak kapcsolva a Fájlban › Beállítások"
 #. interface
 #: crates/ui-egui/src/nav.rs
 #, fuzzy
-msgid "Outlook's Favorites can't be shown for this account, so the ones kept in Courier are. File › Options can ask again."
-msgstr "Ennél a fióknál az Outlook kedvencei nem érhetők el. A Courier a saját kedvenceit jeleníti meg. A Fájl › Beállítások alatt ismét megpróbálhatja."
+msgid "Outlook's Favorites can't be shown for this account, so the ones kept in Barid are. File › Options can ask again."
+msgstr "Ennél a fióknál az Outlook kedvencei nem érhetők el. A Barid a saját kedvenceit jeleníti meg. A Fájl › Beállítások alatt ismét megpróbálhatja."
 
 #. name
 #: crates/ui-egui/src/account_setup.rs
@@ -12048,8 +12048,8 @@ msgstr "Outlook.com"
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
 #, fuzzy
-msgid "Outlook.com, Hotmail, and Microsoft 365 work or school accounts. You sign in on Microsoft's own page in your browser, so Courier never sees your password."
-msgstr "Outlook.com, Hotmail és Microsoft 365 munkahelyi vagy iskolai fiókok. A böngészőben a Microsoft saját oldalán jelentkezik be, így a Courier soha nem látja a jelszavát."
+msgid "Outlook.com, Hotmail, and Microsoft 365 work or school accounts. You sign in on Microsoft's own page in your browser, so Barid never sees your password."
+msgstr "Outlook.com, Hotmail és Microsoft 365 munkahelyi vagy iskolai fiókok. A böngészőben a Microsoft saját oldalán jelentkezik be, így a Barid soha nem látja a jelszavát."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -12151,7 +12151,7 @@ msgstr "bekezdés"
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
 msgid "Part of the mailbox file is damaged and was left out, so some recent changes may be missing. The file as it was is kept beside it the next time the mailbox is saved."
-msgstr "A postafiókfájl sérült része kimaradt, ezért egyes újabb módosítások hiányozhatnak. A következő mentéskor a Courier megőrzi az eredeti fájlt az új mellett."
+msgstr "A postafiókfájl sérült része kimaradt, ezért egyes újabb módosítások hiányozhatnak. A következő mentéskor a Barid megőrzi az eredeti fájlt az új mellett."
 
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
@@ -12728,7 +12728,7 @@ msgstr "A feladatok elvégzése"
 #: crates/ui-egui/src/calendar_view.rs
 #, fuzzy
 msgid "Put them into the calendar of your account, where Outlook and your other devices have them too. You are asked first."
-msgstr "Az események átkerülnek a fiók naptárába, ahol az Outlookból és a többi eszközről is elérhetők. A Courier előtte megerősítést kér."
+msgstr "Az események átkerülnek a fiók naptárába, ahol az Outlookból és a többi eszközről is elérhetők. A Barid előtte megerősítést kér."
 
 #. interface
 #: crates/ui-egui/src/meeting_dialogs/share.rs
@@ -12745,8 +12745,8 @@ msgstr "Gyors hozzáférés"
 #. interface
 #: crates/ui-egui/src/menubar.rs
 #, fuzzy
-msgid "Quit Courier"
-msgstr "Kilépés Courier"
+msgid "Quit Barid"
+msgstr "Kilépés Barid"
 
 #. command label
 #: crates/engine/src/cmd/followup.rs
@@ -12799,8 +12799,8 @@ msgstr "Olvassa el újra a kedvenceket az Outlook-ból"
 #. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
-msgid "Read with {owner}'s sign-in, for as long as you keep it: the person has to have shared their calendar with you. It is kept on this computer only: it won't appear in Outlook or on your other devices. Microsoft asks you once to let Courier read other people's calendars."
-msgstr "Olvass {owner} bejelentkezésével, amíg megtartod: az illetőnek meg kell osztania a naptárát veled. Csak ezen a számítógépen van tartva: nem jelenik meg az Outlook-ban vagy más eszközein. A Microsoft egyszer megkér, hogy hagyd, hogy Courier olvassa el mások naptárait."
+msgid "Read with {owner}'s sign-in, for as long as you keep it: the person has to have shared their calendar with you. It is kept on this computer only: it won't appear in Outlook or on your other devices. Microsoft asks you once to let Barid read other people's calendars."
+msgstr "Olvass {owner} bejelentkezésével, amíg megtartod: az illetőnek meg kell osztania a naptárát veled. Csak ezen a számítógépen van tartva: nem jelenik meg az Outlook-ban vagy más eszközein. A Microsoft egyszer megkér, hogy hagyd, hogy Barid olvassa el mások naptárait."
 
 #. interface
 #: crates/ui-egui/src/people_view.rs
@@ -13111,6 +13111,24 @@ msgstr "Melléklet eltávolítása"
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
+msgid "Remove Barid's Data"
+msgstr "A Barid adatainak eltávolítása"
+
+#. command label
+#: crates/ui-egui/src/lib.rs
+#, fuzzy
+msgid "Remove Barid's Data from This Computer"
+msgstr "A Barid adatainak eltávolítása ebből a számítógépből"
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Remove Barid's data from this computer…"
+msgstr "Távolítsa el Barid adatait erről a számítógépről…"
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
 msgid "Remove Everything"
 msgstr "Minden eltávolítása"
 
@@ -13135,24 +13153,6 @@ msgstr "Az importált duplikátumok eltávolítása"
 #, fuzzy
 msgid "Remove Link"
 msgstr "A link eltávolítása"
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-#, fuzzy
-msgid "Remove Courier's Data"
-msgstr "A Courier adatainak eltávolítása"
-
-#. command label
-#: crates/ui-egui/src/lib.rs
-#, fuzzy
-msgid "Remove Courier's Data from This Computer"
-msgstr "A Courier adatainak eltávolítása ebből a számítógépből"
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-#, fuzzy
-msgid "Remove Courier's data from this computer…"
-msgstr "Távolítsa el Courier adatait erről a számítógépről…"
 
 #. command label
 #: crates/engine/src/cmd/offline.rs
@@ -13317,8 +13317,8 @@ msgstr "A kivétel eltávolítása"
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Remove your {format} key for {who} from this computer? It is deleted from the system's credential store, and Courier can't sign with it any more. Keep a copy of the file if you may need it again."
-msgstr "Távolítsa el a {format} kulcsot {who} erről a számítógépről? Töröljük a rendszer hiteles boltjából, és Courier nem tud vele többet aláírni. Tartsa meg a fájl egy példányát, ha esetleg szüksége lehet rá újra."
+msgid "Remove your {format} key for {who} from this computer? It is deleted from the system's credential store, and Barid can't sign with it any more. Keep a copy of the file if you may need it again."
+msgstr "Távolítsa el a {format} kulcsot {who} erről a számítógépről? Töröljük a rendszer hiteles boltjából, és Barid nem tud vele többet aláírni. Tartsa meg a fájl egy példányát, ha esetleg szüksége lehet rá újra."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/ComposerScreen.kt
@@ -13335,8 +13335,8 @@ msgstr "Eltávolítja a telefonon tárolt leveleket, naptárakat, névjegyeket �
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "Removing Courier's data isn't available here"
-msgstr "A Courier adatainak eltávolítása nem elérhető itt"
+msgid "Removing Barid's data isn't available here"
+msgstr "A Barid adatainak eltávolítása nem elérhető itt"
 
 #. interface
 #: crates/ui-egui/src/signatures.rs
@@ -13823,14 +13823,14 @@ msgstr "Szabályok futtatása most"
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "Run by Courier as mail arrives, while it is open"
-msgstr "A Courier az üzenet beérkezésekor futtatja, amíg az alkalmazás nyitva van."
+msgid "Run by Barid as mail arrives, while it is open"
+msgstr "A Barid az üzenet beérkezésekor futtatja, amíg az alkalmazás nyitva van."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "Run by the server as mail arrives, whether Courier is open or not"
-msgstr "A szerver futtatása a levél megérkezésekor, akár nyitva van a Courier, akár nem"
+msgid "Run by the server as mail arrives, whether Barid is open or not"
+msgstr "A szerver futtatása a levél megérkezésekor, akár nyitva van a Barid, akár nem"
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -14162,8 +14162,8 @@ msgstr "Adja meg, mit szeretne megnyitni: `message` (üzenet), `event` (esemény
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "Say what went wrong. Courier sends nothing by itself: you check the report and send it."
-msgstr "Courier nem küld semmit magától, te nézd meg a jelentést és küldd el."
+msgid "Say what went wrong. Barid sends nothing by itself: you check the report and send it."
+msgstr "Barid nem küld semmit magától, te nézd meg a jelentést és küldd el."
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
@@ -14204,8 +14204,8 @@ msgstr "Csak akkor mondj igent, ha az ügynököt kéred, és egy üzenetben lé
 #. name
 #: crates/engine/src/sync_driver/favorites.rs
 #, fuzzy
-msgid "Says what you and your organisation's administrator can do, and lets an administrator approve Courier on Microsoft's page from here."
-msgstr "Leírja, mit tehet Ön és mit tehet a szervezet rendszergazdája. Innen megnyitható a Microsoft oldala, ahol a rendszergazda jóváhagyhatja a Courier használatát."
+msgid "Says what you and your organisation's administrator can do, and lets an administrator approve Barid on Microsoft's page from here."
+msgstr "Leírja, mit tehet Ön és mit tehet a szervezet rendszergazdája. Innen megnyitható a Microsoft oldala, ahol a rendszergazda jóváhagyhatja a Barid használatát."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -14894,8 +14894,8 @@ msgstr "Küldés…"
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "Sends the report to the Courier team, as this window shows it."
-msgstr "Elküldi a jelentést a Courier csapatnak, ahogy az ablak mutatja."
+msgid "Sends the report to the Barid team, as this window shows it."
+msgstr "Elküldi a jelentést a Barid csapatnak, ahogy az ablak mutatja."
 
 #. name
 #: crates/ui-egui/src/forms.rs
@@ -14936,8 +14936,8 @@ msgstr "Elküldve"
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "Sent to the Courier team privately. If it's a real problem we may make it public on GitHub, with what you wrote and the diagnostics, so we can track it. Leave out anything private."
-msgstr "A jelentést a Courier csapata bizalmasan kapja meg. Ha követni kell a hibát, a leírást és a diagnosztikai adatokat közzétehetjük a GitHubon. Bizalmas adatot ne adjon meg."
+msgid "Sent to the Barid team privately. If it's a real problem we may make it public on GitHub, with what you wrote and the diagnostics, so we can track it. Leave out anything private."
+msgstr "A jelentést a Barid csapata bizalmasan kapja meg. Ha követni kell a hibát, a leírást és a diagnosztikai adatokat közzétehetjük a GitHubon. Bizalmas adatot ne adjon meg."
 
 #. what a command says
 #: crates/model/src/sync/progress.rs
@@ -15165,6 +15165,12 @@ msgstr "Képzés megjelenítése"
 msgid "Show As"
 msgstr "Megjelenítés állapota"
 
+#. interface
+#: crates/ui-egui/src/menubar.rs
+#, fuzzy
+msgid "Show Barid"
+msgstr "Barid megjelenítése"
+
 #. command label
 #: crates/engine/src/cmd/calendar.rs
 #, fuzzy
@@ -15188,12 +15194,6 @@ msgstr "Közreműködők megjelenítése"
 #, fuzzy
 msgid "Show Gmail's categories under the Inbox"
 msgstr "A Gmail kategóriák megjelenítése a bekeretezett részben"
-
-#. interface
-#: crates/ui-egui/src/menubar.rs
-#, fuzzy
-msgid "Show Courier"
-msgstr "Courier megjelenítése"
 
 #. command label
 #: crates/ui-egui/src/lib.rs
@@ -15490,8 +15490,8 @@ msgstr "Megjeleníti a {path}-t, ami a postafiókát és a beállításokat tart
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "Shows {path}, which holds the mailbox open now, in your file manager. Courier's settings are in a folder of their own."
-msgstr "Megmutatja {path}, amely tartja a postafiókát nyitva most, a fájlkezelő. Courier beállításai a saját mappában."
+msgid "Shows {path}, which holds the mailbox open now, in your file manager. Barid's settings are in a folder of their own."
+msgstr "Megmutatja {path}, amely tartja a postafiókát nyitva most, a fájlkezelő. Barid beállításai a saját mappában."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -15578,32 +15578,32 @@ msgstr "Jelentkezzen be a böngészőjében megnyitott oldalon…"
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Sign in once more to let Courier read and change your mail, send, and show your calendar and contacts through Microsoft."
-msgstr "Jelentkezz be még egyszer, hogy a Courier elolvassa és megváltoztassa a leveleid, elküldje és megmutassa naptáradat és kapcsolataidat a Microsoft-on keresztül."
+msgid "Sign in once more to let Barid read and change your mail, send, and show your calendar and contacts through Microsoft."
+msgstr "Jelentkezz be még egyszer, hogy a Barid elolvassa és megváltoztassa a leveleid, elküldje és megmutassa naptáradat és kapcsolataidat a Microsoft-on keresztül."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Sign in once more to let Courier send through Microsoft and show your calendar and contacts. Mail works without it."
-msgstr "Jelentkezz be még egyszer, hogy a Courier elküldhesse a Microsoft-on keresztül a naptáradat és a kapcsolatodat."
+msgid "Sign in once more to let Barid send through Microsoft and show your calendar and contacts. Mail works without it."
+msgstr "Jelentkezz be még egyszer, hogy a Barid elküldhesse a Microsoft-on keresztül a naptáradat és a kapcsolatodat."
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
 #, fuzzy
-msgid "Sign in once more, so that Courier may read the categories and the working hours your mailbox has. Your calendar works as it is."
-msgstr "Írja be még egyszer, hogy a Courier elolvashassa a kategóriákat és a munkaidőt, amit a postafiókja tartalmaz. A naptára úgy működik, ahogy van."
+msgid "Sign in once more, so that Barid may read the categories and the working hours your mailbox has. Your calendar works as it is."
+msgstr "Írja be még egyszer, hogy a Barid elolvashassa a kategóriákat és a munkaidőt, amit a postafiókja tartalmaz. A naptára úgy működik, ahogy van."
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
 #, fuzzy
-msgid "Sign in once more, so that Courier may show and change your calendar"
-msgstr "Írja be még egyszer, hogy a Courier megmutassa és megváltoztassa a naptárát"
+msgid "Sign in once more, so that Barid may show and change your calendar"
+msgstr "Írja be még egyszer, hogy a Barid megmutassa és megváltoztassa a naptárát"
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "Sign in securely with Google in your browser. Your Google password is never entered in Courier."
-msgstr "Jelentkezzen be a Google-fiókjába a böngészőben. A Google-jelszavát nem kell megadnia a Courier alkalmazásban."
+msgid "Sign in securely with Google in your browser. Your Google password is never entered in Barid."
+msgstr "Jelentkezzen be a Google-fiókjába a böngészőben. A Google-jelszavát nem kell megadnia a Barid alkalmazásban."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
@@ -15650,8 +15650,8 @@ msgstr "Bejelentkezés Microsofttal"
 #. interface
 #: crates/ui-egui/src/favorites_sync.rs crates/ui-egui/src/nav.rs
 #, fuzzy
-msgid "Sign in with Microsoft once more to let Courier read the folders you keep under Favorites in Outlook. They are only read, never changed, and everything else stays as it is."
-msgstr "Jelentkezz be a Microsoft-nál még egyszer, hogy a Courier elolvashassa a kedvencek alatt tartott mappákat az Outlook-ban. Csak olvasnak, sosem változnak, és minden más marad, ahogy van."
+msgid "Sign in with Microsoft once more to let Barid read the folders you keep under Favorites in Outlook. They are only read, never changed, and everything else stays as it is."
+msgstr "Jelentkezz be a Microsoft-nál még egyszer, hogy a Barid elolvashassa a kedvencek alatt tartott mappákat az Outlook-ban. Csak olvasnak, sosem változnak, és minden más marad, ahogy van."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -15716,8 +15716,8 @@ msgstr "Aláírva:"
 #. interface
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
-msgid "Signed in, but Microsoft still won't let Courier read the mail of {account}. Try Send/Receive again later."
-msgstr "Bejelentkezve, de a Microsoft még mindig nem engedi, hogy Courier elolvassa a {account} levelét. Próbálja meg később újra küldeni/elfogadni."
+msgid "Signed in, but Microsoft still won't let Barid read the mail of {account}. Try Send/Receive again later."
+msgstr "Bejelentkezve, de a Microsoft még mindig nem engedi, hogy Barid elolvassa a {account} levelét. Próbálja meg később újra küldeni/elfogadni."
 
 #. interface
 #: crates/ui-egui/src/lib.rs
@@ -15896,8 +15896,8 @@ msgstr "Néhány karakter ebben az üzenetben nem olvasható: a küldő programj
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "Some of it is still there, as listed above. Courier quits when you close this."
-msgstr "Néhány még mindig ott van, ahogy fent is szerepel. Courier kilép, ha bezárod ezt."
+msgid "Some of it is still there, as listed above. Barid quits when you close this."
+msgstr "Néhány még mindig ott van, ahogy fent is szerepel. Barid kilép, ha bezárod ezt."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/ComposerScreen.kt
@@ -16436,8 +16436,8 @@ msgstr "Vedd vissza, hogy ellenőrizted."
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "Take everything Courier keeps here with you when you are done: for a shared or work computer, or before deleting a portable copy."
-msgstr "Vigyen mindent, amit a Courier itt tart magával, amikor végzett: megosztott vagy munkagéphez, vagy mielőtt töröl egy hordozható másolatot."
+msgid "Take everything Barid keeps here with you when you are done: for a shared or work computer, or before deleting a portable copy."
+msgstr "Vigyen mindent, amit a Barid itt tart magával, amikor végzett: megosztott vagy munkagéphez, vagy mielőtt töröl egy hordozható másolatot."
 
 #. interface
 #: crates/ui-egui/src/reading/invitation.rs
@@ -16556,8 +16556,8 @@ msgstr "Teams-értekezlet"
 #. interface
 #: crates/ui-egui/src/chrome.rs
 #, fuzzy
-msgid "Tell Courier's makers what went wrong, on GitHub or by email. You check the report and send it yourself."
-msgstr "Mondd el Courier készítőinek, mi történt rosszul, GitHub-on vagy e-mailben."
+msgid "Tell Barid's makers what went wrong, on GitHub or by email. You check the report and send it yourself."
+msgstr "Mondd el Barid készítőinek, mi történt rosszul, GitHub-on vagy e-mailben."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -16634,8 +16634,8 @@ msgstr "Keresett szöveg"
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "Thank you. The Courier team has it under this reference."
-msgstr "A Courier csapatnak ez a referencia."
+msgid "Thank you. The Barid team has it under this reference."
+msgstr "A Barid csapatnak ez a referencia."
 
 #. interface
 #: crates/ui-egui/src/signatures.rs
@@ -16815,7 +16815,7 @@ msgstr "Ez a beillesztés épp most történt meg, ezért semmi sem lett újra b
 #: crates/mobile/src/jobs.rs crates/mobile/src/sync.rs crates/mobile/src/sync_api.rs
 #, fuzzy
 msgid "That sign-in is for somebody else's mailbox, not this account's. Nothing was kept."
-msgstr "Másik postafiókhoz jelentkezett be. A Courier nem mentette a bejelentkezést."
+msgstr "Másik postafiókhoz jelentkezett be. A Barid nem mentette a bejelentkezést."
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
@@ -16904,8 +16904,8 @@ msgstr "A fiók már nincs meg"
 #. interface
 #: crates/ui-egui/src/approval.rs
 #, fuzzy
-msgid "The account that signed in on Microsoft's page is not an administrator of your organisation, so it could not approve Courier. Copy the message for an administrator instead."
-msgstr "A Microsoft oldalán használt fióknak nincs rendszergazdai jogosultsága, ezért nem hagyhatta jóvá a Courier használatát. Másolja ki a rendszergazdának szóló üzenetet."
+msgid "The account that signed in on Microsoft's page is not an administrator of your organisation, so it could not approve Barid. Copy the message for an administrator instead."
+msgstr "A Microsoft oldalán használt fióknak nincs rendszergazdai jogosultsága, ezért nem hagyhatta jóvá a Barid használatát. Másolja ki a rendszergazdának szóló üzenetet."
 
 #. what a command says
 #: crates/engine/src/cmd/calendar_opened.rs
@@ -17328,8 +17328,8 @@ msgstr "A diagnosztika nem mentett, így GitHub oldala nem nyílt meg. Próbáld
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "The domain {domain} names a server for Exchange's automatic setup (Autodiscover), so this looks like an Exchange server account. Type your password and press Connect: Courier looks for the server and checks the account. Nothing is sent until then."
-msgstr "A domain {domain} névre ad egy szervert Exchange automatikus beállításához (Autodiscover), így ez úgy néz ki, mint egy Exchange szerver fiók. Írja be a jelszavát és nyomja meg a Connect: Courier keresi a szervert és ellenőrzi a fiókot."
+msgid "The domain {domain} names a server for Exchange's automatic setup (Autodiscover), so this looks like an Exchange server account. Type your password and press Connect: Barid looks for the server and checks the account. Nothing is sent until then."
+msgstr "A domain {domain} névre ad egy szervert Exchange automatikus beállításához (Autodiscover), így ez úgy néz ki, mint egy Exchange szerver fiók. Írja be a jelszavát és nyomja meg a Connect: Barid keresi a szervert és ellenőrzi a fiókot."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
@@ -17552,8 +17552,8 @@ msgstr "A feladók listája teljes: távolítsa el néhány fájlban › Beáll�
 #. what a command says
 #: crates/mobile/src/core.rs
 #, fuzzy
-msgid "The list of sign-ins kept on this phone was damaged, so some older sign-ins may still be kept on it. The phone's own settings for Courier let you clear what it keeps."
-msgstr "A telefonon tárolt bejelentkezések listája megsérült, ezért előfordulhat, hogy régebbi bejelentkezések még megvannak. A telefon Courierra vonatkozó beállításaiban törölheti, amit az alkalmazás tárol."
+msgid "The list of sign-ins kept on this phone was damaged, so some older sign-ins may still be kept on it. The phone's own settings for Barid let you clear what it keeps."
+msgstr "A telefonon tárolt bejelentkezések listája megsérült, ezért előfordulhat, hogy régebbi bejelentkezések még megvannak. A telefon Baridra vonatkozó beállításaiban törölheti, amit az alkalmazás tárol."
 
 #. interface
 #: crates/ui-egui/src/reading/unsubscribe.rs
@@ -17678,14 +17678,14 @@ msgstr "Az üzenet már nincs ott."
 #. interface
 #: crates/ui-egui/src/send_later.rs
 #, fuzzy
-msgid "The message waits in your Outbox, where you can change or cancel it. Courier sends it at that time; if Courier isn't running then, it goes the next time it runs."
-msgstr "Az üzenet a Postázandó üzenetek között vár, ahol módosíthatja vagy megszakíthatja. A Courier abban az időpontban elküldi; ha akkor nem fut, a következő futáskor megy."
+msgid "The message waits in your Outbox, where you can change or cancel it. Barid sends it at that time; if Barid isn't running then, it goes the next time it runs."
+msgstr "Az üzenet a Postázandó üzenetek között vár, ahol módosíthatja vagy megszakíthatja. A Barid abban az időpontban elküldi; ha akkor nem fut, a következő futáskor megy."
 
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
 #, fuzzy
-msgid "The message was downloaded before Courier kept the bytes it came as. Check Again downloads them."
-msgstr "Az üzenetet letöltötték, mielőtt Courier megtartotta a bájtokat, amik úgy jöttek, hogy. Ellenőrizze újra letölti őket."
+msgid "The message was downloaded before Barid kept the bytes it came as. Check Again downloads them."
+msgstr "Az üzenetet letöltötték, mielőtt Barid megtartotta a bájtokat, amik úgy jöttek, hogy. Ellenőrizze újra letölti őket."
 
 #. interface
 #: crates/ui-egui/src/opened_message.rs crates/ui-egui/src/windows.rs
@@ -17858,8 +17858,8 @@ msgstr "A kikötő; hagyja üresen a szokásos"
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "The private key in this file isn't encrypted, so Courier doesn't keep it: export it again with its key encrypted (AES), protected by a passphrase."
-msgstr "A fájlban található privát kulcs nincs titkosítva, így a Courier nem tartja meg: exportálja újra a titkosított kulcsával (AES), amelyet egy jelszó véd."
+msgid "The private key in this file isn't encrypted, so Barid doesn't keep it: export it again with its key encrypted (AES), protected by a passphrase."
+msgstr "A fájlban található privát kulcs nincs titkosítva, így a Barid nem tartja meg: exportálja újra a titkosított kulcsával (AES), amelyet egy jelszó véd."
 
 #. interface
 #: crates/ui-egui/src/meeting_dialogs.rs
@@ -17924,8 +17924,8 @@ msgstr "A riport nem működik, próbáld meg később, vagy nyisd ki GitHub-on.
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "The report service's answer wasn't one Courier understands, so the report may have arrived. Try again later, or open it on GitHub."
-msgstr "A jelentés nem Courier által értett válasz volt, tehát a jelentés talán megérkezett. Próbálja meg később, vagy nyissa ki a GitHub."
+msgid "The report service's answer wasn't one Barid understands, so the report may have arrived. Try again later, or open it on GitHub."
+msgstr "A jelentés nem Barid által értett válasz volt, tehát a jelentés talán megérkezett. Próbálja meg később, vagy nyissa ki a GitHub."
 
 #. what a command says
 #: crates/engine/src/cmd/rules.rs
@@ -17954,8 +17954,8 @@ msgstr "A küldött szabályokat nem lehetett megjegyezni: {error}"
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
-msgid "The same page asks to read and send from the shared mailboxes you have access to and to read the calendars shared with you, so that Courier doesn't have to ask again."
-msgstr "Ugyanez az oldal kéri a hozzáférhető megosztott postafiókok olvasását és az azokból való küldést, valamint az Önnel megosztott naptárak olvasását, hogy a Couriernak ne kelljen újra kérdeznie."
+msgid "The same page asks to read and send from the shared mailboxes you have access to and to read the calendars shared with you, so that Barid doesn't have to ask again."
+msgstr "Ugyanez az oldal kéri a hozzáférhető megosztott postafiókok olvasását és az azokból való küldést, valamint az Önnel megosztott naptárak olvasását, hogy a Baridnak ne kelljen újra kérdeznie."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
@@ -18140,8 +18140,8 @@ msgstr "A szerver vagy a szervezet nem adta meg a beállításokat. Kérje meg a
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "The server sent the setup somewhere that isn't encrypted, which Courier never follows. Type the server's address in Server settings."
-msgstr "A szerver olyan helyre küldte a beállítást, ahol nincs titkosítva, amit a Courier soha nem követ. Írja be a szerver címét a szerver beállításaiban."
+msgid "The server sent the setup somewhere that isn't encrypted, which Barid never follows. Type the server's address in Server settings."
+msgstr "A szerver olyan helyre küldte a beállítást, ahol nincs titkosítva, amit a Barid soha nem követ. Írja be a szerver címét a szerver beállításaiban."
 
 #. interface
 #: crates/ui-egui/src/ews_setup.rs
@@ -18194,20 +18194,20 @@ msgstr "A szerver tanúsítványa megváltozott"
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "The server's certificate has expired, so Courier won't connect to it. Ask your administrator to renew it."
-msgstr "A szerver tanúsítványa lejárt, így Courier nem fog csatlakozni hozzá. Kérje meg az adminisztrátort, hogy újítsa meg."
+msgid "The server's certificate has expired, so Barid won't connect to it. Ask your administrator to renew it."
+msgstr "A szerver tanúsítványa lejárt, így Barid nem fog csatlakozni hozzá. Kérje meg az adminisztrátort, hogy újítsa meg."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "The server's certificate is for another server's name, so Courier won't connect to it. Check the address in Server settings."
-msgstr "A szerver tanúsítványa egy másik szerver nevére szól, így a Courier nem csatlakozik hozzá. Ellenőrizze a címet a szerver beállításaiban."
+msgid "The server's certificate is for another server's name, so Barid won't connect to it. Check the address in Server settings."
+msgstr "A szerver tanúsítványa egy másik szerver nevére szól, így a Barid nem csatlakozik hozzá. Ellenőrizze a címet a szerver beállításaiban."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "The server's certificate isn't valid yet, so Courier won't connect to it. Check this computer's date and time, or ask your administrator."
-msgstr "A szerver tanúsítványa még nem érvényes, így a Courier nem csatlakozik hozzá. Ellenőrizze a számítógép dátumát és idejét, vagy kérdezze meg a rendszergazdát."
+msgid "The server's certificate isn't valid yet, so Barid won't connect to it. Check this computer's date and time, or ask your administrator."
+msgstr "A szerver tanúsítványa még nem érvényes, így a Barid nem csatlakozik hozzá. Ellenőrizze a számítógép dátumát és idejét, vagy kérdezze meg a rendszergazdát."
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -18345,7 +18345,7 @@ msgstr "A bejelentkezési oldalt nem lehetett megnyitni."
 #: crates/ui-egui/src/shared_mailboxes.rs
 #, fuzzy
 msgid "The sign-in to {address} waiting in your browser was stopped so the shared mailbox could be read. Send/Receive will ask you to sign in again."
-msgstr "A Courier megszakította a böngészőben függő bejelentkezést ehhez a fiókhoz: {address}. Ez tette lehetővé a megosztott postafiók olvasását. A Küldés/fogadás újra bejelentkezést kér."
+msgstr "A Barid megszakította a böngészőben függő bejelentkezést ehhez a fiókhoz: {address}. Ez tette lehetővé a megosztott postafiók olvasását. A Küldés/fogadás újra bejelentkezést kér."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
@@ -18433,8 +18433,8 @@ msgstr "A kezdethez és a befejezéshez időpont szükséges"
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
-msgid "The switch of {account} to Microsoft Graph waits until Courier can reach the server."
-msgstr "A {account} Microsoft Graph-ra történő váltása addig vár, amíg Courier el nem éri a szervert."
+msgid "The switch of {account} to Microsoft Graph waits until Barid can reach the server."
+msgstr "A {account} Microsoft Graph-ra történő váltása addig vár, amíg Barid el nem éri a szervert."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
@@ -18469,8 +18469,8 @@ msgstr "A feladatokat nem sikerült beolvasni."
 #. interface
 #: crates/ui-egui/src/calendar_sync.rs
 #, fuzzy
-msgid "The test appointment (\"Courier connection check\", a year from today) could not be deleted: please delete it in the calendar. Nothing else was read or changed."
-msgstr "A tesztet (\"Courier kapcsolat ellenőrzése,\" egy év mához képest) nem sikerült törölni: törölje a naptárban. Semmi mást nem olvastunk vagy változtattunk."
+msgid "The test appointment (\"Barid connection check\", a year from today) could not be deleted: please delete it in the calendar. Nothing else was read or changed."
+msgstr "A tesztet (\"Barid kapcsolat ellenőrzése,\" egy év mához képest) nem sikerült törölni: törölje a naptárban. Semmi mást nem olvastunk vagy változtattunk."
 
 #. interface
 #: crates/ui-egui/src/calendar_sync.rs
@@ -18583,8 +18583,8 @@ msgstr "Nincs ilyen fiók"
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
 #, fuzzy
-msgid "There's more in this Digital signature than Courier checks for one message."
-msgstr "Több van ebben a digitális aláírásban, mint Courier egy üzenetért."
+msgid "There's more in this Digital signature than Barid checks for one message."
+msgstr "Több van ebben a digitális aláírásban, mint Barid egy üzenetért."
 
 #. interface
 #: crates/ui-egui/src/open_shared.rs
@@ -18697,8 +18697,8 @@ msgstr "Ez a fiók nem használja a Google-bejelentkezést."
 #. what a command says
 #: crates/engine/src/cmd/unsubscribe.rs
 #, fuzzy
-msgid "This account doesn't send mail from Courier, so it can't unsubscribe by mail."
-msgstr "Ez a fiók nem küld levelet a Courierból, ezért nem tud levélben leiratkozni."
+msgid "This account doesn't send mail from Barid, so it can't unsubscribe by mail."
+msgstr "Ez a fiók nem küld levelet a Baridból, ezért nem tud levélben leiratkozni."
 
 #. interface
 #: crates/ui-egui/src/approval.rs crates/ui-egui/src/calendar_sync.rs crates/ui-egui/src/favorites_sync.rs crates/ui-egui/src/lib.rs
@@ -18757,8 +18757,8 @@ msgstr "Ez a fiók már nem használ alkalmazás jelszót"
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "This account was added by a newer version of Courier. This version keeps it as it is and doesn't send or receive with it: use the newer version for that, and to change its settings."
-msgstr "Ezt a fiókot a Courier újabb verziója adta hozzá. Ez a verzió megtartja, ahogy van, és nem küldi el vagy fogadja el vele: használja az újabb verziót erre, és változtassa meg a beállításokat."
+msgid "This account was added by a newer version of Barid. This version keeps it as it is and doesn't send or receive with it: use the newer version for that, and to change its settings."
+msgstr "Ezt a fiókot a Barid újabb verziója adta hozzá. Ez a verzió megtartja, ahogy van, és nem küldi el vagy fogadja el vele: használja az újabb verziót erre, és változtassa meg a beállításokat."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -18775,8 +18775,8 @@ msgstr "Ezt a fiókot a Google bejelentkezése közben törölték."
 #. what a command says
 #: crates/engine/src/cmd/folder.rs
 #, fuzzy
-msgid "This account's Favorites come from Outlook and are changed there (File › Options can show the ones kept in Courier instead)"
-msgstr "A fiók kedvencei az Outlookból származnak, és ott módosíthatók. A Fájl › Beállítások alatt válthat a Courier saját kedvenceire."
+msgid "This account's Favorites come from Outlook and are changed there (File › Options can show the ones kept in Barid instead)"
+msgstr "A fiók kedvencei az Outlookból származnak, és ott módosíthatók. A Fájl › Beállítások alatt válthat a Barid saját kedvenceire."
 
 #. interface
 #: crates/ui-egui/src/calendar_sync.rs
@@ -18830,7 +18830,7 @@ msgstr "Ez a konstrukció nem tud csatlakozni a levelező szerverekhez (a böng�
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
 msgid "This build can't connect to mail servers, so the settings were kept without being tried. Bring mail in with File › Import, or use the desktop app."
-msgstr "A Courier ezen verziója nem tud levelezési kiszolgálókhoz csatlakozni, ezért a beállításokat ellenőrzés nélkül mentette. A Fájl › Importálás menüpontban behozhatja a leveleit, vagy használhatja az asztali alkalmazást."
+msgstr "A Barid ezen verziója nem tud levelezési kiszolgálókhoz csatlakozni, ezért a beállításokat ellenőrzés nélkül mentette. A Fájl › Importálás menüpontban behozhatja a leveleit, vagy használhatja az asztali alkalmazást."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -18872,7 +18872,7 @@ msgstr "Ez a ház nem tud semmit sem keresni. Írja be a szerver címét a kiszo
 #: crates/ui-egui/src/favorites_sync.rs
 #, fuzzy
 msgid "This build can't make a link for an administrator."
-msgstr "A Courier ezen verziója nem tud hivatkozást létrehozni a rendszergazda számára."
+msgstr "A Barid ezen verziója nem tud hivatkozást létrehozni a rendszergazda számára."
 
 #. interface
 #: crates/ui-egui/src/approval.rs
@@ -18884,13 +18884,13 @@ msgstr "Ez a felépítés nem nyithatja meg a Microsoft jóváhagyási oldalát.
 #: crates/ui-egui/src/calendar_sync.rs
 #, fuzzy
 msgid "This build can't reach the account's calendar."
-msgstr "A Courier ezen verziója nem tudja elérni a fiók naptárát."
+msgstr "A Barid ezen verziója nem tudja elérni a fiók naptárát."
 
 #. interface
 #: crates/ui-egui/src/favorites_sync.rs
 #, fuzzy
 msgid "This build can't reach the account's server."
-msgstr "A Courier ezen verziója nem tudja elérni a fiók kiszolgálóját."
+msgstr "A Barid ezen verziója nem tudja elérni a fiók kiszolgálóját."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -18914,7 +18914,7 @@ msgstr "Ez a build nem tud egy kattintással leiratkozni."
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
 msgid "This build doesn't check for new versions."
-msgstr "A Courier ezen verziója nem keres frissítéseket."
+msgstr "A Barid ezen verziója nem keres frissítéseket."
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
@@ -18943,8 +18943,8 @@ msgstr "Ez a kategória a kiszolgálón tárolt naptárak több eseményén szer
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "This certificate's key is of a kind Courier doesn't use: only ECDSA on P-256 or P-384 is imported here."
-msgstr "A tanúsítvány kulcsa olyan fajta, amit a Courier nem használ: csak a P-256 vagy P-384 ECDSA-t importálják ide."
+msgid "This certificate's key is of a kind Barid doesn't use: only ECDSA on P-256 or P-384 is imported here."
+msgstr "A tanúsítvány kulcsa olyan fajta, amit a Barid nem használ: csak a P-256 vagy P-384 ECDSA-t importálják ide."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
@@ -18979,14 +18979,14 @@ msgstr "Ezt a kapcsolatot véglegesen törölni fogják."
 #. interface
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
-msgid "This copy of Courier doesn't update itself."
-msgstr "A Courier másolata nem frissül magától."
+msgid "This copy of Barid doesn't update itself."
+msgstr "A Barid másolata nem frissül magától."
 
 #. interface
 #: crates/ui-egui/src/attachment_open.rs
 #, fuzzy
-msgid "This copy of Courier runs in a Flatpak sandbox, where it can't make sure that a file of this kind opens with the right program. Save it with Save As and open it yourself."
-msgstr "A Courier e példánya Flatpak homokozóban fut, ahol nem tudja biztosítani, hogy az ilyen fájl a megfelelő programmal nyíljon meg. Mentse a Mentés másként paranccsal, és nyissa meg saját maga."
+msgid "This copy of Barid runs in a Flatpak sandbox, where it can't make sure that a file of this kind opens with the right program. Save it with Save As and open it yourself."
+msgstr "A Barid e példánya Flatpak homokozóban fut, ahol nem tudja biztosítani, hogy az ilyen fájl a megfelelő programmal nyíljon meg. Mentse a Mentés másként paranccsal, és nyissa meg saját maga."
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -19131,14 +19131,14 @@ msgstr "Ez csak a {day} előfordulásáról szól."
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "This is an RSA certificate, which Courier doesn't use by itself on this system: put it on a smartcard or token (PKCS#11), where Courier finds it."
-msgstr "Ez egy RSA tanúsítvány, amelyet a Courier nem használ önmagában ezen a rendszeren: tegye egy okoslapra vagy zsetonra (PKCS#11), ahol Courier megtalálja."
+msgid "This is an RSA certificate, which Barid doesn't use by itself on this system: put it on a smartcard or token (PKCS#11), where Barid finds it."
+msgstr "Ez egy RSA tanúsítvány, amelyet a Barid nem használ önmagában ezen a rendszeren: tegye egy okoslapra vagy zsetonra (PKCS#11), ahol Barid megtalálja."
 
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "This is an RSA key, which Courier doesn't use by itself: keep it in GnuPG, whose agent Courier signs with, and leave it out of here."
-msgstr "Ez egy RSA kulcs, amit Courier nem használ önmagában: tartsa GnuPG-ben, akinek az ügynöke Courier jelét adja, és hagyja ki innen."
+msgid "This is an RSA key, which Barid doesn't use by itself: keep it in GnuPG, whose agent Barid signs with, and leave it out of here."
+msgstr "Ez egy RSA kulcs, amit Barid nem használ önmagában: tartsa GnuPG-ben, akinek az ügynöke Barid jelét adja, és hagyja ki innen."
 
 #. what a command says
 #: crates/engine/src/cmd/calendar/invitation.rs
@@ -19197,14 +19197,14 @@ msgstr "Ez a kulcs nem tudja digitális aláírásokat készíteni: egyik kulcsa
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "This key has no passphrase, so Courier doesn't keep it. Add one in GnuPG (gpg --edit-key <key>, then passwd) and import it again."
-msgstr "Ez a kulcs nincs jelmondat, így a Courier nem tartja meg. Adj hozzá egyet a GnuPG-be (gpg --edit-key <key>, majd passwd), majd importáld újra."
+msgid "This key has no passphrase, so Barid doesn't keep it. Add one in GnuPG (gpg --edit-key <key>, then passwd) and import it again."
+msgstr "Ez a kulcs nincs jelmondat, így a Barid nem tartja meg. Adj hozzá egyet a GnuPG-be (gpg --edit-key <key>, majd passwd), majd importáld újra."
 
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "This key signs with an algorithm Courier doesn't use: only Ed25519 and ECDSA keys are imported here."
-msgstr "Ez a kulcsjelek algoritmus Courier nem használja: csak Ed25519 és ECDSA kulcsok importálják ide."
+msgid "This key signs with an algorithm Barid doesn't use: only Ed25519 and ECDSA keys are imported here."
+msgstr "Ez a kulcsjelek algoritmus Barid nem használja: csak Ed25519 és ECDSA kulcsok importálják ide."
 
 #. what a command says
 #: crates/mobile/src/sync.rs
@@ -19383,10 +19383,10 @@ msgstr "Ez az üzenet figyelmeztetést kapott a feladójáról: leiratkozás hel
 #. interface
 #: crates/ui-egui/src/send_warnings.rs
 #, fuzzy
-msgid "This message has more recipients than Courier checks: only the first one was looked at."
-msgid_plural "This message has more recipients than Courier checks: only the first {n} were looked at."
-msgstr[0] "Ennek a levélnek több címzettje van, mint amennyit a Courier ellenőriz: csak az elsőt vizsgálta meg."
-msgstr[1] "Ennek a levélnek több címzettje van, mint amennyit a Courier ellenőriz: csak az első {n} címzettet vizsgálta meg."
+msgid "This message has more recipients than Barid checks: only the first one was looked at."
+msgid_plural "This message has more recipients than Barid checks: only the first {n} were looked at."
+msgstr[0] "Ennek a levélnek több címzettje van, mint amennyit a Barid ellenőriz: csak az elsőt vizsgálta meg."
+msgstr[1] "Ennek a levélnek több címzettje van, mint amennyit a Barid ellenőriz: csak az első {n} címzettet vizsgálta meg."
 
 #. interface
 #: crates/ui-egui/src/reading/view.rs
@@ -19398,7 +19398,7 @@ msgstr "Ez az üzenet nem ír."
 #: crates/ui-egui/src/reading/remote.rs
 #, fuzzy
 msgid "This message has pictures on the web. This build can't download them."
-msgstr "Az üzenet webes képeket tartalmaz. A Courier ezen verziója nem tudja letölteni őket."
+msgstr "Az üzenet webes képeket tartalmaz. A Barid ezen verziója nem tudja letölteni őket."
 
 #. interface
 #: crates/ui-egui/src/reading.rs
@@ -19445,8 +19445,8 @@ msgstr "Ez az üzenet még nincs rajta a számítógépen, le fog tölteni, ha m
 #. interface
 #: crates/ui-egui/src/reading/warnings.rs
 #, fuzzy
-msgid "This message lays itself out in more ways than Courier could check, so a link in one of them may go somewhere other than its text says."
-msgstr "Ez az üzenet többféleképpen is kimutatkozik, mint amit Courier ellenőrizhetett, így az egyikben lévő link máshová is elmehet, mint a szövegében."
+msgid "This message lays itself out in more ways than Barid could check, so a link in one of them may go somewhere other than its text says."
+msgstr "Ez az üzenet többféleképpen is kimutatkozik, mint amit Barid ellenőrizhetett, így az egyikben lévő link máshová is elmehet, mint a szövegében."
 
 #. interface
 #: crates/ui-egui/src/reading/warnings.rs
@@ -19557,8 +19557,8 @@ msgstr "Ezt a képet letöltötték, de nem lehet megmutatni."
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "This removes everything Courier keeps on this computer: every account's mail, attachments, contacts, calendar and settings, the sign-ins remembered in the system's credential store, downloaded pictures, opened attachments and logs."
-msgstr "Ez eltávolít mindent, amit a Courier a számítógépen tart: minden fiók levele, mellékletei, kapcsolatai, naptár és beállítások, a rendszer hiteles boltjában található bejelentkezések, letöltött képek, megnyitott mellékletek és naplók."
+msgid "This removes everything Barid keeps on this computer: every account's mail, attachments, contacts, calendar and settings, the sign-ins remembered in the system's credential store, downloaded pictures, opened attachments and logs."
+msgstr "Ez eltávolít mindent, amit a Barid a számítógépen tart: minden fiók levele, mellékletei, kapcsolatai, naptár és beállítások, a rendszer hiteles boltjában található bejelentkezések, letöltött képek, megnyitott mellékletek és naplók."
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
@@ -19569,8 +19569,8 @@ msgstr "Ez a jelentés túl hosszú ahhoz, hogy elküldjük: lerövidítse az Ö
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "This rule can't be kept on the server: {why}. It runs on this computer, while Courier is open."
-msgstr "Ez a szabály nem tartható a szerveren: {why}. Ezen a számítógépen fut, amíg Courier nyitva van."
+msgid "This rule can't be kept on the server: {why}. It runs on this computer, while Barid is open."
+msgstr "Ez a szabály nem tartható a szerveren: {why}. Ezen a számítógépen fut, amíg Barid nyitva van."
 
 #. what a command says
 #: crates/engine/src/cmd/calendar.rs
@@ -19599,14 +19599,14 @@ msgstr "Ez az aláírás képet vagy saját elrendezést tartalmaz. Módosítsa 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
 #, fuzzy
-msgid "This sync needs about {needed}. This phone has {free} free, and Courier keeps some room for the phone to go on working. Sync anyway?"
-msgstr "Ehhez a szinkronizáláshoz körülbelül {needed} kell. A telefonon {free} szabad hely van, és a Courier hagy némi helyet, hogy a telefon tovább működhessen. Szinkronizál mégis?"
+msgid "This sync needs about {needed}. This phone has {free} free, and Barid keeps some room for the phone to go on working. Sync anyway?"
+msgstr "Ehhez a szinkronizáláshoz körülbelül {needed} kell. A telefonon {free} szabad hely van, és a Barid hagy némi helyet, hogy a telefon tovább működhessen. Szinkronizál mégis?"
 
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "This system has no place Courier knows for S/MIME certificates with a private key."
-msgstr "Ennek a rendszernek nincs helye, ahol Courier ismerné a S/MIME tanúsítványokat, magánkulcsokkal."
+msgid "This system has no place Barid knows for S/MIME certificates with a private key."
+msgstr "Ennek a rendszernek nincs helye, ahol Barid ismerné a S/MIME tanúsítványokat, magánkulcsokkal."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/TaskDraft.kt
@@ -19617,8 +19617,8 @@ msgstr "Ezt a feladatot nem sikerült beolvasni."
 #. interface
 #: crates/ui-egui/src/address_book.rs
 #, fuzzy
-msgid "This version of Courier can't search an address list"
-msgstr "A Courier ezen verziója nem tud címlistában keresni"
+msgid "This version of Barid can't search an address list"
+msgstr "A Barid ezen verziója nem tud címlistában keresni"
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
@@ -19780,11 +19780,11 @@ msgstr "Ha szeretne hozzáadni egy másik Google címet, menjen vissza és indí
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To keep the automatic replies of {address} in step with Outlook, Courier needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the automatic replies of {address} in step with Outlook, Barid needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, your automatic replies aren't changed."
 msgstr ""
-"Ahhoz, hogy a(z) {address} automatikus válaszait szinkronban tartsa az Outlookkal, a Couriernak engedélyre van szüksége a postafiók beállításainak módosításához. A Microsoft oldala megnyílik a böngészőben, hogy egyszer megkérdezze Önt.\n"
+"Ahhoz, hogy a(z) {address} automatikus válaszait szinkronban tartsa az Outlookkal, a Baridnak engedélyre van szüksége a postafiók beállításainak módosításához. A Microsoft oldala megnyílik a böngészőben, hogy egyszer megkérdezze Önt.\n"
 "\n"
 "Amíg nem engedélyezi, az automatikus válaszok nem módosulnak."
 
@@ -19792,11 +19792,11 @@ msgstr ""
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To keep the rules, automatic replies and categories of {address} in step with Outlook, Courier needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the rules, automatic replies and categories of {address} in step with Outlook, Barid needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, rules stay on this computer and nothing of them is sent to Microsoft, your automatic replies aren't changed, and the categories of this mailbox can't be changed here."
 msgstr ""
-"Ahhoz, hogy a(z) {address} szabályait, automatikus válaszait és kategóriáit szinkronban tartsa az Outlookkal, a Couriernak engedélyre van szüksége a postafiók beállításainak módosításához. A Microsoft oldala megnyílik a böngészőben, hogy egyszer megkérdezze Önt.\n"
+"Ahhoz, hogy a(z) {address} szabályait, automatikus válaszait és kategóriáit szinkronban tartsa az Outlookkal, a Baridnak engedélyre van szüksége a postafiók beállításainak módosításához. A Microsoft oldala megnyílik a böngészőben, hogy egyszer megkérdezze Önt.\n"
 "\n"
 "Amíg nem engedélyezi, a szabályok ezen a számítógépen maradnak, és semmi sem jut el belőlük a Microsofthoz, az automatikus válaszok nem módosulnak, és a postafiók kategóriái itt nem módosíthatók."
 
@@ -19804,11 +19804,11 @@ msgstr ""
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To keep the tasks and automatic replies of {address} in step with Outlook, Courier needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the tasks and automatic replies of {address} in step with Outlook, Barid needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, tasks stay on this computer and nothing of them is sent to Microsoft, and your automatic replies aren't changed."
 msgstr ""
-"Ahhoz, hogy a(z) {address} feladatait és automatikus válaszait szinkronban tartsa az Outlookkal, a Couriernak engedélyre van szüksége a To Do listák és a postafiók beállításainak módosításához. A Microsoft oldala megnyílik a böngészőben, hogy egyszer megkérdezze Önt.\n"
+"Ahhoz, hogy a(z) {address} feladatait és automatikus válaszait szinkronban tartsa az Outlookkal, a Baridnak engedélyre van szüksége a To Do listák és a postafiók beállításainak módosításához. A Microsoft oldala megnyílik a böngészőben, hogy egyszer megkérdezze Önt.\n"
 "\n"
 "Amíg nem engedélyezi, a feladatok ezen a számítógépen maradnak, és semmi sem jut el belőlük a Microsofthoz, az automatikus válaszok pedig nem módosulnak."
 
@@ -19816,11 +19816,11 @@ msgstr ""
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To keep the tasks of {address} in step with Microsoft To Do, Courier needs your permission to read and change your To Do lists and tasks. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the tasks of {address} in step with Microsoft To Do, Barid needs your permission to read and change your To Do lists and tasks. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, tasks stay on this computer and nothing of them is sent to Microsoft."
 msgstr ""
-"Ahhoz, hogy a {address} feladatait lépést tarthasson a Microsoft To Do-val, a Courier-nak szüksége van az engedélyére, hogy elolvassa és megváltoztassa a To Do listáit és feladatait.\n"
+"Ahhoz, hogy a {address} feladatait lépést tarthasson a Microsoft To Do-val, a Barid-nak szüksége van az engedélyére, hogy elolvassa és megváltoztassa a To Do listáit és feladatait.\n"
 "\n"
 "A Microsoft oldala egyszer megnyílik a böngészőjében, hogy kérje Önt. Amíg nem engedi, a feladatok ezen a számítógépen maradnak, és semmi sem kerül a Microsoftba."
 
@@ -19828,11 +19828,11 @@ msgstr ""
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To keep the tasks, rules, automatic replies and categories of {address} in step with Outlook, Courier needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the tasks, rules, automatic replies and categories of {address} in step with Outlook, Barid needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, tasks and rules stay on this computer and nothing of them is sent to Microsoft, your automatic replies aren't changed, and the categories of this mailbox can't be changed here."
 msgstr ""
-"Ahhoz, hogy a(z) {address} feladatait, szabályait, automatikus válaszait és kategóriáit szinkronban tartsa az Outlookkal, a Couriernak engedélyre van szüksége a To Do listák és a postafiók beállításainak módosításához. A Microsoft oldala megnyílik a böngészőben, hogy egyszer megkérdezze Önt.\n"
+"Ahhoz, hogy a(z) {address} feladatait, szabályait, automatikus válaszait és kategóriáit szinkronban tartsa az Outlookkal, a Baridnak engedélyre van szüksége a To Do listák és a postafiók beállításainak módosításához. A Microsoft oldala megnyílik a böngészőben, hogy egyszer megkérdezze Önt.\n"
 "\n"
 "Amíg nem engedélyezi, a feladatok és a szabályok ezen a számítógépen maradnak, és semmi sem jut el belőlük a Microsofthoz, az automatikus válaszok nem módosulnak, és a postafiók kategóriái itt nem módosíthatók."
 
@@ -19845,18 +19845,18 @@ msgstr "Nekem"
 #. interface
 #: crates/ui-egui/src/attachment_open.rs
 #, fuzzy
-msgid "To open an attachment, Courier first asks the desktop what kind of file it is, and neither gio (from GLib) nor kmimetypefinder (from KDE) is installed. Install one of them, or save the attachment with Save As."
-msgstr "A melléklet megnyitása előtt a Courier megkérdezi az asztali környezettől, milyen fájlról van szó, de sem a gio (a GLib része), sem a kmimetypefinder (a KDE része) nincs telepítve. Telepítse valamelyiket, vagy mentse a mellékletet a Mentés másként paranccsal."
+msgid "To open an attachment, Barid first asks the desktop what kind of file it is, and neither gio (from GLib) nor kmimetypefinder (from KDE) is installed. Install one of them, or save the attachment with Save As."
+msgstr "A melléklet megnyitása előtt a Barid megkérdezi az asztali környezettől, milyen fájlról van szó, de sem a gio (a GLib része), sem a kmimetypefinder (a KDE része) nincs telepítve. Telepítse valamelyiket, vagy mentse a mellékletet a Mentés másként paranccsal."
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To read and send from the shared mailboxes you open with {address}, and to show the calendars shared with you, Courier needs your permission. Microsoft's page opens in your browser to ask you, once, for everything Courier uses that you haven't allowed yet.\n"
+"To read and send from the shared mailboxes you open with {address}, and to show the calendars shared with you, Barid needs your permission. Microsoft's page opens in your browser to ask you, once, for everything Barid uses that you haven't allowed yet.\n"
 "\n"
 "Until you allow it, nothing of those mailboxes and calendars is read, mail and meeting answers from a shared mailbox wait on this computer, and nothing is sent from your own address in their place."
 msgstr ""
-"A(z) {address} címmel megnyitott megosztott postafiókok olvasásához és az azokból való küldéshez, valamint az Önnel megosztott naptárak megjelenítéséhez a Couriernak szüksége van az Ön engedélyére. A Microsoft oldala megnyílik a böngészőben, és egyszer rákérdez mindenre, amit a Courier használ, és Ön még nem engedélyezett.\n"
+"A(z) {address} címmel megnyitott megosztott postafiókok olvasásához és az azokból való küldéshez, valamint az Önnel megosztott naptárak megjelenítéséhez a Baridnak szüksége van az Ön engedélyére. A Microsoft oldala megnyílik a böngészőben, és egyszer rákérdez mindenre, amit a Barid használ, és Ön még nem engedélyezett.\n"
 "\n"
 "Amíg nem engedélyezi, semmi sem olvasható ezekből a postafiókokból és naptárakból, a megosztott postafiókból küldendő levelek és értekezlet-válaszok ezen a számítógépen várnak, és semmi sem megy el helyettük az Ön saját címéről."
 
@@ -20085,14 +20085,14 @@ msgstr "Írd be, amit akarsz."
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "Type your address. Courier finds your mail servers and how you sign in."
-msgstr "Írja be a címét, a Courier megtalálja a postaszervereket és hogyan jelentkezzen be."
+msgid "Type your address. Barid finds your mail servers and how you sign in."
+msgstr "Írja be a címét, a Barid megtalálja a postaszervereket és hogyan jelentkezzen be."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Type your e-mail address and Courier finds the rest: Microsoft 365, Outlook.com, Google and other providers, or a mailbox on this device only"
-msgstr "Adja meg az e-mail-címét. A Courier megkeresi a Microsoft 365-, Outlook.com-, Google- vagy más szolgáltatói fiók beállításait. Helyi postafiókot is létrehozhat."
+msgid "Type your e-mail address and Barid finds the rest: Microsoft 365, Outlook.com, Google and other providers, or a mailbox on this device only"
+msgstr "Adja meg az e-mail-címét. A Barid megkeresi a Microsoft 365-, Outlook.com-, Google- vagy más szolgáltatói fiók beállításait. Helyi postafiókot is létrehozhat."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -20421,8 +20421,8 @@ msgstr "A rendszer beállítása"
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Use system setting follows Animation effects in Windows' settings. Where Courier can't read the system's setting yet, animations play until you choose Never play."
-msgstr "A rendszer beállításai a Windows beállításaiban az Animációs effektek alapján kerülnek beállításra. Ahol a Courier még nem tudja elolvasni a rendszer beállításait, az animációk addig játszanak, amíg nem választod a Soha játékot."
+msgid "Use system setting follows Animation effects in Windows' settings. Where Barid can't read the system's setting yet, animations play until you choose Never play."
+msgstr "A rendszer beállításai a Windows beállításaiban az Animációs effektek alapján kerülnek beállításra. Ahol a Barid még nem tudja elolvasni a rendszer beállításait, az animációk addig játszanak, amíg nem választod a Soha játékot."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -20577,8 +20577,8 @@ msgstr "Várás"
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Waiting for Courier's Google registration"
-msgstr "Courier Google-regisztrációjára várva"
+msgid "Waiting for Barid's Google registration"
+msgstr "Barid Google-regisztrációjára várva"
 
 #. interface
 #: crates/ui-egui/src/approval.rs
@@ -20637,8 +20637,8 @@ msgstr "A hét kezdete"
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
 #, fuzzy
-msgid "What Courier sends, and to whom"
-msgstr "Mit küld a Courier, és kinek"
+msgid "What Barid sends, and to whom"
+msgstr "Mit küld a Barid, és kinek"
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
@@ -20691,8 +20691,8 @@ msgstr "Amit az emberek meghívottak kérnek, az az, hogy a szervezője mondja e
 #. command label
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
-msgid "What to Do When Your Organisation Has to Approve Courier"
-msgstr "Teendők, ha a szervezetnek jóvá kell hagynia a Courier használatát"
+msgid "What to Do When Your Organisation Has to Approve Barid"
+msgstr "Teendők, ha a szervezetnek jóvá kell hagynia a Barid használatát"
 
 #. android, interface, name
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt crates/engine/src/sync_driver/favorites.rs crates/ui-egui/src/account_setup/help.rs
@@ -20801,8 +20801,8 @@ msgstr "Ahol"
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Where the card says the key is: Courier doesn't fetch it."
-msgstr "Ahol a kártya azt mondja, hogy a kulcs: Courier nem hozza el."
+msgid "Where the card says the key is: Barid doesn't fetch it."
+msgstr "Ahol a kártya azt mondja, hogy a kulcs: Barid nem hozza el."
 
 #. interface
 #: crates/ui-egui/src/merge_contacts.rs
@@ -20819,8 +20819,8 @@ msgstr "Hogy online tartják-e, azt a szervezőnek kell megmondania."
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Which keys your GnuPG trusts fully, last read: {when}. It is read again when Courier comes back to the front, and by Refresh."
-msgstr "Ami a GnuPG-d teljes bizalmát adja, utolsó olvasat: {when}. Újra olvasható, amikor Courier visszajön a frontra, és a Refresh."
+msgid "Which keys your GnuPG trusts fully, last read: {when}. It is read again when Barid comes back to the front, and by Refresh."
+msgstr "Ami a GnuPG-d teljes bizalmát adja, utolsó olvasat: {when}. Újra olvasható, amikor Barid visszajön a frontra, és a Refresh."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -20861,14 +20861,14 @@ msgstr "Ablakok tanúsítványboltja"
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Windows keeps the certificate and its private key in your certificate store, and asks you before Courier uses it."
-msgstr "A Windows a tanúsítvány-boltban tartja a tanúsítványt és a privát kulcsát, és még a Courier használata előtt kéri Önt."
+msgid "Windows keeps the certificate and its private key in your certificate store, and asks you before Barid uses it."
+msgstr "A Windows a tanúsítvány-boltban tartja a tanúsítványt és a privát kulcsát, és még a Barid használata előtt kéri Önt."
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
 #, fuzzy
-msgid "Without this, the calendar uses the working hours your Microsoft 365 mailbox has, once Courier may read them. The ones above are used until then."
-msgstr "Enélkül a naptár a Microsoft 365 postafiókja által használt munkaidőt használja, amint Courier elolvashatja őket."
+msgid "Without this, the calendar uses the working hours your Microsoft 365 mailbox has, once Barid may read them. The ones above are used until then."
+msgstr "Enélkül a naptár a Microsoft 365 postafiókja által használt munkaidőt használja, amint Barid elolvashatja őket."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -21127,8 +21127,8 @@ msgstr "Megjelölted ezt a kulcsot, ahogy azt hitelesítetted."
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
-msgid "You may be asked to sign in with Microsoft again, to let Courier read and change your mail there."
-msgstr "Lehet, hogy arra kérik, hogy jelentkezzen be újra a Microsoftnál, hogy Courier olvassa el és cserélje ki a leveleit."
+msgid "You may be asked to sign in with Microsoft again, to let Barid read and change your mail there."
+msgstr "Lehet, hogy arra kérik, hogy jelentkezzen be újra a Microsoftnál, hogy Barid olvassa el és cserélje ki a leveleit."
 
 #. interface
 #: crates/ui-egui/src/meeting_dialogs.rs
@@ -21223,8 +21223,8 @@ msgstr "A tartomány DNS-ét nem lehetett megkérdezni, ellenőrizze a hálózat
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "Your domain's DNS names no server for automatic setup. Courier still tries the usual places for your address."
-msgstr "A domain DNS nevei nem szerver automatikus beállítás. Courier még mindig megpróbálja a szokásos helyeket a cím."
+msgid "Your domain's DNS names no server for automatic setup. Barid still tries the usual places for your address."
+msgstr "A domain DNS nevei nem szerver automatikus beállítás. Barid még mindig megpróbálja a szokásos helyeket a cím."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
@@ -21235,8 +21235,8 @@ msgstr "A tartomány DNS-e a {host}-ra mutat, de nem adja meg a rekordot Exchang
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Your keychain keeps the certificate and its private key, and macOS asks you before Courier uses it."
-msgstr "A kulcstartód megtartja a tanúsítványt és a privát kulcsot, és MacOS kérdezi, mielőtt Courier használja."
+msgid "Your keychain keeps the certificate and its private key, and macOS asks you before Barid uses it."
+msgstr "A kulcstartód megtartja a tanúsítványt és a privát kulcsot, és MacOS kérdezi, mielőtt Barid használja."
 
 #. what a command says
 #: crates/mobile/src/sync.rs
@@ -21265,8 +21265,8 @@ msgstr "A postaszervered ellenőrizte, honnan jött ez az üzenet, és a csekk n
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
 #, fuzzy
-msgid "Your mail server didn't confirm that this message came from {sender}, so Courier won't remember them: a sender's address can be faked."
-msgstr "A levelezési kiszolgáló nem igazolta, hogy az üzenet ettől a feladótól érkezett: {sender}. A Courier ezért nem jegyzi meg a feladót, akinek a címe hamisítható."
+msgid "Your mail server didn't confirm that this message came from {sender}, so Barid won't remember them: a sender's address can be faked."
+msgstr "A levelezési kiszolgáló nem igazolta, hogy az üzenet ettől a feladótól érkezett: {sender}. A Barid ezért nem jegyzi meg a feladót, akinek a címe hamisítható."
 
 #. what a command says
 #: crates/engine/src/cmd/unsubscribe.rs
@@ -21319,56 +21319,56 @@ msgstr "A szervezet ennél a fióknál nem engedélyezi az Exchange Web Services
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
-msgid "Your organisation doesn't let Courier change your automatic replies. Ask your administrator."
-msgstr "A szervezet nem engedi, hogy Courier megváltoztassa az automatikus válaszait."
+msgid "Your organisation doesn't let Barid change your automatic replies. Ask your administrator."
+msgstr "A szervezet nem engedi, hogy Barid megváltoztassa az automatikus válaszait."
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
-msgid "Your organisation doesn't let Courier keep this mailbox in step with Outlook"
-msgstr "A szervezete nem engedi, hogy a Courier szinkronban tartsa ezt a postafiókot az Outlookkal"
+msgid "Your organisation doesn't let Barid keep this mailbox in step with Outlook"
+msgstr "A szervezete nem engedi, hogy a Barid szinkronban tartsa ezt a postafiókot az Outlookkal"
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs crates/ui-egui/src/shared_permission.rs
 #, fuzzy
-msgid "Your organisation doesn't let Courier read shared mailboxes and the calendars shared with you"
-msgstr "A szervezete nem engedi, hogy a Courier olvassa a megosztott postafiókokat és az Önnel megosztott naptárakat"
+msgid "Your organisation doesn't let Barid read shared mailboxes and the calendars shared with you"
+msgstr "A szervezete nem engedi, hogy a Barid olvassa a megosztott postafiókokat és az Önnel megosztott naptárakat"
 
 #. interface
 #: crates/ui-egui/src/approval.rs
 #, fuzzy
-msgid "Your organisation has approved Courier"
-msgstr "A szervezet jóváhagyta a Courier használatát"
+msgid "Your organisation has approved Barid"
+msgstr "A szervezet jóváhagyta a Barid használatát"
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Your organisation has approved Courier. Now sign in with your own account."
-msgstr "A szervezet jóváhagyta a Courier használatát. Most jelentkezzen be a saját fiókjával."
+msgid "Your organisation has approved Barid. Now sign in with your own account."
+msgstr "A szervezet jóváhagyta a Barid használatát. Most jelentkezzen be a saját fiókjával."
 
 #. what a command says
 #: crates/mobile/src/sync_api.rs
 #, fuzzy
-msgid "Your organisation has to approve Courier before you can sign in. Ask an administrator."
-msgstr "Bejelentkezés előtt a szervezetnek jóvá kell hagynia a Courier használatát. Forduljon a rendszergazdához."
+msgid "Your organisation has to approve Barid before you can sign in. Ask an administrator."
+msgstr "Bejelentkezés előtt a szervezetnek jóvá kell hagynia a Barid használatát. Forduljon a rendszergazdához."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Your organisation has to approve Courier first"
-msgstr "A szervezetnek előbb jóvá kell hagynia a Courier használatát"
+msgid "Your organisation has to approve Barid first"
+msgstr "A szervezetnek előbb jóvá kell hagynia a Barid használatát"
 
 #. interface
 #: crates/ui-egui/src/nav.rs
 #, fuzzy
-msgid "Your organisation keeps this permission for its administrators to give. Once one of them has approved it, choose it again here. Until then the Favorites kept in Courier are shown."
-msgstr "A szervezet szabályai szerint ezt az engedélyt csak rendszergazda adhatja meg. Jóváhagyás után válassza újra ezt a lehetőséget. Addig a Courier saját kedvencei jelennek meg."
+msgid "Your organisation keeps this permission for its administrators to give. Once one of them has approved it, choose it again here. Until then the Favorites kept in Barid are shown."
+msgstr "A szervezet szabályai szerint ezt az engedélyt csak rendszergazda adhatja meg. Jóváhagyás után válassza újra ezt a lehetőséget. Addig a Barid saját kedvencei jelennek meg."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Your organisation lets only an administrator approve a new program, and none has approved Courier yet. Nothing is wrong with your account or your password."
-msgstr "A szervezetében új alkalmazást csak rendszergazda hagyhat jóvá, és a Courier még nem kapott jóváhagyást. A fiókjával és a jelszavával nincs probléma."
+msgid "Your organisation lets only an administrator approve a new program, and none has approved Barid yet. Nothing is wrong with your account or your password."
+msgstr "A szervezetében új alkalmazást csak rendszergazda hagyhat jóvá, és a Barid még nem kapott jóváhagyást. A fiókjával és a jelszavával nincs probléma."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
@@ -21385,8 +21385,8 @@ msgstr "A szervezetnek ehhez előbb rendszergazdai jóváhagyás kell. Kérje me
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
 #, fuzzy
-msgid "Your organisation needs to approve Courier"
-msgstr "A szervezetnek jóvá kell hagynia a Courierot"
+msgid "Your organisation needs to approve Barid"
+msgstr "A szervezetnek jóvá kell hagynia a Baridot"
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
@@ -21397,14 +21397,14 @@ msgstr "A szervezeted ezt követően csak egy adminisztrátornak engedi, hogy ú
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
-msgid "Your organisation's administrator has to approve Courier keeping this mailbox in step with Outlook once: File › Info"
-msgstr "A szervezet rendszergazdájának egyszer jóvá kell hagynia, hogy a Courier szinkronban tartsa ezt a postafiókot az Outlookkal: Fájl › Információ"
+msgid "Your organisation's administrator has to approve Barid keeping this mailbox in step with Outlook once: File › Info"
+msgstr "A szervezet rendszergazdájának egyszer jóvá kell hagynia, hogy a Barid szinkronban tartsa ezt a postafiókot az Outlookkal: Fájl › Információ"
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
-msgid "Your organisation's administrator has to approve Courier reading shared mailboxes and calendars once: File › Info"
-msgstr "A szervezete rendszergazdájának egyszer jóvá kell hagynia, hogy a Courier megosztott postafiókokat és naptárakat olvasson: Fájl › Információ"
+msgid "Your organisation's administrator has to approve Barid reading shared mailboxes and calendars once: File › Info"
+msgstr "A szervezete rendszergazdájának egyszer jóvá kell hagynia, hogy a Barid megosztott postafiókokat és naptárakat olvasson: Fájl › Információ"
 
 #. interface
 #: crates/ui-egui/src
@@ -21415,20 +21415,20 @@ msgstr "A szervezet adminisztrátorának jóvá kell hagynia ezt egyszer."
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
 #, fuzzy
-msgid "Your organisation's rules (Conditional Access) don't allow Courier to sign you in on this phone. This is your organisation's policy, not a fault in Courier or in your phone. Ask the people who run your organisation's mail whether sign-in from this kind of app can be allowed."
-msgstr "A szervezet szabályai (feltételes hozzáférés) nem engedik, hogy a Courier bejelentkeztesse Önt ezen a telefonon. Ez a szervezet irányelve, nem a Courier vagy a telefon hibája. Kérdezze meg a szervezet levelezését üzemeltetőket, engedélyezhető-e az ilyen alkalmazásból történő bejelentkezés."
+msgid "Your organisation's rules (Conditional Access) don't allow Barid to sign you in on this phone. This is your organisation's policy, not a fault in Barid or in your phone. Ask the people who run your organisation's mail whether sign-in from this kind of app can be allowed."
+msgstr "A szervezet szabályai (feltételes hozzáférés) nem engedik, hogy a Barid bejelentkeztesse Önt ezen a telefonon. Ez a szervezet irányelve, nem a Barid vagy a telefon hibája. Kérdezze meg a szervezet levelezését üzemeltetőket, engedélyezhető-e az ilyen alkalmazásból történő bejelentkezés."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
 #, fuzzy
-msgid "Your organisation's rules don't allow this for your account. This is your organisation's policy, not a fault in Courier."
-msgstr "A szervezet szabályai nem engedik ezt a fiókjához. Ez a szervezet irányelve, nem a Courier hibája."
+msgid "Your organisation's rules don't allow this for your account. This is your organisation's policy, not a fault in Barid."
+msgstr "A szervezet szabályai nem engedik ezt a fiókjához. Ez a szervezet irányelve, nem a Barid hibája."
 
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Your own certificates and keys are used by Courier's desktop program: here Digital signatures are checked, and nothing is signed or decrypted."
-msgstr "A saját tanúsítványait és kulcsait a Courier asztali programja használja: itt Digitális aláírások vannak ellenőrizve, és semmi nincs aláírva vagy dekódolva."
+msgid "Your own certificates and keys are used by Barid's desktop program: here Digital signatures are checked, and nothing is signed or decrypted."
+msgstr "A saját tanúsítványait és kulcsait a Barid asztali programja használja: itt Digitális aláírások vannak ellenőrizve, és semmi nincs aláírva vagy dekódolva."
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -21565,8 +21565,8 @@ msgstr "a JMAP-fiók szervere és címe nem módosítható, ha a posta itt van: 
 #. what a command says
 #: crates/engine/src/cmd/senders.rs
 #, fuzzy
-msgid "a Microsoft or Exchange account sends from other addresses only as its server allows, which Courier doesn't ask for yet"
-msgstr "A Microsoft- vagy Exchange-fiók csak annyi más címről küldhet, amennyit a szervere megenged, amit a Courier még nem kérdez le"
+msgid "a Microsoft or Exchange account sends from other addresses only as its server allows, which Barid doesn't ask for yet"
+msgstr "A Microsoft- vagy Exchange-fiók csak annyi más címről küldhet, amennyit a szervere megenged, amit a Barid még nem kérdez le"
 
 #. why a mail server couldn't be used
 #: crates/net/src/sync.rs
@@ -22004,8 +22004,8 @@ msgstr "levélből gyűjtötték"
 #. why a command can't run
 #: crates/engine/src/gmail.rs
 #, fuzzy
-msgid "comes once Google has reviewed Courier"
-msgstr "jön, ha a Google már felülvizsgálta Courier"
+msgid "comes once Google has reviewed Barid"
+msgstr "jön, ha a Google már felülvizsgálta Barid"
 
 #. why a mail server couldn't be used
 #: crates/proto/src/lib.rs
@@ -22216,14 +22216,14 @@ msgstr "kívül van a kiürült mappán: egyedül hagy"
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "is part of a mailbox you opened from outside Courier's own folder: it is yours and was not touched"
-msgstr "egy olyan postafiók része, amelyet a Courier saját mappáján kívülről nyitott meg. A Courier nem módosította."
+msgid "is part of a mailbox you opened from outside Barid's own folder: it is yours and was not touched"
+msgstr "egy olyan postafiók része, amelyet a Barid saját mappáján kívülről nyitott meg. A Barid nem módosította."
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "isn't a folder Courier keeps its data in: left alone"
-msgstr "nem egy mappa Courier tartja az adatokat: egyedül"
+msgid "isn't a folder Barid keeps its data in: left alone"
+msgstr "nem egy mappa Barid tartja az adatokat: egyedül"
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
@@ -23124,8 +23124,8 @@ msgstr "Ez nem a .pst fájl jelszója: semmit sem importáltak"
 #. interface
 #: crates/ui-egui/src
 #, fuzzy
-msgid "that mailbox is open in another Courier window; close it there first"
-msgstr "a postafiók egy másik Courier-ablakban van nyitva. Előbb zárja be ott."
+msgid "that mailbox is open in another Barid window; close it there first"
+msgstr "a postafiók egy másik Barid-ablakban van nyitva. Előbb zárja be ott."
 
 #. what a command says
 #: crates/engine/src/cmd/graph_send.rs
@@ -23411,8 +23411,8 @@ msgstr "a letöltés leállt, mielőtt megtörtént volna"
 #. why a mail server couldn't be used
 #: crates/proto/src/line.rs
 #, fuzzy
-msgid "the encrypted connection was damaged on the way (this is usually antivirus or firewall software that scans mail connections: turn off its mail or SSL scanning for Courier, or ask the mail provider)"
-msgstr "a titkosított kapcsolat útközben megsérült (ezt általában a levelezési kapcsolatokat átvizsgáló víruskereső vagy tűzfal okozza: kapcsolja ki a Courierra vonatkozó levél- vagy SSL-vizsgálatot, vagy kérdezze meg a levelezési szolgáltatót)"
+msgid "the encrypted connection was damaged on the way (this is usually antivirus or firewall software that scans mail connections: turn off its mail or SSL scanning for Barid, or ask the mail provider)"
+msgstr "a titkosított kapcsolat útközben megsérült (ezt általában a levelezési kapcsolatokat átvizsgáló víruskereső vagy tűzfal okozza: kapcsolja ki a Baridra vonatkozó levél- vagy SSL-vizsgálatot, vagy kérdezze meg a levelezési szolgáltatót)"
 
 #. what a command says
 #: crates/engine/src/cmd/calendar.rs crates/engine/src/cmd/calendar_extra.rs crates/engine/src/cmd/zones.rs
@@ -23789,8 +23789,8 @@ msgstr "a kiszolgáló elfogadott egy jelszót, amit nem küldtek el"
 #. why a mail server couldn't be used
 #: crates/net/src/transport.rs
 #, fuzzy
-msgid "the server and Courier found no encryption in common; often the server offers only older encryption (CBC suites) that Courier doesn't use, and its administrator can turn on the AES-GCM suites"
-msgstr "a szerver és a Courier nem talált titkosítás közös; gyakran a szerver csak régebbi titkosítást (CBC-s lakosztályok), amit Courier nem használ, és az adminisztrátor bekapcsolhatja az AES-GCM-es lakosztályokat"
+msgid "the server and Barid found no encryption in common; often the server offers only older encryption (CBC suites) that Barid doesn't use, and its administrator can turn on the AES-GCM suites"
+msgstr "a szerver és a Barid nem talált titkosítás közös; gyakran a szerver csak régebbi titkosítást (CBC-s lakosztályok), amit Barid nem használ, és az adminisztrátor bekapcsolhatja az AES-GCM-es lakosztályokat"
 
 #. why a mail server couldn't be used
 #: crates/proto/src/imap/idle.rs crates/proto/src/imap/mod.rs crates/proto/src/imap/status.rs
@@ -23993,8 +23993,8 @@ msgstr "a szerver nem tud bejelentkezni egy token-hozzáféréssel"
 #. why a mail server couldn't be used
 #: crates/net/src/transport.rs
 #, fuzzy
-msgid "the server offers only older encryption (CBC suites) that Courier doesn't use; its administrator can turn on the AES-GCM suites"
-msgstr "a szerver csak régebbi titkosítást (CBC suites) kínál, amit a Courier nem használ; a rendszergazda bekapcsolhatja az AES-GCM suites-t"
+msgid "the server offers only older encryption (CBC suites) that Barid doesn't use; its administrator can turn on the AES-GCM suites"
+msgstr "a szerver csak régebbi titkosítást (CBC suites) kínál, amit a Barid nem használ; a rendszergazda bekapcsolhatja az AES-GCM suites-t"
 
 #. why a mail server couldn't be used
 #: crates/net/src/transport.rs
@@ -24071,14 +24071,14 @@ msgstr "a kiszolgáló túl sokat küldött válaszként egy parancsra"
 #. why a mail server couldn't be used
 #: crates/proto/src/imap/mod.rs
 #, fuzzy
-msgid "the server sent {claimed} bytes in one piece, more than the {mb} MB Courier accepts"
-msgstr "a szerver egy darabban küldte {claimed} bájtokat, több mint amit a {mb} MB Courier elfogad"
+msgid "the server sent {claimed} bytes in one piece, more than the {mb} MB Barid accepts"
+msgstr "a szerver egy darabban küldte {claimed} bájtokat, több mint amit a {mb} MB Barid elfogad"
 
 #. why a mail server couldn't be used
 #: crates/proto/src/line.rs
 #, fuzzy
-msgid "the server sent {n} bytes in one piece, more than Courier accepts"
-msgstr "a szerver egy darabban küldte a {n} bájtokat, többet, mint amennyit Courier elfogad"
+msgid "the server sent {n} bytes in one piece, more than Barid accepts"
+msgstr "a szerver egy darabban küldte a {n} bájtokat, többet, mint amennyit Barid elfogad"
 
 #. why a mail server couldn't be used
 #: crates/net/src/transport.rs
@@ -24664,15 +24664,15 @@ msgstr "amely képes elküldeni a leveleit. Küldje el az üzenetet másik fiók
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
 msgctxt "why automatic replies weren't changed"
-msgid "Courier needs your permission first (File › Info › Ask again)."
-msgstr "Courier kell az engedélyt először (File › Info › Kérjen újra)."
+msgid "Barid needs your permission first (File › Info › Ask again)."
+msgstr "Barid kell az engedélyt először (File › Info › Kérjen újra)."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
 msgctxt "why automatic replies weren't changed"
-msgid "Courier wasn't allowed to change them."
-msgstr "Courier nem változtathatta meg őket."
+msgid "Barid wasn't allowed to change them."
+msgstr "Barid nem változtathatta meg őket."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -24685,8 +24685,8 @@ msgstr "A Microsoft már nem veszi fel a jelentkezését."
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
 msgctxt "why automatic replies weren't changed"
-msgid "sign in again to let Courier read them (File › Info)."
-msgstr "Írja be újra, hogy Courier olvassa el őket (Aktivált › Info)."
+msgid "sign in again to let Barid read them (File › Info)."
+msgstr "Írja be újra, hogy Barid olvassa el őket (Aktivált › Info)."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -24699,8 +24699,8 @@ msgstr "Nem működik a vonalban."
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
 msgctxt "why automatic replies weren't changed"
-msgid "your organisation doesn't let Courier change them."
-msgstr "A szervezete nem engedi, hogy Courier megváltoztassa őket."
+msgid "your organisation doesn't let Barid change them."
+msgstr "A szervezete nem engedi, hogy Barid megváltoztassa őket."
 
 #. interface
 #: crates/ui-egui/src/alerts.rs
@@ -24713,15 +24713,15 @@ msgstr "nincs értesítési szolgáltatás válasz ezen az asztalon."
 #: crates/ui-egui/src/alerts.rs
 #, fuzzy
 msgctxt "why desktop alerts can't be shown"
-msgid "this copy doesn't run from the Courier app."
-msgstr "Ez a másolat nem a Courier alkalmazásból fut."
+msgid "this copy doesn't run from the Barid app."
+msgstr "Ez a másolat nem a Barid alkalmazásból fut."
 
 #. interface
 #: crates/ui-egui/src/alerts.rs
 #, fuzzy
 msgctxt "why desktop alerts can't be shown"
-msgid "this copy of Courier wasn't installed with its installer (.msi), so Windows doesn't know it."
-msgstr "Ez a példány a Courier nem telepítette a telepítő (.msi), így Windows nem tudja."
+msgid "this copy of Barid wasn't installed with its installer (.msi), so Windows doesn't know it."
+msgstr "Ez a példány a Barid nem telepítette a telepítő (.msi), így Windows nem tudja."
 
 #. interface
 #: crates/ui-egui/src/send_later.rs
@@ -24762,8 +24762,8 @@ msgstr "{account} nem tudott Microsoft Graph-ra váltani: {why}"
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
-msgid "{account} is switching to Microsoft Graph, but Courier can't reach its IMAP server to send what is waiting there first."
-msgstr "{account} Microsoft Graph-ra vált, de Courier nem éri el a IMAP szerverét, hogy elküldje azt, ami ott vár először."
+msgid "{account} is switching to Microsoft Graph, but Barid can't reach its IMAP server to send what is waiting there first."
+msgstr "{account} Microsoft Graph-ra vált, de Barid nem éri el a IMAP szerverét, hogy elküldje azt, ami ott vár először."
 
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
@@ -24879,7 +24879,7 @@ msgstr "{address} hasonlít erre: {like}, akinek ír, de nem ugyanaz a cím."
 #: crates/ui-egui/src/shared_mailboxes.rs
 #, fuzzy
 msgid "{address}: {error}. It will try again at the next Send/Receive."
-msgstr "{address}: {error}. A Courier a következő Küldés/fogadás műveletkor újra próbálkozik."
+msgstr "{address}: {error}. A Barid a következő Küldés/fogadás műveletkor újra próbálkozik."
 
 #. interface
 #: crates/ui-egui/src/shared_mailboxes.rs
@@ -25064,8 +25064,8 @@ msgstr "{large} nagy üzenetek letöltése a megnyitáskor"
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
-msgid "{line} · Courier may change them"
-msgstr "{line} · Courier megváltoztathatja őket"
+msgid "{line} · Barid may change them"
+msgstr "{line} · Barid megváltoztathatja őket"
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -25244,8 +25244,8 @@ msgstr "{name} az ismerősök neve, de ez az üzenet {real}től jött, ami nem a
 #. what a command says
 #: crates/engine/src/cmd/file.rs
 #, fuzzy
-msgid "{name} isn't a Courier mailbox"
-msgstr "A(z) {name} nem Courier-postafiók."
+msgid "{name} isn't a Barid mailbox"
+msgstr "A(z) {name} nem Barid-postafiók."
 
 #. what a command says
 #: crates/engine/src/cmd/graph_switch.rs
@@ -25400,8 +25400,8 @@ msgstr "{name}: nem üzenetfájl"
 #. what a command says
 #: crates/engine/src/io.rs
 #, fuzzy
-msgid "{name}: not a message, calendar or contact file Courier reads"
-msgstr "{name}: nem üzenet, naptár vagy kapcsolat fájl Courier olvassa"
+msgid "{name}: not a message, calendar or contact file Barid reads"
+msgstr "{name}: nem üzenet, naptár vagy kapcsolat fájl Barid olvassa"
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
@@ -25976,8 +25976,8 @@ msgstr[1] "{n} digitálisan aláírt vagy titkosított üzenet az új helyén ma
 #, fuzzy
 msgid "{n} message that came back empty after a refused delete is being downloaded again."
 msgid_plural "{n} messages that came back empty after a refused delete are being downloaded again."
-msgstr[0] "A Courier újra letölt {n} üzenetet, amely egy elutasított törlés után üresen került vissza."
-msgstr[1] "A Courier újra letölt {n} üzenetet, amely egy elutasított törlés után üresen került vissza."
+msgstr[0] "A Barid újra letölt {n} üzenetet, amely egy elutasított törlés után üresen került vissza."
+msgstr[1] "A Barid újra letölt {n} üzenetet, amely egy elutasított törlés után üresen került vissza."
 
 #. interface
 #: crates/ui-egui/src/lib.rs
@@ -26016,8 +26016,8 @@ msgstr[1] "{n} üzenet végleg törlődik."
 #, fuzzy
 msgid "{n} message with characters that couldn't be read is being downloaded again."
 msgid_plural "{n} messages with characters that couldn't be read are being downloaded again."
-msgstr[0] "A Courier újra letölt {n} olvashatatlan karaktereket tartalmazó üzenetet."
-msgstr[1] "A Courier újra letölt {n} olvashatatlan karaktereket tartalmazó üzenetet."
+msgstr[0] "A Barid újra letölt {n} olvashatatlan karaktereket tartalmazó üzenetet."
+msgstr[1] "A Barid újra letölt {n} olvashatatlan karaktereket tartalmazó üzenetet."
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -26286,10 +26286,10 @@ msgstr[1] "{n} találat itt: {scope}"
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "{n} rule deleted here is still on the server until Courier may change the server's rules (File › Info › Ask again)."
-msgid_plural "{n} rules deleted here are still on the server until Courier may change the server's rules (File › Info › Ask again)."
-msgstr[0] "{n} itt törölt szabály addig megmarad a kiszolgálón, amíg a Courier nem kap engedélyt a szabályok módosítására (Fájl › Információ › Újbóli engedélykérés)."
-msgstr[1] "{n} itt törölt szabály addig megmarad a kiszolgálón, amíg a Courier nem kap engedélyt a szabályok módosítására (Fájl › Információ › Újbóli engedélykérés)."
+msgid "{n} rule deleted here is still on the server until Barid may change the server's rules (File › Info › Ask again)."
+msgid_plural "{n} rules deleted here are still on the server until Barid may change the server's rules (File › Info › Ask again)."
+msgstr[0] "{n} itt törölt szabály addig megmarad a kiszolgálón, amíg a Barid nem kap engedélyt a szabályok módosítására (Fájl › Információ › Újbóli engedélykérés)."
+msgstr[1] "{n} itt törölt szabály addig megmarad a kiszolgálón, amíg a Barid nem kap engedélyt a szabályok módosítására (Fájl › Információ › Újbóli engedélykérés)."
 
 #. interface
 #: crates/ui-egui/src/sync_panel.rs
@@ -26534,8 +26534,8 @@ msgstr "{said}; {left}{more}"
 #. interface
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
-msgid "{saving} · Courier closes when it is done"
-msgstr "{saving} · Courier bezár, ha kész"
+msgid "{saving} · Barid closes when it is done"
+msgstr "{saving} · Barid bezár, ha kész"
 
 #. interface
 #: crates/ui-egui/src/lib.rs
@@ -26634,8 +26634,8 @@ msgstr "{what} ({already})"
 #. what a command says
 #: crates/engine/src/cmd/account.rs
 #, fuzzy
-msgid "{who} was added by a newer version of Courier, {then}"
-msgstr "{who} hozzáadta egy újabb változata Courier, {then}"
+msgid "{who} was added by a newer version of Barid, {then}"
+msgstr "{who} hozzáadta egy újabb változata Barid, {then}"
 
 #. interface
 #: crates/ui-egui/src/import_pst.rs
@@ -26646,8 +26646,8 @@ msgstr "{why} Mi jött be, mielőtt marad; importálja a fájlt újra a többi."
 #. interface
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
-msgid "{why}, so sign-ins aren't remembered: Courier asks again each time it starts."
-msgstr "{why}, tehát a beiratkozás nem jut eszembe: Courier minden egyes alkalommal újra megkérdezi."
+msgid "{why}, so sign-ins aren't remembered: Barid asks again each time it starts."
+msgstr "{why}, tehát a beiratkozás nem jut eszembe: Barid minden egyes alkalommal újra megkérdezi."
 
 #. interface
 #: crates/ui-egui/src/shared_mailboxes.rs

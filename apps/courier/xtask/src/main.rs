@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: MIT OR Apache-2.0
 //! Workspace tooling: `cargo xtask <command>`.
 //!
-//! Pure Rust (std + serde_json). `cargo` and `git` are invoked through `std::process::Command`.
+//! External tools, including the White Office icon generator, run through `std::process::Command`.
 
 mod affected;
 mod assets;
@@ -57,7 +57,8 @@ commands:
   parity          recompute the Outlook feature-parity summary in docs/parity-checklist.md
   ico <out.ico> <in.png>...
                   pack square PNGs (<= 256 px) into a Windows .ico (see packaging/icons.sh)
-  icon            render the app icon (assets/app-icon/source/courier.svg) in every size into assets/app-icon
+  icon            package the Barid PNG master with the suite generator (Python 3 and Pillow)
+                  or render the original SVG in a standalone Courier checkout
   version [...]   show or set the workspace version
   version-code [X.Y.Z[-rc.N]]
                   the Android version code of that version (default: the workspace's)

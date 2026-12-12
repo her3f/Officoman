@@ -1,6 +1,7 @@
 [Desktop Entry]
 Type=Application
-Name=Sheaf
+Name=Masfufa
+Name[ar]=مصفوفة
 GenericName=PDF Editor
 Comment=Read, organize, combine, split and secure PDFs
 Exec=sheaf %U

@@ -5,14 +5,15 @@
   <id>io.github.her3f.podium</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT OR Apache-2.0</project_license>
-  <name>Podium</name>
+  <name>Minbar</name>
+  <name xml:lang="ar">مِنبر</name>
   <summary>Create and present slide decks</summary>
   <developer id="io.github.her3f">
     <name>White Office</name>
   </developer>
   <description>
     <p>
-      Podium builds presentations and slide shows: themes, layouts, shapes, pictures,
+      Minbar builds presentations and slide shows: themes, layouts, shapes, pictures,
       tables, charts, transitions and animations. It opens and saves PowerPoint (.pptx) files
       and presents them full screen with a presenter view.
     </p>

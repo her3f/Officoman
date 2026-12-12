@@ -134,7 +134,9 @@ const PUBLISHER: &str = "White Office";
 /// installers have registered.
 #[cfg_attr(not(windows), allow(dead_code))]
 fn is_installer_entry(app: &CraftApp, display_name: &str, publisher: &str) -> bool {
-    publisher == app.msi_publisher.unwrap_or(PUBLISHER) && app.names().any(|n| n == display_name)
+    // The pre-Barid MSI registered this exact name and publisher together.
+    let legacy_courier = (app.id, display_name, publisher) == ("courier", "Courier", "Courier contributors");
+    legacy_courier || (publisher == app.msi_publisher.unwrap_or(PUBLISHER) && app.names().any(|n| n == display_name))
 }
 
 /// Where a Windows install of `app` may keep its exe, in the order to try: the entry's
@@ -162,7 +164,7 @@ fn suite_folders(app: &CraftApp, roots: &[PathBuf]) -> Vec<PathBuf> {
 /// keeps its own key, under the publisher name.
 #[cfg_attr(not(windows), allow(dead_code))]
 fn install_dir_keys(app: &CraftApp) -> Vec<String> {
-    let mut keys = vec![format!(r"SOFTWARE\{}", app.name)];
+    let mut keys: Vec<_> = app.names().map(|name| format!(r"SOFTWARE\{name}")).collect();
     if app.id == whiteoffice_launcher_core::catalog::LAUNCHER_ID {
         keys.push(format!(r"SOFTWARE\{PUBLISHER}\{}", app.name));
     }
@@ -174,7 +176,7 @@ fn install_dir_keys(app: &CraftApp) -> Vec<String> {
 #[cfg_attr(not(any(target_os = "linux", target_os = "freebsd")), allow(dead_code))]
 fn parse_cli_version(line: &str, app: &CraftApp) -> Option<version::Version> {
     let line = line.trim();
-    for prefix in app.stems().chain(std::iter::once(app.name)) {
+    for prefix in app.stems().chain(app.names()) {
         if let Some(rest) = strip_cli_prefix(line, prefix)
             && let Some(tok) = rest.split_whitespace().next()
             && let Some(v) = version::parse(tok)
@@ -1185,6 +1187,7 @@ mod tests {
     #[test]
     fn bundled_sheaf_matches_only_its_white_office_installer() {
         let pdf = CraftApp::by_id("sheaf").unwrap();
+        assert!(is_installer_entry(pdf, "Masfufa", LEARNING_MACHINES));
         assert!(is_installer_entry(pdf, "Sheaf", LEARNING_MACHINES));
         assert!(!is_installer_entry(pdf, "PrintCraft", LEARNING_MACHINES));
         assert!(!is_installer_entry(pdf, "Sheaf", "Some Other Publisher"));
@@ -1209,7 +1212,12 @@ mod tests {
     #[test]
     fn courier_requires_its_own_installer_name_and_publisher() {
         let courier = CraftApp::by_id("courier").unwrap();
+        assert!(is_installer_entry(courier, "Barid", LEARNING_MACHINES));
         assert!(is_installer_entry(courier, "Courier", LEARNING_MACHINES));
+        assert!(is_installer_entry(courier, "Courier", "Courier contributors"));
+        assert!(!is_installer_entry(courier, "Barid", "Courier contributors"));
+        assert!(!is_installer_entry(CraftApp::by_id("nib").unwrap(), "Courier", "Courier contributors"));
+        assert!(!is_installer_entry(courier, "Barid", "MailCraft contributors"));
         assert!(!is_installer_entry(courier, "Courier", "MailCraft contributors"));
         assert!(!is_installer_entry(courier, "MailCraft", LEARNING_MACHINES));
     }
@@ -1218,14 +1226,14 @@ mod tests {
     fn sheaf_exe_is_sought_under_every_name_it_has_shipped_as() {
         let pdf = CraftApp {
             former_ids: &["printcraft"],
-            former_names: &["PrintCraft"],
+            former_names: &["Sheaf", "PrintCraft"],
             ..*CraftApp::by_id("sheaf").unwrap()
         };
         let location = PathBuf::from(r"D:\Apps\PrintCraft");
         let roots = roots();
         let mut want = vec![location.join("sheaf.exe"), location.join("printcraft.exe")];
         for root in &roots {
-            for dir in ["Sheaf", "PrintCraft"] {
+            for dir in ["Masfufa", "Sheaf", "PrintCraft"] {
                 want.push(root.join(dir).join("sheaf.exe"));
                 want.push(root.join(dir).join("printcraft.exe"));
             }
@@ -1328,7 +1336,7 @@ mod tests {
             install_dir_keys(&whiteoffice_launcher_core::catalog::LAUNCHER),
             [r"SOFTWARE\White Office Launcher".to_string(), format!(r"SOFTWARE\{LEARNING_MACHINES}\White Office Launcher")]
         );
-        let photo = CraftApp::by_id("photocraft").unwrap();
-        assert_eq!(install_dir_keys(photo), [r"SOFTWARE\PhotoCraft".to_string()]);
+        let document = CraftApp::by_id("nib").unwrap();
+        assert_eq!(install_dir_keys(document), [r"SOFTWARE\Tansiq", r"SOFTWARE\Nib"]);
     }
 }

@@ -1,6 +1,7 @@
 [Desktop Entry]
 Type=Application
-Name=Nib
+Name=Tansiq
+Name[ar]=تنسيق
 GenericName=Word Processor
 Comment=Write and design documents; open and save Word files
 Exec=nib %F

@@ -36,7 +36,7 @@ impl SheafApp {
             let left = self.pdfa.issues.as_ref().map_or(0, Vec::len);
             self.notify(if left == 0 {
                 crate::i18n::fmt(
-                    tl!("Sheaf's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."),
+                    tl!("Masfufa's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."),
                     &[("level", level.label())],
                 )
             } else if left == 1 {
@@ -95,7 +95,7 @@ pub(crate) fn body(ui: &mut egui::Ui, app: &mut SheafApp, t: &Tokens) -> bool {
                 }
                 Some(v) if v.is_empty() => {
                     ui.label(crate::i18n::fmt(
-                        tl!("Sheaf's checks found no problems for {level}. This is not a validator result."),
+                        tl!("Masfufa's checks found no problems for {level}. This is not a validator result."),
                         &[("level", app.pdfa.level.label())],
                     ));
                 }

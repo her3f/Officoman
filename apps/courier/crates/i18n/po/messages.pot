@@ -280,7 +280,7 @@ msgstr ""
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
-msgid "2. When they have approved Courier, come back here and sign in again."
+msgid "2. When they have approved Barid, come back here and sign in again."
 msgstr ""
 
 #. android, interface, name
@@ -395,7 +395,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-msgid "A desktop alert for the mail this rule acts on as it arrives, while Courier isn't the window in front, even when the one for new mail is off in File › Options"
+msgid "A desktop alert for the mail this rule acts on as it arrives, while Barid isn't the window in front, even when the one for new mail is off in File › Options"
 msgstr ""
 
 #. android
@@ -500,7 +500,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/updates.rs
-msgid "A new version is downloaded in the background, kept only when Courier's own release signature says it is ours, and installed when you restart to update or quit."
+msgid "A new version is downloaded in the background, kept only when Barid's own release signature says it is ours, and installed when you restart to update or quit."
 msgstr ""
 
 #. interface
@@ -525,7 +525,7 @@ msgstr ""
 
 #. what a command says
 #: crates/engine/src/private_keys.rs
-msgid "A part of this key is RSA (a subkey for encryption, perhaps), which Courier doesn't use by itself: keep the key in GnuPG, whose agent Courier signs with, and leave it out of here."
+msgid "A part of this key is RSA (a subkey for encryption, perhaps), which Barid doesn't use by itself: keep the key in GnuPG, whose agent Barid signs with, and leave it out of here."
 msgstr ""
 
 #. interface
@@ -595,7 +595,7 @@ msgstr ""
 
 #. what a command says
 #: crates/engine/src/cmd/auto_replies.rs
-msgid "A shared mailbox's automatic replies are set by whoever manages it; Courier sets only your own account's"
+msgid "A shared mailbox's automatic replies are set by whoever manages it; Barid sets only your own account's"
 msgstr ""
 
 #. interface
@@ -615,7 +615,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
-msgid "A short note with the link to that page, to paste into mail or chat. Courier sends nothing itself."
+msgid "A short note with the link to that page, to paste into mail or chat. Barid sends nothing itself."
 msgstr ""
 
 #. interface
@@ -642,12 +642,12 @@ msgstr ""
 #: crates/ui-egui/src/ribbon.rs
 msgid ""
 "About\n"
-"Courier"
+"Barid"
 msgstr ""
 
 #. interface, name
 #: crates/ui-egui/src/backstage.rs crates/ui-egui/src/dialogs.rs crates/ui-egui/src/menubar.rs
-msgid "About Courier"
+msgid "About Barid"
 msgstr ""
 
 #. interface
@@ -978,7 +978,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
-msgid "Added by a newer version of Courier: send and receive with it there"
+msgid "Added by a newer version of Barid: send and receive with it there"
 msgstr ""
 
 #. interface
@@ -1138,6 +1138,16 @@ msgstr ""
 msgid "Allow"
 msgstr ""
 
+#. interface
+#: crates/ui-egui/src/server_sync.rs
+msgid "Allow Barid to keep this mailbox in step with Outlook on the page that opened in your browser…"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/shared_mailboxes.rs
+msgid "Allow Barid to read shared mailboxes on the page that opened in your browser…"
+msgstr ""
+
 #. command label
 #: crates/ui-egui/src/lib.rs
 msgid "Allow Changing Automatic Replies"
@@ -1151,16 +1161,6 @@ msgstr ""
 #. command label
 #: crates/ui-egui/src/lib.rs
 msgid "Allow Keeping Tasks in Step with Microsoft To Do"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/server_sync.rs
-msgid "Allow Courier to keep this mailbox in step with Outlook on the page that opened in your browser…"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/shared_mailboxes.rs
-msgid "Allow Courier to read shared mailboxes on the page that opened in your browser…"
 msgstr ""
 
 #. interface
@@ -1315,7 +1315,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
-msgid "An https:// or webcal:// address. Nothing is read until you press Subscribe. The calendar is listed under Other Calendars, read-only, and brought up to date from the web every hour and when you press Send/Receive; you can choose another time in File › Info. Its address is asked for over an encrypted connection, with nothing that says who you are. A private address holds a secret: it is kept like a password, in your system's credential store when you let Courier remember sign-ins, and otherwise until you quit."
+msgid "An https:// or webcal:// address. Nothing is read until you press Subscribe. The calendar is listed under Other Calendars, read-only, and brought up to date from the web every hour and when you press Send/Receive; you can choose another time in File › Info. Its address is asked for over an encrypted connection, with nothing that says who you are. A private address holds a secret: it is kept like a password, in your system's credential store when you let Barid remember sign-ins, and otherwise until you quit."
 msgstr ""
 
 #. interface
@@ -1347,7 +1347,7 @@ msgstr[1] ""
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
-msgid "Android closed Courier while Microsoft's page was open, so that sign-in could not be finished. Nothing was added."
+msgid "Android closed Barid while Microsoft's page was open, so that sign-in could not be finished. Nothing was added."
 msgstr ""
 
 #. command label, interface
@@ -1402,7 +1402,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
-msgid "Anything still waiting to go to the server goes first: mail in the Outbox, and flags and moves made while you were offline. If Courier can't reach the server, the switch waits until it can."
+msgid "Anything still waiting to go to the server goes first: mail in the Outbox, and flags and moves made while you were offline. If Barid can't reach the server, the switch waits until it can."
 msgstr ""
 
 #. interface
@@ -1709,7 +1709,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/reading/unsubscribe.rs
-msgid "Ask the list to stop sending you its mail. Courier asks first and says how."
+msgid "Ask the list to stop sending you its mail. Barid asks first and says how."
 msgstr ""
 
 #. ribbon
@@ -1923,7 +1923,7 @@ msgstr ""
 
 #. what a command says
 #: crates/engine/src/cmd/auto_replies.rs
-msgid "Automatic replies are kept on the mail server, and Courier can set them only for accounts that sign in with Microsoft so far: IMAP has no standard way to set them (Sieve vacation replies may come later)"
+msgid "Automatic replies are kept on the mail server, and Barid can set them only for accounts that sign in with Microsoft so far: IMAP has no standard way to set them (Sieve vacation replies may come later)"
 msgstr ""
 
 #. interface
@@ -1943,12 +1943,12 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
-msgid "Automatic replies: Courier may change them"
+msgid "Automatic replies: Barid may change them"
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
-msgid "Automatic replies: Courier needs you to sign in again to read them"
+msgid "Automatic replies: Barid needs you to sign in again to read them"
 msgstr ""
 
 #. interface
@@ -2008,7 +2008,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
-msgid "Automatic replies: your organisation doesn't let Courier change them"
+msgid "Automatic replies: your organisation doesn't let Barid change them"
 msgstr ""
 
 #. interface
@@ -2018,7 +2018,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
-msgid "Automatic setup can't sign in to this server. Type its address in Server settings and Courier will sign in with NTLM."
+msgid "Automatic setup can't sign in to this server. Type its address in Server settings and Barid will sign in with NTLM."
 msgstr ""
 
 #. interface
@@ -2054,6 +2054,263 @@ msgstr ""
 #. interface
 #: crates/ui-egui/src/ribbon.rs
 msgid "Bar on the Left"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/graph_switch.rs
+msgid "Barid can now keep {account} in step with Microsoft through Microsoft Graph, the way Outlook on the web does, instead of IMAP. Your folders, flags, categories and drafts then match what you see in Outlook, and your mail keeps coming even where your organisation has turned IMAP off."
+msgstr ""
+
+#. name
+#: crates/engine/src/cmd/rules.rs
+msgid "Barid can't keep this account's rules on its server"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/account_setup/exchange.rs
+msgid "Barid can't sign in to this server this way yet (it wants Kerberos). Ask your administrator whether it can take a user name and password over an encrypted connection."
+msgstr ""
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
+msgid "Barid carries the software below. The Rust libraries of its core are listed with their versions in the source repository."
+msgstr ""
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+msgid "Barid couldn't open a browser for Microsoft's page."
+msgstr ""
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+msgid "Barid couldn't open a browser for Microsoft's page. Install or enable a browser, then try again."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/approval.rs
+msgid "Barid couldn't open your browser for Microsoft's approval page. Copy the message instead: the link in it opens the same page."
+msgstr ""
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
+msgid "Barid couldn't save your latest changes yet. It will try again; if the app closes first they may be lost."
+msgstr ""
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
+msgid "Barid couldn't set aside the saved mailbox it couldn't read, so changes aren't saved this time. Free up space and restart the app."
+msgstr ""
+
+#. what a command says
+#: crates/model/src/mailbox.rs
+msgid "Barid doesn't delete a JMAP account's folders yet: the next Send/Receive would bring them back"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs
+msgid "Barid doesn't know the settings for this address. The servers below are only a guess made from its domain: check them with your provider or administrator before you connect."
+msgstr ""
+
+#. what a command says
+#: crates/model/src/mailbox.rs
+msgid "Barid doesn't rename or move a JMAP account's folders yet: its server wouldn't be told"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs
+msgid "Barid doesn't support POP yet. Use your provider's IMAP server instead (usually imap.<your domain>, port 993)."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/software.rs
+msgid "Barid is drawing without the graphics card, which uses a lot of processor time. Installing or updating the graphics driver usually fixes this."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/ribbon.rs
+msgid "Barid is open source (MIT or Apache-2.0). Every button here runs a command that scripts and agents can run too: see Search Commands."
+msgstr ""
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
+msgid "Barid is open source, under the MIT and Apache 2.0 licences."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/credits.rs
+msgid "Barid is tested on real mail, by people who use it every day and tell us what goes wrong. Thank you."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+msgid "Barid is up to date ({version})."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/open_shared.rs crates/ui-egui/src/shared_permission.rs
+msgid "Barid isn't allowed to read other people's calendars yet."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/security.rs
+msgid "Barid keeps at most {n} keys imported here, and has that many: remove one you don't use, then import this one."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs crates/ui-egui/src/dialogs.rs
+msgid "Barid keeps it in memory until you close the app. It is never written to disk."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/security.rs
+msgid "Barid keeps the file, still protected by its passphrase, in the system's credential store. Only an ECDSA certificate (P-256 or P-384) is kept this way: an RSA one belongs on a smartcard or token (PKCS#11)."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/forms.rs
+msgid "Barid keeps this account's rules on this computer: the rule runs while Barid is open."
+msgstr ""
+
+#. what a command says
+#: crates/model/src/mailbox.rs crates/model/src/mailbox_bulk.rs
+msgid "Barid moves a JMAP account's mail only between the folders its server has: the next Send/Receive would bring it back"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/auto_replies.rs
+msgid "Barid needs you to sign in again to read your automatic replies: Microsoft's page opens in your browser. Mail and your calendar work as they are meanwhile."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/auto_replies.rs
+msgid "Barid needs your permission to change your automatic replies first: File › Info › Ask again."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/account_setup/help.rs
+msgid "Barid needs your system browser to sign in. You can also use a Google app password."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+msgid "Barid now installs its updates itself. Turn this off in File › About."
+msgstr ""
+
+#. name
+#: crates/engine/src/cmd/rules.rs
+msgid "Barid reaches this account's rules on the server once it switches to Microsoft Graph"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/security.rs
+msgid "Barid reads the key without its passphrase and keeps the file, still protected by it, in the system's credential store. The key must have a passphrase and sign with Ed25519 or ECDSA; Barid asks for the passphrase when you sign."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/reading/unsubscribe.rs
+msgid "Barid sends {host} the address this list gave for unsubscribing, which may identify you to it, and nothing else: no cookies, no sign-in. Like any connection, it also shows your internet address."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/opening.rs
+msgid "Barid starts with an empty mailbox and leaves the file as it is."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/opening.rs
+msgid "Barid stopped reading it before it was done."
+msgstr ""
+
+#. what a command says
+#: crates/engine/src/import_pst.rs
+msgid "Barid stopped reading the .pst file before it was done: what came in is kept"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/account_setup/exchange.rs
+msgid "Barid tries the usual places for your address."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/lib.rs
+msgid "Barid was started with {n} thing that isn't a mail link or a file it opens: it was left alone"
+msgid_plural "Barid was started with {n} things that aren't mail links or files it opens: they were left alone"
+msgstr[0] ""
+msgstr[1] ""
+
+#. interface
+#: crates/ui-egui/src/server_sync.rs
+msgid "Barid wasn't allowed to keep this mailbox in step with Outlook: {error}"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/dialogs.rs
+msgid "Barid will have no account afterwards: File › Add Account sets one up again."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/close_to_tray.rs
+msgid "Barid will keep running"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/dialogs.rs
+msgid "Barid will make one appointment called \"Barid connection check\" in the calendar of {account}, a year from today. It reads it back, changes its time twice (the second time said in this computer's time zone), reads it back each time, and deletes it again. Nothing else in your calendar is read or changed, nobody is invited or written to, and no reminder is set. Afterwards you see what the server answered at each step, and whether what was sent is what the server has."
+msgstr ""
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+msgid "Barid will read and change the shared mailboxes you have access to. Microsoft's page opens in your browser to ask you."
+msgstr ""
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+msgid "Barid will read and change your Microsoft To Do lists and tasks. Microsoft's page opens in your browser to ask you. Until you say yes, your tasks stay on this phone."
+msgstr ""
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+msgid "Barid will send mail from a shared mailbox, as it or on its behalf. Microsoft's page opens in your browser to ask you."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+msgid "Barid {version} didn't start."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+msgid "Barid {version} is available"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+msgid "Barid {version} is available and fixes a security problem"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+msgid "Barid {version} wasn't installed: this version is still the one here."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs
+msgid "Barid's Google Desktop registration is not yet configured for this build."
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+msgid "Barid's data has been removed already"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/lib.rs
+msgid "Barid's data has been removed: nothing is sent or received"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/security.rs
+msgid "Barid's search for your keys stopped without an answer. Try again."
 msgstr ""
 
 #. interface
@@ -2405,7 +2662,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/category_sync.rs
-msgid "Categories from {address}'s server. Checking whether Courier may change them…"
+msgid "Categories from {address}'s server. Checking whether Barid may change them…"
 msgstr ""
 
 #. interface
@@ -2425,7 +2682,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/category_sync.rs
-msgid "Categories from {address}'s server. Read-only here until Courier can check whether it may change them"
+msgid "Categories from {address}'s server. Read-only here until Barid can check whether it may change them"
 msgstr ""
 
 #. what a command says
@@ -2455,7 +2712,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/category_sync.rs
-msgid "Categories: read-only here (Courier may not change them)"
+msgid "Categories: read-only here (Barid may not change them)"
 msgstr ""
 
 #. interface
@@ -2465,7 +2722,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/category_sync.rs
-msgid "Categories: read-only here until Courier can check whether it may change them"
+msgid "Categories: read-only here until Barid can check whether it may change them"
 msgstr ""
 
 #. android
@@ -2684,7 +2941,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/updates.rs
-msgid "Check daily for new versions of Courier, and download and install them when you quit? Only GitHub is asked; nothing about you or your mail is sent."
+msgid "Check daily for new versions of Barid, and download and install them when you quit? Only GitHub is asked; nothing about you or your mail is sent."
 msgstr ""
 
 #. command label
@@ -2917,14 +3174,14 @@ msgstr ""
 msgid "Close"
 msgstr ""
 
+#. interface
+#: crates/ui-egui/src/updates.rs
+msgid "Close Barid, install the new version and start it again. Otherwise it is installed when you quit."
+msgstr ""
+
 #. command label
 #: crates/ui-egui/src/lib.rs
 msgid "Close Dialog"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-msgid "Close Courier, install the new version and start it again. Otherwise it is installed when you quit."
 msgstr ""
 
 #. command label
@@ -3176,7 +3433,7 @@ msgstr ""
 
 #. name
 #: crates/engine/src/sync_driver/favorites.rs
-msgid "Copies a short message with the address of Microsoft's page where an administrator of your organisation approves Courier, once for everybody. Nothing is sent: paste it into mail or chat yourself."
+msgid "Copies a short message with the address of Microsoft's page where an administrator of your organisation approves Barid, once for everybody. Nothing is sent: paste it into mail or chat yourself."
 msgstr ""
 
 #. command label, interface, name, ribbon
@@ -3263,7 +3520,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/chrome.rs
-msgid "Copy the version, the platform and the end of Courier's own record, to paste into a problem report. No message, address, password or token is in it, and nothing is sent."
+msgid "Copy the version, the platform and the end of Barid's own record, to paste into a problem report. No message, address, password or token is in it, and nothing is sent."
 msgstr ""
 
 #. command label, interface
@@ -3849,7 +4106,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/alerts.rs
-msgid "Desktop alerts are turned off for Courier in System Settings."
+msgid "Desktop alerts are turned off for Barid in System Settings."
 msgstr ""
 
 #. interface
@@ -4154,7 +4411,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
-msgid "Downloaded pictures and opened attachments can't be told apart by account: File › Info › Remove Courier's data from this computer clears them."
+msgid "Downloaded pictures and opened attachments can't be told apart by account: File › Info › Remove Barid's data from this computer clears them."
 msgstr ""
 
 #. interface
@@ -4628,7 +4885,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
-msgid "Everything else is gone. Courier quits when you close this."
+msgid "Everything else is gone. Barid quits when you close this."
 msgstr ""
 
 #. interface
@@ -4894,7 +5151,7 @@ msgstr ""
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountDialogs.kt
-msgid "Finish on Microsoft's page in your browser. Courier is waiting."
+msgid "Finish on Microsoft's page in your browser. Barid is waiting."
 msgstr ""
 
 #. android
@@ -4909,7 +5166,7 @@ msgstr ""
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
-msgid "Finish signing in on Microsoft's page in your browser. Courier is waiting."
+msgid "Finish signing in on Microsoft's page in your browser. Barid is waiting."
 msgstr ""
 
 #. interface
@@ -5080,7 +5337,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
-msgid "For a mail server your organisation runs itself. Courier looks for the server from your address, or you can type its address in Server settings. Nothing is sent until you press Connect."
+msgid "For a mail server your organisation runs itself. Barid looks for the server from your address, or you can type its address in Server settings. Nothing is sent until you press Connect."
 msgstr ""
 
 #. interface
@@ -5090,7 +5347,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/favorites_sync.rs
-msgid "For an account that signs in with Microsoft: the folders you keep under Favorites in Outlook, in the same order. They are read from the server and never changed there. Without this, the favourites you mark in Courier are shown."
+msgid "For an account that signs in with Microsoft: the folders you keep under Favorites in Outlook, in the same order. They are read from the server and never changed there. Without this, the favourites you mark in Barid are shown."
 msgstr ""
 
 #. interface
@@ -5383,12 +5640,12 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
-msgid "GitHub's page is open: attach the diagnostics file there, then submit. Courier sent nothing."
+msgid "GitHub's page is open: attach the diagnostics file there, then submit. Barid sent nothing."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
-msgid "GitHub's page is open: check it, then submit. Courier sent nothing."
+msgid "GitHub's page is open: check it, then submit. Barid sent nothing."
 msgstr ""
 
 #. interface
@@ -5504,7 +5761,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/updates.rs
-msgid "Going back to Courier {version} didn't happen: this version is still the one here."
+msgid "Going back to Barid {version} didn't happen: this version is still the one here."
 msgstr ""
 
 #. interface
@@ -5534,12 +5791,12 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
-msgid "Google blocked access to Courier"
+msgid "Google blocked access to Barid"
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
-msgid "Google did not authorize Courier. Your mailbox was not changed. You can retry or choose an app password."
+msgid "Google did not authorize Barid. Your mailbox was not changed. You can retry or choose an app password."
 msgstr ""
 
 #. interface
@@ -5554,7 +5811,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
-msgid "Google did not return to Courier. If you saw Error 403 or Access blocked because the app is in testing, ask the developer to add you as a test user. If your organization blocked it, ask its Workspace administrator. Otherwise, retry. Mail and settings are unchanged."
+msgid "Google did not return to Barid. If you saw Error 403 or Access blocked because the app is in testing, ask the developer to add you as a test user. If your organization blocked it, ask its Workspace administrator. Otherwise, retry. Mail and settings are unchanged."
 msgstr ""
 
 #. interface
@@ -5589,7 +5846,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
-msgid "Google sign-in is open only to invited testers while Google reviews Courier."
+msgid "Google sign-in is open only to invited testers while Google reviews Barid."
 msgstr ""
 
 #. interface
@@ -5692,7 +5949,7 @@ msgstr ""
 msgid ""
 "Hello,\n"
 "\n"
-"I would like to use Courier with my work account. Courier is an open-source mail and calendar program that runs on my own computer. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
+"I would like to use Barid with my work account. Barid is an open-source mail and calendar program that runs on my own computer. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
 "\n"
 "{link}\n"
 "\n"
@@ -5706,7 +5963,7 @@ msgstr ""
 msgid ""
 "Hello,\n"
 "\n"
-"I would like to use Courier with my work account. Courier is an open-source mail and calendar program that runs on my own phone. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
+"I would like to use Barid with my work account. Barid is an open-source mail and calendar program that runs on my own phone. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
 "\n"
 "{link}\n"
 "\n"
@@ -5725,6 +5982,11 @@ msgstr ""
 msgid "Hide"
 msgstr ""
 
+#. interface
+#: crates/ui-egui/src/menubar.rs
+msgid "Hide Barid"
+msgstr ""
+
 #. command label
 #: crates/engine/src/cmd/calendar_opened.rs
 msgid "Hide Calendar Listed Twice"
@@ -5738,11 +6000,6 @@ msgstr ""
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
 msgid "Hide Details"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/menubar.rs
-msgid "Hide Courier"
 msgstr ""
 
 #. interface
@@ -5847,7 +6104,7 @@ msgstr ""
 
 #. command label
 #: crates/ui-egui/src/lib.rs
-msgid "I'm an Administrator: Approve Courier for My Organisation"
+msgid "I'm an Administrator: Approve Barid for My Organisation"
 msgstr ""
 
 #. interface
@@ -5862,12 +6119,12 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
-msgid "If Google says the app is in testing, ask the developer to add your email as a test user. If your organization blocks Courier, ask its Workspace administrator. Those pages may not return here: cancel, then retry when access is granted or use an app password if allowed."
+msgid "If Barid is still in Google's testing mode, ask its developer to add this address to the Test users list. If your organization blocked access, ask your Google Workspace administrator. Your mailbox was not changed."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
-msgid "If Courier is still in Google's testing mode, ask its developer to add this address to the Test users list. If your organization blocked access, ask your Google Workspace administrator. Your mailbox was not changed."
+msgid "If Google says the app is in testing, ask the developer to add your email as a test user. If your organization blocks Barid, ask its Workspace administrator. Those pages may not return here: cancel, then retry when access is granted or use an app password if allowed."
 msgstr ""
 
 #. interface
@@ -6104,7 +6361,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/security.rs
-msgid "Imported: Courier keeps it in the system's credential store, still protected by its passphrase."
+msgid "Imported: Barid keeps it in the system's credential store, still protected by its passphrase."
 msgstr ""
 
 #. interface
@@ -6379,7 +6636,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-msgid "It goes to the server once Courier may change the server's rules (File › Info › Ask again); until then it runs on this computer, while Courier is open."
+msgid "It goes to the server once Barid may change the server's rules (File › Info › Ask again); until then it runs on this computer, while Barid is open."
 msgstr ""
 
 #. interface
@@ -6389,7 +6646,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
-msgid "It is an identifier, not a secret. Courier keeps it in its settings (File › Options)."
+msgid "It is an identifier, not a secret. Barid keeps it in its settings (File › Options)."
 msgstr ""
 
 #. interface
@@ -6429,22 +6686,22 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
-msgid "It is the same for an installed and a portable copy. Courier quits afterwards."
+msgid "It is the same for an installed and a portable copy. Barid quits afterwards."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-msgid "It runs on this computer, while Courier is open."
+msgid "It runs on this computer, while Barid is open."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-msgid "It runs there whether Courier is open or not, and shows in Outlook on the web and on your phone."
+msgid "It runs there whether Barid is open or not, and shows in Outlook on the web and on your phone."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
-msgid "It uses an algorithm Courier doesn't know."
+msgid "It uses an algorithm Barid doesn't know."
 msgstr ""
 
 #. interface
@@ -6620,6 +6877,11 @@ msgid "KB"
 msgstr ""
 
 #. interface
+#: crates/ui-egui/src/backstage.rs
+msgid "Keep Barid running for mail and reminders when you close its window. Click its icon beside the clock to show it again, or choose Quit from the icon's menu. If no system tray is available, closing exits Barid."
+msgstr ""
+
+#. interface
 #: crates/ui-egui/src/open_shared.rs
 msgid "Keep Both"
 msgstr ""
@@ -6627,11 +6889,6 @@ msgstr ""
 #. command label
 #: crates/engine/src/cmd/device_limits.rs
 msgid "Keep Mail Within This Device's Limits"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/backstage.rs
-msgid "Keep Courier running for mail and reminders when you close its window. Click its icon beside the clock to show it again, or choose Quit from the icon's menu. If no system tray is available, closing exits Courier."
 msgstr ""
 
 #. command label
@@ -6691,12 +6948,12 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-msgid "Keep this rule on an account's server: choose which. It then runs there whether Courier is open or not, for that account's mail"
+msgid "Keep this rule on an account's server: choose which. It then runs there whether Barid is open or not, for that account's mail"
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-msgid "Keep this rule on the server of {address}: it then runs there whether Courier is open or not, for that account's mail"
+msgid "Keep this rule on the server of {address}: it then runs there whether Barid is open or not, for that account's mail"
 msgstr ""
 
 #. interface
@@ -6706,7 +6963,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
-msgid "Keep waiting, and the switch goes ahead by itself once Courier can reach the server. Or switch without them, if the server can't be reached any more (for example, your organisation has turned IMAP off):"
+msgid "Keep waiting, and the switch goes ahead by itself once Barid can reach the server. Or switch without them, if the server can't be reached any more (for example, your organisation has turned IMAP off):"
 msgstr ""
 
 #. android
@@ -6736,7 +6993,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
-msgid "Kept in the system's credential store, never in the mailbox or its settings. Without it you sign in again each time Courier starts."
+msgid "Kept in the system's credential store, never in the mailbox or its settings. Without it you sign in again each time Barid starts."
 msgstr ""
 
 #. interface
@@ -7106,7 +7363,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-msgid "Made in another program or on the web, with parts Courier can't show"
+msgid "Made in another program or on the web, with parts Barid can't show"
 msgstr ""
 
 #. android, command label, interface, name, ribbon location
@@ -7121,7 +7378,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/close_to_tray.rs
-msgid "Mail and reminders will keep running. To bring the window back, click Courier's system tray icon and choose Show Courier. On Windows, the icon may be under the arrow for hidden icons beside the clock. On macOS, use the menu-bar icon or click Courier in the Dock. Choose Quit Courier from the icon's menu to exit."
+msgid "Mail and reminders will keep running. To bring the window back, click Barid's system tray icon and choose Show Barid. On Windows, the icon may be under the arrow for hidden icons beside the clock. On macOS, use the menu-bar icon or click Barid in the Dock. Choose Quit Barid from the icon's menu to exit."
 msgstr ""
 
 #. what a command says
@@ -7222,263 +7479,6 @@ msgstr ""
 #. interface
 #: crates/ui-egui/src/backstage.rs
 msgid "Mail, calendar, people and tasks, written from scratch in Rust. It runs natively on macOS, Windows, Linux and BSD, and in the browser."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/graph_switch.rs
-msgid "Courier can now keep {account} in step with Microsoft through Microsoft Graph, the way Outlook on the web does, instead of IMAP. Your folders, flags, categories and drafts then match what you see in Outlook, and your mail keeps coming even where your organisation has turned IMAP off."
-msgstr ""
-
-#. name
-#: crates/engine/src/cmd/rules.rs
-msgid "Courier can't keep this account's rules on its server"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/account_setup/exchange.rs
-msgid "Courier can't sign in to this server this way yet (it wants Kerberos). Ask your administrator whether it can take a user name and password over an encrypted connection."
-msgstr ""
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
-msgid "Courier carries the software below. The Rust libraries of its core are listed with their versions in the source repository."
-msgstr ""
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-msgid "Courier couldn't open a browser for Microsoft's page."
-msgstr ""
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-msgid "Courier couldn't open a browser for Microsoft's page. Install or enable a browser, then try again."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/approval.rs
-msgid "Courier couldn't open your browser for Microsoft's approval page. Copy the message instead: the link in it opens the same page."
-msgstr ""
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
-msgid "Courier couldn't save your latest changes yet. It will try again; if the app closes first they may be lost."
-msgstr ""
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
-msgid "Courier couldn't set aside the saved mailbox it couldn't read, so changes aren't saved this time. Free up space and restart the app."
-msgstr ""
-
-#. what a command says
-#: crates/model/src/mailbox.rs
-msgid "Courier doesn't delete a JMAP account's folders yet: the next Send/Receive would bring them back"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs
-msgid "Courier doesn't know the settings for this address. The servers below are only a guess made from its domain: check them with your provider or administrator before you connect."
-msgstr ""
-
-#. what a command says
-#: crates/model/src/mailbox.rs
-msgid "Courier doesn't rename or move a JMAP account's folders yet: its server wouldn't be told"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs
-msgid "Courier doesn't support POP yet. Use your provider's IMAP server instead (usually imap.<your domain>, port 993)."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/software.rs
-msgid "Courier is drawing without the graphics card, which uses a lot of processor time. Installing or updating the graphics driver usually fixes this."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/ribbon.rs
-msgid "Courier is open source (MIT or Apache-2.0). Every button here runs a command that scripts and agents can run too: see Search Commands."
-msgstr ""
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
-msgid "Courier is open source, under the MIT and Apache 2.0 licences."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/credits.rs
-msgid "Courier is tested on real mail, by people who use it every day and tell us what goes wrong. Thank you."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-msgid "Courier is up to date ({version})."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/open_shared.rs crates/ui-egui/src/shared_permission.rs
-msgid "Courier isn't allowed to read other people's calendars yet."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/security.rs
-msgid "Courier keeps at most {n} keys imported here, and has that many: remove one you don't use, then import this one."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs crates/ui-egui/src/dialogs.rs
-msgid "Courier keeps it in memory until you close the app. It is never written to disk."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/security.rs
-msgid "Courier keeps the file, still protected by its passphrase, in the system's credential store. Only an ECDSA certificate (P-256 or P-384) is kept this way: an RSA one belongs on a smartcard or token (PKCS#11)."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/forms.rs
-msgid "Courier keeps this account's rules on this computer: the rule runs while Courier is open."
-msgstr ""
-
-#. what a command says
-#: crates/model/src/mailbox.rs crates/model/src/mailbox_bulk.rs
-msgid "Courier moves a JMAP account's mail only between the folders its server has: the next Send/Receive would bring it back"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/auto_replies.rs
-msgid "Courier needs you to sign in again to read your automatic replies: Microsoft's page opens in your browser. Mail and your calendar work as they are meanwhile."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/auto_replies.rs
-msgid "Courier needs your permission to change your automatic replies first: File › Info › Ask again."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/account_setup/help.rs
-msgid "Courier needs your system browser to sign in. You can also use a Google app password."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-msgid "Courier now installs its updates itself. Turn this off in File › About."
-msgstr ""
-
-#. name
-#: crates/engine/src/cmd/rules.rs
-msgid "Courier reaches this account's rules on the server once it switches to Microsoft Graph"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/security.rs
-msgid "Courier reads the key without its passphrase and keeps the file, still protected by it, in the system's credential store. The key must have a passphrase and sign with Ed25519 or ECDSA; Courier asks for the passphrase when you sign."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/reading/unsubscribe.rs
-msgid "Courier sends {host} the address this list gave for unsubscribing, which may identify you to it, and nothing else: no cookies, no sign-in. Like any connection, it also shows your internet address."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/opening.rs
-msgid "Courier starts with an empty mailbox and leaves the file as it is."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/opening.rs
-msgid "Courier stopped reading it before it was done."
-msgstr ""
-
-#. what a command says
-#: crates/engine/src/import_pst.rs
-msgid "Courier stopped reading the .pst file before it was done: what came in is kept"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/account_setup/exchange.rs
-msgid "Courier tries the usual places for your address."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/lib.rs
-msgid "Courier was started with {n} thing that isn't a mail link or a file it opens: it was left alone"
-msgid_plural "Courier was started with {n} things that aren't mail links or files it opens: they were left alone"
-msgstr[0] ""
-msgstr[1] ""
-
-#. interface
-#: crates/ui-egui/src/server_sync.rs
-msgid "Courier wasn't allowed to keep this mailbox in step with Outlook: {error}"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-msgid "Courier will have no account afterwards: File › Add Account sets one up again."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/close_to_tray.rs
-msgid "Courier will keep running"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-msgid "Courier will make one appointment called \"Courier connection check\" in the calendar of {account}, a year from today. It reads it back, changes its time twice (the second time said in this computer's time zone), reads it back each time, and deletes it again. Nothing else in your calendar is read or changed, nobody is invited or written to, and no reminder is set. Afterwards you see what the server answered at each step, and whether what was sent is what the server has."
-msgstr ""
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-msgid "Courier will read and change the shared mailboxes you have access to. Microsoft's page opens in your browser to ask you."
-msgstr ""
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-msgid "Courier will read and change your Microsoft To Do lists and tasks. Microsoft's page opens in your browser to ask you. Until you say yes, your tasks stay on this phone."
-msgstr ""
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-msgid "Courier will send mail from a shared mailbox, as it or on its behalf. Microsoft's page opens in your browser to ask you."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-msgid "Courier {version} didn't start."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-msgid "Courier {version} is available"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-msgid "Courier {version} is available and fixes a security problem"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-msgid "Courier {version} wasn't installed: this version is still the one here."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs
-msgid "Courier's Google Desktop registration is not yet configured for this build."
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-msgid "Courier's data has been removed already"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/lib.rs
-msgid "Courier's data has been removed: nothing is sent or received"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/security.rs
-msgid "Courier's search for your keys stopped without an answer. Try again."
 msgstr ""
 
 #. interface
@@ -7778,7 +7778,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
-msgid "Microsoft 365 mail is added as a Microsoft account: you sign in on Microsoft's own page in your browser, and Courier never sees your password."
+msgid "Microsoft 365 mail is added as a Microsoft account: you sign in on Microsoft's own page in your browser, and Barid never sees your password."
 msgstr ""
 
 #. command label
@@ -7828,7 +7828,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
-msgid "Microsoft only lets a registered application show its sign-in page, and this build of Courier has no registration of its own yet."
+msgid "Microsoft only lets a registered application show its sign-in page, and this build of Barid has no registration of its own yet."
 msgstr ""
 
 #. interface
@@ -8190,7 +8190,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
-msgid "My organisation has to approve Courier first: what to do"
+msgid "My organisation has to approve Barid first: what to do"
 msgstr ""
 
 #. interface
@@ -9113,7 +9113,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/updates.rs
-msgid "Not now: it is installed when you quit Courier."
+msgid "Not now: it is installed when you quit Barid."
 msgstr ""
 
 #. interface
@@ -9368,7 +9368,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
-msgid "On Wayland, restart Courier after enabling this option. A reachable X11/XWayland server and a system tray are required."
+msgid "On Wayland, restart Barid after enabling this option. A reachable X11/XWayland server and a system tray are required."
 msgstr ""
 
 #. interface
@@ -9613,7 +9613,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/alerts.rs
-msgid "Only while Courier isn't the window in front, and only for the Inboxes of your own accounts."
+msgid "Only while Barid isn't the window in front, and only for the Inboxes of your own accounts."
 msgstr ""
 
 #. android, interface, ribbon
@@ -9638,6 +9638,11 @@ msgstr ""
 msgid "Open Attachment"
 msgstr ""
 
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+msgid "Open Barid's data folder"
+msgstr ""
+
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
 msgid "Open Calendar"
@@ -9656,11 +9661,6 @@ msgstr ""
 #. command label, interface
 #: crates/engine/src/cmd/compose.rs crates/ui-egui/src/mail_view.rs
 msgid "Open Draft"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-msgid "Open Courier's data folder"
 msgstr ""
 
 #. command label
@@ -9820,7 +9820,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
-msgid "Opened with {owner}'s sign-in. It needs Full Access to the mailbox, which your organisation's administrator gives. Microsoft asks you once to let Courier read and change shared mailboxes. What you change in it goes to it. Mail you write in it is from its address, and sending as it needs Send As or Send on Behalf permission: Microsoft asks you once more at your first send."
+msgid "Opened with {owner}'s sign-in. It needs Full Access to the mailbox, which your organisation's administrator gives. Microsoft asks you once to let Barid read and change shared mailboxes. What you change in it goes to it. Mail you write in it is from its address, and sending as it needs Send As or Send on Behalf permission: Microsoft asks you once more at your first send."
 msgstr ""
 
 #. interface
@@ -9860,7 +9860,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
-msgid "Opens Microsoft's approval page in your browser. Sign in there with an administrator account and accept; Courier carries on by itself."
+msgid "Opens Microsoft's approval page in your browser. Sign in there with an administrator account and accept; Barid carries on by itself."
 msgstr ""
 
 #. interface
@@ -9980,7 +9980,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src
-msgid "Outlook's Favorites are now read through Microsoft Graph. To show Courier's own instead, turn them off in File › Options."
+msgid "Outlook's Favorites are now read through Microsoft Graph. To show Barid's own instead, turn them off in File › Options."
 msgstr ""
 
 #. interface
@@ -9990,7 +9990,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/nav.rs
-msgid "Outlook's Favorites can't be shown for this account, so the ones kept in Courier are. File › Options can ask again."
+msgid "Outlook's Favorites can't be shown for this account, so the ones kept in Barid are. File › Options can ask again."
 msgstr ""
 
 #. name
@@ -10000,7 +10000,7 @@ msgstr ""
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
-msgid "Outlook.com, Hotmail, and Microsoft 365 work or school accounts. You sign in on Microsoft's own page in your browser, so Courier never sees your password."
+msgid "Outlook.com, Hotmail, and Microsoft 365 work or school accounts. You sign in on Microsoft's own page in your browser, so Barid never sees your password."
 msgstr ""
 
 #. interface
@@ -10579,7 +10579,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/menubar.rs
-msgid "Quit Courier"
+msgid "Quit Barid"
 msgstr ""
 
 #. command label
@@ -10624,7 +10624,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
-msgid "Read with {owner}'s sign-in, for as long as you keep it: the person has to have shared their calendar with you. It is kept on this computer only: it won't appear in Outlook or on your other devices. Microsoft asks you once to let Courier read other people's calendars."
+msgid "Read with {owner}'s sign-in, for as long as you keep it: the person has to have shared their calendar with you. It is kept on this computer only: it won't appear in Outlook or on your other devices. Microsoft asks you once to let Barid read other people's calendars."
 msgstr ""
 
 #. interface
@@ -10882,6 +10882,21 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
+msgid "Remove Barid's Data"
+msgstr ""
+
+#. command label
+#: crates/ui-egui/src/lib.rs
+msgid "Remove Barid's Data from This Computer"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+msgid "Remove Barid's data from this computer…"
+msgstr ""
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
 msgid "Remove Everything"
 msgstr ""
 
@@ -10900,21 +10915,6 @@ msgstr ""
 #. interface
 #: crates/ui-egui/src/dialogs.rs
 msgid "Remove Link"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-msgid "Remove Courier's Data"
-msgstr ""
-
-#. command label
-#: crates/ui-egui/src/lib.rs
-msgid "Remove Courier's Data from This Computer"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-msgid "Remove Courier's data from this computer…"
 msgstr ""
 
 #. command label
@@ -11051,7 +11051,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/security.rs
-msgid "Remove your {format} key for {who} from this computer? It is deleted from the system's credential store, and Courier can't sign with it any more. Keep a copy of the file if you may need it again."
+msgid "Remove your {format} key for {who} from this computer? It is deleted from the system's credential store, and Barid can't sign with it any more. Keep a copy of the file if you may need it again."
 msgstr ""
 
 #. android
@@ -11066,7 +11066,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
-msgid "Removing Courier's data isn't available here"
+msgid "Removing Barid's data isn't available here"
 msgstr ""
 
 #. interface
@@ -11465,12 +11465,12 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-msgid "Run by Courier as mail arrives, while it is open"
+msgid "Run by Barid as mail arrives, while it is open"
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-msgid "Run by the server as mail arrives, whether Courier is open or not"
+msgid "Run by the server as mail arrives, whether Barid is open or not"
 msgstr ""
 
 #. interface
@@ -11745,7 +11745,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
-msgid "Say what went wrong. Courier sends nothing by itself: you check the report and send it."
+msgid "Say what went wrong. Barid sends nothing by itself: you check the report and send it."
 msgstr ""
 
 #. interface
@@ -11780,7 +11780,7 @@ msgstr ""
 
 #. name
 #: crates/engine/src/sync_driver/favorites.rs
-msgid "Says what you and your organisation's administrator can do, and lets an administrator approve Courier on Microsoft's page from here."
+msgid "Says what you and your organisation's administrator can do, and lets an administrator approve Barid on Microsoft's page from here."
 msgstr ""
 
 #. ribbon
@@ -12352,7 +12352,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
-msgid "Sends the report to the Courier team, as this window shows it."
+msgid "Sends the report to the Barid team, as this window shows it."
 msgstr ""
 
 #. name
@@ -12387,7 +12387,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
-msgid "Sent to the Courier team privately. If it's a real problem we may make it public on GitHub, with what you wrote and the diagnostics, so we can track it. Leave out anything private."
+msgid "Sent to the Barid team privately. If it's a real problem we may make it public on GitHub, with what you wrote and the diagnostics, so we can track it. Leave out anything private."
 msgstr ""
 
 #. what a command says
@@ -12578,6 +12578,11 @@ msgstr ""
 msgid "Show As"
 msgstr ""
 
+#. interface
+#: crates/ui-egui/src/menubar.rs
+msgid "Show Barid"
+msgstr ""
+
 #. command label
 #: crates/engine/src/cmd/calendar.rs
 msgid "Show Calendar"
@@ -12596,11 +12601,6 @@ msgstr ""
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 msgid "Show Gmail's categories under the Inbox"
-msgstr ""
-
-#. interface
-#: crates/ui-egui/src/menubar.rs
-msgid "Show Courier"
 msgstr ""
 
 #. command label
@@ -12847,7 +12847,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
-msgid "Shows {path}, which holds the mailbox open now, in your file manager. Courier's settings are in a folder of their own."
+msgid "Shows {path}, which holds the mailbox open now, in your file manager. Barid's settings are in a folder of their own."
 msgstr ""
 
 #. ribbon
@@ -12919,27 +12919,27 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
-msgid "Sign in once more to let Courier read and change your mail, send, and show your calendar and contacts through Microsoft."
+msgid "Sign in once more to let Barid read and change your mail, send, and show your calendar and contacts through Microsoft."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
-msgid "Sign in once more to let Courier send through Microsoft and show your calendar and contacts. Mail works without it."
+msgid "Sign in once more to let Barid send through Microsoft and show your calendar and contacts. Mail works without it."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
-msgid "Sign in once more, so that Courier may read the categories and the working hours your mailbox has. Your calendar works as it is."
+msgid "Sign in once more, so that Barid may read the categories and the working hours your mailbox has. Your calendar works as it is."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
-msgid "Sign in once more, so that Courier may show and change your calendar"
+msgid "Sign in once more, so that Barid may show and change your calendar"
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
-msgid "Sign in securely with Google in your browser. Your Google password is never entered in Courier."
+msgid "Sign in securely with Google in your browser. Your Google password is never entered in Barid."
 msgstr ""
 
 #. interface
@@ -12979,7 +12979,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/favorites_sync.rs crates/ui-egui/src/nav.rs
-msgid "Sign in with Microsoft once more to let Courier read the folders you keep under Favorites in Outlook. They are only read, never changed, and everything else stays as it is."
+msgid "Sign in with Microsoft once more to let Barid read the folders you keep under Favorites in Outlook. They are only read, never changed, and everything else stays as it is."
 msgstr ""
 
 #. interface
@@ -13034,7 +13034,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/lib.rs
-msgid "Signed in, but Microsoft still won't let Courier read the mail of {account}. Try Send/Receive again later."
+msgid "Signed in, but Microsoft still won't let Barid read the mail of {account}. Try Send/Receive again later."
 msgstr ""
 
 #. interface
@@ -13184,7 +13184,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
-msgid "Some of it is still there, as listed above. Courier quits when you close this."
+msgid "Some of it is still there, as listed above. Barid quits when you close this."
 msgstr ""
 
 #. android
@@ -13634,7 +13634,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
-msgid "Take everything Courier keeps here with you when you are done: for a shared or work computer, or before deleting a portable copy."
+msgid "Take everything Barid keeps here with you when you are done: for a shared or work computer, or before deleting a portable copy."
 msgstr ""
 
 #. interface
@@ -13734,7 +13734,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/chrome.rs
-msgid "Tell Courier's makers what went wrong, on GitHub or by email. You check the report and send it yourself."
+msgid "Tell Barid's makers what went wrong, on GitHub or by email. You check the report and send it yourself."
 msgstr ""
 
 #. interface
@@ -13799,7 +13799,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
-msgid "Thank you. The Courier team has it under this reference."
+msgid "Thank you. The Barid team has it under this reference."
 msgstr ""
 
 #. interface
@@ -14024,7 +14024,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/approval.rs
-msgid "The account that signed in on Microsoft's page is not an administrator of your organisation, so it could not approve Courier. Copy the message for an administrator instead."
+msgid "The account that signed in on Microsoft's page is not an administrator of your organisation, so it could not approve Barid. Copy the message for an administrator instead."
 msgstr ""
 
 #. what a command says
@@ -14374,7 +14374,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
-msgid "The domain {domain} names a server for Exchange's automatic setup (Autodiscover), so this looks like an Exchange server account. Type your password and press Connect: Courier looks for the server and checks the account. Nothing is sent until then."
+msgid "The domain {domain} names a server for Exchange's automatic setup (Autodiscover), so this looks like an Exchange server account. Type your password and press Connect: Barid looks for the server and checks the account. Nothing is sent until then."
 msgstr ""
 
 #. interface
@@ -14561,7 +14561,7 @@ msgstr ""
 
 #. what a command says
 #: crates/mobile/src/core.rs
-msgid "The list of sign-ins kept on this phone was damaged, so some older sign-ins may still be kept on it. The phone's own settings for Courier let you clear what it keeps."
+msgid "The list of sign-ins kept on this phone was damaged, so some older sign-ins may still be kept on it. The phone's own settings for Barid let you clear what it keeps."
 msgstr ""
 
 #. interface
@@ -14666,12 +14666,12 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/send_later.rs
-msgid "The message waits in your Outbox, where you can change or cancel it. Courier sends it at that time; if Courier isn't running then, it goes the next time it runs."
+msgid "The message waits in your Outbox, where you can change or cancel it. Barid sends it at that time; if Barid isn't running then, it goes the next time it runs."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
-msgid "The message was downloaded before Courier kept the bytes it came as. Check Again downloads them."
+msgid "The message was downloaded before Barid kept the bytes it came as. Check Again downloads them."
 msgstr ""
 
 #. interface
@@ -14816,7 +14816,7 @@ msgstr ""
 
 #. what a command says
 #: crates/engine/src/private_keys.rs
-msgid "The private key in this file isn't encrypted, so Courier doesn't keep it: export it again with its key encrypted (AES), protected by a passphrase."
+msgid "The private key in this file isn't encrypted, so Barid doesn't keep it: export it again with its key encrypted (AES), protected by a passphrase."
 msgstr ""
 
 #. interface
@@ -14871,7 +14871,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
-msgid "The report service's answer wasn't one Courier understands, so the report may have arrived. Try again later, or open it on GitHub."
+msgid "The report service's answer wasn't one Barid understands, so the report may have arrived. Try again later, or open it on GitHub."
 msgstr ""
 
 #. what a command says
@@ -14896,7 +14896,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
-msgid "The same page asks to read and send from the shared mailboxes you have access to and to read the calendars shared with you, so that Courier doesn't have to ask again."
+msgid "The same page asks to read and send from the shared mailboxes you have access to and to read the calendars shared with you, so that Barid doesn't have to ask again."
 msgstr ""
 
 #. interface
@@ -15052,7 +15052,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
-msgid "The server sent the setup somewhere that isn't encrypted, which Courier never follows. Type the server's address in Server settings."
+msgid "The server sent the setup somewhere that isn't encrypted, which Barid never follows. Type the server's address in Server settings."
 msgstr ""
 
 #. interface
@@ -15097,17 +15097,17 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
-msgid "The server's certificate has expired, so Courier won't connect to it. Ask your administrator to renew it."
+msgid "The server's certificate has expired, so Barid won't connect to it. Ask your administrator to renew it."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
-msgid "The server's certificate is for another server's name, so Courier won't connect to it. Check the address in Server settings."
+msgid "The server's certificate is for another server's name, so Barid won't connect to it. Check the address in Server settings."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
-msgid "The server's certificate isn't valid yet, so Courier won't connect to it. Check this computer's date and time, or ask your administrator."
+msgid "The server's certificate isn't valid yet, so Barid won't connect to it. Check this computer's date and time, or ask your administrator."
 msgstr ""
 
 #. interface
@@ -15298,7 +15298,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
-msgid "The switch of {account} to Microsoft Graph waits until Courier can reach the server."
+msgid "The switch of {account} to Microsoft Graph waits until Barid can reach the server."
 msgstr ""
 
 #. android
@@ -15328,7 +15328,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/calendar_sync.rs
-msgid "The test appointment (\"Courier connection check\", a year from today) could not be deleted: please delete it in the calendar. Nothing else was read or changed."
+msgid "The test appointment (\"Barid connection check\", a year from today) could not be deleted: please delete it in the calendar. Nothing else was read or changed."
 msgstr ""
 
 #. interface
@@ -15423,7 +15423,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
-msgid "There's more in this Digital signature than Courier checks for one message."
+msgid "There's more in this Digital signature than Barid checks for one message."
 msgstr ""
 
 #. interface
@@ -15518,7 +15518,7 @@ msgstr ""
 
 #. what a command says
 #: crates/engine/src/cmd/unsubscribe.rs
-msgid "This account doesn't send mail from Courier, so it can't unsubscribe by mail."
+msgid "This account doesn't send mail from Barid, so it can't unsubscribe by mail."
 msgstr ""
 
 #. interface
@@ -15568,7 +15568,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
-msgid "This account was added by a newer version of Courier. This version keeps it as it is and doesn't send or receive with it: use the newer version for that, and to change its settings."
+msgid "This account was added by a newer version of Barid. This version keeps it as it is and doesn't send or receive with it: use the newer version for that, and to change its settings."
 msgstr ""
 
 #. interface
@@ -15583,7 +15583,7 @@ msgstr ""
 
 #. what a command says
 #: crates/engine/src/cmd/folder.rs
-msgid "This account's Favorites come from Outlook and are changed there (File › Options can show the ones kept in Courier instead)"
+msgid "This account's Favorites come from Outlook and are changed there (File › Options can show the ones kept in Barid instead)"
 msgstr ""
 
 #. interface
@@ -15723,7 +15723,7 @@ msgstr ""
 
 #. what a command says
 #: crates/engine/src/private_keys.rs
-msgid "This certificate's key is of a kind Courier doesn't use: only ECDSA on P-256 or P-384 is imported here."
+msgid "This certificate's key is of a kind Barid doesn't use: only ECDSA on P-256 or P-384 is imported here."
 msgstr ""
 
 #. interface
@@ -15753,12 +15753,12 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/updates.rs
-msgid "This copy of Courier doesn't update itself."
+msgid "This copy of Barid doesn't update itself."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/attachment_open.rs
-msgid "This copy of Courier runs in a Flatpak sandbox, where it can't make sure that a file of this kind opens with the right program. Save it with Save As and open it yourself."
+msgid "This copy of Barid runs in a Flatpak sandbox, where it can't make sure that a file of this kind opens with the right program. Save it with Save As and open it yourself."
 msgstr ""
 
 #. interface
@@ -15882,12 +15882,12 @@ msgstr ""
 
 #. what a command says
 #: crates/engine/src/private_keys.rs
-msgid "This is an RSA certificate, which Courier doesn't use by itself on this system: put it on a smartcard or token (PKCS#11), where Courier finds it."
+msgid "This is an RSA certificate, which Barid doesn't use by itself on this system: put it on a smartcard or token (PKCS#11), where Barid finds it."
 msgstr ""
 
 #. what a command says
 #: crates/engine/src/private_keys.rs
-msgid "This is an RSA key, which Courier doesn't use by itself: keep it in GnuPG, whose agent Courier signs with, and leave it out of here."
+msgid "This is an RSA key, which Barid doesn't use by itself: keep it in GnuPG, whose agent Barid signs with, and leave it out of here."
 msgstr ""
 
 #. what a command says
@@ -15937,12 +15937,12 @@ msgstr ""
 
 #. what a command says
 #: crates/engine/src/private_keys.rs
-msgid "This key has no passphrase, so Courier doesn't keep it. Add one in GnuPG (gpg --edit-key <key>, then passwd) and import it again."
+msgid "This key has no passphrase, so Barid doesn't keep it. Add one in GnuPG (gpg --edit-key <key>, then passwd) and import it again."
 msgstr ""
 
 #. what a command says
 #: crates/engine/src/private_keys.rs
-msgid "This key signs with an algorithm Courier doesn't use: only Ed25519 and ECDSA keys are imported here."
+msgid "This key signs with an algorithm Barid doesn't use: only Ed25519 and ECDSA keys are imported here."
 msgstr ""
 
 #. what a command says
@@ -16092,8 +16092,8 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/send_warnings.rs
-msgid "This message has more recipients than Courier checks: only the first one was looked at."
-msgid_plural "This message has more recipients than Courier checks: only the first {n} were looked at."
+msgid "This message has more recipients than Barid checks: only the first one was looked at."
+msgid_plural "This message has more recipients than Barid checks: only the first {n} were looked at."
 msgstr[0] ""
 msgstr[1] ""
 
@@ -16144,7 +16144,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/reading/warnings.rs
-msgid "This message lays itself out in more ways than Courier could check, so a link in one of them may go somewhere other than its text says."
+msgid "This message lays itself out in more ways than Barid could check, so a link in one of them may go somewhere other than its text says."
 msgstr ""
 
 #. interface
@@ -16238,7 +16238,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
-msgid "This removes everything Courier keeps on this computer: every account's mail, attachments, contacts, calendar and settings, the sign-ins remembered in the system's credential store, downloaded pictures, opened attachments and logs."
+msgid "This removes everything Barid keeps on this computer: every account's mail, attachments, contacts, calendar and settings, the sign-ins remembered in the system's credential store, downloaded pictures, opened attachments and logs."
 msgstr ""
 
 #. interface
@@ -16248,7 +16248,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-msgid "This rule can't be kept on the server: {why}. It runs on this computer, while Courier is open."
+msgid "This rule can't be kept on the server: {why}. It runs on this computer, while Barid is open."
 msgstr ""
 
 #. what a command says
@@ -16273,12 +16273,12 @@ msgstr ""
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
-msgid "This sync needs about {needed}. This phone has {free} free, and Courier keeps some room for the phone to go on working. Sync anyway?"
+msgid "This sync needs about {needed}. This phone has {free} free, and Barid keeps some room for the phone to go on working. Sync anyway?"
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/security.rs
-msgid "This system has no place Courier knows for S/MIME certificates with a private key."
+msgid "This system has no place Barid knows for S/MIME certificates with a private key."
 msgstr ""
 
 #. android
@@ -16288,7 +16288,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/address_book.rs
-msgid "This version of Courier can't search an address list"
+msgid "This version of Barid can't search an address list"
 msgstr ""
 
 #. interface
@@ -16423,7 +16423,7 @@ msgstr ""
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 msgid ""
-"To keep the automatic replies of {address} in step with Outlook, Courier needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the automatic replies of {address} in step with Outlook, Barid needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, your automatic replies aren't changed."
 msgstr ""
@@ -16431,7 +16431,7 @@ msgstr ""
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 msgid ""
-"To keep the rules, automatic replies and categories of {address} in step with Outlook, Courier needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the rules, automatic replies and categories of {address} in step with Outlook, Barid needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, rules stay on this computer and nothing of them is sent to Microsoft, your automatic replies aren't changed, and the categories of this mailbox can't be changed here."
 msgstr ""
@@ -16439,7 +16439,7 @@ msgstr ""
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 msgid ""
-"To keep the tasks and automatic replies of {address} in step with Outlook, Courier needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the tasks and automatic replies of {address} in step with Outlook, Barid needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, tasks stay on this computer and nothing of them is sent to Microsoft, and your automatic replies aren't changed."
 msgstr ""
@@ -16447,7 +16447,7 @@ msgstr ""
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 msgid ""
-"To keep the tasks of {address} in step with Microsoft To Do, Courier needs your permission to read and change your To Do lists and tasks. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the tasks of {address} in step with Microsoft To Do, Barid needs your permission to read and change your To Do lists and tasks. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, tasks stay on this computer and nothing of them is sent to Microsoft."
 msgstr ""
@@ -16455,7 +16455,7 @@ msgstr ""
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 msgid ""
-"To keep the tasks, rules, automatic replies and categories of {address} in step with Outlook, Courier needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the tasks, rules, automatic replies and categories of {address} in step with Outlook, Barid needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, tasks and rules stay on this computer and nothing of them is sent to Microsoft, your automatic replies aren't changed, and the categories of this mailbox can't be changed here."
 msgstr ""
@@ -16467,13 +16467,13 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/attachment_open.rs
-msgid "To open an attachment, Courier first asks the desktop what kind of file it is, and neither gio (from GLib) nor kmimetypefinder (from KDE) is installed. Install one of them, or save the attachment with Save As."
+msgid "To open an attachment, Barid first asks the desktop what kind of file it is, and neither gio (from GLib) nor kmimetypefinder (from KDE) is installed. Install one of them, or save the attachment with Save As."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 msgid ""
-"To read and send from the shared mailboxes you open with {address}, and to show the calendars shared with you, Courier needs your permission. Microsoft's page opens in your browser to ask you, once, for everything Courier uses that you haven't allowed yet.\n"
+"To read and send from the shared mailboxes you open with {address}, and to show the calendars shared with you, Barid needs your permission. Microsoft's page opens in your browser to ask you, once, for everything Barid uses that you haven't allowed yet.\n"
 "\n"
 "Until you allow it, nothing of those mailboxes and calendars is read, mail and meeting answers from a shared mailbox wait on this computer, and nothing is sent from your own address in their place."
 msgstr ""
@@ -16665,12 +16665,12 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
-msgid "Type your address. Courier finds your mail servers and how you sign in."
+msgid "Type your address. Barid finds your mail servers and how you sign in."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
-msgid "Type your e-mail address and Courier finds the rest: Microsoft 365, Outlook.com, Google and other providers, or a mailbox on this device only"
+msgid "Type your e-mail address and Barid finds the rest: Microsoft 365, Outlook.com, Google and other providers, or a mailbox on this device only"
 msgstr ""
 
 #. interface
@@ -16945,7 +16945,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
-msgid "Use system setting follows Animation effects in Windows' settings. Where Courier can't read the system's setting yet, animations play until you choose Never play."
+msgid "Use system setting follows Animation effects in Windows' settings. Where Barid can't read the system's setting yet, animations play until you choose Never play."
 msgstr ""
 
 #. interface
@@ -17075,7 +17075,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
-msgid "Waiting for Courier's Google registration"
+msgid "Waiting for Barid's Google registration"
 msgstr ""
 
 #. interface
@@ -17125,7 +17125,7 @@ msgstr ""
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
-msgid "What Courier sends, and to whom"
+msgid "What Barid sends, and to whom"
 msgstr ""
 
 #. interface
@@ -17170,7 +17170,7 @@ msgstr ""
 
 #. command label
 #: crates/ui-egui/src/lib.rs
-msgid "What to Do When Your Organisation Has to Approve Courier"
+msgid "What to Do When Your Organisation Has to Approve Barid"
 msgstr ""
 
 #. android, interface, name
@@ -17262,7 +17262,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/security.rs
-msgid "Where the card says the key is: Courier doesn't fetch it."
+msgid "Where the card says the key is: Barid doesn't fetch it."
 msgstr ""
 
 #. interface
@@ -17277,7 +17277,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/security.rs
-msgid "Which keys your GnuPG trusts fully, last read: {when}. It is read again when Courier comes back to the front, and by Refresh."
+msgid "Which keys your GnuPG trusts fully, last read: {when}. It is read again when Barid comes back to the front, and by Refresh."
 msgstr ""
 
 #. ribbon
@@ -17312,12 +17312,12 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/security.rs
-msgid "Windows keeps the certificate and its private key in your certificate store, and asks you before Courier uses it."
+msgid "Windows keeps the certificate and its private key in your certificate store, and asks you before Barid uses it."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
-msgid "Without this, the calendar uses the working hours your Microsoft 365 mailbox has, once Courier may read them. The ones above are used until then."
+msgid "Without this, the calendar uses the working hours your Microsoft 365 mailbox has, once Barid may read them. The ones above are used until then."
 msgstr ""
 
 #. ribbon
@@ -17533,7 +17533,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
-msgid "You may be asked to sign in with Microsoft again, to let Courier read and change your mail there."
+msgid "You may be asked to sign in with Microsoft again, to let Barid read and change your mail there."
 msgstr ""
 
 #. interface
@@ -17613,7 +17613,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
-msgid "Your domain's DNS names no server for automatic setup. Courier still tries the usual places for your address."
+msgid "Your domain's DNS names no server for automatic setup. Barid still tries the usual places for your address."
 msgstr ""
 
 #. interface
@@ -17623,7 +17623,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/security.rs
-msgid "Your keychain keeps the certificate and its private key, and macOS asks you before Courier uses it."
+msgid "Your keychain keeps the certificate and its private key, and macOS asks you before Barid uses it."
 msgstr ""
 
 #. what a command says
@@ -17648,7 +17648,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
-msgid "Your mail server didn't confirm that this message came from {sender}, so Courier won't remember them: a sender's address can be faked."
+msgid "Your mail server didn't confirm that this message came from {sender}, so Barid won't remember them: a sender's address can be faked."
 msgstr ""
 
 #. what a command says
@@ -17693,47 +17693,47 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
-msgid "Your organisation doesn't let Courier change your automatic replies. Ask your administrator."
+msgid "Your organisation doesn't let Barid change your automatic replies. Ask your administrator."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
-msgid "Your organisation doesn't let Courier keep this mailbox in step with Outlook"
+msgid "Your organisation doesn't let Barid keep this mailbox in step with Outlook"
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs crates/ui-egui/src/shared_permission.rs
-msgid "Your organisation doesn't let Courier read shared mailboxes and the calendars shared with you"
+msgid "Your organisation doesn't let Barid read shared mailboxes and the calendars shared with you"
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/approval.rs
-msgid "Your organisation has approved Courier"
+msgid "Your organisation has approved Barid"
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
-msgid "Your organisation has approved Courier. Now sign in with your own account."
+msgid "Your organisation has approved Barid. Now sign in with your own account."
 msgstr ""
 
 #. what a command says
 #: crates/mobile/src/sync_api.rs
-msgid "Your organisation has to approve Courier before you can sign in. Ask an administrator."
+msgid "Your organisation has to approve Barid before you can sign in. Ask an administrator."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
-msgid "Your organisation has to approve Courier first"
+msgid "Your organisation has to approve Barid first"
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/nav.rs
-msgid "Your organisation keeps this permission for its administrators to give. Once one of them has approved it, choose it again here. Until then the Favorites kept in Courier are shown."
+msgid "Your organisation keeps this permission for its administrators to give. Once one of them has approved it, choose it again here. Until then the Favorites kept in Barid are shown."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
-msgid "Your organisation lets only an administrator approve a new program, and none has approved Courier yet. Nothing is wrong with your account or your password."
+msgid "Your organisation lets only an administrator approve a new program, and none has approved Barid yet. Nothing is wrong with your account or your password."
 msgstr ""
 
 #. interface
@@ -17748,7 +17748,7 @@ msgstr ""
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
-msgid "Your organisation needs to approve Courier"
+msgid "Your organisation needs to approve Barid"
 msgstr ""
 
 #. interface
@@ -17758,12 +17758,12 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
-msgid "Your organisation's administrator has to approve Courier keeping this mailbox in step with Outlook once: File › Info"
+msgid "Your organisation's administrator has to approve Barid keeping this mailbox in step with Outlook once: File › Info"
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
-msgid "Your organisation's administrator has to approve Courier reading shared mailboxes and calendars once: File › Info"
+msgid "Your organisation's administrator has to approve Barid reading shared mailboxes and calendars once: File › Info"
 msgstr ""
 
 #. interface
@@ -17773,17 +17773,17 @@ msgstr ""
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-msgid "Your organisation's rules (Conditional Access) don't allow Courier to sign you in on this phone. This is your organisation's policy, not a fault in Courier or in your phone. Ask the people who run your organisation's mail whether sign-in from this kind of app can be allowed."
+msgid "Your organisation's rules (Conditional Access) don't allow Barid to sign you in on this phone. This is your organisation's policy, not a fault in Barid or in your phone. Ask the people who run your organisation's mail whether sign-in from this kind of app can be allowed."
 msgstr ""
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-msgid "Your organisation's rules don't allow this for your account. This is your organisation's policy, not a fault in Courier."
+msgid "Your organisation's rules don't allow this for your account. This is your organisation's policy, not a fault in Barid."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/security.rs
-msgid "Your own certificates and keys are used by Courier's desktop program: here Digital signatures are checked, and nothing is signed or decrypted."
+msgid "Your own certificates and keys are used by Barid's desktop program: here Digital signatures are checked, and nothing is signed or decrypted."
 msgstr ""
 
 #. interface
@@ -17898,7 +17898,7 @@ msgstr ""
 
 #. what a command says
 #: crates/engine/src/cmd/senders.rs
-msgid "a Microsoft or Exchange account sends from other addresses only as its server allows, which Courier doesn't ask for yet"
+msgid "a Microsoft or Exchange account sends from other addresses only as its server allows, which Barid doesn't ask for yet"
 msgstr ""
 
 #. why a mail server couldn't be used
@@ -18265,7 +18265,7 @@ msgstr ""
 
 #. why a command can't run
 #: crates/engine/src/gmail.rs
-msgid "comes once Google has reviewed Courier"
+msgid "comes once Google has reviewed Barid"
 msgstr ""
 
 #. why a mail server couldn't be used
@@ -18443,12 +18443,12 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
-msgid "is part of a mailbox you opened from outside Courier's own folder: it is yours and was not touched"
+msgid "is part of a mailbox you opened from outside Barid's own folder: it is yours and was not touched"
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
-msgid "isn't a folder Courier keeps its data in: left alone"
+msgid "isn't a folder Barid keeps its data in: left alone"
 msgstr ""
 
 #. interface
@@ -19202,7 +19202,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src
-msgid "that mailbox is open in another Courier window; close it there first"
+msgid "that mailbox is open in another Barid window; close it there first"
 msgstr ""
 
 #. what a command says
@@ -19442,7 +19442,7 @@ msgstr ""
 
 #. why a mail server couldn't be used
 #: crates/proto/src/line.rs
-msgid "the encrypted connection was damaged on the way (this is usually antivirus or firewall software that scans mail connections: turn off its mail or SSL scanning for Courier, or ask the mail provider)"
+msgid "the encrypted connection was damaged on the way (this is usually antivirus or firewall software that scans mail connections: turn off its mail or SSL scanning for Barid, or ask the mail provider)"
 msgstr ""
 
 #. what a command says
@@ -19757,7 +19757,7 @@ msgstr ""
 
 #. why a mail server couldn't be used
 #: crates/net/src/transport.rs
-msgid "the server and Courier found no encryption in common; often the server offers only older encryption (CBC suites) that Courier doesn't use, and its administrator can turn on the AES-GCM suites"
+msgid "the server and Barid found no encryption in common; often the server offers only older encryption (CBC suites) that Barid doesn't use, and its administrator can turn on the AES-GCM suites"
 msgstr ""
 
 #. why a mail server couldn't be used
@@ -19927,7 +19927,7 @@ msgstr ""
 
 #. why a mail server couldn't be used
 #: crates/net/src/transport.rs
-msgid "the server offers only older encryption (CBC suites) that Courier doesn't use; its administrator can turn on the AES-GCM suites"
+msgid "the server offers only older encryption (CBC suites) that Barid doesn't use; its administrator can turn on the AES-GCM suites"
 msgstr ""
 
 #. why a mail server couldn't be used
@@ -19992,12 +19992,12 @@ msgstr ""
 
 #. why a mail server couldn't be used
 #: crates/proto/src/imap/mod.rs
-msgid "the server sent {claimed} bytes in one piece, more than the {mb} MB Courier accepts"
+msgid "the server sent {claimed} bytes in one piece, more than the {mb} MB Barid accepts"
 msgstr ""
 
 #. why a mail server couldn't be used
 #: crates/proto/src/line.rs
-msgid "the server sent {n} bytes in one piece, more than Courier accepts"
+msgid "the server sent {n} bytes in one piece, more than Barid accepts"
 msgstr ""
 
 #. why a mail server couldn't be used
@@ -20488,13 +20488,13 @@ msgstr ""
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 msgctxt "why automatic replies weren't changed"
-msgid "Courier needs your permission first (File › Info › Ask again)."
+msgid "Barid needs your permission first (File › Info › Ask again)."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 msgctxt "why automatic replies weren't changed"
-msgid "Courier wasn't allowed to change them."
+msgid "Barid wasn't allowed to change them."
 msgstr ""
 
 #. interface
@@ -20506,7 +20506,7 @@ msgstr ""
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 msgctxt "why automatic replies weren't changed"
-msgid "sign in again to let Courier read them (File › Info)."
+msgid "sign in again to let Barid read them (File › Info)."
 msgstr ""
 
 #. interface
@@ -20518,7 +20518,7 @@ msgstr ""
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 msgctxt "why automatic replies weren't changed"
-msgid "your organisation doesn't let Courier change them."
+msgid "your organisation doesn't let Barid change them."
 msgstr ""
 
 #. interface
@@ -20530,13 +20530,13 @@ msgstr ""
 #. interface
 #: crates/ui-egui/src/alerts.rs
 msgctxt "why desktop alerts can't be shown"
-msgid "this copy doesn't run from the Courier app."
+msgid "this copy doesn't run from the Barid app."
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/alerts.rs
 msgctxt "why desktop alerts can't be shown"
-msgid "this copy of Courier wasn't installed with its installer (.msi), so Windows doesn't know it."
+msgid "this copy of Barid wasn't installed with its installer (.msi), so Windows doesn't know it."
 msgstr ""
 
 #. interface
@@ -20571,7 +20571,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
-msgid "{account} is switching to Microsoft Graph, but Courier can't reach its IMAP server to send what is waiting there first."
+msgid "{account} is switching to Microsoft Graph, but Barid can't reach its IMAP server to send what is waiting there first."
 msgstr ""
 
 #. interface
@@ -20823,7 +20823,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
-msgid "{line} · Courier may change them"
+msgid "{line} · Barid may change them"
 msgstr ""
 
 #. interface
@@ -20973,7 +20973,7 @@ msgstr ""
 
 #. what a command says
 #: crates/engine/src/cmd/file.rs
-msgid "{name} isn't a Courier mailbox"
+msgid "{name} isn't a Barid mailbox"
 msgstr ""
 
 #. what a command says
@@ -21103,7 +21103,7 @@ msgstr ""
 
 #. what a command says
 #: crates/engine/src/io.rs
-msgid "{name}: not a message, calendar or contact file Courier reads"
+msgid "{name}: not a message, calendar or contact file Barid reads"
 msgstr ""
 
 #. android
@@ -21876,8 +21876,8 @@ msgstr[1] ""
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-msgid "{n} rule deleted here is still on the server until Courier may change the server's rules (File › Info › Ask again)."
-msgid_plural "{n} rules deleted here are still on the server until Courier may change the server's rules (File › Info › Ask again)."
+msgid "{n} rule deleted here is still on the server until Barid may change the server's rules (File › Info › Ask again)."
+msgid_plural "{n} rules deleted here are still on the server until Barid may change the server's rules (File › Info › Ask again)."
 msgstr[0] ""
 msgstr[1] ""
 
@@ -22089,7 +22089,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/lib.rs
-msgid "{saving} · Courier closes when it is done"
+msgid "{saving} · Barid closes when it is done"
 msgstr ""
 
 #. interface
@@ -22173,7 +22173,7 @@ msgstr ""
 
 #. what a command says
 #: crates/engine/src/cmd/account.rs
-msgid "{who} was added by a newer version of Courier, {then}"
+msgid "{who} was added by a newer version of Barid, {then}"
 msgstr ""
 
 #. interface
@@ -22183,7 +22183,7 @@ msgstr ""
 
 #. interface
 #: crates/ui-egui/src/lib.rs
-msgid "{why}, so sign-ins aren't remembered: Courier asks again each time it starts."
+msgid "{why}, so sign-ins aren't remembered: Barid asks again each time it starts."
 msgstr ""
 
 #. interface

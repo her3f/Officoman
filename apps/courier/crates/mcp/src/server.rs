@@ -55,7 +55,7 @@ fn skip_line(input: &mut impl BufRead) -> std::io::Result<()> {
     }
 }
 
-const INSTRUCTIONS: &str = "Courier is a mail, calendar, contacts and tasks program (in the style of Microsoft Outlook). Every \
+const INSTRUCTIONS: &str = "Barid is a mail, calendar, contacts and tasks program (in the style of Microsoft Outlook). Every \
 action is a command: find ids and parameters with list_commands and run them with execute (or several with batch). \
 Typical flow: list_folders → list_messages {folder: \"Inbox\"} → read_message {id} → execute mail.reply {id} → \
 execute compose.set {compose, body: \"...\"} → execute compose.send {compose} (`compose`: the id mail.reply answered; \
@@ -205,7 +205,7 @@ impl Server {
                 Ok(json!({
                     "protocolVersion": version,
                     "capabilities": {"tools": {}, "resources": {}},
-                    "serverInfo": {"name": "courier", "title": "Courier", "version": env!("CARGO_PKG_VERSION"), "websiteUrl": "https://github.com/her3f/officoman"},
+                    "serverInfo": {"name": "courier", "title": "Barid", "version": env!("CARGO_PKG_VERSION"), "websiteUrl": "https://github.com/her3f/officoman"},
                     "instructions": format!(
                         "{INSTRUCTIONS} Backend: {}. Project: https://github.com/her3f/officoman",
                         self.backend.describe()

@@ -1,25 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="om-title">
-  <title id="om-title">White Office</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1472 1472" width="64" height="64" role="img" aria-labelledby="whiteoffice-title">
+  <title id="whiteoffice-title">White Office</title>
   <defs>
-    <linearGradient id="omTile" x1="0" y1="0" x2="0.55" y2="1">
-      <stop offset="0" stop-color="#33439B"/>
-      <stop offset="1" stop-color="#0F1433"/>
+    <linearGradient id="wo-left" gradientUnits="userSpaceOnUse" x1="308" y1="216" x2="35" y2="800">
+      <stop stop-color="#0af5d7"/><stop offset=".35" stop-color="#00afb8"/>
+      <stop offset=".72" stop-color="#01507e"/><stop offset="1" stop-color="#031c4d"/>
     </linearGradient>
-    <clipPath id="omClip">
-      <rect x="4" y="4" width="56" height="56" rx="15"/>
-    </clipPath>
+    <linearGradient id="wo-inner" gradientUnits="userSpaceOnUse" x1="867" y1="466" x2="1090" y2="687">
+      <stop stop-color="#021838"/><stop offset=".52" stop-color="#03487f"/><stop offset="1" stop-color="#021a44"/>
+    </linearGradient>
+    <linearGradient id="wo-center" gradientUnits="userSpaceOnUse" x1="754" y1="320" x2="365" y2="969">
+      <stop stop-color="#04f4bf"/><stop offset=".4" stop-color="#02e6d6"/>
+      <stop offset=".78" stop-color="#00a8b5"/><stop offset="1" stop-color="#00758d"/>
+    </linearGradient>
+    <linearGradient id="wo-right" gradientUnits="userSpaceOnUse" x1="1270" y1="236" x2="810" y2="914">
+      <stop stop-color="#03f1ba"/><stop offset=".38" stop-color="#00cfbf"/>
+      <stop offset=".7" stop-color="#009aa9"/><stop offset="1" stop-color="#005375"/>
+    </linearGradient>
   </defs>
-
-  <rect x="4" y="4" width="56" height="56" rx="15" fill="url(#omTile)"/>
-
-  <!-- folded page corner -->
-  <g clip-path="url(#omClip)">
-    <path d="M36 4 H60 V28 Z" fill="#F2B33D" fill-opacity="0.92"/>
+  <g transform="translate(36 148)">
+    <path fill="url(#wo-left)" d="M67 220H259Q293 220 306 253L471 667 349 956H331Q302 956 291 927L33 270Q15 220 67 220Z"/>
+    <path fill="url(#wo-inner)" d="M615 326H796Q824 326 836 355L962 660 847 956H838Q812 956 801 929L655 575Z"/>
+    <path fill="url(#wo-center)" d="M305 947L565 357Q579 326 610 326H794Q810 326 820 335L546 923Q531 956 499 956H331Q316 956 305 947Z"/>
+    <path fill="url(#wo-right)" d="M810 946L1096 251Q1109 220 1140 220H1333Q1388 220 1366 272L1099 921Q1085 956 1052 956H837Q820 956 810 946Z"/>
   </g>
-
-  <rect x="4.5" y="4.5" width="55" height="55" rx="14.5" fill="none"
-        stroke="#FFFFFF" stroke-opacity="0.16"/>
-
-  <!-- the O -->
-  <circle cx="29" cy="35" r="11.5" fill="none" stroke="#F7F5EF" stroke-width="5.2"/>
 </svg>

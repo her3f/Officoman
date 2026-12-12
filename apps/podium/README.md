@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/app-icon/hicolor/128x128/apps/io.github.her3f.podium.png" width="88" height="88" alt="Podium">
+  <img src="assets/app-icon/hicolor/128x128/apps/io.github.her3f.podium.png" width="88" height="88" alt="Minbar">
 </p>
 
-<h1 align="center">Podium</h1>
+<h1 align="center">Minbar · <span lang="ar" dir="rtl">مِنبر</span></h1>
 
 <p align="center"><b>Build the deck. Then present it.</b></p>
 
@@ -39,7 +39,7 @@ A WebAssembly build of the web front end is published as a separate artifact.
 
 ## Provenance and licence
 
-Podium is a modified fork of [DeckCraft 0.20.0](https://github.com/storytold/deckcraft/tree/v0.20.0),
+Minbar is a modified fork of [DeckCraft 0.20.0](https://github.com/storytold/deckcraft/tree/v0.20.0),
 copyright (c) 2026 the White Office Team and the Podium contributors. The MIT and Apache 2.0
 licences are included with the source. See the [NOTICE](NOTICE) and [attribution](ATTRIBUTION.md)
 for upstream material and the repository [brand documentation](../../BRAND.md) for White Office.

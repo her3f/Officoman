@@ -23,11 +23,11 @@ DIST = ROOT / "dist"
 
 # slug -> (display name, version)
 APPS = {
-    "nib": ("Nib", None),
-    "tally": ("Tally", None),
-    "podium": ("Podium", None),
-    "sheaf": ("Sheaf", None),
-    "courier": ("Courier", None),
+    "nib": ("Tansiq", None),
+    "tally": ("Khanat", None),
+    "podium": ("Minbar", None),
+    "sheaf": ("Masfufa", None),
+    "courier": ("Barid", None),
 }
 REPO = "her3f/officoman"
 

@@ -26,6 +26,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
@@ -49,7 +50,7 @@ internal fun AboutScreenPage(
         return
     }
     Column(modifier = Modifier.padding(Gutter)) {
-        Text("Courier", style = MaterialTheme.typography.headlineSmall)
+        Text(stringResource(R.string.app_name), style = MaterialTheme.typography.headlineSmall)
         Text(
             texts.t("Version"),
             style = MaterialTheme.typography.labelLarge,
@@ -58,14 +59,14 @@ internal fun AboutScreenPage(
         )
         Text(version, style = MaterialTheme.typography.bodyLarge)
         Text(
-            texts.t("Courier is open source, under the MIT and Apache 2.0 licences."),
+            texts.t("Barid is open source, under the MIT and Apache 2.0 licences."),
             style = MaterialTheme.typography.bodyMedium,
             modifier = Modifier.padding(top = Gutter),
         )
     }
     HorizontalDivider()
     LinkRow(texts.t("Licences"), texts.t("What is bundled in this app, and under which licence")) { onLicences(true) }
-    LinkRow(texts.t("Privacy"), texts.t("What Courier sends, and to whom")) { actions.onOpenLink(PRIVACY_URL) }
+    LinkRow(texts.t("Privacy"), texts.t("What Barid sends, and to whom")) { actions.onOpenLink(PRIVACY_URL) }
 }
 
 @Composable
@@ -88,7 +89,7 @@ private fun LinkRow(label: String, said: String, onClick: () -> Unit) {
 internal fun LicencesPage(texts: Texts) {
     Hint(
         texts.t(
-            "Courier carries the software below. The Rust libraries of its core are listed with their versions in the source repository.",
+            "Barid carries the software below. The Rust libraries of its core are listed with their versions in the source repository.",
         ),
     )
     BUNDLED_LICENCES.forEach { item ->
@@ -108,7 +109,7 @@ internal fun SpaceCard(texts: Texts, ask: SpaceAsk, actions: SettingsActions) {
         Column(modifier = Modifier.padding(Gutter), verticalArrangement = Arrangement.spacedBy(Gutter)) {
             Text(texts.t("Not much room on this phone"), style = MaterialTheme.typography.titleMedium)
             Text(
-                texts.t("This sync needs about {needed}. This phone has {free} free, and Courier keeps some room for the phone to go on working. Sync anyway?")
+                texts.t("This sync needs about {needed}. This phone has {free} free, and Barid keeps some room for the phone to go on working. Sync anyway?")
                     .replace("{needed}", sizeText(ask.warning.needed))
                     .replace("{free}", sizeText(ask.warning.free)),
                 style = MaterialTheme.typography.bodyMedium,

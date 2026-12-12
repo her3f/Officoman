@@ -17,8 +17,7 @@ vendor: White Office
 homepage: https://whiteoffice.whitebearom.com/apps/podium.html
 license: "MIT OR Apache-2.0"
 description: |-
-  , native presentation app that works the way PowerPoint users
-  expect. Themes, layouts, shapes, pictures, tables, charts, transitions and
+  Minbar is a native presentation app with familiar PowerPoint workflows. Themes, layouts, shapes, pictures, tables, charts, transitions and
   animations; opens and saves PowerPoint (.pptx) files; full-screen slide show
   with presenter view; GPU rendering (wgpu).
   Includes podium-cli, a headless renderer and command runner.

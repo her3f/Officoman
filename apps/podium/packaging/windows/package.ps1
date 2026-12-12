@@ -95,7 +95,7 @@ foreach ($check in @(@('podium.exe', 2), @('podium-cli.exe', 3))) {
   if ($h.Subsystem -ne $check[1]) { throw "$($check[0]) has PE subsystem $($h.Subsystem), expected $($check[1])" }
   Write-Output "ok $($check[0]): $Arch, PE subsystem $($h.Subsystem)"
 }
-if ((Get-Item -LiteralPath (Join-Path $Bin 'podium.exe')).VersionInfo.ProductName -eq 'Podium Nightly') {
+if ((Get-Item -LiteralPath (Join-Path $Bin 'podium.exe')).VersionInfo.ProductName -in @('Minbar Nightly', 'Podium Nightly')) {
   throw 'a nightly executable cannot be packaged as stable'
 }
 

@@ -255,7 +255,7 @@ impl MailApp {
         }
         let request = ews_resolve_request_for(&self.session, account, &[typed.to_string()]).map_err(|e| (tl!(&e.to_string()).to_string(), None))?;
         let Some(resolve) = &self.services.ews_resolve else {
-            return Err((tl!("This version of Courier can't search an address list").to_string(), None));
+            return Err((tl!("This version of Barid can't search an address list").to_string(), None));
         };
         let Some(secret) = self.ews_secret(account) else {
             return Err((tl!("The account's password is needed first: press Send/Receive and type it").to_string(), Some(Blocked::Password)));

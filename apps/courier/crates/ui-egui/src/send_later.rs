@@ -124,7 +124,7 @@ impl Ask {
         }
         ui.label(
             egui::RichText::new(tl!(
-                "The message waits in your Outbox, where you can change or cancel it. Courier sends it at that time; if Courier isn't running then, it goes the next time it runs."
+                "The message waits in your Outbox, where you can change or cancel it. Barid sends it at that time; if Barid isn't running then, it goes the next time it runs."
             ))
             .color(t.text_dim),
         );

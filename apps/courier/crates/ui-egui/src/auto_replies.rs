@@ -138,12 +138,12 @@ impl Unchanged {
         let reason = match self {
             Unchanged::Offline => tlc!("why automatic replies weren't changed", "you are working offline."),
             Unchanged::NeedsPermission => {
-                tlc!("why automatic replies weren't changed", "Courier needs your permission first (File › Info › Ask again).")
+                tlc!("why automatic replies weren't changed", "Barid needs your permission first (File › Info › Ask again).")
             }
-            Unchanged::Denied => tlc!("why automatic replies weren't changed", "your organisation doesn't let Courier change them."),
-            Unchanged::NotAllowed => tlc!("why automatic replies weren't changed", "Courier wasn't allowed to change them."),
+            Unchanged::Denied => tlc!("why automatic replies weren't changed", "your organisation doesn't let Barid change them."),
+            Unchanged::NotAllowed => tlc!("why automatic replies weren't changed", "Barid wasn't allowed to change them."),
             Unchanged::SignInToRead => {
-                tlc!("why automatic replies weren't changed", "sign in again to let Courier read them (File › Info).")
+                tlc!("why automatic replies weren't changed", "sign in again to let Barid read them (File › Info).")
             }
             Unchanged::SignInOver => tlc!("why automatic replies weren't changed", "Microsoft no longer takes your sign-in."),
             Unchanged::Failed(why) => why.as_str(),
@@ -273,7 +273,7 @@ impl MailApp {
             AutoChange::Held => {}
             AutoChange::MustAsk => {
                 if self.dialog.is_some() || self.signing_in.is_some() || !self.ask_sync_again(account) {
-                    return Err(tl!("Courier needs your permission to change your automatic replies first: File › Info › Ask again.").to_string());
+                    return Err(tl!("Barid needs your permission to change your automatic replies first: File › Info › Ask again.").to_string());
                 }
                 self.session.driver.auto_replies.hold(account, change);
             }
@@ -460,12 +460,12 @@ impl MailApp {
         }
         let shown = |why: &str| kit::shown(why, crate::server_sync::REASON_SHOWN);
         Some(match self.session.driver.auto_replies.perm.get(&account)? {
-            Permission::Given => (tl!("Automatic replies: Courier may change them").to_string(), false, Perm::Fine),
+            Permission::Given => (tl!("Automatic replies: Barid may change them").to_string(), false, Perm::Fine),
             Permission::Needed | Permission::Declined => {
                 (tl!("Automatic replies: changing them waits for your permission").to_string(), true, Perm::Waits)
             }
             Permission::Asking => (tl!("Automatic replies: asking for your permission to change them…").to_string(), false, Perm::Asking),
-            Permission::Denied => (tl!("Automatic replies: your organisation doesn't let Courier change them").to_string(), false, Perm::Waits),
+            Permission::Denied => (tl!("Automatic replies: your organisation doesn't let Barid change them").to_string(), false, Perm::Waits),
             Permission::Refused(why) => {
                 (crate::i18n::fmt(tl!("Automatic replies: changing them not allowed ({why})"), &[("why", shown(why).as_str())]), true, Perm::Waits)
             }
@@ -491,9 +491,7 @@ impl MailApp {
         }
         let shown = |why: &str| kit::shown(why, crate::server_sync::REASON_SHOWN);
         Some(match self.session.driver.auto_replies.trouble.get(&account) {
-            Some(Trouble::SignInToRead) => {
-                (tl!("Automatic replies: Courier needs you to sign in again to read them").to_string(), Some(Again::SignIn))
-            }
+            Some(Trouble::SignInToRead) => (tl!("Automatic replies: Barid needs you to sign in again to read them").to_string(), Some(Again::SignIn)),
             Some(Trouble::SignInOver(_)) => (tl!("Automatic replies: Microsoft no longer takes the sign-in").to_string(), Some(Again::SignIn)),
             Some(Trouble::Failed(why)) => {
                 (crate::i18n::fmt(tl!("Automatic replies: couldn't be read ({why})"), &[("why", shown(why).as_str())]), None)
@@ -503,7 +501,7 @@ impl MailApp {
                     (tl!("Automatic replies: changing them waits for your permission").to_string(), None)
                 }
                 Some(Permission::Asking) => (tl!("Automatic replies: asking for your permission to change them…").to_string(), None),
-                Some(Permission::Denied) => (tl!("Automatic replies: your organisation doesn't let Courier change them").to_string(), None),
+                Some(Permission::Denied) => (tl!("Automatic replies: your organisation doesn't let Barid change them").to_string(), None),
                 Some(Permission::Refused(why)) => {
                     (crate::i18n::fmt(tl!("Automatic replies: changing them not allowed ({why})"), &[("why", shown(why).as_str())]), None)
                 }
@@ -513,11 +511,7 @@ impl MailApp {
                         None if self.auto_replies.busy_for(account).is_some() => tl!("Automatic replies: reading…").to_string(),
                         None => tl!("Automatic replies: not read yet").to_string(),
                     };
-                    if given.is_some() {
-                        (crate::i18n::fmt(tl!("{line} · Courier may change them"), &[("line", &line)]), None)
-                    } else {
-                        (line, None)
-                    }
+                    if given.is_some() { (crate::i18n::fmt(tl!("{line} · Barid may change them"), &[("line", &line)]), None) } else { (line, None) }
                 }
             },
         })
@@ -707,7 +701,7 @@ impl Draft {
             let (text, sign_in) = match trouble {
                 Trouble::SignInToRead => (
                     tl!(
-                        "Courier needs you to sign in again to read your automatic replies: Microsoft's page opens in your browser. Mail and your calendar work as they are meanwhile."
+                        "Barid needs you to sign in again to read your automatic replies: Microsoft's page opens in your browser. Mail and your calendar work as they are meanwhile."
                     )
                     .to_string(),
                     true,
@@ -727,7 +721,7 @@ impl Draft {
                 }
             });
         } else if perm == Some(Permission::Denied) {
-            notice(ui, &t, tl!("Your organisation doesn't let Courier change your automatic replies. Ask your administrator."), |_| {});
+            notice(ui, &t, tl!("Your organisation doesn't let Barid change your automatic replies. Ask your administrator."), |_| {});
         } else if let Some(Permission::Needed | Permission::Declined | Permission::Refused(_)) = &perm {
             let text = match &perm {
                 Some(Permission::Refused(why)) => crate::i18n::fmt(

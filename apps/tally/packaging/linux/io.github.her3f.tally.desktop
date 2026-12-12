@@ -1,8 +1,11 @@
 [Desktop Entry]
 Type=Application
-Name=Tally
+Name=Khanat
+Name[ar]=خانات
 GenericName=Spreadsheet
+GenericName[ar]=جداول بيانات
 Comment=Calculate, analyse and chart data in workbooks
+Comment[ar]=احسب البيانات وحلّلها واعرضها في مخططات داخل المصنفات
 Exec=tally %F
 TryExec=tally
 Icon=io.github.her3f.tally

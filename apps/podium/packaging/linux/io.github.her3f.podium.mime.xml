@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
   <mime-type type="application/x-podium">
-    <comment>Podium presentation</comment>
+    <comment>Minbar presentation</comment>
+    <comment xml:lang="ar">عرض تقديمي من مِنبر</comment>
     <sub-class-of type="application/zip"/>
     <glob pattern="*.podium"/>
     <icon name="io.github.her3f.podium"/>

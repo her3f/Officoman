@@ -6,10 +6,17 @@
 #![deny(clippy::unwrap_used, clippy::expect_used, clippy::panic, clippy::unimplemented, clippy::todo, clippy::unreachable)]
 #![forbid(unsafe_code)]
 
-/// Tally as craft-update knows it, with its 128 px icon and accent colour: the update
-/// prompt shows both, and an AppImage's menu entry gets the icon.
+/// Product name shown to users.
+pub const PRODUCT_NAME: &str = "Khanat";
+
+/// Arabic name of the same product.
+const PRODUCT_NAME_AR: &str = "خانات";
+
+/// Existing install identity and the newer installer display name. The pinned updater uses
+/// its primary name for install, cache and portable data paths.
 #[cfg(not(target_arch = "wasm32"))]
 pub const UPDATE_APP: craft_update::app::App = craft_update::app::App {
+    former_names: &[PRODUCT_NAME],
     icon_png: Some(include_bytes!("../../../assets/app-icon/hicolor/128x128/apps/io.github.her3f.tally.png")),
     accent: Some([0x1f, 0x7a, 0x6b]),
     developer: "White Office",

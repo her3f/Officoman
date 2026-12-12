@@ -121,7 +121,8 @@ if has tar; then
     TAR_DESK="$WORK/tar/$BASENAME/share/applications/$APP_ID.desktop"
     sed -e "s#^Exec=podium\([[:space:]]\|$\)#Exec=podium-nightly\1#" \
         -e "s|^TryExec=podium$|TryExec=podium-nightly|" \
-        -e "s|^Name=Podium$|Name=Podium Nightly|" \
+        -e "s|^Name=Minbar$|Name=Minbar Nightly|" \
+        -e 's|^Name\[ar\]=مِنبر$|Name[ar]=مِنبر (نسخة ليلية)|' \
         -e '/^MimeType=/d' \
         "$TAR_DESK" >"$TAR_DESK.tmp"
     mv "$TAR_DESK.tmp" "$TAR_DESK"
@@ -171,12 +172,14 @@ if has deb || has rpm; then
     sed -e "s#^Exec=podium\([[:space:]]\|$\)#Exec=$NFPM_BIN\1#" \
         -e "s|^TryExec=podium$|TryExec=$NFPM_BIN|" \
         -e "s|^Icon=$APP_ID$|Icon=$NIGHTLY_DESK_ID|" \
-        -e "s|^Name=Podium$|Name=Podium Nightly|" \
+        -e "s|^Name=Minbar$|Name=Minbar Nightly|" \
+        -e 's|^Name\[ar\]=مِنبر$|Name[ar]=مِنبر (نسخة ليلية)|' \
         -e '/^MimeType=/d' \
         "$NFPM_STAGE/usr/share/applications/$APP_ID.desktop" >"$NFPM_STAGE/usr/share/applications/$NIGHTLY_DESK_ID.desktop"
     rm -f "$NFPM_STAGE/usr/share/applications/$APP_ID.desktop"
     sed -e "s|<id>$APP_ID</id>|<id>$NIGHTLY_DESK_ID</id>|g" \
-        -e "s|<name>Podium</name>|<name>Podium Nightly</name>|g" \
+        -e "s|<name>Minbar</name>|<name>Minbar Nightly</name>|g" \
+        -e 's|<name xml:lang="ar">مِنبر</name>|<name xml:lang="ar">مِنبر (نسخة ليلية)</name>|g' \
         -e "s|<launchable type=\"desktop-id\">$APP_ID.desktop</launchable>|<launchable type=\"desktop-id\">$NIGHTLY_DESK_ID.desktop</launchable>|g" \
         -e "s|<icon type=\"stock\">$APP_ID</icon>|<icon type=\"stock\">$NIGHTLY_DESK_ID</icon>|g" \
         -e "s|<binary>podium</binary>|<binary>$NFPM_BIN</binary>|g" \
@@ -239,7 +242,8 @@ if has appimage; then
     sed -e "s#^Exec=podium\([[:space:]]\|$\)#Exec=podium-nightly\1#" \
         -e "s|^TryExec=podium$|TryExec=podium-nightly|" \
         -e "s|^Icon=$APP_ID$|Icon=$APPIMAGE_ID|" \
-        -e "s|^Name=Podium$|Name=Podium Nightly|" \
+        -e "s|^Name=Minbar$|Name=Minbar Nightly|" \
+        -e 's|^Name\[ar\]=مِنبر$|Name[ar]=مِنبر (نسخة ليلية)|' \
         -e '/^MimeType=/d' \
         "$APPDIR/usr/share/applications/$APP_ID.desktop" >"$APPDIR/usr/share/applications/$APPIMAGE_ID.desktop"
     rm -f "$APPDIR/usr/share/applications/$APP_ID.desktop"

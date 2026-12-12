@@ -14,8 +14,8 @@ fn main() {
     }
     let mut res = winresource::WindowsResource::new();
     res.set_icon("../../assets/app-icon/nib.ico")
-        .set("ProductName", "Nib")
-        .set("FileDescription", "Nib word processor")
+        .set("ProductName", "Tansiq")
+        .set("FileDescription", "Tansiq word processor")
         .set("CompanyName", "White Office")
         .set("LegalCopyright", "Copyright (c) the Nib and WordCraft contributors. MIT OR Apache-2.0.")
         .set("OriginalFilename", "nib.exe")

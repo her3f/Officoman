@@ -17,7 +17,7 @@ vendor: White Office
 homepage: https://whiteoffice.whitebearom.com/apps/tally.html
 license:  
 description: |-
-  , native spreadsheet that works the way Excel users expect.
+  Khanat is a native spreadsheet app.
   Opens and saves .xlsx workbooks and CSV/TSV files; hundreds of worksheet
   functions; formatting, sorting, filtering and charts.
   Includes tally-cli, a headless evaluator, converter and command runner.

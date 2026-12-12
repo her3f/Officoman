@@ -334,8 +334,8 @@ msgstr "2 წელი"
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
 #, fuzzy
-msgid "2. When they have approved Courier, come back here and sign in again."
-msgstr "2. როცა Courier-ს დაამტკიცებენ, დაბრუნდით აქ და ხელახლა შედით."
+msgid "2. When they have approved Barid, come back here and sign in again."
+msgstr "2. როცა Barid-ს დაამტკიცებენ, დაბრუნდით აქ და ხელახლა შედით."
 
 #. android, interface, name
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/SettingsModel.kt crates/model/src/offline.rs crates/ui-egui/src/keep_offline.rs
@@ -472,8 +472,8 @@ msgstr "კონკრეტული თარიღი"
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "A desktop alert for the mail this rule acts on as it arrives, while Courier isn't the window in front, even when the one for new mail is off in File › Options"
-msgstr "სამუშაო მაგიდის შეტყობინება ფოსტისთვის, რომელზეც ეს წესი მოქმედებს მისვლისას, როცა Courier წინა ფანჯარა არ არის, მაშინაც კი, როცა ახალი ფოსტის შეტყობინება გამორთულია ფაილი › პარამეტრებში"
+msgid "A desktop alert for the mail this rule acts on as it arrives, while Barid isn't the window in front, even when the one for new mail is off in File › Options"
+msgstr "სამუშაო მაგიდის შეტყობინება ფოსტისთვის, რომელზეც ეს წესი მოქმედებს მისვლისას, როცა Barid წინა ფანჯარა არ არის, მაშინაც კი, როცა ახალი ფოსტის შეტყობინება გამორთულია ფაილი › პარამეტრებში"
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/ShareLoad.kt
@@ -598,8 +598,8 @@ msgstr "გამოწერის გაუქმების მოთხო�
 #. interface
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
-msgid "A new version is downloaded in the background, kept only when Courier's own release signature says it is ours, and installed when you restart to update or quit."
-msgstr "ახალი ვერსია ფონურად ჩამოიტვირთება, ინახება მხოლოდ მაშინ, თუ Courier-ის საკუთარი გამოშვების ხელმოწერა ადასტურებს, რომ ჩვენია, და დაინსტალირდება, როცა განახლებისთვის გადატვირთავთ ან გახვალთ."
+msgid "A new version is downloaded in the background, kept only when Barid's own release signature says it is ours, and installed when you restart to update or quit."
+msgstr "ახალი ვერსია ფონურად ჩამოიტვირთება, ინახება მხოლოდ მაშინ, თუ Barid-ის საკუთარი გამოშვების ხელმოწერა ადასტურებს, რომ ჩვენია, და დაინსტალირდება, როცა განახლებისთვის გადატვირთავთ ან გახვალთ."
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs crates/ui-egui/src/meeting_dialogs.rs crates/ui-egui/src/reading/invitation.rs
@@ -628,8 +628,8 @@ msgstr "ჯერ A"
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "A part of this key is RSA (a subkey for encryption, perhaps), which Courier doesn't use by itself: keep the key in GnuPG, whose agent Courier signs with, and leave it out of here."
-msgstr "ამ გასაღების ნაწილი RSA-ა (შესაძლოა, დაშიფვრის ქვეგასაღები), რომელსაც Courier თავად არ იყენებს: შეინახეთ გასაღები GnuPG-ში, რომლის აგენტითაც Courier ხელს აწერს, და აქ ნუ დაამატებთ."
+msgid "A part of this key is RSA (a subkey for encryption, perhaps), which Barid doesn't use by itself: keep the key in GnuPG, whose agent Barid signs with, and leave it out of here."
+msgstr "ამ გასაღების ნაწილი RSA-ა (შესაძლოა, დაშიფვრის ქვეგასაღები), რომელსაც Barid თავად არ იყენებს: შეინახეთ გასაღები GnuPG-ში, რომლის აგენტითაც Barid ხელს აწერს, და აქ ნუ დაამატებთ."
 
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
@@ -711,8 +711,8 @@ msgstr "სერია, რომელსაც ანგარიშის �
 #. what a command says
 #: crates/engine/src/cmd/auto_replies.rs
 #, fuzzy
-msgid "A shared mailbox's automatic replies are set by whoever manages it; Courier sets only your own account's"
-msgstr "საერთო საფოსტო ყუთის ავტომატურ პასუხებს მისი მმართველი აყენებს; Courier მხოლოდ თქვენი ანგარიშისას აყენებს"
+msgid "A shared mailbox's automatic replies are set by whoever manages it; Barid sets only your own account's"
+msgstr "საერთო საფოსტო ყუთის ავტომატურ პასუხებს მისი მმართველი აყენებს; Barid მხოლოდ თქვენი ანგარიშისას აყენებს"
 
 #. interface
 #: crates/ui-egui/src/ribbon.rs
@@ -734,7 +734,7 @@ msgstr "საერთო საფოსტო ყუთი, რომელ�
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
-msgid "A short note with the link to that page, to paste into mail or chat. Courier sends nothing itself."
+msgid "A short note with the link to that page, to paste into mail or chat. Barid sends nothing itself."
 msgstr ""
 
 #. interface
@@ -766,16 +766,16 @@ msgstr "შესახებ"
 #, fuzzy
 msgid ""
 "About\n"
-"Courier"
+"Barid"
 msgstr ""
-"Courier-ის\n"
+"Barid-ის\n"
 "შესახებ"
 
 #. interface, name
 #: crates/ui-egui/src/backstage.rs crates/ui-egui/src/dialogs.rs crates/ui-egui/src/menubar.rs
 #, fuzzy
-msgid "About Courier"
-msgstr "Courier-ის შესახებ"
+msgid "About Barid"
+msgstr "Barid-ის შესახებ"
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -1175,8 +1175,8 @@ msgstr "კალენდარში დამატება"
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Added by a newer version of Courier: send and receive with it there"
-msgstr "დაემატა Courier-ის უფრო ახალი ვერსიით: გაგზავნა და მიღება იქ შეასრულეთ"
+msgid "Added by a newer version of Barid: send and receive with it there"
+msgstr "დაემატა Barid-ის უფრო ახალი ვერსიით: გაგზავნა და მიღება იქ შეასრულეთ"
 
 #. interface
 #: crates/ui-egui/src/address_book.rs
@@ -1367,6 +1367,18 @@ msgstr "ყველა პირობა უნდა სრულდებო
 msgid "Allow"
 msgstr "დაშვება"
 
+#. interface
+#: crates/ui-egui/src/server_sync.rs
+#, fuzzy
+msgid "Allow Barid to keep this mailbox in step with Outlook on the page that opened in your browser…"
+msgstr "მიეცით Barid-ს ამ საფოსტო ყუთის Outlook-თან სინქრონიზაციის ნებართვა ბრაუზერში გახსნილ გვერდზე…"
+
+#. interface
+#: crates/ui-egui/src/shared_mailboxes.rs
+#, fuzzy
+msgid "Allow Barid to read shared mailboxes on the page that opened in your browser…"
+msgstr "მიეცით Barid-ს საერთო საფოსტო ყუთების წაკითხვის ნებართვა ბრაუზერში გახსნილ გვერდზე…"
+
 #. command label
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
@@ -1384,18 +1396,6 @@ msgstr "სერვერზე წესების შენახვის 
 #, fuzzy
 msgid "Allow Keeping Tasks in Step with Microsoft To Do"
 msgstr "დავალებების Microsoft To Do-სთან სინქრონიზაციის ნებართვა"
-
-#. interface
-#: crates/ui-egui/src/server_sync.rs
-#, fuzzy
-msgid "Allow Courier to keep this mailbox in step with Outlook on the page that opened in your browser…"
-msgstr "მიეცით Courier-ს ამ საფოსტო ყუთის Outlook-თან სინქრონიზაციის ნებართვა ბრაუზერში გახსნილ გვერდზე…"
-
-#. interface
-#: crates/ui-egui/src/shared_mailboxes.rs
-#, fuzzy
-msgid "Allow Courier to read shared mailboxes on the page that opened in your browser…"
-msgstr "მიეცით Courier-ს საერთო საფოსტო ყუთების წაკითხვის ნებართვა ბრაუზერში გახსნილ გვერდზე…"
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -1580,8 +1580,8 @@ msgstr "სანდოსკენ მიმავალ ჯაჭვში ე
 #. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
-msgid "An https:// or webcal:// address. Nothing is read until you press Subscribe. The calendar is listed under Other Calendars, read-only, and brought up to date from the web every hour and when you press Send/Receive; you can choose another time in File › Info. Its address is asked for over an encrypted connection, with nothing that says who you are. A private address holds a secret: it is kept like a password, in your system's credential store when you let Courier remember sign-ins, and otherwise until you quit."
-msgstr "https:// ან webcal:// მისამართი. „გამოწერაზე“ დაჭერამდე არაფერი იკითხება. კალენდარი ჩამოთვლილი იქნება „სხვა კალენდრებში“, მხოლოდ წასაკითხად, და ინტერნეტიდან განახლდება ყოველ საათში და „გაგზავნა/მიღებაზე“ დაჭერისას; სხვა დროის არჩევა შეგიძლიათ აქ: ფაილი › ინფორმაცია. მისი მისამართიდან მოთხოვნა დაშიფრული კავშირით ხდება და არაფერს შეიცავს, რაც თქვენს ვინაობას გაამხელს. პირადი მისამართი საიდუმლოს შეიცავს: ის პაროლივით ინახება — სისტემის ავტორიზაციის მონაცემების საცავში, თუ Courier-ს შესვლების დამახსოვრების უფლებას აძლევთ, სხვა შემთხვევაში კი გასვლამდე."
+msgid "An https:// or webcal:// address. Nothing is read until you press Subscribe. The calendar is listed under Other Calendars, read-only, and brought up to date from the web every hour and when you press Send/Receive; you can choose another time in File › Info. Its address is asked for over an encrypted connection, with nothing that says who you are. A private address holds a secret: it is kept like a password, in your system's credential store when you let Barid remember sign-ins, and otherwise until you quit."
+msgstr "https:// ან webcal:// მისამართი. „გამოწერაზე“ დაჭერამდე არაფერი იკითხება. კალენდარი ჩამოთვლილი იქნება „სხვა კალენდრებში“, მხოლოდ წასაკითხად, და ინტერნეტიდან განახლდება ყოველ საათში და „გაგზავნა/მიღებაზე“ დაჭერისას; სხვა დროის არჩევა შეგიძლიათ აქ: ფაილი › ინფორმაცია. მისი მისამართიდან მოთხოვნა დაშიფრული კავშირით ხდება და არაფერს შეიცავს, რაც თქვენს ვინაობას გაამხელს. პირადი მისამართი საიდუმლოს შეიცავს: ის პაროლივით ინახება — სისტემის ავტორიზაციის მონაცემების საცავში, თუ Barid-ს შესვლების დამახსოვრების უფლებას აძლევთ, სხვა შემთხვევაში კი გასვლამდე."
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -1618,8 +1618,8 @@ msgstr[1] "და კიდევ {n} მსგავსი ბმული."
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
 #, fuzzy
-msgid "Android closed Courier while Microsoft's page was open, so that sign-in could not be finished. Nothing was added."
-msgstr "Android-მა Courier დახურა, სანამ Microsoft-ის გვერდი ღია იყო, ამიტომ შესვლა ვერ დასრულდა. არაფერი დამატებულა."
+msgid "Android closed Barid while Microsoft's page was open, so that sign-in could not be finished. Nothing was added."
+msgstr "Android-მა Barid დახურა, სანამ Microsoft-ის გვერდი ღია იყო, ამიტომ შესვლა ვერ დასრულდა. არაფერი დამატებულა."
 
 #. command label, interface
 #: crates/ui-egui/src/backstage.rs crates/ui-egui/src/lib.rs
@@ -1684,8 +1684,8 @@ msgstr "ნებისმიერი სხვა საფოსტო სე
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
-msgid "Anything still waiting to go to the server goes first: mail in the Outbox, and flags and moves made while you were offline. If Courier can't reach the server, the switch waits until it can."
-msgstr "ჯერ იგზავნება ყველაფერი, რაც სერვერზე გასაგზავნად ელოდება: გასაგზავნებში არსებული ფოსტა და ოფლაინ რეჟიმში დასმული დროშები და გადატანები. თუ Courier სერვერს ვერ უკავშირდება, გადასვლა დაელოდება, სანამ შეძლებს."
+msgid "Anything still waiting to go to the server goes first: mail in the Outbox, and flags and moves made while you were offline. If Barid can't reach the server, the switch waits until it can."
+msgstr "ჯერ იგზავნება ყველაფერი, რაც სერვერზე გასაგზავნად ელოდება: გასაგზავნებში არსებული ფოსტა და ოფლაინ რეჟიმში დასმული დროშები და გადატანები. თუ Barid სერვერს ვერ უკავშირდება, გადასვლა დაელოდება, სანამ შეძლებს."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -2050,8 +2050,8 @@ msgstr "ანგარიშის სერვერისგან კალ�
 #. interface
 #: crates/ui-egui/src/reading/unsubscribe.rs
 #, fuzzy
-msgid "Ask the list to stop sending you its mail. Courier asks first and says how."
-msgstr "სთხოვეთ სიას, აღარ გამოგიგზავნოთ თავისი ფოსტა. Courier ჯერ დაგეკითხებათ და გეტყვით, როგორ."
+msgid "Ask the list to stop sending you its mail. Barid asks first and says how."
+msgstr "სთხოვეთ სიას, აღარ გამოგიგზავნოთ თავისი ფოსტა. Barid ჯერ დაგეკითხებათ და გეტყვით, როგორ."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -2308,8 +2308,8 @@ msgstr "ავტომატური პასუხები იგზავ�
 #. what a command says
 #: crates/engine/src/cmd/auto_replies.rs
 #, fuzzy
-msgid "Automatic replies are kept on the mail server, and Courier can set them only for accounts that sign in with Microsoft so far: IMAP has no standard way to set them (Sieve vacation replies may come later)"
-msgstr "ავტომატური პასუხები საფოსტო სერვერზე ინახება და Courier-ს ჯერჯერობით მათი დაყენება მხოლოდ იმ ანგარიშებისთვის შეუძლია, რომლებიც Microsoft-ით შედიან: IMAP-ს მათი დაყენების სტანდარტული გზა არ აქვს (Sieve-ის შვებულების პასუხები შეიძლება მოგვიანებით დაემატოს)"
+msgid "Automatic replies are kept on the mail server, and Barid can set them only for accounts that sign in with Microsoft so far: IMAP has no standard way to set them (Sieve vacation replies may come later)"
+msgstr "ავტომატური პასუხები საფოსტო სერვერზე ინახება და Barid-ს ჯერჯერობით მათი დაყენება მხოლოდ იმ ანგარიშებისთვის შეუძლია, რომლებიც Microsoft-ით შედიან: IMAP-ს მათი დაყენების სტანდარტული გზა არ აქვს (Sieve-ის შვებულების პასუხები შეიძლება მოგვიანებით დაემატოს)"
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -2332,14 +2332,14 @@ msgstr "ავტომატური პასუხები დაყენ�
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
-msgid "Automatic replies: Courier may change them"
-msgstr "ავტომატური პასუხები: Courier-ს შეუძლია მათი შეცვლა"
+msgid "Automatic replies: Barid may change them"
+msgstr "ავტომატური პასუხები: Barid-ს შეუძლია მათი შეცვლა"
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
-msgid "Automatic replies: Courier needs you to sign in again to read them"
-msgstr "ავტომატური პასუხები: მათ წასაკითხად Courier-ს თქვენი ხელახლა შესვლა სჭირდება"
+msgid "Automatic replies: Barid needs you to sign in again to read them"
+msgstr "ავტომატური პასუხები: მათ წასაკითხად Barid-ს თქვენი ხელახლა შესვლა სჭირდება"
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -2410,8 +2410,8 @@ msgstr "ავტომატური პასუხები: იკითხ
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
-msgid "Automatic replies: your organisation doesn't let Courier change them"
-msgstr "ავტომატური პასუხები: თქვენი ორგანიზაცია Courier-ს მათი შეცვლის უფლებას არ აძლევს"
+msgid "Automatic replies: your organisation doesn't let Barid change them"
+msgstr "ავტომატური პასუხები: თქვენი ორგანიზაცია Barid-ს მათი შეცვლის უფლებას არ აძლევს"
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
@@ -2422,8 +2422,8 @@ msgstr "ავტომატური დაყენება (Autodiscover)"
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "Automatic setup can't sign in to this server. Type its address in Server settings and Courier will sign in with NTLM."
-msgstr "ავტომატური დაყენება ამ სერვერზე ვერ შედის. აკრიფეთ მისი მისამართი სერვერის პარამეტრებში და Courier NTLM-ით შევა."
+msgid "Automatic setup can't sign in to this server. Type its address in Server settings and Barid will sign in with NTLM."
+msgstr "ავტომატური დაყენება ამ სერვერზე ვერ შედის. აკრიფეთ მისი მისამართი სერვერის პარამეტრებში და Barid NTLM-ით შევა."
 
 #. interface
 #: crates/ui-egui/src/meeting_dialogs/share.rs
@@ -2466,6 +2466,314 @@ msgstr "ანგარიშის პარამეტრებზე და�
 #, fuzzy
 msgid "Bar on the Left"
 msgstr "ზოლად მარცხნივ"
+
+#. interface
+#: crates/ui-egui/src/graph_switch.rs
+#, fuzzy
+msgid "Barid can now keep {account} in step with Microsoft through Microsoft Graph, the way Outlook on the web does, instead of IMAP. Your folders, flags, categories and drafts then match what you see in Outlook, and your mail keeps coming even where your organisation has turned IMAP off."
+msgstr "Barid-ს ახლა შეუძლია {account} Microsoft-თან სინქრონიზებული იყოს Microsoft Graph-ის მეშვეობით, ისე, როგორც Outlook-ის ვებვერსია აკეთებს, IMAP-ის ნაცვლად. მაშინ თქვენი საქაღალდეები, დროშები, კატეგორიები და მონახაზები დაემთხვევა იმას, რასაც Outlook-ში ხედავთ, ფოსტა კი მოსვლას განაგრძობს იქაც, სადაც თქვენმა ორგანიზაციამ IMAP გამორთო."
+
+#. name
+#: crates/engine/src/cmd/rules.rs
+#, fuzzy
+msgid "Barid can't keep this account's rules on its server"
+msgstr "Barid ვერ ინახავს ამ ანგარიშის წესებს მის სერვერზე"
+
+#. interface
+#: crates/ui-egui/src/account_setup/exchange.rs
+#, fuzzy
+msgid "Barid can't sign in to this server this way yet (it wants Kerberos). Ask your administrator whether it can take a user name and password over an encrypted connection."
+msgstr "Barid ამ სერვერზე ამ გზით შესვლას ჯერ ვერ ახერხებს (ის Kerberos-ს ითხოვს). ჰკითხეთ ადმინისტრატორს, შეუძლია თუ არა მომხმარებლის სახელისა და პაროლის მიღება დაშიფრული კავშირით."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
+#, fuzzy
+msgid "Barid carries the software below. The Rust libraries of its core are listed with their versions in the source repository."
+msgstr "Barid შეიცავს ქვემოთ ჩამოთვლილ პროგრამებს. მისი ბირთვის Rust ბიბლიოთეკები ვერსიებით ჩამოთვლილია წყაროს რეპოზიტორიაში."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+#, fuzzy
+msgid "Barid couldn't open a browser for Microsoft's page."
+msgstr "Barid-მა Microsoft-ის გვერდისთვის ბრაუზერი ვერ გახსნა."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+#, fuzzy
+msgid "Barid couldn't open a browser for Microsoft's page. Install or enable a browser, then try again."
+msgstr "Barid-მა Microsoft-ის გვერდისთვის ბრაუზერი ვერ გახსნა. დააინსტალირეთ ან ჩართეთ ბრაუზერი და კიდევ სცადეთ."
+
+#. interface
+#: crates/ui-egui/src/approval.rs
+#, fuzzy
+msgid "Barid couldn't open your browser for Microsoft's approval page. Copy the message instead: the link in it opens the same page."
+msgstr "Barid-მა ვერ გახსნა თქვენი ბრაუზერი Microsoft-ის დამტკიცების გვერდისთვის. სანაცვლოდ დააკოპირეთ წერილი: მასში არსებული ბმული იმავე გვერდს ხსნის."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
+#, fuzzy
+msgid "Barid couldn't save your latest changes yet. It will try again; if the app closes first they may be lost."
+msgstr "Barid-მა თქვენი ბოლო ცვლილებები ჯერ ვერ შეინახა. ის კიდევ შეეცდება; თუ აპლიკაცია მანამდე დაიხურა, ისინი შეიძლება დაიკარგოს."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
+#, fuzzy
+msgid "Barid couldn't set aside the saved mailbox it couldn't read, so changes aren't saved this time. Free up space and restart the app."
+msgstr "Barid-მა გვერდზე ვერ გადადო შენახული საფოსტო ყუთი, რომლის წაკითხვაც ვერ შეძლო, ამიტომ ამჯერად ცვლილებები არ ინახება. გაათავისუფლეთ ადგილი და აპლიკაცია ხელახლა გაუშვით."
+
+#. what a command says
+#: crates/model/src/mailbox.rs
+#, fuzzy
+msgid "Barid doesn't delete a JMAP account's folders yet: the next Send/Receive would bring them back"
+msgstr "Barid JMAP ანგარიშის საქაღალდეებს ჯერ არ შლის: შემდეგი გაგზავნა/მიღება მათ დააბრუნებდა"
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs
+#, fuzzy
+msgid "Barid doesn't know the settings for this address. The servers below are only a guess made from its domain: check them with your provider or administrator before you connect."
+msgstr "Barid-მა ამ მისამართის პარამეტრები არ იცის. ქვემოთ მოცემული სერვერები მხოლოდ მისი დომენიდან გამოცნობილია: დაკავშირებამდე გადაამოწმეთ ისინი თქვენს პროვაიდერთან ან ადმინისტრატორთან."
+
+#. what a command says
+#: crates/model/src/mailbox.rs
+#, fuzzy
+msgid "Barid doesn't rename or move a JMAP account's folders yet: its server wouldn't be told"
+msgstr "Barid ჯერ ვერ შეუცვლის სახელს და ვერ გადაიტანს JMAP ანგარიშის საქაღალდეებს: მის სერვერს ეს არ ეცნობებოდა"
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs
+#, fuzzy
+msgid "Barid doesn't support POP yet. Use your provider's IMAP server instead (usually imap.<your domain>, port 993)."
+msgstr "Barid ჯერ არ უჭერს მხარს POP-ს. სანაცვლოდ გამოიყენეთ თქვენი პროვაიდერის IMAP სერვერი (ჩვეულებრივ imap.<your domain>, პორტი 993)."
+
+#. interface
+#: crates/ui-egui/src/software.rs
+#, fuzzy
+msgid "Barid is drawing without the graphics card, which uses a lot of processor time. Installing or updating the graphics driver usually fixes this."
+msgstr "Barid ვიდეობარათის გარეშე ხატავს, რაც პროცესორის ბევრ დროს მოიხმარს. ამას ჩვეულებრივ გრაფიკული დრაივერის დაყენება ან განახლება ასწორებს."
+
+#. interface
+#: crates/ui-egui/src/ribbon.rs
+#, fuzzy
+msgid "Barid is open source (MIT or Apache-2.0). Every button here runs a command that scripts and agents can run too: see Search Commands."
+msgstr "Barid ღია კოდისაა (MIT ან Apache-2.0). აქ ყოველი ღილაკი უშვებს ბრძანებას, რომლის გაშვებაც სკრიპტებსა და აგენტებსაც შეუძლიათ: იხილეთ „ბრძანებების ძიება“."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
+#, fuzzy
+msgid "Barid is open source, under the MIT and Apache 2.0 licences."
+msgstr "Barid ღია კოდისაა, MIT და Apache 2.0 ლიცენზიებით."
+
+#. interface
+#: crates/ui-egui/src/credits.rs
+#, fuzzy
+msgid "Barid is tested on real mail, by people who use it every day and tell us what goes wrong. Thank you."
+msgstr "Barid-ს რეალურ ფოსტაზე ცდიან ადამიანები, რომლებიც მას ყოველდღე იყენებენ და გვეუბნებიან, რა არ მუშაობს. გმადლობთ."
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid is up to date ({version})."
+msgstr "Barid განახლებულია ({version})."
+
+#. interface
+#: crates/ui-egui/src/open_shared.rs crates/ui-egui/src/shared_permission.rs
+#, fuzzy
+msgid "Barid isn't allowed to read other people's calendars yet."
+msgstr "Barid-ს სხვა ადამიანების კალენდრების წაკითხვის უფლება ჯერ არ აქვს."
+
+#. interface
+#: crates/ui-egui/src/security.rs
+#, fuzzy
+msgid "Barid keeps at most {n} keys imported here, and has that many: remove one you don't use, then import this one."
+msgstr "Barid აქ იმპორტირებულ მაქსიმუმ {n} გასაღებს ინახავს და ამდენი უკვე აქვს: წაშალეთ ერთი, რომელსაც არ იყენებთ, შემდეგ კი ეს იმპორტირეთ."
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs crates/ui-egui/src/dialogs.rs
+#, fuzzy
+msgid "Barid keeps it in memory until you close the app. It is never written to disk."
+msgstr "Barid მას მეხსიერებაში ინახავს, სანამ აპლიკაციას დახურავთ. დისკზე ის არასოდეს იწერება."
+
+#. interface
+#: crates/ui-egui/src/security.rs
+#, fuzzy
+msgid "Barid keeps the file, still protected by its passphrase, in the system's credential store. Only an ECDSA certificate (P-256 or P-384) is kept this way: an RSA one belongs on a smartcard or token (PKCS#11)."
+msgstr "Barid ფაილს, ისევ საიდუმლო ფრაზით დაცულს, სისტემის ავტორიზაციის მონაცემების საცავში ინახავს. ასე მხოლოდ ECDSA სერტიფიკატი (P-256 ან P-384) ინახება: RSA სერტიფიკატის ადგილი სმარტბარათზე ან ტოკენზეა (PKCS#11)."
+
+#. interface
+#: crates/ui-egui/src/forms.rs
+#, fuzzy
+msgid "Barid keeps this account's rules on this computer: the rule runs while Barid is open."
+msgstr "Barid ამ ანგარიშის წესებს ამ კომპიუტერზე ინახავს: წესი მუშაობს, სანამ Barid ღიაა."
+
+#. what a command says
+#: crates/model/src/mailbox.rs crates/model/src/mailbox_bulk.rs
+#, fuzzy
+msgid "Barid moves a JMAP account's mail only between the folders its server has: the next Send/Receive would bring it back"
+msgstr "Barid JMAP ანგარიშის ფოსტას მხოლოდ იმ საქაღალდეებს შორის გადაიტანს, რომლებიც მის სერვერზეა: შემდეგი გაგზავნა/მიღება მას დააბრუნებდა"
+
+#. interface
+#: crates/ui-egui/src/auto_replies.rs
+#, fuzzy
+msgid "Barid needs you to sign in again to read your automatic replies: Microsoft's page opens in your browser. Mail and your calendar work as they are meanwhile."
+msgstr "თქვენი ავტომატური პასუხების წასაკითხად Barid-ს თქვენი ხელახლა შესვლა სჭირდება: Microsoft-ის გვერდი ბრაუზერში გაიხსნება. მანამდე ფოსტა და კალენდარი ჩვეულებრივ მუშაობს."
+
+#. interface
+#: crates/ui-egui/src/auto_replies.rs
+#, fuzzy
+msgid "Barid needs your permission to change your automatic replies first: File › Info › Ask again."
+msgstr "Barid-ს ჯერ თქვენი ნებართვა სჭირდება ავტომატური პასუხების შესაცვლელად: ფაილი › ინფორმაცია › ხელახლა მოთხოვნა."
+
+#. interface
+#: crates/ui-egui/src/account_setup/help.rs
+#, fuzzy
+msgid "Barid needs your system browser to sign in. You can also use a Google app password."
+msgstr "შესასვლელად Barid-ს თქვენი სისტემური ბრაუზერი სჭირდება. ასევე შეგიძლიათ Google-ის აპლიკაციის პაროლი გამოიყენოთ."
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid now installs its updates itself. Turn this off in File › About."
+msgstr "Barid ახლა განახლებებს თავად აინსტალირებს. ამის გამორთვა შეგიძლიათ: ფაილი › შესახებ."
+
+#. name
+#: crates/engine/src/cmd/rules.rs
+#, fuzzy
+msgid "Barid reaches this account's rules on the server once it switches to Microsoft Graph"
+msgstr "Barid ამ ანგარიშის სერვერზე არსებულ წესებს მიწვდება, როგორც კი Microsoft Graph-ზე გადაერთვება"
+
+#. interface
+#: crates/ui-egui/src/security.rs
+#, fuzzy
+msgid "Barid reads the key without its passphrase and keeps the file, still protected by it, in the system's credential store. The key must have a passphrase and sign with Ed25519 or ECDSA; Barid asks for the passphrase when you sign."
+msgstr "Barid გასაღებს მისი საიდუმლო ფრაზის გარეშე კითხულობს და ფაილს, ისევ მისით დაცულს, სისტემის ავტორიზაციის მონაცემების საცავში ინახავს. გასაღებს უნდა ჰქონდეს საიდუმლო ფრაზა და ხელს აწერდეს Ed25519-ით ან ECDSA-თი; ხელმოწერისას Barid საიდუმლო ფრაზას გკითხავთ."
+
+#. interface
+#: crates/ui-egui/src/reading/unsubscribe.rs
+#, fuzzy
+msgid "Barid sends {host} the address this list gave for unsubscribing, which may identify you to it, and nothing else: no cookies, no sign-in. Like any connection, it also shows your internet address."
+msgstr "Barid სერვერს {host} უგზავნის მხოლოდ იმ მისამართს, რომელიც ამ სიამ გამოწერის გასაუქმებლად მიუთითა და რომელმაც შეიძლება სიას თქვენი ვინაობა გაუმხილოს, სხვას არაფერს: არც ქუქი-ფაილებს, არც შესვლას. ნებისმიერი კავშირის მსგავსად, ის თქვენს ინტერნეტ-მისამართსაც აჩვენებს."
+
+#. interface
+#: crates/ui-egui/src/opening.rs
+#, fuzzy
+msgid "Barid starts with an empty mailbox and leaves the file as it is."
+msgstr "Barid ცარიელი საფოსტო ყუთით იწყებს და ფაილს უცვლელად ტოვებს."
+
+#. interface
+#: crates/ui-egui/src/opening.rs
+#, fuzzy
+msgid "Barid stopped reading it before it was done."
+msgstr "Barid-მა მისი კითხვა დასრულებამდე შეწყვიტა."
+
+#. what a command says
+#: crates/engine/src/import_pst.rs
+#, fuzzy
+msgid "Barid stopped reading the .pst file before it was done: what came in is kept"
+msgstr "Barid-მა .pst ფაილის კითხვა დასრულებამდე შეწყვიტა: რაც შემოვიდა, შენარჩუნებულია"
+
+#. interface
+#: crates/ui-egui/src/account_setup/exchange.rs
+#, fuzzy
+msgid "Barid tries the usual places for your address."
+msgstr "Barid თქვენი მისამართისთვის ჩვეულ ადგილებს ცდის."
+
+#. interface
+#: crates/ui-egui/src/lib.rs
+#, fuzzy
+msgid "Barid was started with {n} thing that isn't a mail link or a file it opens: it was left alone"
+msgid_plural "Barid was started with {n} things that aren't mail links or files it opens: they were left alone"
+msgstr[0] "Barid გაეშვა {n} ელემენტით, რომელიც არც საფოსტო ბმულია და არც მის მიერ გასახსნელი ფაილი: ის ხელუხლებლად დარჩა"
+msgstr[1] "Barid გაეშვა {n} ელემენტით, რომლებიც არც საფოსტო ბმულებია და არც მის მიერ გასახსნელი ფაილები: ისინი ხელუხლებლად დარჩა"
+
+#. interface
+#: crates/ui-egui/src/server_sync.rs
+#, fuzzy
+msgid "Barid wasn't allowed to keep this mailbox in step with Outlook: {error}"
+msgstr "Barid-ს ამ საფოსტო ყუთის Outlook-თან სინქრონიზაციის ნებართვა არ მიეცა: {error}"
+
+#. interface
+#: crates/ui-egui/src/dialogs.rs
+#, fuzzy
+msgid "Barid will have no account afterwards: File › Add Account sets one up again."
+msgstr "ამის შემდეგ Barid-ს ანგარიში აღარ ექნება: „ფაილი › ანგარიშის დამატება“ ახალს დააყენებს."
+
+#. interface
+#: crates/ui-egui/src/close_to_tray.rs
+#, fuzzy
+msgid "Barid will keep running"
+msgstr "Barid მუშაობას განაგრძობს"
+
+#. interface
+#: crates/ui-egui/src/dialogs.rs
+#, fuzzy
+msgid "Barid will make one appointment called \"Barid connection check\" in the calendar of {account}, a year from today. It reads it back, changes its time twice (the second time said in this computer's time zone), reads it back each time, and deletes it again. Nothing else in your calendar is read or changed, nobody is invited or written to, and no reminder is set. Afterwards you see what the server answered at each step, and whether what was sent is what the server has."
+msgstr "Barid ანგარიშის {account} კალენდარში შექმნის ერთ ჩანაწერს, სახელად „Barid connection check“, დღეიდან ერთი წლის შემდეგ. ის მას უკან წაიკითხავს, დროს ორჯერ შეუცვლის (მეორედ ამ კომპიუტერის სასაათო სარტყლით მითითებულს), ყოველ ჯერზე უკან წაიკითხავს და ისევ წაშლის. თქვენს კალენდარში სხვა არაფერი იკითხება და არ იცვლება, არავინ იწვევა და არავის ეწერება, შეხსენება კი არ დგინდება. ბოლოს ნახავთ, რა უპასუხა სერვერმა ყოველ ნაბიჯზე და ემთხვევა თუ არა გაგზავნილი იმას, რაც სერვერზეა."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+#, fuzzy
+msgid "Barid will read and change the shared mailboxes you have access to. Microsoft's page opens in your browser to ask you."
+msgstr "Barid წაიკითხავს და შეცვლის საერთო საფოსტო ყუთებს, რომლებზეც წვდომა გაქვთ. თქვენს დასაკითხად ბრაუზერში Microsoft-ის გვერდი გაიხსნება."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+#, fuzzy
+msgid "Barid will read and change your Microsoft To Do lists and tasks. Microsoft's page opens in your browser to ask you. Until you say yes, your tasks stay on this phone."
+msgstr "Barid წაიკითხავს და შეცვლის თქვენს Microsoft To Do სიებსა და დავალებებს. თქვენს დასაკითხად ბრაუზერში Microsoft-ის გვერდი გაიხსნება. სანამ თანხმობას არ მისცემთ, თქვენი დავალებები ამ ტელეფონზე რჩება."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+#, fuzzy
+msgid "Barid will send mail from a shared mailbox, as it or on its behalf. Microsoft's page opens in your browser to ask you."
+msgstr "Barid ფოსტას საერთო საფოსტო ყუთიდან გაგზავნის, როგორც თავად ყუთი ან მისი სახელით. თქვენს დასაკითხად ბრაუზერში Microsoft-ის გვერდი გაიხსნება."
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid {version} didn't start."
+msgstr "Barid {version} არ გაეშვა."
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid {version} is available"
+msgstr "ხელმისაწვდომია Barid {version}"
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid {version} is available and fixes a security problem"
+msgstr "ხელმისაწვდომია Barid {version}, რომელიც უსაფრთხოების პრობლემას ასწორებს"
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid {version} wasn't installed: this version is still the one here."
+msgstr "Barid {version} არ დაინსტალირდა: აქ ისევ ეს ვერსიაა."
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs
+#, fuzzy
+msgid "Barid's Google Desktop registration is not yet configured for this build."
+msgstr "Barid-ის Google Desktop რეგისტრაცია ამ ანაწყობში ჯერ არ არის კონფიგურირებული."
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Barid's data has been removed already"
+msgstr "Barid-ის მონაცემები უკვე წაშლილია"
+
+#. interface
+#: crates/ui-egui/src/lib.rs
+#, fuzzy
+msgid "Barid's data has been removed: nothing is sent or received"
+msgstr "Barid-ის მონაცემები წაიშალა: არაფერი იგზავნება და არც მოდის"
+
+#. interface
+#: crates/ui-egui/src/security.rs
+#, fuzzy
+msgid "Barid's search for your keys stopped without an answer. Try again."
+msgstr "Barid-მა თქვენი გასაღებების ძიება პასუხის გარეშე შეწყვიტა. კიდევ სცადეთ."
 
 #. interface
 #: crates/ui-egui/src/ews_setup.rs
@@ -2884,8 +3192,8 @@ msgstr "კატეგორიები ანგარიშის {address} 
 #. interface
 #: crates/ui-egui/src/category_sync.rs
 #, fuzzy
-msgid "Categories from {address}'s server. Checking whether Courier may change them…"
-msgstr "კატეგორიები ანგარიშის {address} სერვერიდან. მოწმდება, შეუძლია თუ არა Courier-ს მათი შეცვლა…"
+msgid "Categories from {address}'s server. Checking whether Barid may change them…"
+msgstr "კატეგორიები ანგარიშის {address} სერვერიდან. მოწმდება, შეუძლია თუ არა Barid-ს მათი შეცვლა…"
 
 #. interface
 #: crates/ui-egui/src/category_sync.rs
@@ -2908,8 +3216,8 @@ msgstr "კატეგორიები ანგარიშის {address} 
 #. interface
 #: crates/ui-egui/src/category_sync.rs
 #, fuzzy
-msgid "Categories from {address}'s server. Read-only here until Courier can check whether it may change them"
-msgstr "კატეგორიები ანგარიშის {address} სერვერიდან. აქ მხოლოდ წასაკითხია, სანამ Courier არ შეამოწმებს, შეუძლია თუ არა მათი შეცვლა"
+msgid "Categories from {address}'s server. Read-only here until Barid can check whether it may change them"
+msgstr "კატეგორიები ანგარიშის {address} სერვერიდან. აქ მხოლოდ წასაკითხია, სანამ Barid არ შეამოწმებს, შეუძლია თუ არა მათი შეცვლა"
 
 #. what a command says
 #: crates/engine/src/cmd/tasks/status.rs
@@ -2944,8 +3252,8 @@ msgstr "კატეგორიები: სინქრონიზებუ�
 #. interface
 #: crates/ui-egui/src/category_sync.rs
 #, fuzzy
-msgid "Categories: read-only here (Courier may not change them)"
-msgstr "კატეგორიები: აქ მხოლოდ წასაკითხია (Courier-ს მათი შეცვლის უფლება არ აქვს)"
+msgid "Categories: read-only here (Barid may not change them)"
+msgstr "კატეგორიები: აქ მხოლოდ წასაკითხია (Barid-ს მათი შეცვლის უფლება არ აქვს)"
 
 #. interface
 #: crates/ui-egui/src/category_sync.rs
@@ -2956,8 +3264,8 @@ msgstr "კატეგორიები: აქ მხოლოდ წას�
 #. interface
 #: crates/ui-egui/src/category_sync.rs
 #, fuzzy
-msgid "Categories: read-only here until Courier can check whether it may change them"
-msgstr "კატეგორიები: აქ მხოლოდ წასაკითხია, სანამ Courier არ შეამოწმებს, შეუძლია თუ არა მათი შეცვლა"
+msgid "Categories: read-only here until Barid can check whether it may change them"
+msgstr "კატეგორიები: აქ მხოლოდ წასაკითხია, სანამ Barid არ შეამოწმებს, შეუძლია თუ არა მათი შეცვლა"
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/RowActionsSheet.kt
@@ -3221,8 +3529,8 @@ msgstr "დაკავშირებამდე ორივე სერვ�
 #. interface
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
-msgid "Check daily for new versions of Courier, and download and install them when you quit? Only GitHub is asked; nothing about you or your mail is sent."
-msgstr "შევამოწმო ყოველდღე Courier-ის ახალი ვერსიები და გასვლისას ჩამოვტვირთო და დავაინსტალირო? მხოლოდ GitHub-ს მივმართავთ; თქვენზე ან თქვენს ფოსტაზე არაფერი იგზავნება."
+msgid "Check daily for new versions of Barid, and download and install them when you quit? Only GitHub is asked; nothing about you or your mail is sent."
+msgstr "შევამოწმო ყოველდღე Barid-ის ახალი ვერსიები და გასვლისას ჩამოვტვირთო და დავაინსტალირო? მხოლოდ GitHub-ს მივმართავთ; თქვენზე ან თქვენს ფოსტაზე არაფერი იგზავნება."
 
 #. command label
 #: crates/ui-egui/src/lib.rs
@@ -3499,17 +3807,17 @@ msgstr "გაცვლის ბუფერი"
 msgid "Close"
 msgstr "დახურვა"
 
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Close Barid, install the new version and start it again. Otherwise it is installed when you quit."
+msgstr "Barid დაიხურება, ახალი ვერსია დაინსტალირდება და ხელახლა გაეშვება. სხვა შემთხვევაში ის გასვლისას დაინსტალირდება."
+
 #. command label
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
 msgid "Close Dialog"
 msgstr "დიალოგის დახურვა"
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Close Courier, install the new version and start it again. Otherwise it is installed when you quit."
-msgstr "Courier დაიხურება, ახალი ვერსია დაინსტალირდება და ხელახლა გაეშვება. სხვა შემთხვევაში ის გასვლისას დაინსტალირდება."
 
 #. command label
 #: crates/engine/src/cmd/compose.rs
@@ -3811,8 +4119,8 @@ msgstr "დაკოპირდა. ჩასვით ის წერილ�
 #. name
 #: crates/engine/src/sync_driver/favorites.rs
 #, fuzzy
-msgid "Copies a short message with the address of Microsoft's page where an administrator of your organisation approves Courier, once for everybody. Nothing is sent: paste it into mail or chat yourself."
-msgstr "აკოპირებს მოკლე შეტყობინებას Microsoft-ის იმ გვერდის მისამართით, სადაც თქვენი ორგანიზაციის ადმინისტრატორი Courier-ს ერთხელ, ყველასთვის ამტკიცებს. არაფერი იგზავნება: თავად ჩასვით ის წერილში ან ჩატში."
+msgid "Copies a short message with the address of Microsoft's page where an administrator of your organisation approves Barid, once for everybody. Nothing is sent: paste it into mail or chat yourself."
+msgstr "აკოპირებს მოკლე შეტყობინებას Microsoft-ის იმ გვერდის მისამართით, სადაც თქვენი ორგანიზაციის ადმინისტრატორი Barid-ს ერთხელ, ყველასთვის ამტკიცებს. არაფერი იგზავნება: თავად ჩასვით ის წერილში ან ჩატში."
 
 #. command label, interface, name, ribbon
 #: crates/engine/src/cmd/format.rs crates/ui-egui/src/calendar_view.rs crates/ui-egui/src/dialogs.rs crates/ui-egui/src/lib.rs crates/ui-egui/src/menubar.rs crates/ui-egui/src/ribbon.rs crates/ui-egui/src/view_source.rs
@@ -3917,8 +4225,8 @@ msgstr "მონიშნული ელემენტების კოპ�
 #. interface
 #: crates/ui-egui/src/chrome.rs
 #, fuzzy
-msgid "Copy the version, the platform and the end of Courier's own record, to paste into a problem report. No message, address, password or token is in it, and nothing is sent."
-msgstr "ვერსიის, პლატფორმისა და Courier-ის საკუთარი ჟურნალის ბოლოს კოპირება პრობლემის მოხსენებაში ჩასასმელად. მასში არ არის წერილები, მისამართები, პაროლები ან ტოკენები, და არაფერი იგზავნება."
+msgid "Copy the version, the platform and the end of Barid's own record, to paste into a problem report. No message, address, password or token is in it, and nothing is sent."
+msgstr "ვერსიის, პლატფორმისა და Barid-ის საკუთარი ჟურნალის ბოლოს კოპირება პრობლემის მოხსენებაში ჩასასმელად. მასში არ არის წერილები, მისამართები, პაროლები ან ტოკენები, და არაფერი იგზავნება."
 
 #. command label, interface
 #: crates/engine/src/cmd/mail.rs crates/ui-egui/src/ribbon.rs
@@ -4620,8 +4928,8 @@ msgstr "სამუშაო მაგიდის შეტყობინე�
 #. interface
 #: crates/ui-egui/src/alerts.rs
 #, fuzzy
-msgid "Desktop alerts are turned off for Courier in System Settings."
-msgstr "Courier-ისთვის სამუშაო მაგიდის შეტყობინებები სისტემის პარამეტრებშია გამორთული."
+msgid "Desktop alerts are turned off for Barid in System Settings."
+msgstr "Barid-ისთვის სამუშაო მაგიდის შეტყობინებები სისტემის პარამეტრებშია გამორთული."
 
 #. interface
 #: crates/ui-egui/src/alerts.rs
@@ -4986,8 +5294,8 @@ msgstr "ავტომატურად ჩამოიტვირთებ�
 #. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
-msgid "Downloaded pictures and opened attachments can't be told apart by account: File › Info › Remove Courier's data from this computer clears them."
-msgstr "ჩამოტვირთული სურათებისა და გახსნილი დანართების ანგარიშების მიხედვით გარჩევა შეუძლებელია: მათ ასუფთავებს ფაილი › ინფორმაცია › Courier-ის მონაცემების წაშლა ამ კომპიუტერიდან."
+msgid "Downloaded pictures and opened attachments can't be told apart by account: File › Info › Remove Barid's data from this computer clears them."
+msgstr "ჩამოტვირთული სურათებისა და გახსნილი დანართების ანგარიშების მიხედვით გარჩევა შეუძლებელია: მათ ასუფთავებს ფაილი › ინფორმაცია › Barid-ის მონაცემების წაშლა ამ კომპიუტერიდან."
 
 #. interface
 #: crates/ui-egui/src/attachment_open.rs crates/ui-egui/src/files.rs
@@ -5558,8 +5866,8 @@ msgstr "მასში ყველაფერი დანარჩენი 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "Everything else is gone. Courier quits when you close this."
-msgstr "ყველაფერი დანარჩენი წაიშალა. ამის დახურვისას Courier დაიხურება."
+msgid "Everything else is gone. Barid quits when you close this."
+msgstr "ყველაფერი დანარჩენი წაიშალა. ამის დახურვისას Barid დაიხურება."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -5881,8 +6189,8 @@ msgstr "ანაბეჭდი:"
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountDialogs.kt
 #, fuzzy
-msgid "Finish on Microsoft's page in your browser. Courier is waiting."
-msgstr "დაასრულეთ Microsoft-ის გვერდზე ბრაუზერში. Courier გელოდებათ."
+msgid "Finish on Microsoft's page in your browser. Barid is waiting."
+msgstr "დაასრულეთ Microsoft-ის გვერდზე ბრაუზერში. Barid გელოდებათ."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/ComposeHost.kt
@@ -5899,8 +6207,8 @@ msgstr "ჯერ დაასრულეთ შესვლა (ბრაუ�
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
 #, fuzzy
-msgid "Finish signing in on Microsoft's page in your browser. Courier is waiting."
-msgstr "დაასრულეთ შესვლა Microsoft-ის გვერდზე ბრაუზერში. Courier გელოდებათ."
+msgid "Finish signing in on Microsoft's page in your browser. Barid is waiting."
+msgstr "დაასრულეთ შესვლა Microsoft-ის გვერდზე ბრაუზერში. Barid გელოდებათ."
 
 #. interface
 #: crates/ui-egui/src/credits.rs
@@ -6107,8 +6415,8 @@ msgstr "IMAP ანგარიშებისთვის. Microsoft-ისა 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "For a mail server your organisation runs itself. Courier looks for the server from your address, or you can type its address in Server settings. Nothing is sent until you press Connect."
-msgstr "საფოსტო სერვერისთვის, რომელსაც თქვენი ორგანიზაცია თავად მართავს. Courier სერვერს თქვენი მისამართით ეძებს, ან შეგიძლიათ მისი მისამართი სერვერის პარამეტრებში აკრიფოთ. დაკავშირებაზე დაჭერამდე არაფერი იგზავნება."
+msgid "For a mail server your organisation runs itself. Barid looks for the server from your address, or you can type its address in Server settings. Nothing is sent until you press Connect."
+msgstr "საფოსტო სერვერისთვის, რომელსაც თქვენი ორგანიზაცია თავად მართავს. Barid სერვერს თქვენი მისამართით ეძებს, ან შეგიძლიათ მისი მისამართი სერვერის პარამეტრებში აკრიფოთ. დაკავშირებაზე დაჭერამდე არაფერი იგზავნება."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -6119,8 +6427,8 @@ msgstr "გადამგზავნი სერვერისთვის, 
 #. interface
 #: crates/ui-egui/src/favorites_sync.rs
 #, fuzzy
-msgid "For an account that signs in with Microsoft: the folders you keep under Favorites in Outlook, in the same order. They are read from the server and never changed there. Without this, the favourites you mark in Courier are shown."
-msgstr "ანგარიშისთვის, რომელიც Microsoft-ით შედის: საქაღალდეები, რომლებიც Outlook-ში რჩეულებში გაქვთ, იმავე თანმიმდევრობით. ისინი სერვერიდან იკითხება და იქ არასოდეს იცვლება. ამის გარეშე ჩანს რჩეულები, რომლებსაც Courier-ში მონიშნავთ."
+msgid "For an account that signs in with Microsoft: the folders you keep under Favorites in Outlook, in the same order. They are read from the server and never changed there. Without this, the favourites you mark in Barid are shown."
+msgstr "ანგარიშისთვის, რომელიც Microsoft-ით შედის: საქაღალდეები, რომლებიც Outlook-ში რჩეულებში გაქვთ, იმავე თანმიმდევრობით. ისინი სერვერიდან იკითხება და იქ არასოდეს იცვლება. ამის გარეშე ჩანს რჩეულები, რომლებსაც Barid-ში მონიშნავთ."
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
@@ -6472,14 +6780,14 @@ msgstr "GitHub-ის გვერდზე იმდენია, რამდ�
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "GitHub's page is open: attach the diagnostics file there, then submit. Courier sent nothing."
-msgstr "GitHub-ის გვერდი გახსნილია: მიამაგრეთ იქ დიაგნოსტიკის ფაილი და გაგზავნეთ. Courier-ს არაფერი გაუგზავნია."
+msgid "GitHub's page is open: attach the diagnostics file there, then submit. Barid sent nothing."
+msgstr "GitHub-ის გვერდი გახსნილია: მიამაგრეთ იქ დიაგნოსტიკის ფაილი და გაგზავნეთ. Barid-ს არაფერი გაუგზავნია."
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "GitHub's page is open: check it, then submit. Courier sent nothing."
-msgstr "GitHub-ის გვერდი გახსნილია: შეამოწმეთ და გაგზავნეთ. Courier-ს არაფერი გაუგზავნია."
+msgid "GitHub's page is open: check it, then submit. Barid sent nothing."
+msgstr "GitHub-ის გვერდი გახსნილია: შეამოწმეთ და გაგზავნეთ. Barid-ს არაფერი გაუგზავნია."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -6617,8 +6925,8 @@ msgstr "ბმული მიდის: {host}"
 #. interface
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
-msgid "Going back to Courier {version} didn't happen: this version is still the one here."
-msgstr "Courier {version} ვერსიაზე დაბრუნება არ მოხერხდა: აქ ისევ ეს ვერსიაა."
+msgid "Going back to Barid {version} didn't happen: this version is still the one here."
+msgstr "Barid {version} ვერსიაზე დაბრუნება არ მოხერხდა: აქ ისევ ეს ვერსიაა."
 
 #. interface
 #: crates/ui-egui/src/ribbon.rs
@@ -6652,14 +6960,14 @@ msgstr "Google OAuth-ის წვდომის ტოკენების �
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Google blocked access to Courier"
-msgstr "Google-მა Courier-ს წვდომა დაუბლოკა"
+msgid "Google blocked access to Barid"
+msgstr "Google-მა Barid-ს წვდომა დაუბლოკა"
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Google did not authorize Courier. Your mailbox was not changed. You can retry or choose an app password."
-msgstr "Google-მა Courier-ს ავტორიზაცია არ მისცა. თქვენი საფოსტო ყუთი არ შეცვლილა. შეგიძლიათ კიდევ სცადოთ ან აპლიკაციის პაროლი აირჩიოთ."
+msgid "Google did not authorize Barid. Your mailbox was not changed. You can retry or choose an app password."
+msgstr "Google-მა Barid-ს ავტორიზაცია არ მისცა. თქვენი საფოსტო ყუთი არ შეცვლილა. შეგიძლიათ კიდევ სცადოთ ან აპლიკაციის პაროლი აირჩიოთ."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -6676,8 +6984,8 @@ msgstr "Google-მა არ დაადასტურა ეს უცვლ�
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Google did not return to Courier. If you saw Error 403 or Access blocked because the app is in testing, ask the developer to add you as a test user. If your organization blocked it, ask its Workspace administrator. Otherwise, retry. Mail and settings are unchanged."
-msgstr "Google Courier-ში არ დაბრუნდა. თუ იხილეთ Error 403 ან Access blocked, რადგან აპლიკაცია ტესტირების ეტაპზეა, სთხოვეთ დეველოპერს, სატესტო მომხმარებლად დაგამატოთ. თუ თქვენმა ორგანიზაციამ დაბლოკა, მიმართეთ მის Workspace-ის ადმინისტრატორს. სხვა შემთხვევაში კიდევ სცადეთ. ფოსტა და პარამეტრები უცვლელია."
+msgid "Google did not return to Barid. If you saw Error 403 or Access blocked because the app is in testing, ask the developer to add you as a test user. If your organization blocked it, ask its Workspace administrator. Otherwise, retry. Mail and settings are unchanged."
+msgstr "Google Barid-ში არ დაბრუნდა. თუ იხილეთ Error 403 ან Access blocked, რადგან აპლიკაცია ტესტირების ეტაპზეა, სთხოვეთ დეველოპერს, სატესტო მომხმარებლად დაგამატოთ. თუ თქვენმა ორგანიზაციამ დაბლოკა, მიმართეთ მის Workspace-ის ადმინისტრატორს. სხვა შემთხვევაში კიდევ სცადეთ. ფოსტა და პარამეტრები უცვლელია."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -6718,8 +7026,8 @@ msgstr "Google-ით შესვლა ამ ანაწყობში ა�
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "Google sign-in is open only to invited testers while Google reviews Courier."
-msgstr "სანამ Google Courier-ს განიხილავს, Google-ით შესვლა მხოლოდ მოწვეული ტესტერებისთვისაა ხელმისაწვდომი."
+msgid "Google sign-in is open only to invited testers while Google reviews Barid."
+msgstr "სანამ Google Barid-ს განიხილავს, Google-ით შესვლა მხოლოდ მოწვეული ტესტერებისთვისაა ხელმისაწვდომი."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -6839,7 +7147,7 @@ msgstr "შეჩერებულია:"
 msgid ""
 "Hello,\n"
 "\n"
-"I would like to use Courier with my work account. Courier is an open-source mail and calendar program that runs on my own computer. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
+"I would like to use Barid with my work account. Barid is an open-source mail and calendar program that runs on my own computer. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
 "\n"
 "{link}\n"
 "\n"
@@ -6849,7 +7157,7 @@ msgid ""
 msgstr ""
 "გამარჯობა,\n"
 "\n"
-"მსურს Courier-ის გამოყენება ჩემს სამსახურეობრივ ანგარიშთან. Courier არის ღია კოდის საფოსტო და კალენდრის პროგრამა, რომელიც ჩემსავე კომპიუტერზე მუშაობს. ჩვენს ორგანიზაციაში ახალ პროგრამას მხოლოდ ადმინისტრატორი ამტკიცებს, ამიტომ საჭიროა თქვენი თანხმობა ერთხელ, მთელი ორგანიზაციისთვის. Microsoft-ის გვერდი ამისთვის აქაა:\n"
+"მსურს Barid-ის გამოყენება ჩემს სამსახურეობრივ ანგარიშთან. Barid არის ღია კოდის საფოსტო და კალენდრის პროგრამა, რომელიც ჩემსავე კომპიუტერზე მუშაობს. ჩვენს ორგანიზაციაში ახალ პროგრამას მხოლოდ ადმინისტრატორი ამტკიცებს, ამიტომ საჭიროა თქვენი თანხმობა ერთხელ, მთელი ორგანიზაციისთვის. Microsoft-ის გვერდი ამისთვის აქაა:\n"
 "\n"
 "{link}\n"
 "\n"
@@ -6863,7 +7171,7 @@ msgstr ""
 msgid ""
 "Hello,\n"
 "\n"
-"I would like to use Courier with my work account. Courier is an open-source mail and calendar program that runs on my own phone. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
+"I would like to use Barid with my work account. Barid is an open-source mail and calendar program that runs on my own phone. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
 "\n"
 "{link}\n"
 "\n"
@@ -6873,7 +7181,7 @@ msgid ""
 msgstr ""
 "გამარჯობა,\n"
 "\n"
-"მსურს Courier-ის გამოყენება ჩემს სამსახურეობრივ ანგარიშთან. Courier არის ღია კოდის საფოსტო და კალენდრის პროგრამა, რომელიც ჩემსავე ტელეფონზე მუშაობს. ჩვენს ორგანიზაციაში ახალ პროგრამას მხოლოდ ადმინისტრატორი ამტკიცებს, ამიტომ საჭიროა თქვენი თანხმობა ერთხელ, მთელი ორგანიზაციისთვის. Microsoft-ის გვერდი ამისთვის აქაა:\n"
+"მსურს Barid-ის გამოყენება ჩემს სამსახურეობრივ ანგარიშთან. Barid არის ღია კოდის საფოსტო და კალენდრის პროგრამა, რომელიც ჩემსავე ტელეფონზე მუშაობს. ჩვენს ორგანიზაციაში ახალ პროგრამას მხოლოდ ადმინისტრატორი ამტკიცებს, ამიტომ საჭიროა თქვენი თანხმობა ერთხელ, მთელი ორგანიზაციისთვის. Microsoft-ის გვერდი ამისთვის აქაა:\n"
 "\n"
 "{link}\n"
 "\n"
@@ -6893,6 +7201,12 @@ msgstr "დახმარება"
 msgid "Hide"
 msgstr "დამალვა"
 
+#. interface
+#: crates/ui-egui/src/menubar.rs
+#, fuzzy
+msgid "Hide Barid"
+msgstr "Barid-ის დამალვა"
+
 #. command label
 #: crates/engine/src/cmd/calendar_opened.rs
 #, fuzzy
@@ -6910,12 +7224,6 @@ msgstr "ასლისა და ფარული ასლის დამ�
 #, fuzzy
 msgid "Hide Details"
 msgstr "დეტალების დამალვა"
-
-#. interface
-#: crates/ui-egui/src/menubar.rs
-#, fuzzy
-msgid "Hide Courier"
-msgstr "Courier-ის დამალვა"
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
@@ -7040,8 +7348,8 @@ msgstr "რამდენ წერილს შეიცავს თითო
 #. command label
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
-msgid "I'm an Administrator: Approve Courier for My Organisation"
-msgstr "ადმინისტრატორი ვარ: Courier-ის დამტკიცება ჩემი ორგანიზაციისთვის"
+msgid "I'm an Administrator: Approve Barid for My Organisation"
+msgstr "ადმინისტრატორი ვარ: Barid-ის დამტკიცება ჩემი ორგანიზაციისთვის"
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
@@ -7058,14 +7366,14 @@ msgstr "ხატულები"
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "If Google says the app is in testing, ask the developer to add your email as a test user. If your organization blocks Courier, ask its Workspace administrator. Those pages may not return here: cancel, then retry when access is granted or use an app password if allowed."
-msgstr "თუ Google წერს, რომ აპლიკაცია ტესტირების ეტაპზეა, სთხოვეთ დეველოპერს, თქვენი ელფოსტა სატესტო მომხმარებლად დაამატოს. თუ თქვენი ორგანიზაცია Courier-ს ბლოკავს, მიმართეთ მის Workspace-ის ადმინისტრატორს. ის გვერდები შეიძლება აქ არ დაბრუნდეს: გააუქმეთ და წვდომის მიღების შემდეგ კიდევ სცადეთ, ან, თუ ნებადართულია, აპლიკაციის პაროლი გამოიყენეთ."
+msgid "If Barid is still in Google's testing mode, ask its developer to add this address to the Test users list. If your organization blocked access, ask your Google Workspace administrator. Your mailbox was not changed."
+msgstr "თუ Barid ჯერ კიდევ Google-ის ტესტირების რეჟიმშია, სთხოვეთ მის დეველოპერს, ეს მისამართი Test users სიაში დაამატოს. თუ თქვენმა ორგანიზაციამ წვდომა დაბლოკა, მიმართეთ თქვენს Google Workspace-ის ადმინისტრატორს. თქვენი საფოსტო ყუთი არ შეცვლილა."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "If Courier is still in Google's testing mode, ask its developer to add this address to the Test users list. If your organization blocked access, ask your Google Workspace administrator. Your mailbox was not changed."
-msgstr "თუ Courier ჯერ კიდევ Google-ის ტესტირების რეჟიმშია, სთხოვეთ მის დეველოპერს, ეს მისამართი Test users სიაში დაამატოს. თუ თქვენმა ორგანიზაციამ წვდომა დაბლოკა, მიმართეთ თქვენს Google Workspace-ის ადმინისტრატორს. თქვენი საფოსტო ყუთი არ შეცვლილა."
+msgid "If Google says the app is in testing, ask the developer to add your email as a test user. If your organization blocks Barid, ask its Workspace administrator. Those pages may not return here: cancel, then retry when access is granted or use an app password if allowed."
+msgstr "თუ Google წერს, რომ აპლიკაცია ტესტირების ეტაპზეა, სთხოვეთ დეველოპერს, თქვენი ელფოსტა სატესტო მომხმარებლად დაამატოს. თუ თქვენი ორგანიზაცია Barid-ს ბლოკავს, მიმართეთ მის Workspace-ის ადმინისტრატორს. ის გვერდები შეიძლება აქ არ დაბრუნდეს: გააუქმეთ და წვდომის მიღების შემდეგ კიდევ სცადეთ, ან, თუ ნებადართულია, აპლიკაციის პაროლი გამოიყენეთ."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
@@ -7348,8 +7656,8 @@ msgstr "იმპორტირებულია: {what}; შეჩერდ�
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Imported: Courier keeps it in the system's credential store, still protected by its passphrase."
-msgstr "იმპორტირებულია: Courier მას სისტემის ავტორიზაციის მონაცემების საცავში ინახავს, ისევ საიდუმლო ფრაზით დაცულს."
+msgid "Imported: Barid keeps it in the system's credential store, still protected by its passphrase."
+msgstr "იმპორტირებულია: Barid მას სისტემის ავტორიზაციის მონაცემების საცავში ინახავს, ისევ საიდუმლო ფრაზით დაცულს."
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -7678,8 +7986,8 @@ msgstr "ის გაიგზავნება წერილად „გა
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "It goes to the server once Courier may change the server's rules (File › Info › Ask again); until then it runs on this computer, while Courier is open."
-msgstr "ის სერვერზე გადავა, როგორც კი Courier-ს სერვერის წესების შეცვლის უფლება ექნება (ფაილი › ინფორმაცია › ხელახლა მოთხოვნა); მანამდე ის ამ კომპიუტერზე მუშაობს, სანამ Courier ღიაა."
+msgid "It goes to the server once Barid may change the server's rules (File › Info › Ask again); until then it runs on this computer, while Barid is open."
+msgstr "ის სერვერზე გადავა, როგორც კი Barid-ს სერვერის წესების შეცვლის უფლება ექნება (ფაილი › ინფორმაცია › ხელახლა მოთხოვნა); მანამდე ის ამ კომპიუტერზე მუშაობს, სანამ Barid ღიაა."
 
 #. interface
 #: crates/ui-egui/src/reading/unsubscribe.rs
@@ -7690,8 +7998,8 @@ msgstr "ის მომდევნო „გაგზავნა/მიღე
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "It is an identifier, not a secret. Courier keeps it in its settings (File › Options)."
-msgstr "ეს იდენტიფიკატორია და არა საიდუმლო. Courier მას თავის პარამეტრებში ინახავს (ფაილი › პარამეტრები)."
+msgid "It is an identifier, not a secret. Barid keeps it in its settings (File › Options)."
+msgstr "ეს იდენტიფიკატორია და არა საიდუმლო. Barid მას თავის პარამეტრებში ინახავს (ფაილი › პარამეტრები)."
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -7738,26 +8046,26 @@ msgstr "ის საფოსტო სერვერიდანაც წა
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "It is the same for an installed and a portable copy. Courier quits afterwards."
-msgstr "ეს ერთნაირია დაინსტალირებული და პორტატული ასლისთვის. ამის შემდეგ Courier დაიხურება."
+msgid "It is the same for an installed and a portable copy. Barid quits afterwards."
+msgstr "ეს ერთნაირია დაინსტალირებული და პორტატული ასლისთვის. ამის შემდეგ Barid დაიხურება."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "It runs on this computer, while Courier is open."
-msgstr "ის ამ კომპიუტერზე მუშაობს, სანამ Courier ღიაა."
+msgid "It runs on this computer, while Barid is open."
+msgstr "ის ამ კომპიუტერზე მუშაობს, სანამ Barid ღიაა."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "It runs there whether Courier is open or not, and shows in Outlook on the web and on your phone."
-msgstr "ის იქ მუშაობს, ღიაა Courier თუ არა, და ჩანს Outlook-ის ვებვერსიაში და თქვენს ტელეფონზე."
+msgid "It runs there whether Barid is open or not, and shows in Outlook on the web and on your phone."
+msgstr "ის იქ მუშაობს, ღიაა Barid თუ არა, და ჩანს Outlook-ის ვებვერსიაში და თქვენს ტელეფონზე."
 
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
 #, fuzzy
-msgid "It uses an algorithm Courier doesn't know."
-msgstr "ის იყენებს ალგორითმს, რომელსაც Courier არ იცნობს."
+msgid "It uses an algorithm Barid doesn't know."
+msgstr "ის იყენებს ალგორითმს, რომელსაც Barid არ იცნობს."
 
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
@@ -7965,6 +8273,12 @@ msgid "KB"
 msgstr "კბ"
 
 #. interface
+#: crates/ui-egui/src/backstage.rs
+#, fuzzy
+msgid "Keep Barid running for mail and reminders when you close its window. Click its icon beside the clock to show it again, or choose Quit from the icon's menu. If no system tray is available, closing exits Barid."
+msgstr "ფანჯრის დახურვისას Barid ფოსტისა და შეხსენებებისთვის მუშაობას განაგრძობს. ხელახლა საჩვენებლად დაწკაპეთ მის ხატულას საათის გვერდით, ან ხატულის მენიუდან აირჩიეთ „გასვლა“. თუ სისტემური უჯრა მიუწვდომელია, დახურვა Barid-იდან გასვლას ნიშნავს."
+
+#. interface
 #: crates/ui-egui/src/open_shared.rs
 #, fuzzy
 msgid "Keep Both"
@@ -7975,12 +8289,6 @@ msgstr "ორივეს შენარჩუნება"
 #, fuzzy
 msgid "Keep Mail Within This Device's Limits"
 msgstr "ფოსტის ამ მოწყობილობის ზღვრებში შენახვა"
-
-#. interface
-#: crates/ui-egui/src/backstage.rs
-#, fuzzy
-msgid "Keep Courier running for mail and reminders when you close its window. Click its icon beside the clock to show it again, or choose Quit from the icon's menu. If no system tray is available, closing exits Courier."
-msgstr "ფანჯრის დახურვისას Courier ფოსტისა და შეხსენებებისთვის მუშაობას განაგრძობს. ხელახლა საჩვენებლად დაწკაპეთ მის ხატულას საათის გვერდით, ან ხატულის მენიუდან აირჩიეთ „გასვლა“. თუ სისტემური უჯრა მიუწვდომელია, დახურვა Courier-იდან გასვლას ნიშნავს."
 
 #. command label
 #: crates/engine/src/cmd/rules.rs
@@ -8051,14 +8359,14 @@ msgstr "ამის შენარჩუნება"
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "Keep this rule on an account's server: choose which. It then runs there whether Courier is open or not, for that account's mail"
-msgstr "ეს წესი შეინახეთ ანგარიშის სერვერზე: აირჩიეთ, რომლის. ამის შემდეგ ის იქ იმუშავებს, ღიაა Courier თუ არა, იმ ანგარიშის ფოსტისთვის"
+msgid "Keep this rule on an account's server: choose which. It then runs there whether Barid is open or not, for that account's mail"
+msgstr "ეს წესი შეინახეთ ანგარიშის სერვერზე: აირჩიეთ, რომლის. ამის შემდეგ ის იქ იმუშავებს, ღიაა Barid თუ არა, იმ ანგარიშის ფოსტისთვის"
 
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "Keep this rule on the server of {address}: it then runs there whether Courier is open or not, for that account's mail"
-msgstr "ეს წესი შეინახეთ ანგარიშის {address} სერვერზე: ამის შემდეგ ის იქ იმუშავებს, ღიაა Courier თუ არა, იმ ანგარიშის ფოსტისთვის"
+msgid "Keep this rule on the server of {address}: it then runs there whether Barid is open or not, for that account's mail"
+msgstr "ეს წესი შეინახეთ ანგარიშის {address} სერვერზე: ამის შემდეგ ის იქ იმუშავებს, ღიაა Barid თუ არა, იმ ანგარიშის ფოსტისთვის"
 
 #. interface
 #: crates/ui-egui/src/updates.rs
@@ -8069,8 +8377,8 @@ msgstr "ამ ვერსიის შენარჩუნება"
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
-msgid "Keep waiting, and the switch goes ahead by itself once Courier can reach the server. Or switch without them, if the server can't be reached any more (for example, your organisation has turned IMAP off):"
-msgstr "განაგრძეთ ლოდინი და გადართვა თავისით მოხდება, როგორც კი Courier სერვერს დაუკავშირდება. ან გადართეთ მათ გარეშე, თუ სერვერი აღარ არის ხელმისაწვდომი (მაგალითად, თქვენმა ორგანიზაციამ IMAP გამორთო):"
+msgid "Keep waiting, and the switch goes ahead by itself once Barid can reach the server. Or switch without them, if the server can't be reached any more (for example, your organisation has turned IMAP off):"
+msgstr "განაგრძეთ ლოდინი და გადართვა თავისით მოხდება, როგორც კი Barid სერვერს დაუკავშირდება. ან გადართეთ მათ გარეშე, თუ სერვერი აღარ არის ხელმისაწვდომი (მაგალითად, თქვენმა ორგანიზაციამ IMAP გამორთო):"
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
@@ -8105,8 +8413,8 @@ msgstr "სად ინახება"
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Kept in the system's credential store, never in the mailbox or its settings. Without it you sign in again each time Courier starts."
-msgstr "ინახება სისტემის ავტორიზაციის მონაცემების საცავში და არასოდეს საფოსტო ყუთში ან მის პარამეტრებში. მის გარეშე Courier-ის ყოველ გაშვებაზე ხელახლა მოგიწევთ შესვლა."
+msgid "Kept in the system's credential store, never in the mailbox or its settings. Without it you sign in again each time Barid starts."
+msgstr "ინახება სისტემის ავტორიზაციის მონაცემების საცავში და არასოდეს საფოსტო ყუთში ან მის პარამეტრებში. მის გარეშე Barid-ის ყოველ გაშვებაზე ხელახლა მოგიწევთ შესვლა."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -8537,8 +8845,8 @@ msgstr "შექმნეს მისმა მონაწილეებმ�
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "Made in another program or on the web, with parts Courier can't show"
-msgstr "შექმნილია სხვა პროგრამაში ან ვებში, ნაწილებით, რომლებსაც Courier ვერ აჩვენებს"
+msgid "Made in another program or on the web, with parts Barid can't show"
+msgstr "შექმნილია სხვა პროგრამაში ან ვებში, ნაწილებით, რომლებსაც Barid ვერ აჩვენებს"
 
 #. android, command label, interface, name, ribbon location
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/MainActivity.kt apps/courier-android/app/src/main/kotlin/work/courier/android/Navigation.kt crates/engine/src/cmd/compose.rs crates/engine/src/cmd/graph_send.rs crates/engine/src/cmd/mail.rs crates/engine/src/cmd/send_later.rs crates/engine/src/cmd/view.rs crates/engine/src/session.rs crates/ui-egui/src/backstage.rs crates/ui-egui/src/lib.rs
@@ -8555,8 +8863,8 @@ msgstr "ამ მოწყობილობაზე შენახული 
 #. interface
 #: crates/ui-egui/src/close_to_tray.rs
 #, fuzzy
-msgid "Mail and reminders will keep running. To bring the window back, click Courier's system tray icon and choose Show Courier. On Windows, the icon may be under the arrow for hidden icons beside the clock. On macOS, use the menu-bar icon or click Courier in the Dock. Choose Quit Courier from the icon's menu to exit."
-msgstr "ფოსტა და შეხსენებები მუშაობას განაგრძობს. ფანჯრის დასაბრუნებლად დაწკაპეთ Courier-ის ხატულას სისტემურ უჯრაში და აირჩიეთ „Courier-ის ჩვენება“. Windows-ზე ხატულა შეიძლება საათის გვერდით, დამალული ხატულების ისრის ქვეშ იყოს. macOS-ზე გამოიყენეთ მენიუს ზოლის ხატულა ან დაწკაპეთ Courier-ს Dock-ში. გასასვლელად ხატულის მენიუდან აირჩიეთ „Courier-იდან გასვლა“."
+msgid "Mail and reminders will keep running. To bring the window back, click Barid's system tray icon and choose Show Barid. On Windows, the icon may be under the arrow for hidden icons beside the clock. On macOS, use the menu-bar icon or click Barid in the Dock. Choose Quit Barid from the icon's menu to exit."
+msgstr "ფოსტა და შეხსენებები მუშაობას განაგრძობს. ფანჯრის დასაბრუნებლად დაწკაპეთ Barid-ის ხატულას სისტემურ უჯრაში და აირჩიეთ „Barid-ის ჩვენება“. Windows-ზე ხატულა შეიძლება საათის გვერდით, დამალული ხატულების ისრის ქვეშ იყოს. macOS-ზე გამოიყენეთ მენიუს ზოლის ხატულა ან დაწკაპეთ Barid-ს Dock-ში. გასასვლელად ხატულის მენიუდან აირჩიეთ „Barid-იდან გასვლა“."
 
 #. what a command says
 #: crates/engine/src/io.rs
@@ -8677,314 +8985,6 @@ msgstr "ფოსტა, კალენდარი, ადამიანე�
 #, fuzzy
 msgid "Mail, calendar, people and tasks, written from scratch in Rust. It runs natively on macOS, Windows, Linux and BSD, and in the browser."
 msgstr "ფოსტა, კალენდარი, ადამიანები და დავალებები, ნულიდან დაწერილი Rust-ზე. ის მშობლიურად მუშაობს macOS-ზე, Windows-ზე, Linux-სა და BSD-ზე, ასევე ბრაუზერში."
-
-#. interface
-#: crates/ui-egui/src/graph_switch.rs
-#, fuzzy
-msgid "Courier can now keep {account} in step with Microsoft through Microsoft Graph, the way Outlook on the web does, instead of IMAP. Your folders, flags, categories and drafts then match what you see in Outlook, and your mail keeps coming even where your organisation has turned IMAP off."
-msgstr "Courier-ს ახლა შეუძლია {account} Microsoft-თან სინქრონიზებული იყოს Microsoft Graph-ის მეშვეობით, ისე, როგორც Outlook-ის ვებვერსია აკეთებს, IMAP-ის ნაცვლად. მაშინ თქვენი საქაღალდეები, დროშები, კატეგორიები და მონახაზები დაემთხვევა იმას, რასაც Outlook-ში ხედავთ, ფოსტა კი მოსვლას განაგრძობს იქაც, სადაც თქვენმა ორგანიზაციამ IMAP გამორთო."
-
-#. name
-#: crates/engine/src/cmd/rules.rs
-#, fuzzy
-msgid "Courier can't keep this account's rules on its server"
-msgstr "Courier ვერ ინახავს ამ ანგარიშის წესებს მის სერვერზე"
-
-#. interface
-#: crates/ui-egui/src/account_setup/exchange.rs
-#, fuzzy
-msgid "Courier can't sign in to this server this way yet (it wants Kerberos). Ask your administrator whether it can take a user name and password over an encrypted connection."
-msgstr "Courier ამ სერვერზე ამ გზით შესვლას ჯერ ვერ ახერხებს (ის Kerberos-ს ითხოვს). ჰკითხეთ ადმინისტრატორს, შეუძლია თუ არა მომხმარებლის სახელისა და პაროლის მიღება დაშიფრული კავშირით."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
-#, fuzzy
-msgid "Courier carries the software below. The Rust libraries of its core are listed with their versions in the source repository."
-msgstr "Courier შეიცავს ქვემოთ ჩამოთვლილ პროგრამებს. მისი ბირთვის Rust ბიბლიოთეკები ვერსიებით ჩამოთვლილია წყაროს რეპოზიტორიაში."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-#, fuzzy
-msgid "Courier couldn't open a browser for Microsoft's page."
-msgstr "Courier-მა Microsoft-ის გვერდისთვის ბრაუზერი ვერ გახსნა."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-#, fuzzy
-msgid "Courier couldn't open a browser for Microsoft's page. Install or enable a browser, then try again."
-msgstr "Courier-მა Microsoft-ის გვერდისთვის ბრაუზერი ვერ გახსნა. დააინსტალირეთ ან ჩართეთ ბრაუზერი და კიდევ სცადეთ."
-
-#. interface
-#: crates/ui-egui/src/approval.rs
-#, fuzzy
-msgid "Courier couldn't open your browser for Microsoft's approval page. Copy the message instead: the link in it opens the same page."
-msgstr "Courier-მა ვერ გახსნა თქვენი ბრაუზერი Microsoft-ის დამტკიცების გვერდისთვის. სანაცვლოდ დააკოპირეთ წერილი: მასში არსებული ბმული იმავე გვერდს ხსნის."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
-#, fuzzy
-msgid "Courier couldn't save your latest changes yet. It will try again; if the app closes first they may be lost."
-msgstr "Courier-მა თქვენი ბოლო ცვლილებები ჯერ ვერ შეინახა. ის კიდევ შეეცდება; თუ აპლიკაცია მანამდე დაიხურა, ისინი შეიძლება დაიკარგოს."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
-#, fuzzy
-msgid "Courier couldn't set aside the saved mailbox it couldn't read, so changes aren't saved this time. Free up space and restart the app."
-msgstr "Courier-მა გვერდზე ვერ გადადო შენახული საფოსტო ყუთი, რომლის წაკითხვაც ვერ შეძლო, ამიტომ ამჯერად ცვლილებები არ ინახება. გაათავისუფლეთ ადგილი და აპლიკაცია ხელახლა გაუშვით."
-
-#. what a command says
-#: crates/model/src/mailbox.rs
-#, fuzzy
-msgid "Courier doesn't delete a JMAP account's folders yet: the next Send/Receive would bring them back"
-msgstr "Courier JMAP ანგარიშის საქაღალდეებს ჯერ არ შლის: შემდეგი გაგზავნა/მიღება მათ დააბრუნებდა"
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs
-#, fuzzy
-msgid "Courier doesn't know the settings for this address. The servers below are only a guess made from its domain: check them with your provider or administrator before you connect."
-msgstr "Courier-მა ამ მისამართის პარამეტრები არ იცის. ქვემოთ მოცემული სერვერები მხოლოდ მისი დომენიდან გამოცნობილია: დაკავშირებამდე გადაამოწმეთ ისინი თქვენს პროვაიდერთან ან ადმინისტრატორთან."
-
-#. what a command says
-#: crates/model/src/mailbox.rs
-#, fuzzy
-msgid "Courier doesn't rename or move a JMAP account's folders yet: its server wouldn't be told"
-msgstr "Courier ჯერ ვერ შეუცვლის სახელს და ვერ გადაიტანს JMAP ანგარიშის საქაღალდეებს: მის სერვერს ეს არ ეცნობებოდა"
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs
-#, fuzzy
-msgid "Courier doesn't support POP yet. Use your provider's IMAP server instead (usually imap.<your domain>, port 993)."
-msgstr "Courier ჯერ არ უჭერს მხარს POP-ს. სანაცვლოდ გამოიყენეთ თქვენი პროვაიდერის IMAP სერვერი (ჩვეულებრივ imap.<your domain>, პორტი 993)."
-
-#. interface
-#: crates/ui-egui/src/software.rs
-#, fuzzy
-msgid "Courier is drawing without the graphics card, which uses a lot of processor time. Installing or updating the graphics driver usually fixes this."
-msgstr "Courier ვიდეობარათის გარეშე ხატავს, რაც პროცესორის ბევრ დროს მოიხმარს. ამას ჩვეულებრივ გრაფიკული დრაივერის დაყენება ან განახლება ასწორებს."
-
-#. interface
-#: crates/ui-egui/src/ribbon.rs
-#, fuzzy
-msgid "Courier is open source (MIT or Apache-2.0). Every button here runs a command that scripts and agents can run too: see Search Commands."
-msgstr "Courier ღია კოდისაა (MIT ან Apache-2.0). აქ ყოველი ღილაკი უშვებს ბრძანებას, რომლის გაშვებაც სკრიპტებსა და აგენტებსაც შეუძლიათ: იხილეთ „ბრძანებების ძიება“."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
-#, fuzzy
-msgid "Courier is open source, under the MIT and Apache 2.0 licences."
-msgstr "Courier ღია კოდისაა, MIT და Apache 2.0 ლიცენზიებით."
-
-#. interface
-#: crates/ui-egui/src/credits.rs
-#, fuzzy
-msgid "Courier is tested on real mail, by people who use it every day and tell us what goes wrong. Thank you."
-msgstr "Courier-ს რეალურ ფოსტაზე ცდიან ადამიანები, რომლებიც მას ყოველდღე იყენებენ და გვეუბნებიან, რა არ მუშაობს. გმადლობთ."
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier is up to date ({version})."
-msgstr "Courier განახლებულია ({version})."
-
-#. interface
-#: crates/ui-egui/src/open_shared.rs crates/ui-egui/src/shared_permission.rs
-#, fuzzy
-msgid "Courier isn't allowed to read other people's calendars yet."
-msgstr "Courier-ს სხვა ადამიანების კალენდრების წაკითხვის უფლება ჯერ არ აქვს."
-
-#. interface
-#: crates/ui-egui/src/security.rs
-#, fuzzy
-msgid "Courier keeps at most {n} keys imported here, and has that many: remove one you don't use, then import this one."
-msgstr "Courier აქ იმპორტირებულ მაქსიმუმ {n} გასაღებს ინახავს და ამდენი უკვე აქვს: წაშალეთ ერთი, რომელსაც არ იყენებთ, შემდეგ კი ეს იმპორტირეთ."
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Courier keeps it in memory until you close the app. It is never written to disk."
-msgstr "Courier მას მეხსიერებაში ინახავს, სანამ აპლიკაციას დახურავთ. დისკზე ის არასოდეს იწერება."
-
-#. interface
-#: crates/ui-egui/src/security.rs
-#, fuzzy
-msgid "Courier keeps the file, still protected by its passphrase, in the system's credential store. Only an ECDSA certificate (P-256 or P-384) is kept this way: an RSA one belongs on a smartcard or token (PKCS#11)."
-msgstr "Courier ფაილს, ისევ საიდუმლო ფრაზით დაცულს, სისტემის ავტორიზაციის მონაცემების საცავში ინახავს. ასე მხოლოდ ECDSA სერტიფიკატი (P-256 ან P-384) ინახება: RSA სერტიფიკატის ადგილი სმარტბარათზე ან ტოკენზეა (PKCS#11)."
-
-#. interface
-#: crates/ui-egui/src/forms.rs
-#, fuzzy
-msgid "Courier keeps this account's rules on this computer: the rule runs while Courier is open."
-msgstr "Courier ამ ანგარიშის წესებს ამ კომპიუტერზე ინახავს: წესი მუშაობს, სანამ Courier ღიაა."
-
-#. what a command says
-#: crates/model/src/mailbox.rs crates/model/src/mailbox_bulk.rs
-#, fuzzy
-msgid "Courier moves a JMAP account's mail only between the folders its server has: the next Send/Receive would bring it back"
-msgstr "Courier JMAP ანგარიშის ფოსტას მხოლოდ იმ საქაღალდეებს შორის გადაიტანს, რომლებიც მის სერვერზეა: შემდეგი გაგზავნა/მიღება მას დააბრუნებდა"
-
-#. interface
-#: crates/ui-egui/src/auto_replies.rs
-#, fuzzy
-msgid "Courier needs you to sign in again to read your automatic replies: Microsoft's page opens in your browser. Mail and your calendar work as they are meanwhile."
-msgstr "თქვენი ავტომატური პასუხების წასაკითხად Courier-ს თქვენი ხელახლა შესვლა სჭირდება: Microsoft-ის გვერდი ბრაუზერში გაიხსნება. მანამდე ფოსტა და კალენდარი ჩვეულებრივ მუშაობს."
-
-#. interface
-#: crates/ui-egui/src/auto_replies.rs
-#, fuzzy
-msgid "Courier needs your permission to change your automatic replies first: File › Info › Ask again."
-msgstr "Courier-ს ჯერ თქვენი ნებართვა სჭირდება ავტომატური პასუხების შესაცვლელად: ფაილი › ინფორმაცია › ხელახლა მოთხოვნა."
-
-#. interface
-#: crates/ui-egui/src/account_setup/help.rs
-#, fuzzy
-msgid "Courier needs your system browser to sign in. You can also use a Google app password."
-msgstr "შესასვლელად Courier-ს თქვენი სისტემური ბრაუზერი სჭირდება. ასევე შეგიძლიათ Google-ის აპლიკაციის პაროლი გამოიყენოთ."
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier now installs its updates itself. Turn this off in File › About."
-msgstr "Courier ახლა განახლებებს თავად აინსტალირებს. ამის გამორთვა შეგიძლიათ: ფაილი › შესახებ."
-
-#. name
-#: crates/engine/src/cmd/rules.rs
-#, fuzzy
-msgid "Courier reaches this account's rules on the server once it switches to Microsoft Graph"
-msgstr "Courier ამ ანგარიშის სერვერზე არსებულ წესებს მიწვდება, როგორც კი Microsoft Graph-ზე გადაერთვება"
-
-#. interface
-#: crates/ui-egui/src/security.rs
-#, fuzzy
-msgid "Courier reads the key without its passphrase and keeps the file, still protected by it, in the system's credential store. The key must have a passphrase and sign with Ed25519 or ECDSA; Courier asks for the passphrase when you sign."
-msgstr "Courier გასაღებს მისი საიდუმლო ფრაზის გარეშე კითხულობს და ფაილს, ისევ მისით დაცულს, სისტემის ავტორიზაციის მონაცემების საცავში ინახავს. გასაღებს უნდა ჰქონდეს საიდუმლო ფრაზა და ხელს აწერდეს Ed25519-ით ან ECDSA-თი; ხელმოწერისას Courier საიდუმლო ფრაზას გკითხავთ."
-
-#. interface
-#: crates/ui-egui/src/reading/unsubscribe.rs
-#, fuzzy
-msgid "Courier sends {host} the address this list gave for unsubscribing, which may identify you to it, and nothing else: no cookies, no sign-in. Like any connection, it also shows your internet address."
-msgstr "Courier სერვერს {host} უგზავნის მხოლოდ იმ მისამართს, რომელიც ამ სიამ გამოწერის გასაუქმებლად მიუთითა და რომელმაც შეიძლება სიას თქვენი ვინაობა გაუმხილოს, სხვას არაფერს: არც ქუქი-ფაილებს, არც შესვლას. ნებისმიერი კავშირის მსგავსად, ის თქვენს ინტერნეტ-მისამართსაც აჩვენებს."
-
-#. interface
-#: crates/ui-egui/src/opening.rs
-#, fuzzy
-msgid "Courier starts with an empty mailbox and leaves the file as it is."
-msgstr "Courier ცარიელი საფოსტო ყუთით იწყებს და ფაილს უცვლელად ტოვებს."
-
-#. interface
-#: crates/ui-egui/src/opening.rs
-#, fuzzy
-msgid "Courier stopped reading it before it was done."
-msgstr "Courier-მა მისი კითხვა დასრულებამდე შეწყვიტა."
-
-#. what a command says
-#: crates/engine/src/import_pst.rs
-#, fuzzy
-msgid "Courier stopped reading the .pst file before it was done: what came in is kept"
-msgstr "Courier-მა .pst ფაილის კითხვა დასრულებამდე შეწყვიტა: რაც შემოვიდა, შენარჩუნებულია"
-
-#. interface
-#: crates/ui-egui/src/account_setup/exchange.rs
-#, fuzzy
-msgid "Courier tries the usual places for your address."
-msgstr "Courier თქვენი მისამართისთვის ჩვეულ ადგილებს ცდის."
-
-#. interface
-#: crates/ui-egui/src/lib.rs
-#, fuzzy
-msgid "Courier was started with {n} thing that isn't a mail link or a file it opens: it was left alone"
-msgid_plural "Courier was started with {n} things that aren't mail links or files it opens: they were left alone"
-msgstr[0] "Courier გაეშვა {n} ელემენტით, რომელიც არც საფოსტო ბმულია და არც მის მიერ გასახსნელი ფაილი: ის ხელუხლებლად დარჩა"
-msgstr[1] "Courier გაეშვა {n} ელემენტით, რომლებიც არც საფოსტო ბმულებია და არც მის მიერ გასახსნელი ფაილები: ისინი ხელუხლებლად დარჩა"
-
-#. interface
-#: crates/ui-egui/src/server_sync.rs
-#, fuzzy
-msgid "Courier wasn't allowed to keep this mailbox in step with Outlook: {error}"
-msgstr "Courier-ს ამ საფოსტო ყუთის Outlook-თან სინქრონიზაციის ნებართვა არ მიეცა: {error}"
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Courier will have no account afterwards: File › Add Account sets one up again."
-msgstr "ამის შემდეგ Courier-ს ანგარიში აღარ ექნება: „ფაილი › ანგარიშის დამატება“ ახალს დააყენებს."
-
-#. interface
-#: crates/ui-egui/src/close_to_tray.rs
-#, fuzzy
-msgid "Courier will keep running"
-msgstr "Courier მუშაობას განაგრძობს"
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Courier will make one appointment called \"Courier connection check\" in the calendar of {account}, a year from today. It reads it back, changes its time twice (the second time said in this computer's time zone), reads it back each time, and deletes it again. Nothing else in your calendar is read or changed, nobody is invited or written to, and no reminder is set. Afterwards you see what the server answered at each step, and whether what was sent is what the server has."
-msgstr "Courier ანგარიშის {account} კალენდარში შექმნის ერთ ჩანაწერს, სახელად „Courier connection check“, დღეიდან ერთი წლის შემდეგ. ის მას უკან წაიკითხავს, დროს ორჯერ შეუცვლის (მეორედ ამ კომპიუტერის სასაათო სარტყლით მითითებულს), ყოველ ჯერზე უკან წაიკითხავს და ისევ წაშლის. თქვენს კალენდარში სხვა არაფერი იკითხება და არ იცვლება, არავინ იწვევა და არავის ეწერება, შეხსენება კი არ დგინდება. ბოლოს ნახავთ, რა უპასუხა სერვერმა ყოველ ნაბიჯზე და ემთხვევა თუ არა გაგზავნილი იმას, რაც სერვერზეა."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-#, fuzzy
-msgid "Courier will read and change the shared mailboxes you have access to. Microsoft's page opens in your browser to ask you."
-msgstr "Courier წაიკითხავს და შეცვლის საერთო საფოსტო ყუთებს, რომლებზეც წვდომა გაქვთ. თქვენს დასაკითხად ბრაუზერში Microsoft-ის გვერდი გაიხსნება."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-#, fuzzy
-msgid "Courier will read and change your Microsoft To Do lists and tasks. Microsoft's page opens in your browser to ask you. Until you say yes, your tasks stay on this phone."
-msgstr "Courier წაიკითხავს და შეცვლის თქვენს Microsoft To Do სიებსა და დავალებებს. თქვენს დასაკითხად ბრაუზერში Microsoft-ის გვერდი გაიხსნება. სანამ თანხმობას არ მისცემთ, თქვენი დავალებები ამ ტელეფონზე რჩება."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-#, fuzzy
-msgid "Courier will send mail from a shared mailbox, as it or on its behalf. Microsoft's page opens in your browser to ask you."
-msgstr "Courier ფოსტას საერთო საფოსტო ყუთიდან გაგზავნის, როგორც თავად ყუთი ან მისი სახელით. თქვენს დასაკითხად ბრაუზერში Microsoft-ის გვერდი გაიხსნება."
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier {version} didn't start."
-msgstr "Courier {version} არ გაეშვა."
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier {version} is available"
-msgstr "ხელმისაწვდომია Courier {version}"
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier {version} is available and fixes a security problem"
-msgstr "ხელმისაწვდომია Courier {version}, რომელიც უსაფრთხოების პრობლემას ასწორებს"
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier {version} wasn't installed: this version is still the one here."
-msgstr "Courier {version} არ დაინსტალირდა: აქ ისევ ეს ვერსიაა."
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs
-#, fuzzy
-msgid "Courier's Google Desktop registration is not yet configured for this build."
-msgstr "Courier-ის Google Desktop რეგისტრაცია ამ ანაწყობში ჯერ არ არის კონფიგურირებული."
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-#, fuzzy
-msgid "Courier's data has been removed already"
-msgstr "Courier-ის მონაცემები უკვე წაშლილია"
-
-#. interface
-#: crates/ui-egui/src/lib.rs
-#, fuzzy
-msgid "Courier's data has been removed: nothing is sent or received"
-msgstr "Courier-ის მონაცემები წაიშალა: არაფერი იგზავნება და არც მოდის"
-
-#. interface
-#: crates/ui-egui/src/security.rs
-#, fuzzy
-msgid "Courier's search for your keys stopped without an answer. Try again."
-msgstr "Courier-მა თქვენი გასაღებების ძიება პასუხის გარეშე შეწყვიტა. კიდევ სცადეთ."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs crates/ui-egui/src/folder_properties.rs crates/ui-egui/src/nav.rs
@@ -9347,8 +9347,8 @@ msgstr "Microsoft 365"
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "Microsoft 365 mail is added as a Microsoft account: you sign in on Microsoft's own page in your browser, and Courier never sees your password."
-msgstr "Microsoft 365-ის ფოსტა Microsoft-ის ანგარიშად ემატება: Microsoft-ის საკუთარ გვერდზე შედიხართ ბრაუზერში და Courier თქვენს პაროლს ვერასოდეს ხედავს."
+msgid "Microsoft 365 mail is added as a Microsoft account: you sign in on Microsoft's own page in your browser, and Barid never sees your password."
+msgstr "Microsoft 365-ის ფოსტა Microsoft-ის ანგარიშად ემატება: Microsoft-ის საკუთარ გვერდზე შედიხართ ბრაუზერში და Barid თქვენს პაროლს ვერასოდეს ხედავს."
 
 #. command label
 #: crates/ui-egui/src/lib.rs
@@ -9407,8 +9407,8 @@ msgstr "Microsoft თქვენს შესვლას აღარ იღ�
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "Microsoft only lets a registered application show its sign-in page, and this build of Courier has no registration of its own yet."
-msgstr "Microsoft შესვლის გვერდის ჩვენების უფლებას მხოლოდ რეგისტრირებულ აპლიკაციას აძლევს, Courier-ის ამ ანაწყობს კი საკუთარი რეგისტრაცია ჯერ არ აქვს."
+msgid "Microsoft only lets a registered application show its sign-in page, and this build of Barid has no registration of its own yet."
+msgstr "Microsoft შესვლის გვერდის ჩვენების უფლებას მხოლოდ რეგისტრირებულ აპლიკაციას აძლევს, Barid-ის ამ ანაწყობს კი საკუთარი რეგისტრაცია ჯერ არ აქვს."
 
 #. interface
 #: crates/ui-egui/src/shared_mailboxes.rs
@@ -9842,8 +9842,8 @@ msgstr "ჩემი მისამართი არ არის „ვი�
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "My organisation has to approve Courier first: what to do"
-msgstr "ჩემმა ორგანიზაციამ ჯერ Courier უნდა დაამტკიცოს: რა უნდა გავაკეთო"
+msgid "My organisation has to approve Barid first: what to do"
+msgstr "ჩემმა ორგანიზაციამ ჯერ Barid უნდა დაამტკიცოს: რა უნდა გავაკეთო"
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -10955,8 +10955,8 @@ msgstr "ახლა არა"
 #. interface
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
-msgid "Not now: it is installed when you quit Courier."
-msgstr "ახლა არა: ის Courier-იდან გასვლისას დაინსტალირდება."
+msgid "Not now: it is installed when you quit Barid."
+msgstr "ახლა არა: ის Barid-იდან გასვლისას დაინსტალირდება."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -11261,8 +11261,8 @@ msgstr "თარიღი"
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "On Wayland, restart Courier after enabling this option. A reachable X11/XWayland server and a system tray are required."
-msgstr "Wayland-ზე ამ პარამეტრის ჩართვის შემდეგ Courier ხელახლა გაუშვით. საჭიროა ხელმისაწვდომი X11/XWayland სერვერი და სისტემური უჯრა."
+msgid "On Wayland, restart Barid after enabling this option. A reachable X11/XWayland server and a system tray are required."
+msgstr "Wayland-ზე ამ პარამეტრის ჩართვის შემდეგ Barid ხელახლა გაუშვით. საჭიროა ხელმისაწვდომი X11/XWayland სერვერი და სისტემური უჯრა."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -11555,8 +11555,8 @@ msgstr "მხოლოდ ჩემი მოთხოვნით"
 #. interface
 #: crates/ui-egui/src/alerts.rs
 #, fuzzy
-msgid "Only while Courier isn't the window in front, and only for the Inboxes of your own accounts."
-msgstr "მხოლოდ მაშინ, როცა Courier წინა პლანზე არ არის, და მხოლოდ თქვენი საკუთარი ანგარიშების „შემოსულებისთვის“."
+msgid "Only while Barid isn't the window in front, and only for the Inboxes of your own accounts."
+msgstr "მხოლოდ მაშინ, როცა Barid წინა პლანზე არ არის, და მხოლოდ თქვენი საკუთარი ანგარიშების „შემოსულებისთვის“."
 
 #. android, interface, ribbon
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AttachmentsView.kt apps/courier-android/app/src/main/kotlin/work/courier/android/ReadingScreen.kt crates/ui-egui/src/attachment_open.rs crates/ui-egui/src/calendar_view.rs crates/ui-egui/src/dialogs.rs crates/ui-egui/src/reading.rs crates/ui-egui/src/ribbon.rs
@@ -11586,6 +11586,12 @@ msgstr "გახსნა და ექსპორტირება"
 msgid "Open Attachment"
 msgstr "დანართის გახსნა"
 
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Open Barid's data folder"
+msgstr "Barid-ის მონაცემთა საქაღალდის გახსნა"
+
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
 #, fuzzy
@@ -11609,12 +11615,6 @@ msgstr "დიალოგის გახსნა"
 #, fuzzy
 msgid "Open Draft"
 msgstr "მონახაზის გახსნა"
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-#, fuzzy
-msgid "Open Courier's data folder"
-msgstr "Courier-ის მონაცემთა საქაღალდის გახსნა"
 
 #. command label
 #: crates/engine/src/cmd/file.rs crates/ui-egui/src/lib.rs
@@ -11805,8 +11805,8 @@ msgstr "გაიხსნა კალენდარი ({name}). ის ჩ�
 #. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
-msgid "Opened with {owner}'s sign-in. It needs Full Access to the mailbox, which your organisation's administrator gives. Microsoft asks you once to let Courier read and change shared mailboxes. What you change in it goes to it. Mail you write in it is from its address, and sending as it needs Send As or Send on Behalf permission: Microsoft asks you once more at your first send."
-msgstr "გაიხსნა ანგარიშით {owner}. მას საფოსტო ყუთზე სრული წვდომა (Full Access) სჭირდება, რომელსაც თქვენი ორგანიზაციის ადმინისტრატორი იძლევა. Microsoft ერთხელ გკითხავთ, მისცეთ თუ არა Courier-ს საერთო საფოსტო ყუთების წაკითხვისა და შეცვლის უფლება. რასაც მასში შეცვლით, იქვე აისახება. მასში დაწერილი ფოსტა მისი მისამართიდან იგზავნება, მისი სახელით გაგზავნას კი Send As ან Send on Behalf ნებართვა სჭირდება: Microsoft პირველი გაგზავნისას კიდევ ერთხელ გკითხავთ."
+msgid "Opened with {owner}'s sign-in. It needs Full Access to the mailbox, which your organisation's administrator gives. Microsoft asks you once to let Barid read and change shared mailboxes. What you change in it goes to it. Mail you write in it is from its address, and sending as it needs Send As or Send on Behalf permission: Microsoft asks you once more at your first send."
+msgstr "გაიხსნა ანგარიშით {owner}. მას საფოსტო ყუთზე სრული წვდომა (Full Access) სჭირდება, რომელსაც თქვენი ორგანიზაციის ადმინისტრატორი იძლევა. Microsoft ერთხელ გკითხავთ, მისცეთ თუ არა Barid-ს საერთო საფოსტო ყუთების წაკითხვისა და შეცვლის უფლება. რასაც მასში შეცვლით, იქვე აისახება. მასში დაწერილი ფოსტა მისი მისამართიდან იგზავნება, მისი სახელით გაგზავნას კი Send As ან Send on Behalf ნებართვა სჭირდება: Microsoft პირველი გაგზავნისას კიდევ ერთხელ გკითხავთ."
 
 #. interface
 #: crates/ui-egui/src/attachment_open.rs
@@ -11852,7 +11852,7 @@ msgstr "ბრაუზერში ხსნის GitHub-ის შევს�
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
-msgid "Opens Microsoft's approval page in your browser. Sign in there with an administrator account and accept; Courier carries on by itself."
+msgid "Opens Microsoft's approval page in your browser. Sign in there with an administrator account and accept; Barid carries on by itself."
 msgstr ""
 
 #. interface
@@ -11994,8 +11994,8 @@ msgstr "Outlook-ის რჩეულები"
 #. interface
 #: crates/ui-egui/src
 #, fuzzy
-msgid "Outlook's Favorites are now read through Microsoft Graph. To show Courier's own instead, turn them off in File › Options."
-msgstr "Outlook-ის რჩეულები ახლა Microsoft Graph-ით იკითხება. თუ Courier-ის საკუთარი რჩეულების ჩვენება გსურთ, გამორთეთ ისინი: ფაილი › პარამეტრები."
+msgid "Outlook's Favorites are now read through Microsoft Graph. To show Barid's own instead, turn them off in File › Options."
+msgstr "Outlook-ის რჩეულები ახლა Microsoft Graph-ით იკითხება. თუ Barid-ის საკუთარი რჩეულების ჩვენება გსურთ, გამორთეთ ისინი: ფაილი › პარამეტრები."
 
 #. interface
 #: crates/ui-egui/src/favorites_sync.rs
@@ -12006,8 +12006,8 @@ msgstr "Outlook-ის რჩეულები გამორთულია: 
 #. interface
 #: crates/ui-egui/src/nav.rs
 #, fuzzy
-msgid "Outlook's Favorites can't be shown for this account, so the ones kept in Courier are. File › Options can ask again."
-msgstr "ამ ანგარიშისთვის Outlook-ის რჩეულების ჩვენება შეუძლებელია, ამიტომ ნაჩვენებია Courier-ში შენახული რჩეულები. „ფაილი › პარამეტრები“ ხელახლა იკითხავს."
+msgid "Outlook's Favorites can't be shown for this account, so the ones kept in Barid are. File › Options can ask again."
+msgstr "ამ ანგარიშისთვის Outlook-ის რჩეულების ჩვენება შეუძლებელია, ამიტომ ნაჩვენებია Barid-ში შენახული რჩეულები. „ფაილი › პარამეტრები“ ხელახლა იკითხავს."
 
 #. name
 #: crates/ui-egui/src/account_setup.rs
@@ -12018,8 +12018,8 @@ msgstr "Outlook.com"
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
 #, fuzzy
-msgid "Outlook.com, Hotmail, and Microsoft 365 work or school accounts. You sign in on Microsoft's own page in your browser, so Courier never sees your password."
-msgstr "Outlook.com, Hotmail და Microsoft 365-ის სამსახურის ან სასწავლებლის ანგარიშები. ბრაუზერში შედიხართ Microsoft-ის საკუთარ გვერდზე, ამიტომ Courier თქვენს პაროლს ვერასოდეს ხედავს."
+msgid "Outlook.com, Hotmail, and Microsoft 365 work or school accounts. You sign in on Microsoft's own page in your browser, so Barid never sees your password."
+msgstr "Outlook.com, Hotmail და Microsoft 365-ის სამსახურის ან სასწავლებლის ანგარიშები. ბრაუზერში შედიხართ Microsoft-ის საკუთარ გვერდზე, ამიტომ Barid თქვენს პაროლს ვერასოდეს ხედავს."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -12709,8 +12709,8 @@ msgstr "სწრაფი წვდომა"
 #. interface
 #: crates/ui-egui/src/menubar.rs
 #, fuzzy
-msgid "Quit Courier"
-msgstr "Courier-იდან გასვლა"
+msgid "Quit Barid"
+msgstr "Barid-იდან გასვლა"
 
 #. command label
 #: crates/engine/src/cmd/followup.rs
@@ -12762,8 +12762,8 @@ msgstr "რჩეულების Outlook-იდან ახლავე ხ�
 #. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
-msgid "Read with {owner}'s sign-in, for as long as you keep it: the person has to have shared their calendar with you. It is kept on this computer only: it won't appear in Outlook or on your other devices. Microsoft asks you once to let Courier read other people's calendars."
-msgstr "იკითხება ანგარიშით {owner}, სანამ შეინახავთ: ამ ადამიანს თავისი კალენდარი თქვენთვის უნდა ჰქონდეს გაზიარებული. ის მხოლოდ ამ კომპიუტერზე ინახება: არ გამოჩნდება Outlook-ში ან თქვენს სხვა მოწყობილობებზე. Microsoft ერთხელ გკითხავთ, მისცეთ თუ არა Courier-ს სხვა ადამიანების კალენდრების წაკითხვის უფლება."
+msgid "Read with {owner}'s sign-in, for as long as you keep it: the person has to have shared their calendar with you. It is kept on this computer only: it won't appear in Outlook or on your other devices. Microsoft asks you once to let Barid read other people's calendars."
+msgstr "იკითხება ანგარიშით {owner}, სანამ შეინახავთ: ამ ადამიანს თავისი კალენდარი თქვენთვის უნდა ჰქონდეს გაზიარებული. ის მხოლოდ ამ კომპიუტერზე ინახება: არ გამოჩნდება Outlook-ში ან თქვენს სხვა მოწყობილობებზე. Microsoft ერთხელ გკითხავთ, მისცეთ თუ არა Barid-ს სხვა ადამიანების კალენდრების წაკითხვის უფლება."
 
 #. interface
 #: crates/ui-egui/src/people_view.rs
@@ -13072,6 +13072,24 @@ msgstr "დანართის წაშლა"
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
+msgid "Remove Barid's Data"
+msgstr "Barid-ის მონაცემების წაშლა"
+
+#. command label
+#: crates/ui-egui/src/lib.rs
+#, fuzzy
+msgid "Remove Barid's Data from This Computer"
+msgstr "Barid-ის მონაცემების წაშლა ამ კომპიუტერიდან"
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Remove Barid's data from this computer…"
+msgstr "Barid-ის მონაცემების წაშლა ამ კომპიუტერიდან…"
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
 msgid "Remove Everything"
 msgstr "ყველაფრის წაშლა"
 
@@ -13093,24 +13111,6 @@ msgstr "იმპორტირებული დუბლიკატებ�
 #, fuzzy
 msgid "Remove Link"
 msgstr "ბმულის წაშლა"
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-#, fuzzy
-msgid "Remove Courier's Data"
-msgstr "Courier-ის მონაცემების წაშლა"
-
-#. command label
-#: crates/ui-egui/src/lib.rs
-#, fuzzy
-msgid "Remove Courier's Data from This Computer"
-msgstr "Courier-ის მონაცემების წაშლა ამ კომპიუტერიდან"
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-#, fuzzy
-msgid "Remove Courier's data from this computer…"
-msgstr "Courier-ის მონაცემების წაშლა ამ კომპიუტერიდან…"
 
 #. command label
 #: crates/engine/src/cmd/offline.rs
@@ -13275,8 +13275,8 @@ msgstr "ამ გამონაკლისის წაშლა"
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Remove your {format} key for {who} from this computer? It is deleted from the system's credential store, and Courier can't sign with it any more. Keep a copy of the file if you may need it again."
-msgstr "გსურთ თქვენი {format} გასაღების ({who}) წაშლა ამ კომპიუტერიდან? ის სისტემის ავტორიზაციის მონაცემების საცავიდან წაიშლება და Courier მით ვეღარ მოაწერს ხელს. შეინახეთ ფაილის ასლი, თუ შეიძლება ისევ დაგჭირდეთ."
+msgid "Remove your {format} key for {who} from this computer? It is deleted from the system's credential store, and Barid can't sign with it any more. Keep a copy of the file if you may need it again."
+msgstr "გსურთ თქვენი {format} გასაღების ({who}) წაშლა ამ კომპიუტერიდან? ის სისტემის ავტორიზაციის მონაცემების საცავიდან წაიშლება და Barid მით ვეღარ მოაწერს ხელს. შეინახეთ ფაილის ასლი, თუ შეიძლება ისევ დაგჭირდეთ."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/ComposerScreen.kt
@@ -13293,8 +13293,8 @@ msgstr "შლის ამ ტელეფონზე შენახულ �
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "Removing Courier's data isn't available here"
-msgstr "Courier-ის მონაცემების წაშლა აქ მიუწვდომელია"
+msgid "Removing Barid's data isn't available here"
+msgstr "Barid-ის მონაცემების წაშლა აქ მიუწვდომელია"
 
 #. interface
 #: crates/ui-egui/src/signatures.rs
@@ -13780,14 +13780,14 @@ msgstr "წესების ახლავე გაშვება"
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "Run by Courier as mail arrives, while it is open"
-msgstr "ასრულებს Courier ფოსტის მოსვლისას, სანამ ის გახსნილია"
+msgid "Run by Barid as mail arrives, while it is open"
+msgstr "ასრულებს Barid ფოსტის მოსვლისას, სანამ ის გახსნილია"
 
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "Run by the server as mail arrives, whether Courier is open or not"
-msgstr "ასრულებს სერვერი ფოსტის მოსვლისას, Courier გახსნილია თუ არა"
+msgid "Run by the server as mail arrives, whether Barid is open or not"
+msgstr "ასრულებს სერვერი ფოსტის მოსვლისას, Barid გახსნილია თუ არა"
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -14113,8 +14113,8 @@ msgstr "მიუთითეთ, რა გაიხსნას: `message` ა
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "Say what went wrong. Courier sends nothing by itself: you check the report and send it."
-msgstr "აღწერეთ, რა მოხდა არასწორად. Courier თავად არაფერს აგზავნის: მოხსენებას თქვენ ამოწმებთ და აგზავნით."
+msgid "Say what went wrong. Barid sends nothing by itself: you check the report and send it."
+msgstr "აღწერეთ, რა მოხდა არასწორად. Barid თავად არაფერს აგზავნის: მოხსენებას თქვენ ამოწმებთ და აგზავნით."
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
@@ -14155,8 +14155,8 @@ msgstr "დაეთანხმეთ მხოლოდ მაშინ, თ�
 #. name
 #: crates/engine/src/sync_driver/favorites.rs
 #, fuzzy
-msgid "Says what you and your organisation's administrator can do, and lets an administrator approve Courier on Microsoft's page from here."
-msgstr "აჩვენებს, რისი გაკეთება შეგიძლიათ თქვენ და თქვენი ორგანიზაციის ადმინისტრატორს, და ადმინისტრატორს საშუალებას აძლევს, აქედანვე დაამტკიცოს Courier Microsoft-ის გვერდზე."
+msgid "Says what you and your organisation's administrator can do, and lets an administrator approve Barid on Microsoft's page from here."
+msgstr "აჩვენებს, რისი გაკეთება შეგიძლიათ თქვენ და თქვენი ორგანიზაციის ადმინისტრატორს, და ადმინისტრატორს საშუალებას აძლევს, აქედანვე დაამტკიცოს Barid Microsoft-ის გვერდზე."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -14847,8 +14847,8 @@ msgstr "გაგზავნა…"
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "Sends the report to the Courier team, as this window shows it."
-msgstr "აგზავნის მოხსენებას Courier-ის გუნდთან, ისე, როგორც ამ ფანჯარაშია ნაჩვენები."
+msgid "Sends the report to the Barid team, as this window shows it."
+msgstr "აგზავნის მოხსენებას Barid-ის გუნდთან, ისე, როგორც ამ ფანჯარაშია ნაჩვენები."
 
 #. name
 #: crates/ui-egui/src/forms.rs
@@ -14889,8 +14889,8 @@ msgstr "ვის გაეგზავნა"
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "Sent to the Courier team privately. If it's a real problem we may make it public on GitHub, with what you wrote and the diagnostics, so we can track it. Leave out anything private."
-msgstr "იგზავნება Courier-ის გუნდთან კონფიდენციალურად. თუ ეს ნამდვილი პრობლემაა, შესაძლოა GitHub-ზე საჯარო გავხადოთ, თქვენ მიერ დაწერილთან და დიაგნოსტიკასთან ერთად, რომ თვალი ვადევნოთ. პირადი არაფერი ჩაწეროთ."
+msgid "Sent to the Barid team privately. If it's a real problem we may make it public on GitHub, with what you wrote and the diagnostics, so we can track it. Leave out anything private."
+msgstr "იგზავნება Barid-ის გუნდთან კონფიდენციალურად. თუ ეს ნამდვილი პრობლემაა, შესაძლოა GitHub-ზე საჯარო გავხადოთ, თქვენ მიერ დაწერილთან და დიაგნოსტიკასთან ერთად, რომ თვალი ვადევნოთ. პირადი არაფერი ჩაწეროთ."
 
 #. what a command says
 #: crates/model/src/sync/progress.rs
@@ -15112,6 +15112,12 @@ msgstr ""
 msgid "Show As"
 msgstr "ჩვენება როგორც"
 
+#. interface
+#: crates/ui-egui/src/menubar.rs
+#, fuzzy
+msgid "Show Barid"
+msgstr "Barid-ის ჩვენება"
+
 #. command label
 #: crates/engine/src/cmd/calendar.rs
 #, fuzzy
@@ -15135,12 +15141,6 @@ msgstr "მონაწილეების ჩვენება"
 #, fuzzy
 msgid "Show Gmail's categories under the Inbox"
 msgstr "Gmail-ის კატეგორიების ჩვენება შემოსულების ქვეშ"
-
-#. interface
-#: crates/ui-egui/src/menubar.rs
-#, fuzzy
-msgid "Show Courier"
-msgstr "Courier-ის ჩვენება"
 
 #. command label
 #: crates/ui-egui/src/lib.rs
@@ -15434,8 +15434,8 @@ msgstr "ფაილების მმართველში აჩვენ�
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "Shows {path}, which holds the mailbox open now, in your file manager. Courier's settings are in a folder of their own."
-msgstr "ფაილების მმართველში აჩვენებს საქაღალდეს {path}, სადაც ახლა გახსნილი საფოსტო ყუთია. Courier-ის პარამეტრები ცალკე საქაღალდეშია."
+msgid "Shows {path}, which holds the mailbox open now, in your file manager. Barid's settings are in a folder of their own."
+msgstr "ფაილების მმართველში აჩვენებს საქაღალდეს {path}, სადაც ახლა გახსნილი საფოსტო ყუთია. Barid-ის პარამეტრები ცალკე საქაღალდეშია."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -15522,32 +15522,32 @@ msgstr "შედით გვერდზე, რომელიც თქვ�
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Sign in once more to let Courier read and change your mail, send, and show your calendar and contacts through Microsoft."
-msgstr "კიდევ ერთხელ შედით, რომ Courier-მა შეძლოს Microsoft-ის გავლით თქვენი ფოსტის წაკითხვა და შეცვლა, გაგზავნა და კალენდრისა და კონტაქტების ჩვენება."
+msgid "Sign in once more to let Barid read and change your mail, send, and show your calendar and contacts through Microsoft."
+msgstr "კიდევ ერთხელ შედით, რომ Barid-მა შეძლოს Microsoft-ის გავლით თქვენი ფოსტის წაკითხვა და შეცვლა, გაგზავნა და კალენდრისა და კონტაქტების ჩვენება."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Sign in once more to let Courier send through Microsoft and show your calendar and contacts. Mail works without it."
-msgstr "კიდევ ერთხელ შედით, რომ Courier-მა შეძლოს Microsoft-ის გავლით გაგზავნა და კალენდრისა და კონტაქტების ჩვენება. ფოსტა ამის გარეშეც მუშაობს."
+msgid "Sign in once more to let Barid send through Microsoft and show your calendar and contacts. Mail works without it."
+msgstr "კიდევ ერთხელ შედით, რომ Barid-მა შეძლოს Microsoft-ის გავლით გაგზავნა და კალენდრისა და კონტაქტების ჩვენება. ფოსტა ამის გარეშეც მუშაობს."
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
 #, fuzzy
-msgid "Sign in once more, so that Courier may read the categories and the working hours your mailbox has. Your calendar works as it is."
-msgstr "კიდევ ერთხელ შედით, რომ Courier-მა შეძლოს თქვენი საფოსტო ყუთის კატეგორიებისა და სამუშაო საათების წაკითხვა. კალენდარი ჩვეულებრივ მუშაობს."
+msgid "Sign in once more, so that Barid may read the categories and the working hours your mailbox has. Your calendar works as it is."
+msgstr "კიდევ ერთხელ შედით, რომ Barid-მა შეძლოს თქვენი საფოსტო ყუთის კატეგორიებისა და სამუშაო საათების წაკითხვა. კალენდარი ჩვეულებრივ მუშაობს."
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
 #, fuzzy
-msgid "Sign in once more, so that Courier may show and change your calendar"
-msgstr "კიდევ ერთხელ შედით, რომ Courier-მა შეძლოს თქვენი კალენდრის ჩვენება და შეცვლა"
+msgid "Sign in once more, so that Barid may show and change your calendar"
+msgstr "კიდევ ერთხელ შედით, რომ Barid-მა შეძლოს თქვენი კალენდრის ჩვენება და შეცვლა"
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "Sign in securely with Google in your browser. Your Google password is never entered in Courier."
-msgstr "შედით უსაფრთხოდ Google-ით თქვენს ბრაუზერში. თქვენი Google-ის პაროლი Courier-ში არასოდეს შეიყვანება."
+msgid "Sign in securely with Google in your browser. Your Google password is never entered in Barid."
+msgstr "შედით უსაფრთხოდ Google-ით თქვენს ბრაუზერში. თქვენი Google-ის პაროლი Barid-ში არასოდეს შეიყვანება."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
@@ -15594,8 +15594,8 @@ msgstr "Microsoft-ით შესვლა"
 #. interface
 #: crates/ui-egui/src/favorites_sync.rs crates/ui-egui/src/nav.rs
 #, fuzzy
-msgid "Sign in with Microsoft once more to let Courier read the folders you keep under Favorites in Outlook. They are only read, never changed, and everything else stays as it is."
-msgstr "კიდევ ერთხელ შედით Microsoft-ით, რომ Courier-მა შეძლოს Outlook-ში რჩეულებში შენახული საქაღალდეების წაკითხვა. ისინი მხოლოდ იკითხება, არასოდეს იცვლება, და დანარჩენი ყველაფერი ისე რჩება, როგორც არის."
+msgid "Sign in with Microsoft once more to let Barid read the folders you keep under Favorites in Outlook. They are only read, never changed, and everything else stays as it is."
+msgstr "კიდევ ერთხელ შედით Microsoft-ით, რომ Barid-მა შეძლოს Outlook-ში რჩეულებში შენახული საქაღალდეების წაკითხვა. ისინი მხოლოდ იკითხება, არასოდეს იცვლება, და დანარჩენი ყველაფერი ისე რჩება, როგორც არის."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -15660,8 +15660,8 @@ msgstr "ხელმომწერი:"
 #. interface
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
-msgid "Signed in, but Microsoft still won't let Courier read the mail of {account}. Try Send/Receive again later."
-msgstr "შესვლა შესრულდა, მაგრამ Microsoft ჯერაც არ აძლევს Courier-ს ანგარიშის {account} ფოსტის წაკითხვის უფლებას. „გაგზავნა/მიღება“ მოგვიანებით ისევ სცადეთ."
+msgid "Signed in, but Microsoft still won't let Barid read the mail of {account}. Try Send/Receive again later."
+msgstr "შესვლა შესრულდა, მაგრამ Microsoft ჯერაც არ აძლევს Barid-ს ანგარიშის {account} ფოსტის წაკითხვის უფლებას. „გაგზავნა/მიღება“ მოგვიანებით ისევ სცადეთ."
 
 #. interface
 #: crates/ui-egui/src/lib.rs
@@ -15837,8 +15837,8 @@ msgstr "ამ წერილის ზოგიერთი სიმბოლ
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "Some of it is still there, as listed above. Courier quits when you close this."
-msgstr "ნაწილი ჯერ კიდევ იქ არის, როგორც ზემოთაა ჩამოთვლილი. ამის დახურვისას Courier დაიხურება."
+msgid "Some of it is still there, as listed above. Barid quits when you close this."
+msgstr "ნაწილი ჯერ კიდევ იქ არის, როგორც ზემოთაა ჩამოთვლილი. ამის დახურვისას Barid დაიხურება."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/ComposerScreen.kt
@@ -16374,8 +16374,8 @@ msgstr "დადასტურების უკან წაღება"
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "Take everything Courier keeps here with you when you are done: for a shared or work computer, or before deleting a portable copy."
-msgstr "წაიღეთ თან ყველაფერი, რასაც Courier აქ ინახავს, როცა დაასრულებთ: საერთო ან სამსახურებრივი კომპიუტერისთვის, ან პორტატული ასლის წაშლამდე."
+msgid "Take everything Barid keeps here with you when you are done: for a shared or work computer, or before deleting a portable copy."
+msgstr "წაიღეთ თან ყველაფერი, რასაც Barid აქ ინახავს, როცა დაასრულებთ: საერთო ან სამსახურებრივი კომპიუტერისთვის, ან პორტატული ასლის წაშლამდე."
 
 #. interface
 #: crates/ui-egui/src/reading/invitation.rs
@@ -16494,8 +16494,8 @@ msgstr "Teams-ის შეხვედრა"
 #. interface
 #: crates/ui-egui/src/chrome.rs
 #, fuzzy
-msgid "Tell Courier's makers what went wrong, on GitHub or by email. You check the report and send it yourself."
-msgstr "აცნობეთ Courier-ის შემქმნელებს, რა მოხდა არასწორად, GitHub-ზე ან ელფოსტით. მოხსენებას თავად ამოწმებთ და აგზავნით."
+msgid "Tell Barid's makers what went wrong, on GitHub or by email. You check the report and send it yourself."
+msgstr "აცნობეთ Barid-ის შემქმნელებს, რა მოხდა არასწორად, GitHub-ზე ან ელფოსტით. მოხსენებას თავად ამოწმებთ და აგზავნით."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -16572,8 +16572,8 @@ msgstr "საძიებო ტექსტი"
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "Thank you. The Courier team has it under this reference."
-msgstr "გმადლობთ. Courier-ის გუნდმა ის მიიღო ამ ნომრით."
+msgid "Thank you. The Barid team has it under this reference."
+msgstr "გმადლობთ. Barid-ის გუნდმა ის მიიღო ამ ნომრით."
 
 #. interface
 #: crates/ui-egui/src/signatures.rs
@@ -16842,8 +16842,8 @@ msgstr "ანგარიში აღარ არსებობს"
 #. interface
 #: crates/ui-egui/src/approval.rs
 #, fuzzy
-msgid "The account that signed in on Microsoft's page is not an administrator of your organisation, so it could not approve Courier. Copy the message for an administrator instead."
-msgstr "ანგარიში, რომლითაც Microsoft-ის გვერდზე შეხვედით, თქვენი ორგანიზაციის ადმინისტრატორი არ არის, ამიტომ Courier-ს ვერ დაამტკიცებდა. ნაცვლად ამისა, დააკოპირეთ შეტყობინება ადმინისტრატორისთვის."
+msgid "The account that signed in on Microsoft's page is not an administrator of your organisation, so it could not approve Barid. Copy the message for an administrator instead."
+msgstr "ანგარიში, რომლითაც Microsoft-ის გვერდზე შეხვედით, თქვენი ორგანიზაციის ადმინისტრატორი არ არის, ამიტომ Barid-ს ვერ დაამტკიცებდა. ნაცვლად ამისა, დააკოპირეთ შეტყობინება ადმინისტრატორისთვის."
 
 #. what a command says
 #: crates/engine/src/cmd/calendar_opened.rs
@@ -17266,8 +17266,8 @@ msgstr "დიაგნოსტიკა არ შეინახა, ამ�
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "The domain {domain} names a server for Exchange's automatic setup (Autodiscover), so this looks like an Exchange server account. Type your password and press Connect: Courier looks for the server and checks the account. Nothing is sent until then."
-msgstr "დომენი {domain} Exchange-ის ავტომატური დაყენებისთვის (Autodiscover) სერვერს ასახელებს, ამიტომ ეს Exchange სერვერის ანგარიშს ჰგავს. აკრიფეთ პაროლი და დააჭირეთ „დაკავშირებას“: Courier სერვერს მოძებნის და ანგარიშს შეამოწმებს. მანამდე არაფერი იგზავნება."
+msgid "The domain {domain} names a server for Exchange's automatic setup (Autodiscover), so this looks like an Exchange server account. Type your password and press Connect: Barid looks for the server and checks the account. Nothing is sent until then."
+msgstr "დომენი {domain} Exchange-ის ავტომატური დაყენებისთვის (Autodiscover) სერვერს ასახელებს, ამიტომ ეს Exchange სერვერის ანგარიშს ჰგავს. აკრიფეთ პაროლი და დააჭირეთ „დაკავშირებას“: Barid სერვერს მოძებნის და ანგარიშს შეამოწმებს. მანამდე არაფერი იგზავნება."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
@@ -17490,8 +17490,8 @@ msgstr "გამგზავნთა სია სავსეა: წაშ�
 #. what a command says
 #: crates/mobile/src/core.rs
 #, fuzzy
-msgid "The list of sign-ins kept on this phone was damaged, so some older sign-ins may still be kept on it. The phone's own settings for Courier let you clear what it keeps."
-msgstr "ამ ტელეფონზე შენახული შესვლების სია დაზიანებული იყო, ამიტომ ზოგიერთი ძველი შესვლა შესაძლოა ისევ ინახებოდეს. ტელეფონის პარამეტრებში Courier-ისთვის შეგიძლიათ გაასუფთაოთ ის, რასაც ინახავს."
+msgid "The list of sign-ins kept on this phone was damaged, so some older sign-ins may still be kept on it. The phone's own settings for Barid let you clear what it keeps."
+msgstr "ამ ტელეფონზე შენახული შესვლების სია დაზიანებული იყო, ამიტომ ზოგიერთი ძველი შესვლა შესაძლოა ისევ ინახებოდეს. ტელეფონის პარამეტრებში Barid-ისთვის შეგიძლიათ გაასუფთაოთ ის, რასაც ინახავს."
 
 #. interface
 #: crates/ui-egui/src/reading/unsubscribe.rs
@@ -17616,14 +17616,14 @@ msgstr "წერილი აღარ არსებობს"
 #. interface
 #: crates/ui-egui/src/send_later.rs
 #, fuzzy
-msgid "The message waits in your Outbox, where you can change or cancel it. Courier sends it at that time; if Courier isn't running then, it goes the next time it runs."
-msgstr "წერილი ელოდება „გასაგზავნებში“, სადაც შეგიძლიათ შეცვალოთ ან გააუქმოთ. Courier მას იმ დროს გაგზავნის; თუ მაშინ Courier გაშვებული არ იქნება, წერილი მომდევნო გაშვებისას გაიგზავნება."
+msgid "The message waits in your Outbox, where you can change or cancel it. Barid sends it at that time; if Barid isn't running then, it goes the next time it runs."
+msgstr "წერილი ელოდება „გასაგზავნებში“, სადაც შეგიძლიათ შეცვალოთ ან გააუქმოთ. Barid მას იმ დროს გაგზავნის; თუ მაშინ Barid გაშვებული არ იქნება, წერილი მომდევნო გაშვებისას გაიგზავნება."
 
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
 #, fuzzy
-msgid "The message was downloaded before Courier kept the bytes it came as. Check Again downloads them."
-msgstr "წერილი ჩამოიტვირთა მანამ, სანამ Courier მის ორიგინალ ბაიტებს შეინახავდა. „ხელახლა შემოწმება“ მათ ჩამოტვირთავს."
+msgid "The message was downloaded before Barid kept the bytes it came as. Check Again downloads them."
+msgstr "წერილი ჩამოიტვირთა მანამ, სანამ Barid მის ორიგინალ ბაიტებს შეინახავდა. „ხელახლა შემოწმება“ მათ ჩამოტვირთავს."
 
 #. interface
 #: crates/ui-egui/src/opened_message.rs crates/ui-egui/src/windows.rs
@@ -17795,8 +17795,8 @@ msgstr "პორტი; ჩვეულებრივისთვის ცა
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "The private key in this file isn't encrypted, so Courier doesn't keep it: export it again with its key encrypted (AES), protected by a passphrase."
-msgstr "ამ ფაილში პირადი გასაღები დაშიფრული არ არის, ამიტომ Courier მას არ ინახავს: ხელახლა გაიტანეთ ის დაშიფრული გასაღებით (AES), საიდუმლო ფრაზით დაცული."
+msgid "The private key in this file isn't encrypted, so Barid doesn't keep it: export it again with its key encrypted (AES), protected by a passphrase."
+msgstr "ამ ფაილში პირადი გასაღები დაშიფრული არ არის, ამიტომ Barid მას არ ინახავს: ხელახლა გაიტანეთ ის დაშიფრული გასაღებით (AES), საიდუმლო ფრაზით დაცული."
 
 #. interface
 #: crates/ui-egui/src/meeting_dialogs.rs
@@ -17859,8 +17859,8 @@ msgstr "მოხსენებების სერვისი ახლა 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "The report service's answer wasn't one Courier understands, so the report may have arrived. Try again later, or open it on GitHub."
-msgstr "მოხსენებების სერვისის პასუხი Courier-ისთვის გაუგებარია, ამიტომ მოხსენება შესაძლოა მივიდა. მოგვიანებით სცადეთ ან გახსენით GitHub-ზე."
+msgid "The report service's answer wasn't one Barid understands, so the report may have arrived. Try again later, or open it on GitHub."
+msgstr "მოხსენებების სერვისის პასუხი Barid-ისთვის გაუგებარია, ამიტომ მოხსენება შესაძლოა მივიდა. მოგვიანებით სცადეთ ან გახსენით GitHub-ზე."
 
 #. what a command says
 #: crates/engine/src/cmd/rules.rs
@@ -17888,7 +17888,7 @@ msgstr "გაგზავნილი წესები ვერ აღირ
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
-msgid "The same page asks to read and send from the shared mailboxes you have access to and to read the calendars shared with you, so that Courier doesn't have to ask again."
+msgid "The same page asks to read and send from the shared mailboxes you have access to and to read the calendars shared with you, so that Barid doesn't have to ask again."
 msgstr ""
 
 #. interface
@@ -18073,8 +18073,8 @@ msgstr "სერვერმა ან ორგანიზაციამ თ
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "The server sent the setup somewhere that isn't encrypted, which Courier never follows. Type the server's address in Server settings."
-msgstr "სერვერმა დაყენება დაუშიფრავ მისამართზე გადაამისამართა, რასაც Courier არასოდეს მიჰყვება. შეიყვანეთ სერვერის მისამართი სერვერის პარამეტრებში."
+msgid "The server sent the setup somewhere that isn't encrypted, which Barid never follows. Type the server's address in Server settings."
+msgstr "სერვერმა დაყენება დაუშიფრავ მისამართზე გადაამისამართა, რასაც Barid არასოდეს მიჰყვება. შეიყვანეთ სერვერის მისამართი სერვერის პარამეტრებში."
 
 #. interface
 #: crates/ui-egui/src/ews_setup.rs
@@ -18127,20 +18127,20 @@ msgstr "სერვერის სერტიფიკატი შეიც�
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "The server's certificate has expired, so Courier won't connect to it. Ask your administrator to renew it."
-msgstr "სერვერის სერტიფიკატს ვადა გაუვიდა, ამიტომ Courier მას არ დაუკავშირდება. სთხოვეთ ადმინისტრატორს მისი განახლება."
+msgid "The server's certificate has expired, so Barid won't connect to it. Ask your administrator to renew it."
+msgstr "სერვერის სერტიფიკატს ვადა გაუვიდა, ამიტომ Barid მას არ დაუკავშირდება. სთხოვეთ ადმინისტრატორს მისი განახლება."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "The server's certificate is for another server's name, so Courier won't connect to it. Check the address in Server settings."
-msgstr "სერვერის სერტიფიკატი სხვა სერვერის სახელზეა, ამიტომ Courier მას არ დაუკავშირდება. შეამოწმეთ მისამართი სერვერის პარამეტრებში."
+msgid "The server's certificate is for another server's name, so Barid won't connect to it. Check the address in Server settings."
+msgstr "სერვერის სერტიფიკატი სხვა სერვერის სახელზეა, ამიტომ Barid მას არ დაუკავშირდება. შეამოწმეთ მისამართი სერვერის პარამეტრებში."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "The server's certificate isn't valid yet, so Courier won't connect to it. Check this computer's date and time, or ask your administrator."
-msgstr "სერვერის სერტიფიკატი ჯერ არ მოქმედებს, ამიტომ Courier მას არ დაუკავშირდება. შეამოწმეთ ამ კომპიუტერის თარიღი და დრო ან მიმართეთ ადმინისტრატორს."
+msgid "The server's certificate isn't valid yet, so Barid won't connect to it. Check this computer's date and time, or ask your administrator."
+msgstr "სერვერის სერტიფიკატი ჯერ არ მოქმედებს, ამიტომ Barid მას არ დაუკავშირდება. შეამოწმეთ ამ კომპიუტერის თარიღი და დრო ან მიმართეთ ადმინისტრატორს."
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -18364,8 +18364,8 @@ msgstr ""
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
-msgid "The switch of {account} to Microsoft Graph waits until Courier can reach the server."
-msgstr "ანგარიშის {account} Microsoft Graph-ზე გადასვლა დაელოდება, სანამ Courier სერვერს დაუკავშირდება."
+msgid "The switch of {account} to Microsoft Graph waits until Barid can reach the server."
+msgstr "ანგარიშის {account} Microsoft Graph-ზე გადასვლა დაელოდება, სანამ Barid სერვერს დაუკავშირდება."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
@@ -18400,8 +18400,8 @@ msgstr "დავალებების წაკითხვა ვერ მ
 #. interface
 #: crates/ui-egui/src/calendar_sync.rs
 #, fuzzy
-msgid "The test appointment (\"Courier connection check\", a year from today) could not be deleted: please delete it in the calendar. Nothing else was read or changed."
-msgstr "სატესტო ჩანაწერი („Courier connection check“, დღეიდან ერთი წლის შემდეგ) ვერ წაიშალა: გთხოვთ, წაშალოთ ის კალენდარში. სხვა არაფერი წაკითხულა ან შეცვლილა."
+msgid "The test appointment (\"Barid connection check\", a year from today) could not be deleted: please delete it in the calendar. Nothing else was read or changed."
+msgstr "სატესტო ჩანაწერი („Barid connection check“, დღეიდან ერთი წლის შემდეგ) ვერ წაიშალა: გთხოვთ, წაშალოთ ის კალენდარში. სხვა არაფერი წაკითხულა ან შეცვლილა."
 
 #. interface
 #: crates/ui-egui/src/calendar_sync.rs
@@ -18514,8 +18514,8 @@ msgstr "ასეთი ანგარიში არ არსებობს
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
 #, fuzzy
-msgid "There's more in this Digital signature than Courier checks for one message."
-msgstr "ამ ციფრულ ხელმოწერაში იმაზე მეტია, ვიდრე Courier ერთი წერილისთვის ამოწმებს."
+msgid "There's more in this Digital signature than Barid checks for one message."
+msgstr "ამ ციფრულ ხელმოწერაში იმაზე მეტია, ვიდრე Barid ერთი წერილისთვის ამოწმებს."
 
 #. interface
 #: crates/ui-egui/src/open_shared.rs
@@ -18628,8 +18628,8 @@ msgstr "ეს ანგარიში Google-ით შესვლას ა�
 #. what a command says
 #: crates/engine/src/cmd/unsubscribe.rs
 #, fuzzy
-msgid "This account doesn't send mail from Courier, so it can't unsubscribe by mail."
-msgstr "ეს ანგარიში Courier-იდან ფოსტას არ აგზავნის, ამიტომ ფოსტით გამოწერას ვერ გააუქმებს."
+msgid "This account doesn't send mail from Barid, so it can't unsubscribe by mail."
+msgstr "ეს ანგარიში Barid-იდან ფოსტას არ აგზავნის, ამიტომ ფოსტით გამოწერას ვერ გააუქმებს."
 
 #. interface
 #: crates/ui-egui/src/approval.rs crates/ui-egui/src/calendar_sync.rs crates/ui-egui/src/favorites_sync.rs crates/ui-egui/src/lib.rs
@@ -18688,8 +18688,8 @@ msgstr "ეს ანგარიში აპლიკაციის პარ
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "This account was added by a newer version of Courier. This version keeps it as it is and doesn't send or receive with it: use the newer version for that, and to change its settings."
-msgstr "ეს ანგარიში Courier-ის უფრო ახალმა ვერსიამ დაამატა. ეს ვერსია მას ისე ინახავს, როგორც არის, და მისით არც აგზავნის, არც იღებს: ამისთვის და მისი პარამეტრების შესაცვლელად გამოიყენეთ უფრო ახალი ვერსია."
+msgid "This account was added by a newer version of Barid. This version keeps it as it is and doesn't send or receive with it: use the newer version for that, and to change its settings."
+msgstr "ეს ანგარიში Barid-ის უფრო ახალმა ვერსიამ დაამატა. ეს ვერსია მას ისე ინახავს, როგორც არის, და მისით არც აგზავნის, არც იღებს: ამისთვის და მისი პარამეტრების შესაცვლელად გამოიყენეთ უფრო ახალი ვერსია."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -18706,8 +18706,8 @@ msgstr "ეს ანგარიში წაიშალა, სანამ G
 #. what a command says
 #: crates/engine/src/cmd/folder.rs
 #, fuzzy
-msgid "This account's Favorites come from Outlook and are changed there (File › Options can show the ones kept in Courier instead)"
-msgstr "ამ ანგარიშის რჩეულები Outlook-იდან მოდის და იქ იცვლება (ფაილი › პარამეტრები შეუძლია ნაცვლად Courier-ში შენახულები აჩვენოს)"
+msgid "This account's Favorites come from Outlook and are changed there (File › Options can show the ones kept in Barid instead)"
+msgstr "ამ ანგარიშის რჩეულები Outlook-იდან მოდის და იქ იცვლება (ფაილი › პარამეტრები შეუძლია ნაცვლად Barid-ში შენახულები აჩვენოს)"
 
 #. interface
 #: crates/ui-egui/src/calendar_sync.rs
@@ -18838,7 +18838,7 @@ msgstr "ამ ანაწყობს ამ ტიპის ანგარ�
 #: crates/ui-egui/src/reading/unsubscribe.rs
 #, fuzzy
 msgid "This build can't unsubscribe in one click."
-msgstr "Courier-ის ეს ვერსია ერთი დაწკაპებით გამოწერის გაუქმებას ვერ ახერხებს."
+msgstr "Barid-ის ეს ვერსია ერთი დაწკაპებით გამოწერის გაუქმებას ვერ ახერხებს."
 
 #. interface
 #: crates/ui-egui/src/updates.rs
@@ -18873,8 +18873,8 @@ msgstr "ეს კატეგორია სერვერზე შენა
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "This certificate's key is of a kind Courier doesn't use: only ECDSA on P-256 or P-384 is imported here."
-msgstr "ამ სერტიფიკატის გასაღები ისეთი ტიპისაა, რომელსაც Courier არ იყენებს: აქ შემოიტანება მხოლოდ ECDSA P-256 ან P-384-ზე."
+msgid "This certificate's key is of a kind Barid doesn't use: only ECDSA on P-256 or P-384 is imported here."
+msgstr "ამ სერტიფიკატის გასაღები ისეთი ტიპისაა, რომელსაც Barid არ იყენებს: აქ შემოიტანება მხოლოდ ECDSA P-256 ან P-384-ზე."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
@@ -18909,14 +18909,14 @@ msgstr "ეს კონტაქტი სამუდამოდ წაიშ
 #. interface
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
-msgid "This copy of Courier doesn't update itself."
-msgstr "Courier-ის ეს ასლი თავად არ განახლდება."
+msgid "This copy of Barid doesn't update itself."
+msgstr "Barid-ის ეს ასლი თავად არ განახლდება."
 
 #. interface
 #: crates/ui-egui/src/attachment_open.rs
 #, fuzzy
-msgid "This copy of Courier runs in a Flatpak sandbox, where it can't make sure that a file of this kind opens with the right program. Save it with Save As and open it yourself."
-msgstr "Courier-ის ეს ასლი Flatpak-ის იზოლირებულ გარემოში მუშაობს, სადაც ვერ უზრუნველყოფს, რომ ამ ტიპის ფაილი სწორი პროგრამით გაიხსნას. შეინახეთ ბრძანებით „შენახვა როგორც“ და თავად გახსენით."
+msgid "This copy of Barid runs in a Flatpak sandbox, where it can't make sure that a file of this kind opens with the right program. Save it with Save As and open it yourself."
+msgstr "Barid-ის ეს ასლი Flatpak-ის იზოლირებულ გარემოში მუშაობს, სადაც ვერ უზრუნველყოფს, რომ ამ ტიპის ფაილი სწორი პროგრამით გაიხსნას. შეინახეთ ბრძანებით „შენახვა როგორც“ და თავად გახსენით."
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -19061,14 +19061,14 @@ msgstr "ეს მხოლოდ ამ დღეს ეხება: {day}."
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "This is an RSA certificate, which Courier doesn't use by itself on this system: put it on a smartcard or token (PKCS#11), where Courier finds it."
-msgstr "ეს RSA სერტიფიკატია, რომელსაც Courier ამ სისტემაში დამოუკიდებლად არ იყენებს: მოათავსეთ ის სმარტ-ბარათზე ან ტოკენზე (PKCS#11), სადაც Courier მას იპოვის."
+msgid "This is an RSA certificate, which Barid doesn't use by itself on this system: put it on a smartcard or token (PKCS#11), where Barid finds it."
+msgstr "ეს RSA სერტიფიკატია, რომელსაც Barid ამ სისტემაში დამოუკიდებლად არ იყენებს: მოათავსეთ ის სმარტ-ბარათზე ან ტოკენზე (PKCS#11), სადაც Barid მას იპოვის."
 
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "This is an RSA key, which Courier doesn't use by itself: keep it in GnuPG, whose agent Courier signs with, and leave it out of here."
-msgstr "ეს RSA გასაღებია, რომელსაც Courier დამოუკიდებლად არ იყენებს: შეინახეთ ის GnuPG-ში, რომლის აგენტითაც Courier ხელს აწერს, და აქ ნუ შემოიტანთ."
+msgid "This is an RSA key, which Barid doesn't use by itself: keep it in GnuPG, whose agent Barid signs with, and leave it out of here."
+msgstr "ეს RSA გასაღებია, რომელსაც Barid დამოუკიდებლად არ იყენებს: შეინახეთ ის GnuPG-ში, რომლის აგენტითაც Barid ხელს აწერს, და აქ ნუ შემოიტანთ."
 
 #. what a command says
 #: crates/engine/src/cmd/calendar/invitation.rs
@@ -19127,14 +19127,14 @@ msgstr "ამ გასაღებს ციფრული ხელმოწ
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "This key has no passphrase, so Courier doesn't keep it. Add one in GnuPG (gpg --edit-key <key>, then passwd) and import it again."
-msgstr "ამ გასაღებს საიდუმლო ფრაზა არ აქვს, ამიტომ Courier მას არ ინახავს. დაამატეთ ის GnuPG-ში (gpg --edit-key <key>, შემდეგ passwd) და ხელახლა შემოიტანეთ."
+msgid "This key has no passphrase, so Barid doesn't keep it. Add one in GnuPG (gpg --edit-key <key>, then passwd) and import it again."
+msgstr "ამ გასაღებს საიდუმლო ფრაზა არ აქვს, ამიტომ Barid მას არ ინახავს. დაამატეთ ის GnuPG-ში (gpg --edit-key <key>, შემდეგ passwd) და ხელახლა შემოიტანეთ."
 
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "This key signs with an algorithm Courier doesn't use: only Ed25519 and ECDSA keys are imported here."
-msgstr "ეს გასაღები ხელს აწერს ალგორითმით, რომელსაც Courier არ იყენებს: აქ შემოიტანება მხოლოდ Ed25519 და ECDSA გასაღებები."
+msgid "This key signs with an algorithm Barid doesn't use: only Ed25519 and ECDSA keys are imported here."
+msgstr "ეს გასაღები ხელს აწერს ალგორითმით, რომელსაც Barid არ იყენებს: აქ შემოიტანება მხოლოდ Ed25519 და ECDSA გასაღებები."
 
 #. what a command says
 #: crates/mobile/src/sync.rs
@@ -19313,10 +19313,10 @@ msgstr "ამ წერილს გამგზავნის შესახ
 #. interface
 #: crates/ui-egui/src/send_warnings.rs
 #, fuzzy
-msgid "This message has more recipients than Courier checks: only the first one was looked at."
-msgid_plural "This message has more recipients than Courier checks: only the first {n} were looked at."
-msgstr[0] "ამ წერილს იმაზე მეტი მიმღები აქვს, ვიდრე Courier ამოწმებს: შემოწმდა მხოლოდ პირველი."
-msgstr[1] "ამ წერილს იმაზე მეტი მიმღები აქვს, ვიდრე Courier ამოწმებს: შემოწმდა მხოლოდ პირველი {n}."
+msgid "This message has more recipients than Barid checks: only the first one was looked at."
+msgid_plural "This message has more recipients than Barid checks: only the first {n} were looked at."
+msgstr[0] "ამ წერილს იმაზე მეტი მიმღები აქვს, ვიდრე Barid ამოწმებს: შემოწმდა მხოლოდ პირველი."
+msgstr[1] "ამ წერილს იმაზე მეტი მიმღები აქვს, ვიდრე Barid ამოწმებს: შემოწმდა მხოლოდ პირველი {n}."
 
 #. interface
 #: crates/ui-egui/src/reading/view.rs
@@ -19375,8 +19375,8 @@ msgstr "ეს წერილი ამ კომპიუტერზე ჯ�
 #. interface
 #: crates/ui-egui/src/reading/warnings.rs
 #, fuzzy
-msgid "This message lays itself out in more ways than Courier could check, so a link in one of them may go somewhere other than its text says."
-msgstr "ეს წერილი იმაზე მეტი გზით ლაგდება, ვიდრე Courier-მა შემოწმება შეძლო, ამიტომ რომელიმე მათგანში ბმული შესაძლოა სხვაგან მიდიოდეს, ვიდრე მისი ტექსტი ამბობს."
+msgid "This message lays itself out in more ways than Barid could check, so a link in one of them may go somewhere other than its text says."
+msgstr "ეს წერილი იმაზე მეტი გზით ლაგდება, ვიდრე Barid-მა შემოწმება შეძლო, ამიტომ რომელიმე მათგანში ბმული შესაძლოა სხვაგან მიდიოდეს, ვიდრე მისი ტექსტი ამბობს."
 
 #. interface
 #: crates/ui-egui/src/reading/warnings.rs
@@ -19487,8 +19487,8 @@ msgstr "ეს სურათი ჩამოიტვირთა, მაგ�
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "This removes everything Courier keeps on this computer: every account's mail, attachments, contacts, calendar and settings, the sign-ins remembered in the system's credential store, downloaded pictures, opened attachments and logs."
-msgstr "ეს შლის ყველაფერს, რასაც Courier ამ კომპიუტერზე ინახავს: ყველა ანგარიშის ფოსტას, დანართებს, კონტაქტებს, კალენდარს და პარამეტრებს, სისტემის ავტორიზაციის მონაცემების საცავში დამახსოვრებულ შესვლებს, ჩამოტვირთულ სურათებს, გახსნილ დანართებს და ჟურნალებს."
+msgid "This removes everything Barid keeps on this computer: every account's mail, attachments, contacts, calendar and settings, the sign-ins remembered in the system's credential store, downloaded pictures, opened attachments and logs."
+msgstr "ეს შლის ყველაფერს, რასაც Barid ამ კომპიუტერზე ინახავს: ყველა ანგარიშის ფოსტას, დანართებს, კონტაქტებს, კალენდარს და პარამეტრებს, სისტემის ავტორიზაციის მონაცემების საცავში დამახსოვრებულ შესვლებს, ჩამოტვირთულ სურათებს, გახსნილ დანართებს და ჟურნალებს."
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
@@ -19499,8 +19499,8 @@ msgstr "ეს მოხსენება გასაგზავნად ზ
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "This rule can't be kept on the server: {why}. It runs on this computer, while Courier is open."
-msgstr "ამ წესის სერვერზე შენახვა შეუძლებელია: {why}. ის ამ კომპიუტერზე სრულდება, სანამ Courier გახსნილია."
+msgid "This rule can't be kept on the server: {why}. It runs on this computer, while Barid is open."
+msgstr "ამ წესის სერვერზე შენახვა შეუძლებელია: {why}. ის ამ კომპიუტერზე სრულდება, სანამ Barid გახსნილია."
 
 #. what a command says
 #: crates/engine/src/cmd/calendar.rs
@@ -19529,14 +19529,14 @@ msgstr "ამ ხელმოწერას სურათი ან სა�
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
 #, fuzzy
-msgid "This sync needs about {needed}. This phone has {free} free, and Courier keeps some room for the phone to go on working. Sync anyway?"
-msgstr "ამ სინქრონიზაციას დაახლოებით {needed} სჭირდება. ამ ტელეფონზე თავისუფალია {free}, და Courier გარკვეულ ადგილს ტოვებს, რომ ტელეფონმა მუშაობა გააგრძელოს. მაინც გაგრძელდეს სინქრონიზაცია?"
+msgid "This sync needs about {needed}. This phone has {free} free, and Barid keeps some room for the phone to go on working. Sync anyway?"
+msgstr "ამ სინქრონიზაციას დაახლოებით {needed} სჭირდება. ამ ტელეფონზე თავისუფალია {free}, და Barid გარკვეულ ადგილს ტოვებს, რომ ტელეფონმა მუშაობა გააგრძელოს. მაინც გაგრძელდეს სინქრონიზაცია?"
 
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "This system has no place Courier knows for S/MIME certificates with a private key."
-msgstr "ამ სისტემაში Courier-მა არ იცის ადგილი პირადი გასაღების მქონე S/MIME სერტიფიკატებისთვის."
+msgid "This system has no place Barid knows for S/MIME certificates with a private key."
+msgstr "ამ სისტემაში Barid-მა არ იცის ადგილი პირადი გასაღების მქონე S/MIME სერტიფიკატებისთვის."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/TaskDraft.kt
@@ -19547,8 +19547,8 @@ msgstr "ამ დავალების წაკითხვა ვერ �
 #. interface
 #: crates/ui-egui/src/address_book.rs
 #, fuzzy
-msgid "This version of Courier can't search an address list"
-msgstr "Courier-ის ამ ვერსიას მისამართების სიაში ძიება არ შეუძლია"
+msgid "This version of Barid can't search an address list"
+msgstr "Barid-ის ამ ვერსიას მისამართების სიაში ძიება არ შეუძლია"
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
@@ -19712,11 +19712,11 @@ msgstr "სხვა Google-მისამართის დასამატ
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To keep the automatic replies of {address} in step with Outlook, Courier needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the automatic replies of {address} in step with Outlook, Barid needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, your automatic replies aren't changed."
 msgstr ""
-"ანგარიშის {address} ავტომატური პასუხების Outlook-თან სინქრონიზაციისთვის Courier-ს სჭირდება თქვენი ნებართვა საფოსტო ყუთის პარამეტრების შესაცვლელად. ამის საკითხავად თქვენს ბრაუზერში ერთხელ გაიხსნება Microsoft-ის გვერდი.\n"
+"ანგარიშის {address} ავტომატური პასუხების Outlook-თან სინქრონიზაციისთვის Barid-ს სჭირდება თქვენი ნებართვა საფოსტო ყუთის პარამეტრების შესაცვლელად. ამის საკითხავად თქვენს ბრაუზერში ერთხელ გაიხსნება Microsoft-ის გვერდი.\n"
 "\n"
 "სანამ ამას დაუშვებთ, თქვენი ავტომატური პასუხები არ შეიცვლება."
 
@@ -19724,11 +19724,11 @@ msgstr ""
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To keep the rules, automatic replies and categories of {address} in step with Outlook, Courier needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the rules, automatic replies and categories of {address} in step with Outlook, Barid needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, rules stay on this computer and nothing of them is sent to Microsoft, your automatic replies aren't changed, and the categories of this mailbox can't be changed here."
 msgstr ""
-"ანგარიშის {address} წესების, ავტომატური პასუხებისა და კატეგორიების Outlook-თან სინქრონიზაციისთვის Courier-ს სჭირდება თქვენი ნებართვა საფოსტო ყუთის პარამეტრების შესაცვლელად. ამის საკითხავად თქვენს ბრაუზერში ერთხელ გაიხსნება Microsoft-ის გვერდი.\n"
+"ანგარიშის {address} წესების, ავტომატური პასუხებისა და კატეგორიების Outlook-თან სინქრონიზაციისთვის Barid-ს სჭირდება თქვენი ნებართვა საფოსტო ყუთის პარამეტრების შესაცვლელად. ამის საკითხავად თქვენს ბრაუზერში ერთხელ გაიხსნება Microsoft-ის გვერდი.\n"
 "\n"
 "სანამ ამას დაუშვებთ, წესები ამ კომპიუტერზე რჩება და მათგან არაფერი ეგზავნება Microsoft-ს, თქვენი ავტომატური პასუხები არ შეიცვლება, ამ საფოსტო ყუთის კატეგორიების შეცვლა კი აქ შეუძლებელია."
 
@@ -19736,11 +19736,11 @@ msgstr ""
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To keep the tasks and automatic replies of {address} in step with Outlook, Courier needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the tasks and automatic replies of {address} in step with Outlook, Barid needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, tasks stay on this computer and nothing of them is sent to Microsoft, and your automatic replies aren't changed."
 msgstr ""
-"ანგარიშის {address} დავალებებისა და ავტომატური პასუხების Outlook-თან სინქრონიზაციისთვის Courier-ს სჭირდება თქვენი ნებართვა To Do-ს სიებისა და საფოსტო ყუთის პარამეტრების შესაცვლელად. ამის საკითხავად თქვენს ბრაუზერში ერთხელ გაიხსნება Microsoft-ის გვერდი.\n"
+"ანგარიშის {address} დავალებებისა და ავტომატური პასუხების Outlook-თან სინქრონიზაციისთვის Barid-ს სჭირდება თქვენი ნებართვა To Do-ს სიებისა და საფოსტო ყუთის პარამეტრების შესაცვლელად. ამის საკითხავად თქვენს ბრაუზერში ერთხელ გაიხსნება Microsoft-ის გვერდი.\n"
 "\n"
 "სანამ ამას დაუშვებთ, დავალებები ამ კომპიუტერზე რჩება და მათგან არაფერი ეგზავნება Microsoft-ს, თქვენი ავტომატური პასუხები კი არ შეიცვლება."
 
@@ -19748,11 +19748,11 @@ msgstr ""
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To keep the tasks of {address} in step with Microsoft To Do, Courier needs your permission to read and change your To Do lists and tasks. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the tasks of {address} in step with Microsoft To Do, Barid needs your permission to read and change your To Do lists and tasks. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, tasks stay on this computer and nothing of them is sent to Microsoft."
 msgstr ""
-"ანგარიშის {address} დავალებების Microsoft To Do-სთან სინქრონიზაციისთვის Courier-ს სჭირდება თქვენი ნებართვა To Do-ს სიებისა და დავალებების წასაკითხად და შესაცვლელად. ამის საკითხავად თქვენს ბრაუზერში ერთხელ გაიხსნება Microsoft-ის გვერდი.\n"
+"ანგარიშის {address} დავალებების Microsoft To Do-სთან სინქრონიზაციისთვის Barid-ს სჭირდება თქვენი ნებართვა To Do-ს სიებისა და დავალებების წასაკითხად და შესაცვლელად. ამის საკითხავად თქვენს ბრაუზერში ერთხელ გაიხსნება Microsoft-ის გვერდი.\n"
 "\n"
 "სანამ ამას დაუშვებთ, დავალებები ამ კომპიუტერზე რჩება და მათგან არაფერი ეგზავნება Microsoft-ს."
 
@@ -19760,11 +19760,11 @@ msgstr ""
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To keep the tasks, rules, automatic replies and categories of {address} in step with Outlook, Courier needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the tasks, rules, automatic replies and categories of {address} in step with Outlook, Barid needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, tasks and rules stay on this computer and nothing of them is sent to Microsoft, your automatic replies aren't changed, and the categories of this mailbox can't be changed here."
 msgstr ""
-"ანგარიშის {address} დავალებების, წესების, ავტომატური პასუხებისა და კატეგორიების Outlook-თან სინქრონიზაციისთვის Courier-ს სჭირდება თქვენი ნებართვა To Do-ს სიებისა და საფოსტო ყუთის პარამეტრების შესაცვლელად. ამის საკითხავად თქვენს ბრაუზერში ერთხელ გაიხსნება Microsoft-ის გვერდი.\n"
+"ანგარიშის {address} დავალებების, წესების, ავტომატური პასუხებისა და კატეგორიების Outlook-თან სინქრონიზაციისთვის Barid-ს სჭირდება თქვენი ნებართვა To Do-ს სიებისა და საფოსტო ყუთის პარამეტრების შესაცვლელად. ამის საკითხავად თქვენს ბრაუზერში ერთხელ გაიხსნება Microsoft-ის გვერდი.\n"
 "\n"
 "სანამ ამას დაუშვებთ, დავალებები და წესები ამ კომპიუტერზე რჩება და მათგან არაფერი ეგზავნება Microsoft-ს, თქვენი ავტომატური პასუხები არ შეიცვლება, ამ საფოსტო ყუთის კატეგორიების შეცვლა კი აქ შეუძლებელია."
 
@@ -19777,13 +19777,13 @@ msgstr "ჩემთვის"
 #. interface
 #: crates/ui-egui/src/attachment_open.rs
 #, fuzzy
-msgid "To open an attachment, Courier first asks the desktop what kind of file it is, and neither gio (from GLib) nor kmimetypefinder (from KDE) is installed. Install one of them, or save the attachment with Save As."
-msgstr "დანართის გასახსნელად Courier ჯერ სამუშაო გარემოს ეკითხება, რა ტიპის ფაილია, მაგრამ არც gio (GLib-იდან) და არც kmimetypefinder (KDE-დან) არ არის დაყენებული. დააყენეთ ერთ-ერთი, ან შეინახეთ დანართი ბრძანებით „შენახვა როგორც“."
+msgid "To open an attachment, Barid first asks the desktop what kind of file it is, and neither gio (from GLib) nor kmimetypefinder (from KDE) is installed. Install one of them, or save the attachment with Save As."
+msgstr "დანართის გასახსნელად Barid ჯერ სამუშაო გარემოს ეკითხება, რა ტიპის ფაილია, მაგრამ არც gio (GLib-იდან) და არც kmimetypefinder (KDE-დან) არ არის დაყენებული. დააყენეთ ერთ-ერთი, ან შეინახეთ დანართი ბრძანებით „შენახვა როგორც“."
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 msgid ""
-"To read and send from the shared mailboxes you open with {address}, and to show the calendars shared with you, Courier needs your permission. Microsoft's page opens in your browser to ask you, once, for everything Courier uses that you haven't allowed yet.\n"
+"To read and send from the shared mailboxes you open with {address}, and to show the calendars shared with you, Barid needs your permission. Microsoft's page opens in your browser to ask you, once, for everything Barid uses that you haven't allowed yet.\n"
 "\n"
 "Until you allow it, nothing of those mailboxes and calendars is read, mail and meeting answers from a shared mailbox wait on this computer, and nothing is sent from your own address in their place."
 msgstr ""
@@ -20013,14 +20013,14 @@ msgstr "აკრიფეთ, რისი გაკეთება გსუ�
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "Type your address. Courier finds your mail servers and how you sign in."
-msgstr "აკრიფეთ თქვენი მისამართი. Courier თავად იპოვის თქვენს საფოსტო სერვერებს და შესვლის წესს."
+msgid "Type your address. Barid finds your mail servers and how you sign in."
+msgstr "აკრიფეთ თქვენი მისამართი. Barid თავად იპოვის თქვენს საფოსტო სერვერებს და შესვლის წესს."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Type your e-mail address and Courier finds the rest: Microsoft 365, Outlook.com, Google and other providers, or a mailbox on this device only"
-msgstr "აკრიფეთ თქვენი ელფოსტის მისამართი და დანარჩენს Courier თავად იპოვის: Microsoft 365, Outlook.com, Google და სხვა პროვაიდერები, ან საფოსტო ყუთი მხოლოდ ამ მოწყობილობაზე"
+msgid "Type your e-mail address and Barid finds the rest: Microsoft 365, Outlook.com, Google and other providers, or a mailbox on this device only"
+msgstr "აკრიფეთ თქვენი ელფოსტის მისამართი და დანარჩენს Barid თავად იპოვის: Microsoft 365, Outlook.com, Google და სხვა პროვაიდერები, ან საფოსტო ყუთი მხოლოდ ამ მოწყობილობაზე"
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -20348,8 +20348,8 @@ msgstr "სისტემის პარამეტრის გამოყ�
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Use system setting follows Animation effects in Windows' settings. Where Courier can't read the system's setting yet, animations play until you choose Never play."
-msgstr "„სისტემის პარამეტრის გამოყენება“ Windows-ის პარამეტრებში „ანიმაციის ეფექტებს“ მიჰყვება. სადაც Courier სისტემის პარამეტრს ჯერ ვერ კითხულობს, ანიმაციები ეშვება, სანამ „არასოდეს გაშვებას“ არ აირჩევთ."
+msgid "Use system setting follows Animation effects in Windows' settings. Where Barid can't read the system's setting yet, animations play until you choose Never play."
+msgstr "„სისტემის პარამეტრის გამოყენება“ Windows-ის პარამეტრებში „ანიმაციის ეფექტებს“ მიჰყვება. სადაც Barid სისტემის პარამეტრს ჯერ ვერ კითხულობს, ანიმაციები ეშვება, სანამ „არასოდეს გაშვებას“ არ აირჩევთ."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -20504,8 +20504,8 @@ msgstr "მოლოდინში"
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Waiting for Courier's Google registration"
-msgstr "Courier-ის Google-ში რეგისტრაციის მოლოდინი"
+msgid "Waiting for Barid's Google registration"
+msgstr "Barid-ის Google-ში რეგისტრაციის მოლოდინი"
 
 #. interface
 #: crates/ui-egui/src/approval.rs
@@ -20564,8 +20564,8 @@ msgstr "კვირის პირველი დღე"
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
 #, fuzzy
-msgid "What Courier sends, and to whom"
-msgstr "რას აგზავნის Courier და ვის"
+msgid "What Barid sends, and to whom"
+msgstr "რას აგზავნის Barid და ვის"
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
@@ -20618,8 +20618,8 @@ msgstr "რას ეკითხებიან მოწვეულებს,
 #. command label
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
-msgid "What to Do When Your Organisation Has to Approve Courier"
-msgstr "რა გააკეთოთ, როცა თქვენმა ორგანიზაციამ Courier უნდა დაამტკიცოს"
+msgid "What to Do When Your Organisation Has to Approve Barid"
+msgstr "რა გააკეთოთ, როცა თქვენმა ორგანიზაციამ Barid უნდა დაამტკიცოს"
 
 #. android, interface, name
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt crates/engine/src/sync_driver/favorites.rs crates/ui-egui/src/account_setup/help.rs
@@ -20730,8 +20730,8 @@ msgstr "სად"
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Where the card says the key is: Courier doesn't fetch it."
-msgstr "სადაც ბარათის თანახმად გასაღებია: Courier მას არ ჩამოტვირთავს."
+msgid "Where the card says the key is: Barid doesn't fetch it."
+msgstr "სადაც ბარათის თანახმად გასაღებია: Barid მას არ ჩამოტვირთავს."
 
 #. interface
 #: crates/ui-egui/src/merge_contacts.rs
@@ -20748,8 +20748,8 @@ msgstr "ონლაინ ჩატარდება თუ არა, ამ�
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Which keys your GnuPG trusts fully, last read: {when}. It is read again when Courier comes back to the front, and by Refresh."
-msgstr "რომელ გასაღებებს ენდობა თქვენი GnuPG სრულად; ბოლოს წაკითხულია: {when}. ხელახლა იკითხება, როცა Courier წინა პლანზე დაბრუნდება, და „განახლებით“."
+msgid "Which keys your GnuPG trusts fully, last read: {when}. It is read again when Barid comes back to the front, and by Refresh."
+msgstr "რომელ გასაღებებს ენდობა თქვენი GnuPG სრულად; ბოლოს წაკითხულია: {when}. ხელახლა იკითხება, როცა Barid წინა პლანზე დაბრუნდება, და „განახლებით“."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -20790,14 +20790,14 @@ msgstr "Windows-ის სერტიფიკატების საცა�
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Windows keeps the certificate and its private key in your certificate store, and asks you before Courier uses it."
-msgstr "Windows სერტიფიკატს და მის პირად გასაღებს თქვენს სერტიფიკატების საცავში ინახავს და Courier-ის მიერ გამოყენებამდე გეკითხებათ."
+msgid "Windows keeps the certificate and its private key in your certificate store, and asks you before Barid uses it."
+msgstr "Windows სერტიფიკატს და მის პირად გასაღებს თქვენს სერტიფიკატების საცავში ინახავს და Barid-ის მიერ გამოყენებამდე გეკითხებათ."
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
 #, fuzzy
-msgid "Without this, the calendar uses the working hours your Microsoft 365 mailbox has, once Courier may read them. The ones above are used until then."
-msgstr "ამის გარეშე კალენდარი თქვენი Microsoft 365 საფოსტო ყუთის სამუშაო საათებს გამოიყენებს, როგორც კი Courier-ს მათი წაკითხვის ნება ექნება. მანამდე ზემოთ მითითებული საათები გამოიყენება."
+msgid "Without this, the calendar uses the working hours your Microsoft 365 mailbox has, once Barid may read them. The ones above are used until then."
+msgstr "ამის გარეშე კალენდარი თქვენი Microsoft 365 საფოსტო ყუთის სამუშაო საათებს გამოიყენებს, როგორც კი Barid-ს მათი წაკითხვის ნება ექნება. მანამდე ზემოთ მითითებული საათები გამოიყენება."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -21057,8 +21057,8 @@ msgstr "ეს გასაღები დადასტურებულა�
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
-msgid "You may be asked to sign in with Microsoft again, to let Courier read and change your mail there."
-msgstr "შესაძლოა, Microsoft-ით ხელახლა შესვლა მოგთხოვონ, რათა Courier-მა იქ თქვენი ფოსტის წაკითხვა და შეცვლა შეძლოს."
+msgid "You may be asked to sign in with Microsoft again, to let Barid read and change your mail there."
+msgstr "შესაძლოა, Microsoft-ით ხელახლა შესვლა მოგთხოვონ, რათა Barid-მა იქ თქვენი ფოსტის წაკითხვა და შეცვლა შეძლოს."
 
 #. interface
 #: crates/ui-egui/src/meeting_dialogs.rs
@@ -21153,8 +21153,8 @@ msgstr "თქვენი დომენის DNS-ის გამოკი�
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "Your domain's DNS names no server for automatic setup. Courier still tries the usual places for your address."
-msgstr "თქვენი დომენის DNS ავტომატური დაყენებისთვის სერვერს არ ასახელებს. Courier მაინც ცდის თქვენი მისამართისთვის ჩვეულ ადგილებს."
+msgid "Your domain's DNS names no server for automatic setup. Barid still tries the usual places for your address."
+msgstr "თქვენი დომენის DNS ავტომატური დაყენებისთვის სერვერს არ ასახელებს. Barid მაინც ცდის თქვენი მისამართისთვის ჩვეულ ადგილებს."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
@@ -21165,8 +21165,8 @@ msgstr "თქვენი დომენის DNS autodiscover სახე�
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Your keychain keeps the certificate and its private key, and macOS asks you before Courier uses it."
-msgstr "სერტიფიკატს და მის პირად გასაღებს თქვენი Keychain ინახავს და macOS Courier-ის მიერ გამოყენებამდე გეკითხებათ."
+msgid "Your keychain keeps the certificate and its private key, and macOS asks you before Barid uses it."
+msgstr "სერტიფიკატს და მის პირად გასაღებს თქვენი Keychain ინახავს და macOS Barid-ის მიერ გამოყენებამდე გეკითხებათ."
 
 #. what a command says
 #: crates/mobile/src/sync.rs
@@ -21195,8 +21195,8 @@ msgstr "თქვენმა საფოსტო სერვერმა შ
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
 #, fuzzy
-msgid "Your mail server didn't confirm that this message came from {sender}, so Courier won't remember them: a sender's address can be faked."
-msgstr "თქვენმა საფოსტო სერვერმა არ დაადასტურა, რომ ამ წერილის გამგზავნია {sender}, ამიტომ Courier მას არ დაიმახსოვრებს: გამგზავნის მისამართის გაყალბება შესაძლებელია."
+msgid "Your mail server didn't confirm that this message came from {sender}, so Barid won't remember them: a sender's address can be faked."
+msgstr "თქვენმა საფოსტო სერვერმა არ დაადასტურა, რომ ამ წერილის გამგზავნია {sender}, ამიტომ Barid მას არ დაიმახსოვრებს: გამგზავნის მისამართის გაყალბება შესაძლებელია."
 
 #. what a command says
 #: crates/engine/src/cmd/unsubscribe.rs
@@ -21249,55 +21249,55 @@ msgstr "თქვენი ორგანიზაცია ამ ანგა
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
-msgid "Your organisation doesn't let Courier change your automatic replies. Ask your administrator."
-msgstr "თქვენი ორგანიზაცია Courier-ს არ აძლევს თქვენი ავტომატური პასუხების შეცვლის ნებას. მიმართეთ ადმინისტრატორს."
+msgid "Your organisation doesn't let Barid change your automatic replies. Ask your administrator."
+msgstr "თქვენი ორგანიზაცია Barid-ს არ აძლევს თქვენი ავტომატური პასუხების შეცვლის ნებას. მიმართეთ ადმინისტრატორს."
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
-msgid "Your organisation doesn't let Courier keep this mailbox in step with Outlook"
-msgstr "თქვენი ორგანიზაცია Courier-ს არ აძლევს ამ საფოსტო ყუთის Outlook-თან სინქრონიზაციის ნებას"
+msgid "Your organisation doesn't let Barid keep this mailbox in step with Outlook"
+msgstr "თქვენი ორგანიზაცია Barid-ს არ აძლევს ამ საფოსტო ყუთის Outlook-თან სინქრონიზაციის ნებას"
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs crates/ui-egui/src/shared_permission.rs
-msgid "Your organisation doesn't let Courier read shared mailboxes and the calendars shared with you"
+msgid "Your organisation doesn't let Barid read shared mailboxes and the calendars shared with you"
 msgstr ""
 
 #. interface
 #: crates/ui-egui/src/approval.rs
 #, fuzzy
-msgid "Your organisation has approved Courier"
-msgstr "თქვენმა ორგანიზაციამ Courier დაამტკიცა"
+msgid "Your organisation has approved Barid"
+msgstr "თქვენმა ორგანიზაციამ Barid დაამტკიცა"
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Your organisation has approved Courier. Now sign in with your own account."
-msgstr "თქვენმა ორგანიზაციამ Courier დაამტკიცა. ახლა შედით საკუთარი ანგარიშით."
+msgid "Your organisation has approved Barid. Now sign in with your own account."
+msgstr "თქვენმა ორგანიზაციამ Barid დაამტკიცა. ახლა შედით საკუთარი ანგარიშით."
 
 #. what a command says
 #: crates/mobile/src/sync_api.rs
 #, fuzzy
-msgid "Your organisation has to approve Courier before you can sign in. Ask an administrator."
-msgstr "შესვლამდე თქვენმა ორგანიზაციამ Courier უნდა დაამტკიცოს. მიმართეთ ადმინისტრატორს."
+msgid "Your organisation has to approve Barid before you can sign in. Ask an administrator."
+msgstr "შესვლამდე თქვენმა ორგანიზაციამ Barid უნდა დაამტკიცოს. მიმართეთ ადმინისტრატორს."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Your organisation has to approve Courier first"
-msgstr "ჯერ თქვენმა ორგანიზაციამ უნდა დაამტკიცოს Courier"
+msgid "Your organisation has to approve Barid first"
+msgstr "ჯერ თქვენმა ორგანიზაციამ უნდა დაამტკიცოს Barid"
 
 #. interface
 #: crates/ui-egui/src/nav.rs
 #, fuzzy
-msgid "Your organisation keeps this permission for its administrators to give. Once one of them has approved it, choose it again here. Until then the Favorites kept in Courier are shown."
-msgstr "ამ ნებართვის გაცემას თქვენი ორგანიზაცია მხოლოდ ადმინისტრატორებს ანდობს. როცა რომელიმე მათგანი დაამტკიცებს, აქ ხელახლა აირჩიეთ. მანამდე ნაჩვენებია Courier-ში შენახული რჩეულები."
+msgid "Your organisation keeps this permission for its administrators to give. Once one of them has approved it, choose it again here. Until then the Favorites kept in Barid are shown."
+msgstr "ამ ნებართვის გაცემას თქვენი ორგანიზაცია მხოლოდ ადმინისტრატორებს ანდობს. როცა რომელიმე მათგანი დაამტკიცებს, აქ ხელახლა აირჩიეთ. მანამდე ნაჩვენებია Barid-ში შენახული რჩეულები."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Your organisation lets only an administrator approve a new program, and none has approved Courier yet. Nothing is wrong with your account or your password."
-msgstr "თქვენს ორგანიზაციაში ახალ პროგრამას მხოლოდ ადმინისტრატორი ამტკიცებს და Courier ჯერ არცერთს დაუმტკიცებია. თქვენს ანგარიშსა და პაროლს არაფერი სჭირს."
+msgid "Your organisation lets only an administrator approve a new program, and none has approved Barid yet. Nothing is wrong with your account or your password."
+msgstr "თქვენს ორგანიზაციაში ახალ პროგრამას მხოლოდ ადმინისტრატორი ამტკიცებს და Barid ჯერ არცერთს დაუმტკიცებია. თქვენს ანგარიშსა და პაროლს არაფერი სჭირს."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
@@ -21314,8 +21314,8 @@ msgstr "თქვენს ორგანიზაციაში ეს ჯე
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
 #, fuzzy
-msgid "Your organisation needs to approve Courier"
-msgstr "თქვენმა ორგანიზაციამ Courier უნდა დაამტკიცოს"
+msgid "Your organisation needs to approve Barid"
+msgstr "თქვენმა ორგანიზაციამ Barid უნდა დაამტკიცოს"
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
@@ -21326,12 +21326,12 @@ msgstr "მაშინ თქვენს ორგანიზაციაშ�
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
-msgid "Your organisation's administrator has to approve Courier keeping this mailbox in step with Outlook once: File › Info"
-msgstr "თქვენი ორგანიზაციის ადმინისტრატორმა ერთხელ უნდა დაამტკიცოს, რომ Courier ამ საფოსტო ყუთს Outlook-თან სინქრონიზებდეს: ფაილი › ინფორმაცია"
+msgid "Your organisation's administrator has to approve Barid keeping this mailbox in step with Outlook once: File › Info"
+msgstr "თქვენი ორგანიზაციის ადმინისტრატორმა ერთხელ უნდა დაამტკიცოს, რომ Barid ამ საფოსტო ყუთს Outlook-თან სინქრონიზებდეს: ფაილი › ინფორმაცია"
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
-msgid "Your organisation's administrator has to approve Courier reading shared mailboxes and calendars once: File › Info"
+msgid "Your organisation's administrator has to approve Barid reading shared mailboxes and calendars once: File › Info"
 msgstr ""
 
 #. interface
@@ -21343,20 +21343,20 @@ msgstr "თქვენი ორგანიზაციის ადმინ�
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
 #, fuzzy
-msgid "Your organisation's rules (Conditional Access) don't allow Courier to sign you in on this phone. This is your organisation's policy, not a fault in Courier or in your phone. Ask the people who run your organisation's mail whether sign-in from this kind of app can be allowed."
-msgstr "თქვენი ორგანიზაციის წესები (Conditional Access) Courier-ს არ აძლევს უფლებას, ამ ტელეფონზე შეგიყვანოთ. ეს თქვენი ორგანიზაციის პოლიტიკაა და არა Courier-ის ან თქვენი ტელეფონის ხარვეზი. ჰკითხეთ მათ, ვინც თქვენი ორგანიზაციის ფოსტას მართავს, შეიძლება თუ არა ამ ტიპის აპლიკაციიდან შესვლის დაშვება."
+msgid "Your organisation's rules (Conditional Access) don't allow Barid to sign you in on this phone. This is your organisation's policy, not a fault in Barid or in your phone. Ask the people who run your organisation's mail whether sign-in from this kind of app can be allowed."
+msgstr "თქვენი ორგანიზაციის წესები (Conditional Access) Barid-ს არ აძლევს უფლებას, ამ ტელეფონზე შეგიყვანოთ. ეს თქვენი ორგანიზაციის პოლიტიკაა და არა Barid-ის ან თქვენი ტელეფონის ხარვეზი. ჰკითხეთ მათ, ვინც თქვენი ორგანიზაციის ფოსტას მართავს, შეიძლება თუ არა ამ ტიპის აპლიკაციიდან შესვლის დაშვება."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
 #, fuzzy
-msgid "Your organisation's rules don't allow this for your account. This is your organisation's policy, not a fault in Courier."
-msgstr "თქვენი ორგანიზაციის წესები თქვენი ანგარიშისთვის ამას არ უშვებს. ეს თქვენი ორგანიზაციის პოლიტიკაა და არა Courier-ის ხარვეზი."
+msgid "Your organisation's rules don't allow this for your account. This is your organisation's policy, not a fault in Barid."
+msgstr "თქვენი ორგანიზაციის წესები თქვენი ანგარიშისთვის ამას არ უშვებს. ეს თქვენი ორგანიზაციის პოლიტიკაა და არა Barid-ის ხარვეზი."
 
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Your own certificates and keys are used by Courier's desktop program: here Digital signatures are checked, and nothing is signed or decrypted."
-msgstr "თქვენს საკუთარ სერტიფიკატებსა და გასაღებებს Courier-ის სამაგიდო პროგრამა იყენებს: აქ ციფრული ხელმოწერები მოწმდება, ხელმოწერა ან გაშიფვრა კი არ ხდება."
+msgid "Your own certificates and keys are used by Barid's desktop program: here Digital signatures are checked, and nothing is signed or decrypted."
+msgstr "თქვენს საკუთარ სერტიფიკატებსა და გასაღებებს Barid-ის სამაგიდო პროგრამა იყენებს: აქ ციფრული ხელმოწერები მოწმდება, ხელმოწერა ან გაშიფვრა კი არ ხდება."
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -21493,8 +21493,8 @@ msgstr "JMAP ანგარიშის სერვერისა და მ�
 #. what a command says
 #: crates/engine/src/cmd/senders.rs
 #, fuzzy
-msgid "a Microsoft or Exchange account sends from other addresses only as its server allows, which Courier doesn't ask for yet"
-msgstr "Microsoft-ის ან Exchange-ის ანგარიში სხვა მისამართებიდან მხოლოდ მაშინ აგზავნის, როცა მისი სერვერი ამის საშუალებას იძლევა, და Courier ამას ჯერ არ ითხოვს"
+msgid "a Microsoft or Exchange account sends from other addresses only as its server allows, which Barid doesn't ask for yet"
+msgstr "Microsoft-ის ან Exchange-ის ანგარიში სხვა მისამართებიდან მხოლოდ მაშინ აგზავნის, როცა მისი სერვერი ამის საშუალებას იძლევა, და Barid ამას ჯერ არ ითხოვს"
 
 #. why a mail server couldn't be used
 #: crates/net/src/sync.rs
@@ -21928,8 +21928,8 @@ msgstr "შეგროვებულია ფოსტიდან"
 #. why a command can't run
 #: crates/engine/src/gmail.rs
 #, fuzzy
-msgid "comes once Google has reviewed Courier"
-msgstr "ხელმისაწვდომი იქნება, როცა Google Courier-ს განიხილავს"
+msgid "comes once Google has reviewed Barid"
+msgstr "ხელმისაწვდომი იქნება, როცა Google Barid-ს განიხილავს"
 
 #. why a mail server couldn't be used
 #: crates/proto/src/lib.rs
@@ -22140,14 +22140,14 @@ msgstr "გასასუფთავებელი საქაღალდ�
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "is part of a mailbox you opened from outside Courier's own folder: it is yours and was not touched"
-msgstr "იმ საფოსტო ყუთის ნაწილია, რომელიც Courier-ის საკუთარი საქაღალდის გარედან გახსენით: ის თქვენია და ხელი არ ხლებია"
+msgid "is part of a mailbox you opened from outside Barid's own folder: it is yours and was not touched"
+msgstr "იმ საფოსტო ყუთის ნაწილია, რომელიც Barid-ის საკუთარი საქაღალდის გარედან გახსენით: ის თქვენია და ხელი არ ხლებია"
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "isn't a folder Courier keeps its data in: left alone"
-msgstr "ეს არ არის საქაღალდე, სადაც Courier მონაცემებს ინახავს: ხელუხლებლად დარჩა"
+msgid "isn't a folder Barid keeps its data in: left alone"
+msgstr "ეს არ არის საქაღალდე, სადაც Barid მონაცემებს ინახავს: ხელუხლებლად დარჩა"
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
@@ -23048,8 +23048,8 @@ msgstr "ეს ამ .pst ფაილის პაროლი არ არ�
 #. interface
 #: crates/ui-egui/src
 #, fuzzy
-msgid "that mailbox is open in another Courier window; close it there first"
-msgstr "ეს საფოსტო ყუთი Courier-ის სხვა ფანჯარაშია გახსნილი; ჯერ იქ დახურეთ"
+msgid "that mailbox is open in another Barid window; close it there first"
+msgstr "ეს საფოსტო ყუთი Barid-ის სხვა ფანჯარაშია გახსნილი; ჯერ იქ დახურეთ"
 
 #. what a command says
 #: crates/engine/src/cmd/graph_send.rs
@@ -23334,7 +23334,7 @@ msgstr "ჩამოტვირთვა დასრულებამდე �
 
 #. why a mail server couldn't be used
 #: crates/proto/src/line.rs
-msgid "the encrypted connection was damaged on the way (this is usually antivirus or firewall software that scans mail connections: turn off its mail or SSL scanning for Courier, or ask the mail provider)"
+msgid "the encrypted connection was damaged on the way (this is usually antivirus or firewall software that scans mail connections: turn off its mail or SSL scanning for Barid, or ask the mail provider)"
 msgstr ""
 
 #. what a command says
@@ -23711,8 +23711,8 @@ msgstr "სერვერმა მიიღო პაროლი, რომ�
 #. why a mail server couldn't be used
 #: crates/net/src/transport.rs
 #, fuzzy
-msgid "the server and Courier found no encryption in common; often the server offers only older encryption (CBC suites) that Courier doesn't use, and its administrator can turn on the AES-GCM suites"
-msgstr "სერვერს და Courier-ს საერთო დაშიფვრა ვერ ეპოვათ; ხშირად სერვერი მხოლოდ ძველ დაშიფვრას (CBC ნაკრებებს) გვთავაზობს, რომელსაც Courier არ იყენებს, მისმა ადმინისტრატორმა კი შეუძლია AES-GCM ნაკრებების ჩართვა"
+msgid "the server and Barid found no encryption in common; often the server offers only older encryption (CBC suites) that Barid doesn't use, and its administrator can turn on the AES-GCM suites"
+msgstr "სერვერს და Barid-ს საერთო დაშიფვრა ვერ ეპოვათ; ხშირად სერვერი მხოლოდ ძველ დაშიფვრას (CBC ნაკრებებს) გვთავაზობს, რომელსაც Barid არ იყენებს, მისმა ადმინისტრატორმა კი შეუძლია AES-GCM ნაკრებების ჩართვა"
 
 #. why a mail server couldn't be used
 #: crates/proto/src/imap/idle.rs crates/proto/src/imap/mod.rs crates/proto/src/imap/status.rs
@@ -23915,8 +23915,8 @@ msgstr "სერვერი წვდომის ტოკენით შე
 #. why a mail server couldn't be used
 #: crates/net/src/transport.rs
 #, fuzzy
-msgid "the server offers only older encryption (CBC suites) that Courier doesn't use; its administrator can turn on the AES-GCM suites"
-msgstr "სერვერი მხოლოდ ძველ დაშიფვრას (CBC ნაკრებებს) გვთავაზობს, რომელსაც Courier არ იყენებს; მის ადმინისტრატორს შეუძლია AES-GCM ნაკრებების ჩართვა"
+msgid "the server offers only older encryption (CBC suites) that Barid doesn't use; its administrator can turn on the AES-GCM suites"
+msgstr "სერვერი მხოლოდ ძველ დაშიფვრას (CBC ნაკრებებს) გვთავაზობს, რომელსაც Barid არ იყენებს; მის ადმინისტრატორს შეუძლია AES-GCM ნაკრებების ჩართვა"
 
 #. why a mail server couldn't be used
 #: crates/net/src/transport.rs
@@ -23993,14 +23993,14 @@ msgstr "სერვერმა ერთი ბრძანების პა
 #. why a mail server couldn't be used
 #: crates/proto/src/imap/mod.rs
 #, fuzzy
-msgid "the server sent {claimed} bytes in one piece, more than the {mb} MB Courier accepts"
-msgstr "სერვერმა ერთ ნაწილად {claimed} ბაიტი გამოგზავნა, იმ {mb} მბ-ზე მეტი, რასაც Courier იღებს"
+msgid "the server sent {claimed} bytes in one piece, more than the {mb} MB Barid accepts"
+msgstr "სერვერმა ერთ ნაწილად {claimed} ბაიტი გამოგზავნა, იმ {mb} მბ-ზე მეტი, რასაც Barid იღებს"
 
 #. why a mail server couldn't be used
 #: crates/proto/src/line.rs
 #, fuzzy
-msgid "the server sent {n} bytes in one piece, more than Courier accepts"
-msgstr "სერვერმა ერთ ნაწილად {n} ბაიტი გამოგზავნა, იმაზე მეტი, რასაც Courier იღებს"
+msgid "the server sent {n} bytes in one piece, more than Barid accepts"
+msgstr "სერვერმა ერთ ნაწილად {n} ბაიტი გამოგზავნა, იმაზე მეტი, რასაც Barid იღებს"
 
 #. why a mail server couldn't be used
 #: crates/net/src/transport.rs
@@ -24582,15 +24582,15 @@ msgstr "რომელიც მის ფოსტას აგზავნი
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
 msgctxt "why automatic replies weren't changed"
-msgid "Courier needs your permission first (File › Info › Ask again)."
-msgstr "Courier-ს ჯერ თქვენი ნებართვა სჭირდება (ფაილი › ინფორმაცია › ხელახლა მოთხოვნა)."
+msgid "Barid needs your permission first (File › Info › Ask again)."
+msgstr "Barid-ს ჯერ თქვენი ნებართვა სჭირდება (ფაილი › ინფორმაცია › ხელახლა მოთხოვნა)."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
 msgctxt "why automatic replies weren't changed"
-msgid "Courier wasn't allowed to change them."
-msgstr "Courier-ს მათი შეცვლის უფლება არ ჰქონდა."
+msgid "Barid wasn't allowed to change them."
+msgstr "Barid-ს მათი შეცვლის უფლება არ ჰქონდა."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -24603,8 +24603,8 @@ msgstr "Microsoft თქვენს შესვლას აღარ იღ�
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
 msgctxt "why automatic replies weren't changed"
-msgid "sign in again to let Courier read them (File › Info)."
-msgstr "ხელახლა შედით, რომ Courier-მა ისინი წაიკითხოს (ფაილი › ინფორმაცია)."
+msgid "sign in again to let Barid read them (File › Info)."
+msgstr "ხელახლა შედით, რომ Barid-მა ისინი წაიკითხოს (ფაილი › ინფორმაცია)."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -24617,8 +24617,8 @@ msgstr "ოფლაინ მუშაობთ."
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
 msgctxt "why automatic replies weren't changed"
-msgid "your organisation doesn't let Courier change them."
-msgstr "თქვენი ორგანიზაცია Courier-ს მათი შეცვლის ნებას არ აძლევს."
+msgid "your organisation doesn't let Barid change them."
+msgstr "თქვენი ორგანიზაცია Barid-ს მათი შეცვლის ნებას არ აძლევს."
 
 #. interface
 #: crates/ui-egui/src/alerts.rs
@@ -24631,15 +24631,15 @@ msgstr "ამ სამუშაო მაგიდაზე შეტყობ
 #: crates/ui-egui/src/alerts.rs
 #, fuzzy
 msgctxt "why desktop alerts can't be shown"
-msgid "this copy doesn't run from the Courier app."
-msgstr "ეს ასლი Courier აპლიკაციიდან არ ეშვება."
+msgid "this copy doesn't run from the Barid app."
+msgstr "ეს ასლი Barid აპლიკაციიდან არ ეშვება."
 
 #. interface
 #: crates/ui-egui/src/alerts.rs
 #, fuzzy
 msgctxt "why desktop alerts can't be shown"
-msgid "this copy of Courier wasn't installed with its installer (.msi), so Windows doesn't know it."
-msgstr "Courier-ის ეს ასლი მისი ინსტალერით (.msi) არ დაყენებულა, ამიტომ Windows-მა მის შესახებ არ იცის."
+msgid "this copy of Barid wasn't installed with its installer (.msi), so Windows doesn't know it."
+msgstr "Barid-ის ეს ასლი მისი ინსტალერით (.msi) არ დაყენებულა, ამიტომ Windows-მა მის შესახებ არ იცის."
 
 #. interface
 #: crates/ui-egui/src/send_later.rs
@@ -24679,8 +24679,8 @@ msgstr "{account} ვერ გადაერთო Microsoft Graph-ზე: {wh
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
-msgid "{account} is switching to Microsoft Graph, but Courier can't reach its IMAP server to send what is waiting there first."
-msgstr "{account} Microsoft Graph-ზე გადაერთვება, მაგრამ Courier ვერ უკავშირდება მის IMAP სერვერს, რომ ჯერ იქ მომლოდინე გაგზავნოს."
+msgid "{account} is switching to Microsoft Graph, but Barid can't reach its IMAP server to send what is waiting there first."
+msgstr "{account} Microsoft Graph-ზე გადაერთვება, მაგრამ Barid ვერ უკავშირდება მის IMAP სერვერს, რომ ჯერ იქ მომლოდინე გაგზავნოს."
 
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
@@ -24981,8 +24981,8 @@ msgstr "დიდი წერილები ({large}) გახსნისა
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
-msgid "{line} · Courier may change them"
-msgstr "{line} · Courier-ს შეუძლია მათი შეცვლა"
+msgid "{line} · Barid may change them"
+msgstr "{line} · Barid-ს შეუძლია მათი შეცვლა"
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -25161,8 +25161,8 @@ msgstr "{name} თქვენი ნაცნობის სახელია
 #. what a command says
 #: crates/engine/src/cmd/file.rs
 #, fuzzy
-msgid "{name} isn't a Courier mailbox"
-msgstr "{name} Courier-ის საფოსტო ყუთი არ არის"
+msgid "{name} isn't a Barid mailbox"
+msgstr "{name} Barid-ის საფოსტო ყუთი არ არის"
 
 #. what a command says
 #: crates/engine/src/cmd/graph_switch.rs
@@ -25317,8 +25317,8 @@ msgstr "{name}: წერილის ფაილი არ არის"
 #. what a command says
 #: crates/engine/src/io.rs
 #, fuzzy
-msgid "{name}: not a message, calendar or contact file Courier reads"
-msgstr "{name}: არ არის წერილის, კალენდრის ან კონტაქტის ფაილი, რომელსაც Courier კითხულობს"
+msgid "{name}: not a message, calendar or contact file Barid reads"
+msgstr "{name}: არ არის წერილის, კალენდრის ან კონტაქტის ფაილი, რომელსაც Barid კითხულობს"
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
@@ -26201,10 +26201,10 @@ msgstr[1] "შედეგი: {n} ({scope})"
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "{n} rule deleted here is still on the server until Courier may change the server's rules (File › Info › Ask again)."
-msgid_plural "{n} rules deleted here are still on the server until Courier may change the server's rules (File › Info › Ask again)."
-msgstr[0] "აქ წაშლილი წესები ({n}) სერვერზე რჩება, სანამ Courier-ს სერვერის წესების შეცვლის უფლება არ ექნება (ფაილი › ინფორმაცია › ხელახლა მოთხოვნა)."
-msgstr[1] "აქ წაშლილი წესები ({n}) სერვერზე რჩება, სანამ Courier-ს სერვერის წესების შეცვლის უფლება არ ექნება (ფაილი › ინფორმაცია › ხელახლა მოთხოვნა)."
+msgid "{n} rule deleted here is still on the server until Barid may change the server's rules (File › Info › Ask again)."
+msgid_plural "{n} rules deleted here are still on the server until Barid may change the server's rules (File › Info › Ask again)."
+msgstr[0] "აქ წაშლილი წესები ({n}) სერვერზე რჩება, სანამ Barid-ს სერვერის წესების შეცვლის უფლება არ ექნება (ფაილი › ინფორმაცია › ხელახლა მოთხოვნა)."
+msgstr[1] "აქ წაშლილი წესები ({n}) სერვერზე რჩება, სანამ Barid-ს სერვერის წესების შეცვლის უფლება არ ექნება (ფაილი › ინფორმაცია › ხელახლა მოთხოვნა)."
 
 #. interface
 #: crates/ui-egui/src/sync_panel.rs
@@ -26449,8 +26449,8 @@ msgstr "{said}; {left}{more}"
 #. interface
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
-msgid "{saving} · Courier closes when it is done"
-msgstr "{saving} · Courier დასრულებისას დაიხურება"
+msgid "{saving} · Barid closes when it is done"
+msgstr "{saving} · Barid დასრულებისას დაიხურება"
 
 #. interface
 #: crates/ui-egui/src/lib.rs
@@ -26549,8 +26549,8 @@ msgstr "{what} ({already})"
 #. what a command says
 #: crates/engine/src/cmd/account.rs
 #, fuzzy
-msgid "{who} was added by a newer version of Courier, {then}"
-msgstr "{who} Courier-ის უფრო ახალმა ვერსიამ დაამატა, {then}"
+msgid "{who} was added by a newer version of Barid, {then}"
+msgstr "{who} Barid-ის უფრო ახალმა ვერსიამ დაამატა, {then}"
 
 #. interface
 #: crates/ui-egui/src/import_pst.rs
@@ -26561,8 +26561,8 @@ msgstr "{why} რაც მანამდე შემოვიდა, რჩ�
 #. interface
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
-msgid "{why}, so sign-ins aren't remembered: Courier asks again each time it starts."
-msgstr "{why}, ამიტომ შესვლები არ ინახება: Courier ყოველ გაშვებაზე ხელახლა გკითხავთ."
+msgid "{why}, so sign-ins aren't remembered: Barid asks again each time it starts."
+msgstr "{why}, ამიტომ შესვლები არ ინახება: Barid ყოველ გაშვებაზე ხელახლა გკითხავთ."
 
 #. interface
 #: crates/ui-egui/src/shared_mailboxes.rs

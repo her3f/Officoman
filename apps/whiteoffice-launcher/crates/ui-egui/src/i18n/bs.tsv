@@ -433,7 +433,7 @@ anicraft	Open-source 2D vector animation, built in pure Rust.	2D vektorska anima
 anicraft	Stage, tools, timeline, layers, keyframes, Properties and Library sit where animators expect them, with onion skinning for in-betweening.	Scena, alati, vremenska linija, slojevi, ključni kadrovi, Svojstva i Biblioteka su tamo gdje ih animatori očekuju, uz onion skinning za međufaze.
 anicraft	Tweens that ease	Tweenovi s ublažavanjem
 anicraft	Vector animation on a timeline you know.	Vektorska animacija na vremenskoj liniji koju poznajete.
-mailcraft	Mail, calendar and contacts	Pošta, kalendar i kontakti
+courier	Mail	Pošta
 
 # Version pinning, desktop shortcuts and the MCP setting.
 	White Office Launcher can't install version {version} over this copy.	White Office Launcher ne može instalirati verziju {version} preko ove kopije.

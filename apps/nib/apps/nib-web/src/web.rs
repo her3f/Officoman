@@ -24,6 +24,13 @@ pub fn start() {
             log::error!("no document");
             return;
         };
+        let language = nib_ui_egui::i18n::system_lang();
+        if let Some(loading) = document.get_element_by_id(LOADING_ID) {
+            document.set_title(nib_ui_egui::i18n::product_name(language));
+            if language.code() == "ar" {
+                loading.set_text_content(Some("جارٍ تحميل تنسيق…"));
+            }
+        }
         let Some(canvas) = document.get_element_by_id(CANVAS_ID).and_then(|e| e.dyn_into::<web_sys::HtmlCanvasElement>().ok()) else {
             log::error!("missing <canvas id=\"{CANVAS_ID}\">");
             return;
@@ -119,7 +126,7 @@ pub fn start() {
         if let Some(el) = document.get_element_by_id(LOADING_ID) {
             match result {
                 Ok(()) => el.remove(),
-                Err(e) => el.set_inner_html(&format!("<p>Nib failed to start: {e:?}</p><p>A browser with WebGPU or WebGL2 is required.</p>")),
+                Err(e) => el.set_inner_html(&format!("<p>Tansiq failed to start: {e:?}</p><p>A browser with WebGPU or WebGL2 is required.</p>")),
             }
         }
     });

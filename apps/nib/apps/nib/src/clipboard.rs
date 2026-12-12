@@ -218,7 +218,7 @@ fn decoded_picture(clipboard: &mut arboard::Clipboard) -> Option<ClipboardPictur
         Err(arboard::Error::ConversionFailure) => Some(
             platform::encoded_picture()
                 .map(ClipboardPicture::Encoded)
-                .unwrap_or_else(|| ClipboardPicture::Unreadable("Nib can't decode its format".into())),
+                .unwrap_or_else(|| ClipboardPicture::Unreadable("Tansiq can't decode its format".into())),
         ),
         Err(e) => {
             log::warn!("clipboard picture: {e}");

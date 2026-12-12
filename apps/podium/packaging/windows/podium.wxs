@@ -3,12 +3,12 @@
   <?ifndef HasCraftFontLicences ?>
   <?define HasCraftFontLicences=0 ?>
   <?endif?>
-  <Package Name="Podium" Manufacturer="White Office" Version="$(var.Version)" UpgradeCode="6F9C69E7-7825-40D2-BF26-C274DA676425" Scope="perUserOrMachine" Compressed="yes" Language="1033">
-    <SummaryInformation Description="Podium presentations and slide shows" Manufacturer="White Office" />
+  <Package Name="Minbar" Manufacturer="White Office" Version="$(var.Version)" UpgradeCode="6F9C69E7-7825-40D2-BF26-C274DA676425" Scope="perUserOrMachine" Compressed="yes" Language="1033">
+    <SummaryInformation Description="Minbar presentations and slide shows" Manufacturer="White Office" />
     <?include $(sys.SOURCEFILEDIR)install-policy.wxi?>
     <!-- Same-version upgrades let successive pre-releases of one X.Y.Z replace each other
          (MSI versions are numeric, so 1.2.3-rc.1 and 1.2.3-rc.2 are both 1.2.3). -->
-    <MajorUpgrade AllowSameVersionUpgrades="yes" DowngradeErrorMessage="A newer version of Podium is already installed." />
+    <MajorUpgrade AllowSameVersionUpgrades="yes" DowngradeErrorMessage="A newer version of Minbar is already installed." />
     <MediaTemplate EmbedCab="yes" CompressionLevel="high" />
 
     <Icon Id="PodiumIcon.ico" SourceFile="$(var.IconPath)" />
@@ -24,7 +24,7 @@
     </StandardDirectory>
     <StandardDirectory Id="ProgramMenuFolder" />
 
-    <Feature Id="Main" Title="Podium" Level="1">
+    <Feature Id="Main" Title="Minbar" Level="1">
       <?if $(var.HasCraftFontLicences) = 1 ?>
       <ComponentGroupRef Id="CraftFontLicences" />
       <?endif?>
@@ -54,18 +54,18 @@
                pointing at the deleted file and lost its icon (#1114). The exe's path survives
                updates; the shortcut is not advertised, so it targets that path and its icon is the
                exe's own. The Icon above stays for ARPPRODUCTICON (Apps and features). -->
-          <Shortcut Id="StartMenuShortcut" Directory="ProgramMenuFolder" Name="Podium" Description="Podium presentations and slide shows" WorkingDirectory="INSTALLFOLDER" Advertise="no" />
+          <Shortcut Id="StartMenuShortcut" Directory="ProgramMenuFolder" Name="Minbar" Description="Minbar presentations and slide shows" WorkingDirectory="INSTALLFOLDER" Advertise="no" />
         </File>
 
         <!-- .podium: Podium's own format. -->
-        <ProgId Id="Podium.Presentation" Description="Podium Presentation" Icon="PodiumExe" IconIndex="0">
+        <ProgId Id="Podium.Presentation" Description="Minbar Presentation" Icon="PodiumExe" IconIndex="0">
           <Extension Id="podium" ContentType="application/x-podium">
             <Verb Id="open" Command="Open" TargetFile="PodiumExe" Argument="&quot;%1&quot;" />
           </Extension>
         </ProgId>
 
         <!-- "Open with" for PowerPoint formats, without becoming the default. -->
-        <RegistryValue Root="HKMU" Key="Software\Classes\Applications\podium.exe" Name="FriendlyAppName" Value="Podium" Type="string" />
+        <RegistryValue Root="HKMU" Key="Software\Classes\Applications\podium.exe" Name="FriendlyAppName" Value="Minbar" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\Applications\podium.exe\shell\open\command" Value="&quot;[#PodiumExe]&quot; &quot;%1&quot;" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\Applications\podium.exe\SupportedTypes" Name=".podium" Value="" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\Applications\podium.exe\SupportedTypes" Name=".pptx" Value="" Type="string" />

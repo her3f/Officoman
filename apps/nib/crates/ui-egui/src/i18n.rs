@@ -352,6 +352,35 @@ pub fn current() -> Lang {
     CURRENT.get()
 }
 
+/// The public product name in the given language.
+pub fn product_name(lang: Lang) -> &'static str {
+    if lang.code() == "ar" { "تنسيق" } else { "Tansiq" }
+}
+
+/// Reuse the existing translation keys when updating a label that names the app.
+pub(crate) fn branded(source: &str) -> String {
+    let lang = current();
+    if source == "Nib" {
+        return product_name(lang).to_owned();
+    }
+    let label = tr(lang, source);
+    let upstream_key = source.replace("Nib", "WordCraft");
+    let label = if label == source && has(lang, &upstream_key) { tr(lang, &upstream_key) } else { label };
+    if lang.code() == "ar" && (label == source || label == upstream_key) {
+        match source {
+            "About Nib" => return "حول تنسيق".to_owned(),
+            "Browse in Nib…" => return "استعراض في تنسيق…".to_owned(),
+            "Show the Start screen when Nib starts" => return "إظهار شاشة البدء عند تشغيل تنسيق".to_owned(),
+            "Make Nib the default for Word documents…" => return "جعل تنسيق التطبيق الافتراضي لمستندات وورد…".to_owned(),
+            _ => {}
+        }
+    }
+    let name = product_name(lang);
+    ["Nib", "WordCraft", "Wordcraft", "نيب", "وورد كرافت", "ووردكرافت"]
+        .into_iter()
+        .fold(label.to_owned(), |label, old| if label.contains(old) { label.replace(old, name) } else { label })
+}
+
 /// The contextual tab has an existing saved/control-channel identity. Keep it separate from
 /// the source text displayed to users, so saved layouts and ui.tab calls keep working.
 fn display_source(source: &str) -> &str {

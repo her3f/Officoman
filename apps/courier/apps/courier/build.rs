@@ -16,9 +16,9 @@ fn main() {
     }
     let mut res = winresource::WindowsResource::new();
     res.set_icon("../../assets/app-icon/courier.ico")
-        .set("ProductName", "Courier")
-        .set("FileDescription", "Courier mail and calendar")
-        .set("CompanyName", "Courier contributors")
+        .set("ProductName", "Barid")
+        .set("FileDescription", "Barid mail and calendar")
+        .set("CompanyName", "White Office")
         .set("LegalCopyright", "Copyright (c) the Courier authors. MIT OR Apache-2.0.")
         .set("OriginalFilename", "courier.exe")
         .set("InternalName", "courier");

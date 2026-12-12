@@ -489,7 +489,7 @@ fn app_icon() -> Option<egui::IconData> {
 }
 
 const USAGE: &str = "\
-nib — the Nib desktop app
+nib — the Tansiq desktop app
 
 USAGE:
   nib [--sample] [--control PORT] [FILE…]
@@ -637,16 +637,19 @@ fn main() -> eframe::Result {
     if let Some(logger) = logger {
         match log_dir().filter(|_| prefs_enabled()) {
             Some(dir) => match logger.attach_dir(&dir) {
-                Ok(path) => log::info!("Nib {} ({}), log file {}", env!("CARGO_PKG_VERSION"), build_sha(), path.display()),
+                Ok(path) => log::info!("Tansiq {} ({}), log file {}", env!("CARGO_PKG_VERSION"), build_sha(), path.display()),
                 // Standard error only by now (`attach_dir` gave up on the file); unlike `eprintln!`, never panics.
                 Err(e) => log::warn!("no log file: {e}"),
             },
             None => logger.no_file(),
         }
     }
+    let saved = saved_ui();
+    let language = saved.as_ref().map_or_else(nib_ui_egui::i18n::system_lang, |ui| nib_ui_egui::i18n::Lang::from_pref(&ui.language));
+    let display_name = nib_ui_egui::i18n::product_name(language);
     let mut options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
-            .with_title("Nib")
+            .with_title(display_name)
             .with_app_id("io.github.her3f.nib")
             .with_inner_size([1440.0, 920.0])
             .with_min_inner_size(nib_ui_egui::window_geometry::MIN_SIZE)
@@ -671,7 +674,6 @@ fn main() -> eframe::Result {
     load_user_fonts();
     // Windows opened for further documents start like the first one, before its saved place.
     let window_builder = options.viewport.clone();
-    let saved = saved_ui();
     let restored = saved.as_ref().and_then(|ui| ui.window?.sanitized());
     if let Some(window) = restored {
         options.viewport = window.apply(options.viewport);
@@ -701,7 +703,7 @@ fn main() -> eframe::Result {
     #[cfg(target_os = "macos")]
     let apple_events = &apple_events;
     eframe::run_native(
-        "Nib",
+        display_name,
         options,
         Box::new(move |cc| {
             // The system region picks the new document's paper, the units and the decimal

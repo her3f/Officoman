@@ -67,7 +67,7 @@ New-Item -ItemType Directory -Force -Path $Dist | Out-Null
 if (-not $env:SHEAF_BUILD_SHA) { $env:SHEAF_BUILD_SHA = (git -C $Root rev-parse HEAD 2>$null) }
 if (-not $env:SHEAF_BUILD_DATE) { $env:SHEAF_BUILD_DATE = (Get-Date).ToUniversalTime().ToString('yyyy-MM-dd') }
 
-Write-Output "Sheaf $Version for Windows $Arch ($Target)"
+Write-Output "Masfufa $Version for Windows $Arch ($Target)"
 
 if (-not $SkipBuild) {
   # Static CRT: no VC++ redistributable needed. Scoped to the target so host build scripts and

@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/app-icon/hicolor/128x128/apps/io.github.her3f.tally.png" width="88" height="88" alt="Tally">
+  <img src="assets/app-icon/hicolor/128x128/apps/io.github.her3f.tally.png" width="88" height="88" alt="Khanat">
 </p>
 
-<h1 align="center">Tally</h1>
+<h1 align="center">Khanat · <span lang="ar" dir="rtl">خانات</span></h1>
 
 <p align="center"><b>Numbers that keep up with you.</b></p>
 

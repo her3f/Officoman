@@ -1,12 +1,12 @@
-Sheaf portable mode
+Masfufa portable mode
 
-While this file sits next to sheaf.exe, Sheaf keeps its settings, log files, crash-recovery
+While this file sits next to sheaf.exe, Masfufa keeps its settings, log files, crash-recovery
 autosaves and new digital IDs in the SheafData folder beside it, and writes nothing to
-%APPDATA% or %LOCALAPPDATA%. Copy the whole folder to move Sheaf with its settings.
+%APPDATA% or %LOCALAPPDATA%. Copy the whole folder to move Masfufa with its settings.
 
 Delete this file to use the normal per-user folders (%APPDATA%\Sheaf and
 %LOCALAPPDATA%\Sheaf) instead. If SheafData can't be written (for example on a read-only
-drive), Sheaf says so and uses the per-user folders instead.
+drive), Masfufa says so and uses the per-user folders instead.
 
 Opening PDF files with this copy
 
@@ -23,12 +23,12 @@ stick. To offer it in Settings > Apps > Default apps, open PowerShell in this fo
   Set-Item -Path "$c\Sheaf.Portable" -Value "PDF Document"
   Set-Item -Path "$c\Sheaf.Portable\shell\open\command" -Value "`"$exe`" `"%1`""
   New-ItemProperty -Path "$c\.pdf\OpenWithProgids" -Name Sheaf.Portable -Value "" -PropertyType String -Force | Out-Null
-  New-ItemProperty -Path $cap -Name ApplicationName -Value "Sheaf (portable)" -PropertyType String -Force | Out-Null
+  New-ItemProperty -Path $cap -Name ApplicationName -Value "Masfufa (portable)" -PropertyType String -Force | Out-Null
   New-ItemProperty -Path $cap -Name ApplicationDescription -Value " PDF workbench" -PropertyType String -Force | Out-Null
   New-ItemProperty -Path "$cap\FileAssociations" -Name .pdf -Value Sheaf.Portable -PropertyType String -Force | Out-Null
   New-ItemProperty -Path "HKCU:\Software\RegisteredApplications" -Name "Sheaf (portable)" -Value "Software\Sheaf.Portable\Capabilities" -PropertyType String -Force | Out-Null
 
-Then open Settings > Apps > Default apps, search for .pdf (or for Sheaf) and choose it. This
+Then open Settings > Apps > Default apps, search for .pdf (or for Masfufa) and choose it. This
 changes only your own user's settings (HKEY_CURRENT_USER), and it doesn't change the default app by
 itself. If you move or rename this folder, run it again from the new place.
 

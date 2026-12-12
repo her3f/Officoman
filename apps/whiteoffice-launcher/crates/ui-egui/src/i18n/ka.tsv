@@ -15,7 +15,7 @@
 # Coverage: the whole interface — every menu string and tl! literal (complete_menus = true).
 # Left in English on purpose: product name "White Office Launcher" (and its "Launcher" tag), suite
 # name "Craft App Suite", app names (PhotoCraft, LightCraft, FilmCraft, DesignCraft, VectorCraft,
-# Sheaf, EffectCraft, Nib, Podium, Tally, CADCraft, SoundCraft, FigCraft), "GitHub",
+# Masfufa, EffectCraft, Tansiq, Minbar, Khanat, CADCraft, SoundCraft, FigCraft), "GitHub",
 # "Discord". Georgian case endings attach to them with a hyphen (GitHub-ზე, White Office-ის).
 # Shortcut keys keep their key-cap names (Shift, Alt, Ctrl, Cmd, Esc).
 # Trailing "…" (U+2026) must be preserved. Placeholders {name}, {n}, {version}, {count}, {v},
@@ -211,7 +211,7 @@ cadcraft	Computer-aided design and drafting	დაპროექტება �
 soundcraft	Recording, editing and mixing audio	აუდიოს ჩაწერა, რედაქტირება და მიქსირება
 figcraft	Interface design and prototyping	ინტერფეისის დიზაინი და პროტოტიპირება
 solidcraft	Parametric 3D CAD	პარამეტრული 3D დაპროექტება
-mailcraft	Mail, calendar and contacts	ფოსტა, კალენდარი და კონტაქტები
+courier	Mail	ფოსტა
 
 # Contextual: month abbreviations for date rendering
 month	Jan	იან

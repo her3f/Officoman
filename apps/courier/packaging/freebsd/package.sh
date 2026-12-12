@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build and package Courier for FreeBSD:
+# Build and package Barid for FreeBSD:
 #
 #   $DIST/courier-<version>-freebsd-<arch>.tar.gz   bin/ (courier, courier-cli) and share/
 #                                                      (desktop entry, metainfo, icons, docs)
@@ -31,7 +31,7 @@ case "$ARCH" in
 esac
 BASENAME="courier-$VERSION-freebsd-$ARCH"
 
-echo "==> Courier $VERSION for FreeBSD $ARCH"
+echo "==> Barid $VERSION for FreeBSD $ARCH"
 
 if [[ $SKIP_BUILD == 0 ]]; then
   (cd "$ROOT" && cargo build --release --locked -p courier -p courier-cli)

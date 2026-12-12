@@ -144,7 +144,7 @@ impl DataWipe for Wipe {
             logger.no_file();
         }
         let report = erase(&self.roots, mailbox);
-        log::info!("Courier's data was removed from this computer ({} entries, {} problems)", report.removed, report.failed.len());
+        log::info!("Barid's data was removed from this computer ({} entries, {} problems)", report.removed, report.failed.len());
         report
     }
 }

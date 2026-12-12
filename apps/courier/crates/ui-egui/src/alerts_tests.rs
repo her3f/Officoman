@@ -327,24 +327,24 @@ fn why_alerts_cant_be_shown_is_one_heading_and_a_reason() {
         (
             Lang::English,
             [
-                "Desktop alerts can't be shown: this copy of Courier wasn't installed with its installer (.msi), so Windows doesn't know it.",
-                "Desktop alerts can't be shown: this copy doesn't run from the Courier app.",
+                "Desktop alerts can't be shown: this copy of Barid wasn't installed with its installer (.msi), so Windows doesn't know it.",
+                "Desktop alerts can't be shown: this copy doesn't run from the Barid app.",
                 "Desktop alerts can't be shown: no notification service answers on this desktop.",
             ],
         ),
         (
             Lang::German,
             [
-                "Desktopbenachrichtigungen können nicht angezeigt werden: Diese Kopie von Courier wurde nicht mit ihrem Installationsprogramm (.msi) installiert, daher kennt Windows sie nicht.",
-                "Desktopbenachrichtigungen können nicht angezeigt werden: Diese Kopie läuft nicht aus der Courier-App.",
+                "Desktopbenachrichtigungen können nicht angezeigt werden: Diese Kopie von Barid wurde nicht mit ihrem Installationsprogramm (.msi) installiert, daher kennt Windows sie nicht.",
+                "Desktopbenachrichtigungen können nicht angezeigt werden: Diese Kopie läuft nicht aus der Barid-App.",
                 "Desktopbenachrichtigungen können nicht angezeigt werden: Auf diesem Desktop antwortet kein Benachrichtigungsdienst.",
             ],
         ),
         (
             Lang::French,
             [
-                "Impossible d'afficher les alertes sur le bureau\u{202f}: cette copie de Courier n'a pas été installée avec son programme d'installation (.msi), Windows ne la connaît donc pas.",
-                "Impossible d'afficher les alertes sur le bureau\u{202f}: cette copie ne s'exécute pas depuis l'application Courier.",
+                "Impossible d'afficher les alertes sur le bureau\u{202f}: cette copie de Barid n'a pas été installée avec son programme d'installation (.msi), Windows ne la connaît donc pas.",
+                "Impossible d'afficher les alertes sur le bureau\u{202f}: cette copie ne s'exécute pas depuis l'application Barid.",
                 "Impossible d'afficher les alertes sur le bureau\u{202f}: aucun service de notification ne répond sur ce bureau.",
             ],
         ),
@@ -357,7 +357,7 @@ fn why_alerts_cant_be_shown_is_one_heading_and_a_reason() {
         }
     }
     set_current(Lang::English);
-    assert_eq!(AlertTrouble::TurnedOff.notice(), "Desktop alerts are turned off for Courier in System Settings.");
+    assert_eq!(AlertTrouble::TurnedOff.notice(), "Desktop alerts are turned off for Barid in System Settings.");
 }
 
 #[test]

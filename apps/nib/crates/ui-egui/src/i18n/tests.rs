@@ -1294,6 +1294,19 @@ fn arabic_locales_and_saved_preference_work_without_changing_the_document() {
     assert_eq!(app.ui.language, "ar", "invalid preferences must keep the saved language");
 }
 
+#[test]
+fn product_name_and_branded_labels_follow_the_interface_language() {
+    set_current(Lang::EN);
+    assert_eq!(product_name(current()), "Tansiq");
+    assert_eq!(branded("About Nib"), "About Tansiq");
+    let ar = arabic_fixture("\tAbout WordCraft\tنبذة عن وورد كرافت\n");
+    set_current(ar);
+    assert_eq!(product_name(current()), "تنسيق");
+    assert_eq!(branded("About Nib"), "نبذة عن تنسيق");
+    assert_eq!(branded("Browse in Nib…"), "استعراض في تنسيق…");
+    set_current(Lang::EN);
+}
+
 /// Arabic comes back from the lookups exactly as the catalog has it, in typing order: egui's text
 /// layout orders the words of each line itself, so nothing here reverses them. Placeholders are
 /// filled in place and text for the document stays as typed.

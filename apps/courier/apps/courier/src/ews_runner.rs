@@ -77,8 +77,8 @@ impl AuthProblem {
     /// The line the run ends with. Names neither the server nor the user.
     pub(crate) fn words(self) -> &'static str {
         match self {
-            Self::NegotiateOnly => "The server only signs in with Kerberos (Negotiate), which Courier does not speak yet",
-            Self::NothingSupported => "The server offers no way of signing in that Courier speaks (NTLM or Basic)",
+            Self::NegotiateOnly => "The server only signs in with Kerberos (Negotiate), which Barid does not speak yet",
+            Self::NothingSupported => "The server offers no way of signing in that Barid speaks (NTLM or Basic)",
             Self::NtlmFailed => "The NTLM sign-in with the server could not be completed",
         }
     }

@@ -456,7 +456,7 @@ impl MailApp {
                 tl!("The test appointment is gone again. Nothing else in the calendar was read or changed.").to_string()
             } else {
                 tl!(
-                    "The test appointment (\"Courier connection check\", a year from today) could not be deleted: please delete it in the calendar. Nothing else was read or changed."
+                    "The test appointment (\"Barid connection check\", a year from today) could not be deleted: please delete it in the calendar. Nothing else was read or changed."
                 )
                 .to_string()
             });

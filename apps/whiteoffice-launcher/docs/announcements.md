@@ -26,7 +26,7 @@ expires = "2026-12-21T00:00:00Z"   # optional; hidden from then on
 [[alerts]]
 id = "security-2026-11"
 title = "Security update"
-body = "Update Sheaf to 1.4.2."
+body = "Update Masfufa to 1.4.2."
 expires = "2026-12-01T00:00:00Z"
 ```
 

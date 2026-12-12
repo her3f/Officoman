@@ -6,7 +6,7 @@
 //! into an error (for release builds).
 //!
 //! `PODIUM_BUILD_CHANNEL=nightly-v1` selects the Nightly flavor: `cfg(podium_nightly_v1)`,
-//! the deeper nightly icon, `ProductName "Podium Nightly"` and the exact prepared
+//! the deeper nightly icon, `ProductName "Minbar Nightly"` and the exact prepared
 //! `PODIUM_VERSION` as ProductVersion (the Launcher checks ProductVersion, not FileVersion).
 
 #[path = "src/build_channel.rs"]
@@ -50,8 +50,8 @@ fn main() {
     }
     let mut res = winresource::WindowsResource::new();
     res.set_icon(build_channel::windows_icon_path(nightly))
-        .set("ProductName", if nightly { "Podium Nightly" } else { "Podium" })
-        .set("FileDescription", if nightly { "Podium Nightly presentations" } else { "Podium presentations" })
+        .set("ProductName", if nightly { "Minbar Nightly" } else { "Minbar" })
+        .set("FileDescription", if nightly { "Minbar Nightly presentations" } else { "Minbar presentations" })
         .set("CompanyName", "White Office")
         .set("LegalCopyright", "Copyright (c) the Podium authors.  .")
         .set("OriginalFilename", "podium.exe")

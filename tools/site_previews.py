@@ -1,6 +1,13 @@
 """Code-native illustrative documents, not application screenshots."""
 
 def preview(slug: str) -> str:
+    if slug == "courier":
+        return '''<div class="mail-preview">
+            <div class="mail-heading"><strong>Inbox</strong><span>1 unread</span></div>
+            <div class="mail-row mail-new"><span aria-hidden="true">M</span><div><strong>Maha</strong><p>New cover design</p></div><small>Today</small></div>
+            <div class="mail-row"><span aria-hidden="true">S</span><div><strong>Salim</strong><p>Notes from our meeting</p></div><small>Today</small></div>
+            <div class="mail-row"><span aria-hidden="true">N</span><div><strong>Noor</strong><p>Next week's workshop</p></div><small>Yesterday</small></div>
+        </div>'''
     if slug == "nib":
         return '''<div class="document-preview"><span class="doc-label">FIELD NOTES / 001</span><h3>Space for<br>your next idea.</h3><p>Good work starts with a blank page.<br>Make this one yours.</p><div class="ink-lines"><i></i><i></i><i></i></div><blockquote>Less getting in the way.<br>More getting it down.</blockquote><span class="doc-page">WHITE OFFICE <span>01</span></span></div>'''
     if slug == "tally":

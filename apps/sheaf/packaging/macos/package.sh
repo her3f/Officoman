@@ -52,7 +52,7 @@ else
   warn "macOS: APPLE_ID / APPLE_PASSWORD / APPLE_TEAM_ID incomplete; signed but not notarized"
 fi
 
-echo "==> Sheaf $VERSION for macOS ($ARCH), identity: $IDENTITY, notarize: $NOTARIZE"
+echo "==> Masfufa $VERSION for macOS ($ARCH), identity: $IDENTITY, notarize: $NOTARIZE"
 
 # ---- build -------------------------------------------------------------------------------------
 if [[ "$SKIP_BUILD" = 0 ]]; then
@@ -118,6 +118,8 @@ mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 # Executable and icon carry the display name (CFBundleExecutable / CFBundleIconFile).
 cp "$WORK/bin/sheaf" "$APP/Contents/MacOS/Sheaf"
 cp "$ROOT/assets/app-icon/sheaf.icns" "$APP/Contents/Resources/Sheaf.icns"
+mkdir -p "$APP/Contents/Resources/ar.lproj"
+cp "$HERE/ar.lproj/InfoPlist.strings" "$APP/Contents/Resources/ar.lproj/"
 # Required embedded-font notices are independent of optional font inputs.
 cp "$ROOT/NOTICE" "$APP/Contents/Resources/NOTICE"
 # The standard About panel (Sheaf menu > About Sheaf) shows Credits.rtf under the version:

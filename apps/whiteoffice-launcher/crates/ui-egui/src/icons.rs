@@ -44,8 +44,7 @@ fn desaturate(pixels: &mut [u8]) {
     }
 }
 
-/// The White Office wordmark, as supplied: dark ink for light backgrounds, white for dark ones.
-/// An White Office trademark, not covered by the MIT/Apache license (`docs/brand/LICENSE-brand.txt`).
+/// The outlined White Office wordmark uses white lettering on dark backgrounds.
 pub fn whiteoffice_logo(dark_background: bool) -> ImageSource<'static> {
     if dark_background {
         egui::include_image!("../../../docs/brand/whiteoffice-logo-white.svg")
@@ -54,8 +53,8 @@ pub fn whiteoffice_logo(dark_background: bool) -> ImageSource<'static> {
     }
 }
 
-/// The White Office wordmark's width / height (its SVG view box: 1038.05 × 108).
-pub const WHITEOFFICE_LOGO_ASPECT: f32 = 1038.05 / 108.0;
+/// Both wordmark variants share a 270 by 72 SVG view box.
+pub const WHITEOFFICE_LOGO_ASPECT: f32 = 270.0 / 72.0;
 
 /// A social service's logo (Simple Icons, white, for tinting), by its name in `catalog::SOCIAL`.
 pub fn social(service: &str) -> Option<ImageSource<'static>> {
@@ -82,7 +81,7 @@ pub fn bell() -> ImageSource<'static> {
     egui::include_image!("../../../assets/ui-icons/bell.svg")
 }
 
-/// The White Office "A" mark in blue, as supplied: the launcher's app icon and whiteoffice.whitebearom.com's favicon.
+/// The square White Office W for the compact header and dialog titles.
 pub fn whiteoffice_mark() -> ImageSource<'static> {
     egui::include_image!("../../../docs/brand/whiteoffice-mark.svg")
 }

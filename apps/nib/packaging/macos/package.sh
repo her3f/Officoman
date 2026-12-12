@@ -115,9 +115,14 @@ notarize() {
 # ---- Nib.app ----------------------------------------------------------------------------
 echo "==> assembling $APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
-# Executable and icon carry the display name (CFBundleExecutable / CFBundleIconFile).
+# Keep the existing executable and icon file names (CFBundleExecutable / CFBundleIconFile).
 cp "$WORK/bin/nib" "$APP/Contents/MacOS/Nib"
 cp "$ROOT/assets/app-icon/nib.icns" "$APP/Contents/Resources/Nib.icns"
+mkdir -p "$APP/Contents/Resources/ar.lproj"
+cat >"$APP/Contents/Resources/ar.lproj/InfoPlist.strings" <<'EOF'
+"CFBundleDisplayName" = "تنسيق";
+"CFBundleName" = "تنسيق";
+EOF
 # Licences of the embedded craft-fonts fonts (only when built with CRAFT_FONTS_DIR).
 copy_docs "$APP/Contents/Resources"
 sed -e "s/@VERSION@/$VERSION/g" -e "s/@SHORT_VERSION@/$SHORT_VERSION/g" \

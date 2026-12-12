@@ -12,8 +12,8 @@ pub const COMPILED: BuildFlavor = if cfg!(podium_nightly_v1) { BuildFlavor::Nigh
 
 pub fn require_profile(flavor: BuildFlavor, profile: &Profile) -> Result<(), String> {
     match (flavor, profile.is_nightly()) {
-        (BuildFlavor::NightlyV1, false) => Err("Open Podium Nightly from White Office Launcher".into()),
-        (BuildFlavor::Stable, true) => Err("This is a stable Podium build; nightly-v1 requires the nightly build".into()),
+        (BuildFlavor::NightlyV1, false) => Err("Open Minbar Nightly from White Office Launcher".into()),
+        (BuildFlavor::Stable, true) => Err("This is a stable Minbar build; nightly-v1 requires the nightly build".into()),
         _ => Ok(()),
     }
 }

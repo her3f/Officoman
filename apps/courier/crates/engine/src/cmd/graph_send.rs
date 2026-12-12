@@ -245,12 +245,12 @@ fn sent_as_draft(mb: &Mailbox, account: Id, id: Id) -> Option<Id> {
 }
 
 /// What a message held for having been handed to a server without an answer coming back says.
-pub const MAY_HAVE_GONE: &str = "It may have been sent: it was handed to the server, and the answer never came back (another mailbox was opened, or Courier stopped). Look in Sent Items before you send it again.";
+pub const MAY_HAVE_GONE: &str = "It may have been sent: it was handed to the server, and the answer never came back (another mailbox was opened, or Barid stopped). Look in Sent Items before you send it again.";
 
 /// The same for a JMAP account, whose copy is in Sent (or Drafts) marked as a draft whether or not
 /// it went (RFC 8621 §7.5: the submission takes the mark off, and may go without the mark coming
 /// off).
-pub const MAY_HAVE_GONE_JMAP: &str = "It may have been sent: it was handed to the server, and the answer never came back (another mailbox was opened, or Courier stopped). Its copy is in Sent, or in Drafts where the account has no Sent folder: if the copy is no longer marked as a draft, it went; if it still is, it may have gone too. Ask a recipient before you send it again.";
+pub const MAY_HAVE_GONE_JMAP: &str = "It may have been sent: it was handed to the server, and the answer never came back (another mailbox was opened, or Barid stopped). Its copy is in Sent, or in Drafts where the account has no Sent folder: if the copy is no longer marked as a draft, it went; if it still is, it may have gone too. Ask a recipient before you send it again.";
 
 /// Mark the messages `ids` of `account`'s Outbox as being sent (AU3-26), before the run that
 /// sends them is handed to the host. Whether any mark is new (the mailbox is to be saved before
@@ -341,8 +341,8 @@ pub fn hold_lost(mb: &mut Mailbox, account: Id, ids: &[Id], server: &str, lang: 
 fn hold_reason(code: &str) -> Option<&'static str> {
     match code {
         "declined" => Some("sending from shared mailboxes wasn't allowed on Microsoft's page"),
-        "approval" => Some("your organisation's administrator has to approve Courier sending from shared mailboxes first"),
-        "organisation" => Some("your organisation doesn't let Courier send from shared mailboxes"),
+        "approval" => Some("your organisation's administrator has to approve Barid sending from shared mailboxes first"),
+        "organisation" => Some("your organisation doesn't let Barid send from shared mailboxes"),
         _ => None,
     }
 }

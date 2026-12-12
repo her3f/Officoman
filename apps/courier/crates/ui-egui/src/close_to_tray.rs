@@ -42,9 +42,9 @@ pub(crate) fn show(ctx: &Context, app: &mut MailApp) {
     let mut cancel = false;
     let modal = egui::Modal::new(pending()).show(ctx, |ui| {
         ui.set_max_width(420.0);
-        ui.heading(tl!("Courier will keep running"));
+        ui.heading(tl!("Barid will keep running"));
         ui.label(tl!(
-            "Mail and reminders will keep running. To bring the window back, click Courier's system tray icon and choose Show Courier. On Windows, the icon may be under the arrow for hidden icons beside the clock. On macOS, use the menu-bar icon or click Courier in the Dock. Choose Quit Courier from the icon's menu to exit."
+            "Mail and reminders will keep running. To bring the window back, click Barid's system tray icon and choose Show Barid. On Windows, the icon may be under the arrow for hidden icons beside the clock. On macOS, use the menu-bar icon or click Barid in the Dock. Choose Quit Barid from the icon's menu to exit."
         ));
         ui.add_space(8.0);
         ui.horizontal(|ui| {

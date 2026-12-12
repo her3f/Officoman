@@ -26,8 +26,8 @@ fn main() {
         println!("cargo:rustc-link-arg-bins=delayimp.lib");
     }
     let mut res = winresource::WindowsResource::new();
-    res.set("ProductName", "Sheaf")
-        .set("FileDescription", "Sheaf command-line tool")
+    res.set("ProductName", "Masfufa")
+        .set("FileDescription", "Masfufa command-line tool")
         .set("LegalCopyright", "Copyright (c) the Sheaf contributors.  .")
         .set("OriginalFilename", "sheaf-cli.exe")
         .set("InternalName", "sheaf-cli");

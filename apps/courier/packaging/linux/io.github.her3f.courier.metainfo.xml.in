@@ -5,15 +5,18 @@
   <id>io.github.her3f.courier</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT OR Apache-2.0</project_license>
-  <name>Courier</name>
+  <name>Barid</name>
+  <name xml:lang="ar">بريد</name>
   <summary>Read and write mail, keep a calendar, contacts and tasks</summary>
+  <summary xml:lang="ar">اقرأ الرسائل واكتبها ونظّم التقويم وجهات الاتصال والمهام</summary>
   <developer id="io.github.her3f">
-    <name>Courier contributors</name>
+    <name>White Office</name>
   </developer>
   <description>
     <p>
-      Courier is a fast, open-source mail program with a familiar ribbon: mail with folders, rules, flags and categories, a calendar with recurring events, contacts and tasks. It talks to IMAP and SMTP servers, reads and writes .eml, .mbox, .ics and .vcf files, and can be driven by AI agents over MCP.
+      Barid combines email, a calendar, contacts and tasks. Organize messages with folders, rules, flags and categories, and schedule recurring events. Barid connects to IMAP and SMTP servers, reads and writes .eml, .mbox, .ics and .vcf files, and supports MCP.
     </p>
+    <p xml:lang="ar">يجمع تطبيق بريد الرسائل والتقويم وجهات الاتصال والمهام في مكان واحد. نظّم رسائلك بالمجلدات والقواعد والعلامات والفئات، وجدول المواعيد المتكرّرة. يدعم التطبيق بروتوكولات IMAP وSMTP وMCP وقراءة ملفات .eml و.mbox و.ics و.vcf وكتابتها.</p>
   </description>
   <launchable type="desktop-id">io.github.her3f.courier.desktop</launchable>
   <icon type="stock">io.github.her3f.courier</icon>
@@ -24,23 +27,26 @@
   <url type="contact">https://github.com/her3f/officoman/issues</url>
   <categories>
     <category>Office</category>
-    <category>WordProcessor</category>
+    <category>Email</category>
+    <category>Calendar</category>
+    <category>ContactManagement</category>
   </categories>
   <keywords>
     <keyword>mail</keyword>
     <keyword>calendar</keyword>
     <keyword>contacts</keyword>
-    <keyword>writer</keyword>
+    <keyword>tasks</keyword>
   </keywords>
   <screenshots>
     <screenshot type="default">
-      <caption>The Open Studio Handbook sample with the Navigation pane</caption>
-      <image>https://raw.githubusercontent.com/her3f/courier/main/docs/images/mail-dark.png</image>
+      <caption>Mail in dark mode</caption>
+      <caption xml:lang="ar">البريد الإلكتروني في الوضع الداكن</caption>
+      <image>https://raw.githubusercontent.com/her3f/Officoman/main/apps/courier/docs/images/mail-dark.png</image>
     </screenshot>
   </screenshots>
   <branding>
-    <color type="primary" scheme_preference="light">#b9c7f5</color>
-    <color type="primary" scheme_preference="dark">#2b47b5</color>
+    <color type="primary" scheme_preference="light">#B03E58</color>
+    <color type="primary" scheme_preference="dark">#E2778E</color>
   </branding>
   <requires>
     <display_length compare="ge">760</display_length>

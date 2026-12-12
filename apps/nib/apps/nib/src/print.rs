@@ -91,7 +91,7 @@ pub fn submit() -> Submit {
                 grayscale: settings.grayscale,
                 grey_pages: false,
                 scaling: craft_print::Scaling::ShrinkToFit,
-                title: "Nib document".into(),
+                title: "Tansiq document".into(),
                 options,
                 driver_settings: None,
             };

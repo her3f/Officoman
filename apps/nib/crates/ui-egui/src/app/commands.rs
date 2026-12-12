@@ -827,7 +827,7 @@ impl WordApp {
             // MCP get an error.
             "ui.makeDefaultApp" => {
                 return Some(Err(
-                    "making Nib the default app needs a click in File › Options › General; scripts and agents can't change system defaults".into(),
+                    "making Tansiq the default app needs a click in File › Options › General; scripts and agents can't change system defaults".into(),
                 ));
             }
             "ui.discord" => {
@@ -938,20 +938,20 @@ impl WordApp {
     /// command, so nothing programmatic (control channel, MCP, macros) can change system defaults.
     pub(crate) fn make_default_app(&mut self) -> Result<Value, String> {
         let Some(hook) = self.services.make_default_app.as_ref() else {
-            return Err("Nib can't change the default apps here; use your system's settings".into());
+            return Err("Tansiq can't change the default apps here; use your system's settings".into());
         };
         match hook() {
             Ok(DefaultApp::SettingsOpened) => {
-                self.status(tl!("In Default apps, choose Nib for the document types you want it to open."));
+                self.status(crate::i18n::branded("In Default apps, choose Nib for the document types you want it to open."));
                 Ok(json!({"settingsOpened": true}))
             }
             Ok(DefaultApp::MadeDefault) => {
-                self.status(tl!("Nib is now the default app for Word documents."));
+                self.status(crate::i18n::branded("Nib is now the default app for Word documents."));
                 Ok(json!({"default": true}))
             }
             Err(e) => {
                 log::warn!("make default app: {e}");
-                let msg = i18n::fmt(tl!("Couldn't make Nib the default: {error}"), &[("error", &e)]);
+                let msg = i18n::fmt(&crate::i18n::branded("Couldn't make Nib the default: {error}"), &[("error", &e)]);
                 self.status(msg.clone());
                 Err(msg)
             }

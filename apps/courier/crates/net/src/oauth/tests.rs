@@ -451,7 +451,7 @@ fn signing_in_brings_back_the_tokens() {
     assert!(pages[0].starts_with("HTTP/1.1 404 Not Found\r\n"), "{}", pages[0]);
     let done = &pages[1];
     assert!(done.starts_with("HTTP/1.1 200 OK\r\n") && done.contains("Content-Type: text/html; charset=utf-8\r\n"), "{done}");
-    assert!(done.contains("You can close this tab and return to Courier."), "{done}");
+    assert!(done.contains("You can close this tab and return to Barid."), "{done}");
     let (head, body) = done.split_once("\r\n\r\n").unwrap();
     assert!(head.contains(&format!("Content-Length: {}\r\n", body.len())), "{head}");
     let lower = body.to_lowercase();
@@ -500,7 +500,7 @@ fn strangers_at_the_port_are_turned_away_and_the_wait_goes_on() {
     let status = |n: usize| pages[n].lines().next().unwrap_or("").to_string();
     for (n, page) in pages.iter().enumerate().take(4) {
         assert_eq!(status(n), "HTTP/1.1 400 Bad Request", "{n}");
-        assert!(page.contains("Not the sign-in Courier is waiting for"), "{n}");
+        assert!(page.contains("Not the sign-in Barid is waiting for"), "{n}");
     }
     assert_eq!(status(4), "HTTP/1.1 404 Not Found");
     assert_eq!(status(5), "HTTP/1.1 405 Method Not Allowed");
@@ -1532,7 +1532,7 @@ fn pages_are_whole_answers() {
         assert!(head.contains(&format!("\r\nContent-Length: {}\r\n", body.len())) && head.ends_with("Connection: close"), "{head}");
         assert!(head.contains("Content-Security-Policy: default-src 'none'") && head.contains("Cache-Control: no-store"), "{head}");
         assert!(body.starts_with("<!doctype html>") && body.contains(page.title) && body.contains(page.text), "{body}");
-        assert!(body.contains("Courier") && body.len() < 1_000, "{body}");
+        assert!(body.contains("Barid") && body.len() < 1_000, "{body}");
     }
 }
 
@@ -1800,7 +1800,7 @@ fn an_administrators_yes_comes_back_to_the_loopback_port() {
     let (open, browser) = browser_asking(&[&format!("GET /?admin_consent=True&tenant={DIRECTORY}&state={{state}}")]);
     assert_eq!(approval("", &open), Ok(()));
     let page = &pages(&browser, 1)[0];
-    assert!(page.starts_with("HTTP/1.1 200 OK\r\n") && page.contains("Courier is approved for your organisation"), "{page}");
+    assert!(page.starts_with("HTTP/1.1 200 OK\r\n") && page.contains("Barid is approved for your organisation"), "{page}");
     assert!(!page.contains(DIRECTORY) && !page.contains(&asked_of(&browser)["state"]));
 }
 

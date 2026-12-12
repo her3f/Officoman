@@ -18,6 +18,11 @@ impl SlideApp {
                 .collect()
         });
         self.ui_fonts.note(ctx, &typed);
+        if self.dialog.as_ref().is_some_and(|dialog| dialog.id == "about")
+            || self.backstage.as_ref().is_some_and(|page| page.page == crate::backstage::Page::About)
+        {
+            self.ui_fonts.note(ctx, crate::flavor::ARABIC_APP_NAME);
+        }
         for d in self.session.documents() {
             self.ui_fonts.note(ctx, &d.title());
         }

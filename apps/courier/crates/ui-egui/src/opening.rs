@@ -42,7 +42,7 @@ pub const STILL_OPENING: &str = "the mailbox is still opening";
 
 /// What opening (or saving to) a mailbox file that another Courier window has open is refused
 /// with (#517).
-pub const OPEN_ELSEWHERE: &str = "that mailbox is open in another Courier window; close it there first";
+pub const OPEN_ELSEWHERE: &str = "that mailbox is open in another Barid window; close it there first";
 
 /// How long opening may take before the opening screen shows (a quick open never shows it).
 pub const SHOW_AFTER_MS: f64 = 300.0;
@@ -428,15 +428,13 @@ pub(crate) fn megabytes(bytes: u64, total: u64) -> String {
 /// What was wrong with the mailbox, and Continue: whether it was pressed.
 fn problem(ui: &mut Ui, t: &Tokens, trouble: Option<&Trouble>) -> bool {
     let (heading, why, then) = match trouble {
-        Some(Trouble::Unreadable(why)) => (
-            tl!("Your mailbox couldn't be opened"),
-            tl!(why).to_string(),
-            tl!("Courier starts with an empty mailbox and leaves the file as it is."),
-        ),
+        Some(Trouble::Unreadable(why)) => {
+            (tl!("Your mailbox couldn't be opened"), tl!(why).to_string(), tl!("Barid starts with an empty mailbox and leaves the file as it is."))
+        }
         Some(Trouble::Stopped) | None => (
             tl!("Your mailbox couldn't be opened"),
-            tl!("Courier stopped reading it before it was done.").to_string(),
-            tl!("Courier starts with an empty mailbox and leaves the file as it is."),
+            tl!("Barid stopped reading it before it was done.").to_string(),
+            tl!("Barid starts with an empty mailbox and leaves the file as it is."),
         ),
         Some(Trouble::Damaged) => {
             (tl!("Part of your mailbox is damaged"), crate::damaged_mailbox_notice(), tl!("Everything else in it opens as usual."))
@@ -562,7 +560,7 @@ pub(crate) fn poll_ahead(app: &mut MailApp, ctx: &egui::Context) {
             return;
         }
         Ok(read) => read,
-        Err(TryRecvError::Disconnected) => Err(tl!("Courier stopped reading it before it was done.").to_string()),
+        Err(TryRecvError::Disconnected) => Err(tl!("Barid stopped reading it before it was done.").to_string()),
     };
     let Some(ahead) = app.reading_ahead.take() else { return };
     match read {

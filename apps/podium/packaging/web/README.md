@@ -1,4 +1,4 @@
-# Hosting Podium for the web
+# Hosting Minbar for the web
 
 `podium-web-<version>.zip` (from the GitHub release, or `packaging/web/package.sh`) holds a
 static site in `podium-web-<version>/`:
@@ -31,7 +31,7 @@ hash, so they can be cached forever. Only `index.html` needs revalidation.
   `.js` files, and `no-cache` on `index.html`.
 - **HTTPS:** WebGPU (and the clipboard) only work in a secure context, which means `https://`
   or `http://localhost`. Over plain HTTP elsewhere, the app falls back to WebGL2.
-- **No special isolation headers:** Podium doesn't use `SharedArrayBuffer`, so it doesn't
+- **No special isolation headers:** Minbar doesn't use `SharedArrayBuffer`, so it doesn't
   need `Cross-Origin-Opener-Policy` or `Cross-Origin-Embedder-Policy`. If your site already sends
   COEP `require-corp`, also send `Cross-Origin-Resource-Policy: same-origin` (or `cross-origin`
   when the files live on a CDN) on the app's files.
@@ -55,7 +55,7 @@ Local test: `python3 -m http.server 8765` inside the folder, then open http://lo
 ```html
 <iframe
   src="https://example.com/podium/"
-  title="Podium presentations"
+  title="Minbar presentations"
   style="width: 100%; height: 720px; border: 0;"
   allow="fullscreen; clipboard-read; clipboard-write"
   allowfullscreen>
@@ -76,10 +76,10 @@ Local test: `python3 -m http.server 8765` inside the folder, then open http://lo
 
 ## Opening and saving through the page (`?host=parent`)
 
-A page that keeps the files itself (a Nextcloud app, a file server) can frame Podium with
+A page that keeps the files itself (a Nextcloud app, a file server) can frame Minbar with
 `?host=parent` on the iframe `src`, hand it a presentation and take back what it saves, instead of
 the user downloading. Tally, Nib and Sheaf have the same bridge with their own prefix.
-The page and Podium must be on the **same origin**: Podium only hears and answers its parent
+The page and Minbar must be on the **same origin**: Minbar only hears and answers its parent
 window on its own origin, and without one it downloads as usual.
 
 Messages are plain objects with a `type`:
@@ -88,14 +88,14 @@ Messages are plain objects with a `type`:
 |---|---|---|
 | `podium:ready` | to the page | `version`, `appVersion`. The app runs and listens: send the file now. |
 | `podium:open` | from the page | `name` (a bare file name, such as `Talk.pptx`), `bytes` (`ArrayBuffer` or `Uint8Array`). Opens like File › Open: a presentation (.pptx, .potx, .ppsx, .podium) has that name as its file; an outline (.txt, .md, .rtf), a file sent without a name and a damaged file open untitled. |
-| `podium:save` | to the page | `name`, `saveAs`, `bytes` (a transferred `ArrayBuffer`), for every file Podium would otherwise download. The page stores it. |
+| `podium:save` | to the page | `name`, `saveAs`, `bytes` (a transferred `ArrayBuffer`), for every file Minbar would otherwise download. The page stores it. |
 | `podium:dirty` | to the page | `dirty`, whenever unsaved changes appear or go away. |
 | `podium:failed` | to the page | `error`, when the app couldn't start (no WebGPU or WebGL2) or refused a file of 2 GiB or larger. |
 
 `saveAs` says whether the file becomes the presentation's file, as on the desktop:
 
 - **Save** sends the file the page sent, under its own name and format (`Talk.pptx` comes back
-  as `Talk.pptx`), with `saveAs: false`. Podium keeps only the part after the last `/`, so
+  as `Talk.pptx`), with `saveAs: false`. Minbar keeps only the part after the last `/`, so
   `docs/Talk.pptx` also comes back as `Talk.pptx`. A presentation that has no file the page sent
   (a new one, an outline, a file sent without a name, a file the user dropped, a repaired copy of
   a damaged file) is a new file with `saveAs: true`: Ctrl+S names it `<title>.podium` as Save
@@ -109,12 +109,12 @@ Messages are plain objects with a `type`:
 already hold (`Talk.pdf`, or `Talk.pptx` exported from a presentation that is now
 `Talk.podium`). Replace a file without asking only when the name is the one the page sent, or
 the name of the last `saveAs: true` file it stored for this presentation; ask for anything else.
-Podium doesn't learn the name the page finally stores a Save As under, so a page that renames
+Minbar doesn't learn the name the page finally stores a Save As under, so a page that renames
 on a conflict should map later Saves of the old name itself.
 
-In host mode Podium starts with an empty presentation instead of the sample, and the first
+In host mode Minbar starts with an empty presentation instead of the sample, and the first
 presentation the page sends takes its place unless the user has changed it; later ones open
-beside it. The page guards leaving itself (Podium adds no guard of its own), and
+beside it. The page guards leaving itself (Minbar adds no guard of its own), and
 `&author=Name` signs the user's comments.
 
 ```html
@@ -134,11 +134,11 @@ beside it. The page guards leaving itself (Podium adds no guard of its own), and
 </script>
 ```
 
-The messages and both transports are the shared contract of [`craft-web-host`](https://github.com/storytold/craft-libs/tree/main/crates/web-host) (storytold/craft-libs#420), the same for every Craft app: its README lists every message, including `saved`, with the compatibility notes. In `podium:ready`, `version` is the contract's (`"1"`) and `appVersion` is this app's release. Podium reads bytes, so a host sends `bytes`, not a `File`.
+The messages and both transports are the shared contract of [`craft-web-host`](https://github.com/storytold/craft-libs/tree/main/crates/web-host) (storytold/craft-libs#420), the same for every Craft app: its README lists every message, including `saved`, with the compatibility notes. In `podium:ready`, `version` is the contract's (`"1"`) and `appVersion` is this app's release. Minbar reads bytes, so a host sends `bytes`, not a `File`.
 
 ### Driving it from the page (`window.podium`)
 
-Every Podium web build puts `window.podium` on the page, from [`craft-web-api`](https://github.com/storytold/craft-libs/tree/main/crates/web-api) (storytold/craft-libs#413), the same shape in every Craft app. `podium.request(method, params)` calls any method of the control channel the desktop app serves (`docs/control-protocol.md`), and `execute(command, params)`, `commands()`, `docInspect(params)`, `uiInspect(params)` and `screenshot(params)` are shortcuts for the common ones. Each returns a Promise that resolves with the method's result and rejects with an `Error`; a call the app does not answer within 30 seconds rejects.
+Every Minbar web build puts `window.podium` on the page, from [`craft-web-api`](https://github.com/storytold/craft-libs/tree/main/crates/web-api) (storytold/craft-libs#413), the same shape in every Craft app. `podium.request(method, params)` calls any method of the control channel the desktop app serves (`docs/control-protocol.md`), and `execute(command, params)`, `commands()`, `docInspect(params)`, `uiInspect(params)` and `screenshot(params)` are shortcuts for the common ones. Each returns a Promise that resolves with the method's result and rejects with an `Error`; a call the app does not answer within 30 seconds rejects.
 
 ```js
 const deck = await podium.docInspect();                 // a summary of the open presentation
@@ -150,7 +150,7 @@ The API is there in every mode, with or without a host. Opening a file, handing 
 
 ## Renderer selection and fallback flags
 
-Podium renders with wgpu. It uses **WebGPU** when the browser has it and falls back to
+Minbar renders with wgpu. It uses **WebGPU** when the browser has it and falls back to
 **WebGL2** on its own. URL query flags override this, and they work on the iframe `src` too:
 
 | Flag | Effect |

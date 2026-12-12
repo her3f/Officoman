@@ -116,15 +116,15 @@ pub(crate) fn tick(app: &mut WordApp) {
 }
 
 /// How to install a downloaded font on this system, after the files are unpacked.
-fn system_install_steps() -> &'static str {
+fn system_install_steps() -> String {
     if cfg!(target_arch = "wasm32") {
-        ""
+        String::new()
     } else if cfg!(target_os = "windows") {
-        tl!("Or install it for every app: select the font files, right-click and choose Install, then restart Nib.")
+        crate::i18n::branded("Or install it for every app: select the font files, right-click and choose Install, then restart Nib.")
     } else if cfg!(target_os = "macos") {
-        tl!("Or install it for every app: double-click each font file and choose Install in Font Book, then restart Nib.")
+        crate::i18n::branded("Or install it for every app: double-click each font file and choose Install in Font Book, then restart Nib.")
     } else {
-        tl!("Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart Nib.")
+        crate::i18n::branded("Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart Nib.")
     }
 }
 
@@ -264,7 +264,7 @@ pub(crate) fn body(app: &mut WordApp, ui: &mut egui::Ui, fonts: &[Row], dont_sho
         let terms = tl!("Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.");
         ui.label(egui::RichText::new(terms).small().color(t.text_dim));
         ui.add_space(12.0);
-        ui.label(egui::RichText::new(tl!("Then add it to Nib")).font(semibold(14.0)));
+        ui.label(egui::RichText::new(crate::i18n::branded("Then add it to Nib")).font(semibold(14.0)));
         ui.add_space(4.0);
         ui.horizontal(|ui| {
             step_badge(ui, 1, &t);

@@ -35,8 +35,8 @@ fn main() {
     res.set_icon("../../assets/app-icon/sheaf.ico")
         .set_icon_with_id("../../assets/app-icon/sheaf-document.ico", "2")
         .set_manifest(windows_manifest::WINDOWS_MANIFEST)
-        .set("ProductName", "Sheaf")
-        .set("FileDescription", "Sheaf PDF workbench")
+        .set("ProductName", "Masfufa")
+        .set("FileDescription", "Masfufa PDF workbench")
         .set("LegalCopyright", "Copyright (c) the Sheaf contributors.  .")
         .set("OriginalFilename", "sheaf.exe")
         .set("InternalName", "sheaf");

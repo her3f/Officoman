@@ -50,6 +50,35 @@ class LocalizationTests(unittest.TestCase):
     def tearDownClass(cls):
         cls.directory.cleanup()
 
+    def test_barid_previews_show_mail_in_both_languages(self):
+        for directory, inbox in [(self.site, 'Inbox'), (self.site / 'ar', 'صندوق الوارد')]:
+            for route in ['index.html', 'apps/index.html', 'apps/courier.html']:
+                markup = (directory / route).read_text(encoding='utf-8')
+                self.assertIn('class="mail-preview"', markup, route)
+                self.assertIn(inbox, markup, route)
+                if route == 'apps/courier.html':
+                    self.assertNotIn('class="pdf-preview"', markup)
+
+    def test_app_names_follow_page_language_and_keep_package_ids(self):
+        labels = {
+            'nib': ('Tansiq', 'تنسيق'),
+            'podium': ('Minbar', 'مِنبر'),
+            'tally': ('Khanat', 'خانات'),
+            'sheaf': ('Masfufa', 'مصفوفة'),
+            'courier': ('Barid', 'بريد'),
+        }
+        for slug, (english, arabic) in labels.items():
+            with self.subTest(app=slug):
+                for directory, label in [(self.site, english), (self.site / 'ar', arabic)]:
+                    product = Page(directory / 'apps' / f'{slug}.html')
+                    icon = product.matching('link', rel='icon', type='image/png')[0]
+                    self.assertTrue(icon['href'].endswith(f'assets/icons/{slug}.png'))
+                    for route in ['index.html', 'apps/index.html', f'apps/{slug}.html', 'download.html']:
+                        page = (directory / route).read_text(encoding='utf-8')
+                        self.assertIn(label, page, route)
+                        self.assertIn(f'icons/{slug}.png', page, route)
+                self.assertIn(arabic, translate(f'Download {english} 1.2.3 windows Installer'))
+
     def test_all_pages_have_arabic_counterparts_and_reciprocal_switches(self):
         self.assertCountEqual(
             (p.relative_to(self.site).as_posix() for p in self.site.rglob('*.html')),

@@ -29,10 +29,10 @@ fn website_button_in_the_top_bar_opens_product_site() {
 #[test]
 fn home_screen_links() {
     for (label, url) in
-        [("Sheaf web page", "https://whiteoffice.whitebearom.com/apps/sheaf.html"), ("White Office website", "https://whiteoffice.whitebearom.com")]
+        [("Masfufa web page", "https://whiteoffice.whitebearom.com/apps/sheaf.html"), ("White Office website", "https://whiteoffice.whitebearom.com")]
     {
         let mut h = harness(|_| {});
-        h.get_by_label("Sheaf web page");
+        h.get_by_label("Masfufa web page");
         h.get_by_label(label).click();
         h.run_steps(2);
         assert_eq!(h.state().last_opened_url.as_deref(), Some(url), "{label}");
@@ -42,11 +42,11 @@ fn home_screen_links() {
 #[test]
 fn home_community_card_closes_for_this_run() {
     let mut h = harness(|_| {});
-    h.get_by_label("Sheaf web page");
+    h.get_by_label("Masfufa web page");
     h.get_by_label("Close").click();
     h.run_steps(2);
     assert!(h.state().community_card_closed);
-    assert!(h.query_by_label("Sheaf web page").is_none());
+    assert!(h.query_by_label("Masfufa web page").is_none());
     assert!(h.query_by_label("Join our Discord").is_none());
     // Not remembered: a fresh app shows the card again.
     assert!(!SheafApp::new().community_card_closed);

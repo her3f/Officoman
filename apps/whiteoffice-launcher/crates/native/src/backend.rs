@@ -3393,7 +3393,7 @@ mod tests {
             other => panic!("not refused: {other:?}"),
         };
         let gone = refused(downgrade_previous(app, &pinned, &tagged("0.13.0"), Some(&installed), false, None, || Ok(vec![tagged("0.13.0")])));
-        assert!(gone.contains("Podium 0.14.0 isn't published any more") && gone.contains("Nothing was changed"), "{gone}");
+        assert!(gone.contains("Minbar 0.14.0 isn't published any more") && gone.contains("Nothing was changed"), "{gone}");
         let offline = refused(downgrade_previous(app, &pinned, &tagged("0.13.0"), Some(&installed), false, None, || Err("offline".into())));
         assert!(offline.contains("(offline)") && offline.contains("nothing was changed"), "{offline}");
     }
@@ -3589,7 +3589,7 @@ mod tests {
     }
 
     /// A Nightly is never the Stable track's copy: not for an app with its own Nightly
-    /// channel, and not for one without it (Courier).
+    /// channel, and not for one without it (Barid).
     #[test]
     fn a_nightly_is_never_a_stable_track_release_for_an_app_without_a_separate_channel() {
         let app = CraftApp::by_id("courier").unwrap();
@@ -5440,7 +5440,7 @@ prerelease = true
         }
         let restarting = AtomicBool::new(false);
         let error = claim_restart(&jobs, &restarting, &Stop::default(), Duration::from_millis(300), &mut || {}).unwrap_err();
-        assert!(error.contains("Tally was still installing") && error.contains("cancel it"), "{error}");
+        assert!(error.contains("Khanat was still installing") && error.contains("cancel it"), "{error}");
         assert!(!restarting.load(Ordering::SeqCst));
         assert!(restart_blocked(vec!["Nib", "FilmCraft"]).contains("FilmCraft, Nib were still installing"));
     }

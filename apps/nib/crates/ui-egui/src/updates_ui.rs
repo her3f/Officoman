@@ -7,11 +7,14 @@ use craft_update::dialog::{CheckResultDialog, CheckResultResponse};
 #[cfg(not(target_arch = "wasm32"))]
 use craft_update::updater::{Action, Status, Updater};
 
+#[cfg(not(target_arch = "wasm32"))]
+const UPDATE_DISPLAY_APP: craft_update::app::App = craft_update::app::App { name: "Tansiq", ..crate::UPDATE_APP };
+#[cfg(not(target_arch = "wasm32"))]
+const UPDATE_DISPLAY_APP_AR: craft_update::app::App = craft_update::app::App { name: "تنسيق", ..crate::UPDATE_APP };
+
 pub(crate) struct Runtime {
     #[cfg(not(target_arch = "wasm32"))]
     updater: Updater,
-    #[cfg(not(target_arch = "wasm32"))]
-    result_dialog: CheckResultDialog,
     /// The desktop app turns the check at start on; tests and the web build leave it off.
     #[cfg(not(target_arch = "wasm32"))]
     startup_check: bool,
@@ -31,8 +34,6 @@ impl Default for Runtime {
             #[cfg(not(target_arch = "wasm32"))]
             updater: Updater::new(&crate::UPDATE_APP, env!("CARGO_PKG_VERSION")).with_translator(translate),
             #[cfg(not(target_arch = "wasm32"))]
-            result_dialog: CheckResultDialog::new(&crate::UPDATE_APP, env!("CARGO_PKG_VERSION")).with_translator(translate),
-            #[cfg(not(target_arch = "wasm32"))]
             startup_check: false,
             #[cfg(not(target_arch = "wasm32"))]
             check_requested: false,
@@ -49,7 +50,9 @@ impl Default for Runtime {
 /// passes its English text and the values of its `{name}` placeholders each time it draws.
 #[cfg(not(target_arch = "wasm32"))]
 fn translate(text: &str, args: &[(&str, &str)]) -> String {
-    crate::i18n::fmt(crate::i18n::t(text), args)
+    let name = crate::i18n::product_name(crate::i18n::current());
+    let args: Vec<_> = args.iter().map(|&(key, value)| (key, if key == "app" { name } else { value })).collect();
+    crate::i18n::fmt(crate::i18n::t(text), &args)
 }
 
 impl WordApp {
@@ -82,8 +85,7 @@ impl WordApp {
 /// for Updates shows.
 #[cfg(not(target_arch = "wasm32"))]
 fn refused_check() -> craft_update::updater::CheckSource {
-    let why = tl!("Updates are off in this window: Nib was started with another program's AppImage settings. Start Nib from its own menu entry to update it.")
-        .to_string();
+    let why = crate::i18n::branded("Updates are off in this window: Nib was started with another program's AppImage settings. Start Nib from its own menu entry to update it.");
     std::sync::Arc::new(move || Err(why.clone()))
 }
 
@@ -140,7 +142,9 @@ pub(crate) fn show(app: &mut WordApp, ctx: &egui::Context) {
             rt.manual_window_open = true;
         }
         if rt.manual_window_open {
-            match rt.result_dialog.show(ctx, rt.updater.status()) {
+            let label = if crate::i18n::current().code() == "ar" { &UPDATE_DISPLAY_APP_AR } else { &UPDATE_DISPLAY_APP };
+            let dialog = CheckResultDialog::new(label, env!("CARGO_PKG_VERSION")).with_translator(translate);
+            match dialog.show(ctx, rt.updater.status()) {
                 CheckResultResponse::None => {}
                 CheckResultResponse::Close => {
                     rt.manual_window_open = false;

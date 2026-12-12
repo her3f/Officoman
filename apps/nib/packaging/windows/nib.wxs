@@ -3,12 +3,12 @@
   <?ifndef HasCraftFontLicences ?>
   <?define HasCraftFontLicences=0 ?>
   <?endif?>
-  <Package Name="Nib" Manufacturer="White Office" Version="$(var.Version)" UpgradeCode="075497F9-E861-45D0-9C7F-A74F8C34E6BA" Scope="perUserOrMachine" Compressed="yes" Language="1033">
-    <SummaryInformation Description="Nib word processor" Manufacturer="White Office" />
+  <Package Name="Tansiq" Manufacturer="White Office" Version="$(var.Version)" UpgradeCode="075497F9-E861-45D0-9C7F-A74F8C34E6BA" Scope="perUserOrMachine" Compressed="yes" Language="1033">
+    <SummaryInformation Description="Tansiq word processor" Manufacturer="White Office" />
     <?include $(sys.SOURCEFILEDIR)install-policy.wxi?>
     <!-- Same-version upgrades let successive pre-releases of one X.Y.Z replace each other
          (MSI versions are numeric, so 1.2.3-rc.1 and 1.2.3-rc.2 are both 1.2.3). -->
-    <MajorUpgrade AllowSameVersionUpgrades="yes" DowngradeErrorMessage="A newer version of Nib is already installed." />
+    <MajorUpgrade AllowSameVersionUpgrades="yes" DowngradeErrorMessage="A newer version of Tansiq is already installed." />
     <MediaTemplate EmbedCab="yes" CompressionLevel="high" />
 
     <Icon Id="NibIcon.ico" SourceFile="$(var.IconPath)" />
@@ -23,7 +23,7 @@
          LICENSE-APACHE. The finish page offers to launch Nib (ticked by default) through
          WixShellExec (WixToolset.Util.wixext); silent installs (/qn) never show it. -->
     <WixVariable Id="WixUILicenseRtf" Value="$(var.LicenseRtf)" />
-    <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT" Value="Launch Nib" />
+    <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT" Value="Launch Tansiq" />
     <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOX" Value="1" />
     <Property Id="WixShellExecTarget" Value="[#NibExe]" />
     <CustomAction Id="LaunchNib" BinaryRef="Wix4UtilCA_$(sys.BUILDARCHSHORT)" DllEntry="WixShellExec" Impersonate="yes" Return="ignore" />
@@ -39,7 +39,7 @@
     </StandardDirectory>
     <StandardDirectory Id="ProgramMenuFolder" />
 
-    <Feature Id="Main" Title="Nib" Level="1">
+    <Feature Id="Main" Title="Tansiq" Level="1">
       <ComponentGroupRef Id="AppNotices" />
       <?if $(var.HasCraftFontLicences) = 1 ?>
       <ComponentGroupRef Id="CraftFontLicences" />
@@ -60,7 +60,7 @@
     <ComponentGroup Id="NibFiles" Directory="INSTALLFOLDER">
       <Component Id="NibApp" Guid="855DCEC6-9285-444F-9382-9654B83B34F6">
         <File Id="NibExe" Source="$(var.BinDir)\nib.exe" KeyPath="yes">
-          <Shortcut Id="StartMenuShortcut" Directory="ProgramMenuFolder" Name="Nib" Description="Nib word processor" WorkingDirectory="INSTALLFOLDER" Advertise="yes" Icon="NibIcon.ico" IconIndex="0" />
+          <Shortcut Id="StartMenuShortcut" Directory="ProgramMenuFolder" Name="Tansiq" Description="Tansiq word processor" WorkingDirectory="INSTALLFOLDER" Advertise="yes" Icon="NibIcon.ico" IconIndex="0" />
         </File>
 
         <RegistryValue Root="HKMU" Key="Software\Microsoft\Windows\CurrentVersion\App Paths\nib.exe" Value="[#NibExe]" Type="string" />
@@ -76,10 +76,10 @@
            plain text are only "Open with" candidates. Removed again on uninstall. -->
       <Component Id="NibFileTypes" Guid="EFF89E6A-F9B8-49F9-B3AE-E243347484B4">
         <RegistryValue Root="HKMU" Key="Software\RegisteredApplications" Name="Nib" Value="Software\Nib\Capabilities" Type="string" KeyPath="yes" />
-        <RegistryValue Root="HKMU" Key="Software\Nib\Capabilities" Name="ApplicationName" Value="Nib" Type="string" />
+        <RegistryValue Root="HKMU" Key="Software\Nib\Capabilities" Name="ApplicationName" Value="Tansiq" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Nib\Capabilities" Name="ApplicationDescription" Value="Write and design documents; open and save Word files." Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Nib\Capabilities" Name="ApplicationIcon" Value="&quot;[#NibExe]&quot;,0" Type="string" />
-        <RegistryValue Root="HKMU" Key="Software\Classes\Applications\nib.exe" Name="FriendlyAppName" Value="Nib" Type="string" />
+        <RegistryValue Root="HKMU" Key="Software\Classes\Applications\nib.exe" Name="FriendlyAppName" Value="Tansiq" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\Applications\nib.exe\shell\open\command" Value="&quot;[#NibExe]&quot; &quot;%1&quot;" Type="string" />
 
         <ProgId Id="Nib.Document" Description="Word Document" Icon="NibExe" IconIndex="0" />

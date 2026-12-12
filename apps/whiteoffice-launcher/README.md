@@ -8,15 +8,14 @@
 </p>
 
 <p align="center">
-  <img src="assets/app-icon/hicolor/256x256/apps/io.github.her3f.whiteoffice-launcher.png" width="128" height="128" alt="White Office Launcher icon: a blue stylised letter A">
+  <img src="assets/app-icon/hicolor/256x256/apps/io.github.her3f.whiteoffice-launcher.png" width="128" height="128" alt="White Office Launcher icon: a folded turquoise and navy W">
 </p>
 
 <h1 align="center">White Office Launcher</h1>
 
 <p align="center">
-  <b>One place to install, update and open every app in the Craft App Suite, rebuilt in pure Rust.</b><br>
-  PhotoCraft, LightCraft, FilmCraft, DesignCraft, VectorCraft, Sheaf, EffectCraft, AniCraft, Nib,<br>
-  Podium, Tally, CADCraft, SoundCraft, FigCraft, Craft Anything, TextureCraft, MaterialCraft and the community apps SolidCraft and MailCraft: the right build for your computer, kept up to date.
+  <b>Install, update and open the White Office apps from one place.</b><br>
+  Tansiq, Khanat, Minbar, Masfufa and Barid.
 </p>
 
 <p align="center">
@@ -36,7 +35,7 @@
 <p align="center">
   <a href="https://github.com/her3f/officoman/releases/latest"><b>Download White Office Launcher</b></a> ·
   <a href="https://whiteoffice.whitebearom.com/">White Office</a> ·
-  <a href="https://whiteoffice.whitebearom.com/apps">The Craft App Suite</a>
+  <a href="https://whiteoffice.whitebearom.com/apps/">White Office apps</a>
 </p>
 
 > [!NOTE]
@@ -49,24 +48,25 @@
   <a href="#features">Features</a> ·
   <a href="#downloads">Downloads</a> ·
   <a href="#build-from-source">Build from source</a> ·
-  <a href="#the-craft-app-suite">Craft App Suite</a> ·
+  <a href="#white-office-apps">White Office apps</a> ·
   <a href="https://github.com/her3f/officoman/discussions">Discord</a>
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/whiteoffice-launcher-grid.png" alt="White Office Launcher on macOS in the grid view (dark theme): a card for each Craft App with its icon, status, version, release date and an Install or Open button" width="900">
-</p>
-<p align="center">
-  <img src="docs/screenshots/whiteoffice-launcher-table.png" alt="The same apps in the table view (light theme), with columns for each app's status, installed and latest versions, and release date" width="900"><br>
-  <sub>Switch between the grid and a sortable table.</sub>
+  <a href="#white-office-apps">
+    <img src="assets/app-icons/nib.png" width="64" alt="Tansiq">
+    <img src="assets/app-icons/tally.png" width="64" alt="Khanat">
+    <img src="assets/app-icons/podium.png" width="64" alt="Minbar">
+    <img src="assets/app-icons/sheaf.png" width="64" alt="Masfufa">
+    <img src="assets/app-icons/courier.png" width="64" alt="Barid">
+  </a>
 </p>
 
 ## What it does
 
-The Craft apps each ship their own builds for every platform. White Office Launcher saves you from
-hunting through a dozen release pages: it lists every app in the suite, shows which ones you have
-and which version, installs the right build for your operating system and processor, and tells
-you when an update is out. It is a small native app that can sit in your menu bar or system tray.
+White Office Launcher lists the five apps in a grid or a sortable table. It shows installed
+versions, selects the build for your operating system and processor, and tells you when an
+update is available. It can stay in your menu bar or system tray.
 
 ## Features
 
@@ -258,33 +258,15 @@ New contributors and AI agents: start with [`AGENTS.md`](AGENTS.md). Release pac
 > issues (include your OS, which app you were installing and the launcher's log file) or tell us on
 > [Discord](https://github.com/her3f/officoman/discussions).
 
-## The Craft App Suite
+## White Office apps
 
-White Office Launcher installs the **Craft App Suite**: free,  creative tools from the
-[White Office](https://whiteoffice.whitebearom.com/) team, each written from scratch in Rust and each able to
-stand on its own.
-
-|                                                                                                                                                                                            | App                 | What it's for                                         | Code                                                  | Learn more                                                 |
-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:--------------------|:------------------------------------------------------|:------------------------------------------------------|:-----------------------------------------------------------|
-| <img src="https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.photocraft.png" alt="" width="32" height="32">                     | **PhotoCraft**      | Image editing: layers, masks, type and real PSD files | [GitHub](https://github.com/storytold/photocraft)     | [Website](https://whiteoffice.whitebearom.com/apps/photocraft)         |
-| <img src="https://raw.githubusercontent.com/storytold/vectorcraft/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.vectorcraft.png" alt="" width="32" height="32">                   | **VectorCraft**     | Vector illustration                                   | [GitHub](https://github.com/storytold/vectorcraft)    | [Website](https://whiteoffice.whitebearom.com/apps/vectorcraft)        |
-| <img src="https://raw.githubusercontent.com/storytold/filmcraft/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.filmcraft.png" alt="" width="32" height="32">                       | **FilmCraft**       | Video editing, color and sound                        | [GitHub](https://github.com/storytold/filmcraft)      | [Website](https://whiteoffice.whitebearom.com/apps/filmcraft)          |
-| <img src="https://raw.githubusercontent.com/storytold/lightcraft/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.lightcraft.png" alt="" width="32" height="32">                     | **LightCraft**      | Photo library and raw development                     | [GitHub](https://github.com/storytold/lightcraft)     | [Website](https://whiteoffice.whitebearom.com/apps/lightcraft)         |
-| <img src="https://raw.githubusercontent.com/her3f/officoman/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.sheaf.png" alt="" width="32" height="32">                         | **Sheaf**        | Reading, organizing and protecting PDFs               | [GitHub](https://github.com/her3f/officoman)       | [Website](https://whiteoffice.whitebearom.com/apps/sheaf)           |
-| <img src="https://raw.githubusercontent.com/storytold/effectcraft/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.effectcraft.png" alt="" width="32" height="32">                   | **EffectCraft**     | Motion graphics and visual effects                    | [GitHub](https://github.com/storytold/effectcraft)    | [Website](https://whiteoffice.whitebearom.com/apps/effectcraft)        |
-| <img src="https://raw.githubusercontent.com/storytold/AniCraft/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.anicraft.png" alt="" width="32" height="32">                         | **AniCraft**        | 2D vector animation                                   | [GitHub](https://github.com/storytold/AniCraft)       | [Project page](https://github.com/storytold/anicraft)     |
-| <img src="https://raw.githubusercontent.com/storytold/designcraft/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.designcraft.png" alt="" width="32" height="32">                   | **DesignCraft**     | Page layout and publishing                            | [GitHub](https://github.com/storytold/designcraft)    | [Website](https://whiteoffice.whitebearom.com/apps/designcraft)        |
-| <img src="https://raw.githubusercontent.com/storytold/figcraft/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.figcraft.png" alt="" width="32" height="32">                         | **FigCraft**        | Interface design and prototyping                      | [GitHub](https://github.com/storytold/figcraft)       | [Website](https://whiteoffice.whitebearom.com/apps/figcraft)           |
-| <img src="https://raw.githubusercontent.com/her3f/officoman/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.nib.png" alt="" width="32" height="32">                       | **Nib**       | Word processing and documents                         | [GitHub](https://github.com/her3f/officoman)      | [Website](https://whiteoffice.whitebearom.com/apps/nib)          |
-| <img src="https://raw.githubusercontent.com/storytold/soundcraft/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.soundcraft.png" alt="" width="32" height="32">                     | **SoundCraft**      | Audio recording and editing                           | [GitHub](https://github.com/storytold/soundcraft)     | [Website](https://whiteoffice.whitebearom.com/apps/soundcraft)         |
-| <img src="https://raw.githubusercontent.com/her3f/officoman/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.podium.png" alt="" width="32" height="32">                       | **Podium**       | Presentations and slide decks                         | [GitHub](https://github.com/her3f/officoman)      | [Website](https://whiteoffice.whitebearom.com/apps/podium)          |
-| <img src="https://raw.githubusercontent.com/storytold/cadcraft/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.cadcraft.png" alt="" width="32" height="32">                         | **CADCraft**        | Computer-aided design                                 | [GitHub](https://github.com/storytold/cadcraft)       | [Website](https://whiteoffice.whitebearom.com/apps/cadcraft)           |
-| <img src="https://raw.githubusercontent.com/her3f/officoman/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.tally.png" alt="" width="32" height="32">                       | **Tally**       | Spreadsheets and data                                 | [GitHub](https://github.com/her3f/officoman)      | [Website](https://whiteoffice.whitebearom.com/apps/tally)          |
-| <img src="https://raw.githubusercontent.com/storytold/texturecraft/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.texturecraft.png" alt="" width="32" height="32">                 | **TextureCraft**    | 3D texture painting                                   | [GitHub](https://github.com/storytold/texturecraft)   | [Website](https://whiteoffice.whitebearom.com/apps/texturecraft)       |
-| <img src="https://raw.githubusercontent.com/storytold/materialcraft/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.materialcraft.png" alt="" width="32" height="32">               | **MaterialCraft**   | Procedural material design                            | [GitHub](https://github.com/storytold/materialcraft)  | [Project page](https://github.com/storytold/materialcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/craft-anything/main/assets/app-icon/hicolor/64x64/apps/io.github.her3f.craft-anything.png" alt="" width="32" height="32">             | **Craft Anything**  | See how any software works, then build your own       | [GitHub](https://github.com/storytold/craft-anything) | [Website](https://whiteoffice.whitebearom.com/apps/craft-anything)     |
-| <img src="https://raw.githubusercontent.com/tangency-labs/solidcraft/main/assets/icons/app/linux/exports/hicolor/64x64/apps/io.tangencylabs.solidcraft.png" alt="" width="32" height="32"> | **SolidCraft**      | Parametric 3D CAD by Tangency Labs (community app)    | [GitHub](https://github.com/tangency-labs/solidcraft) |                                                            |
-| <img src="https://raw.githubusercontent.com/UCS-Care-Group/mailcraft/main/assets/app-icon/hicolor/64x64/apps/io.github.billsecond.mailcraft.png" alt="" width="32" height="32"> | **MailCraft** | Mail, calendar and contacts by UCS Care Group (community app) | [GitHub](https://github.com/UCS-Care-Group/mailcraft) | [Website](https://mailcraft.work) |
+| App | What it's for |
+| --- | --- |
+| [Tansiq (تنسيق)](https://whiteoffice.whitebearom.com/apps/nib.html) | Word processing and documents |
+| [Khanat (خانات)](https://whiteoffice.whitebearom.com/apps/tally.html) | Spreadsheets and data |
+| [Minbar (مِنبر)](https://whiteoffice.whitebearom.com/apps/podium.html) | Presentations and slide decks |
+| [Masfufa (مصفوفة)](https://whiteoffice.whitebearom.com/apps/sheaf.html) | Reading, organizing and protecting PDFs |
+| [Barid (بريد)](https://whiteoffice.whitebearom.com/apps/courier.html) | Email, calendars, contacts and tasks |
 
 <br>
 
@@ -304,7 +286,7 @@ stand on its own.
 <p align="center">
   <a href="https://github.com/her3f/officoman/discussions"><b>github.com/her3f/officoman/discussions</b></a> ·
   <a href="https://whiteoffice.whitebearom.com/">whiteoffice.whitebearom.com</a> ·
-  <a href="https://whiteoffice.whitebearom.com/apps">The Craft App Suite</a> ·
+  <a href="https://whiteoffice.whitebearom.com/apps/">White Office apps</a> ·
   <a href="https://github.com/her3f/officoman">White Office Launcher</a>
 </p>
 
@@ -341,9 +323,9 @@ with its author, source and license in [ATTRIBUTION.md](ATTRIBUTION.md).
 The app icons of the Craft apps (`assets/app-icons/`) are each app's own icon, copied unmodified
 from its repository and licensed like that app ( ).
 
-**The White Office name, logo and "A" mark are not licensed under  .** They (everything
+**The White Office name, logo and "W" mark are separate from the launcher code.** They (everything
 in [`docs/brand/`](docs/brand/), plus the app icon in [`assets/app-icon/`](assets/app-icon/), the
-logo in the launcher's header and the "A" tray icon)
+logo in the launcher's header and the "W" tray icon)
 are trademarks of the White Office Team and are not covered by this license. They may be used only unmodified, and only as
 part of this repository and White Office Launcher, under [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE-brand.txt).
 Forks and modified versions must remove them.

@@ -84,7 +84,7 @@ impl Own {
             Own::Edit(EditKey::SelectAll) => "Select All",
             Own::Info => "Info",
             Own::Options => "Options",
-            Own::About => "About Courier",
+            Own::About => "About Barid",
             Own::HelpTab => "Help",
             Own::Settings => "Settings…",
         }
@@ -297,7 +297,7 @@ pub fn app_items() -> Vec<Item> {
 
 /// The tray menu's labels, translated with the interface.
 pub fn tray_text() -> (String, String, String) {
-    (tl!("Show Courier").to_string(), tl!("Send/Receive All Folders").to_string(), tl!("Quit Courier").to_string())
+    (tl!("Show Barid").to_string(), tl!("Send/Receive All Folders").to_string(), tl!("Quit Barid").to_string())
 }
 
 /// The words of the app menu and the Window menu, whose items the system provides.
@@ -311,9 +311,9 @@ pub struct AppText {
 
 pub fn app_text() -> AppText {
     AppText {
-        about: tl!("About Courier").to_string(),
-        hide: tl!("Hide Courier").to_string(),
-        quit: tl!("Quit Courier").to_string(),
+        about: tl!("About Barid").to_string(),
+        hide: tl!("Hide Barid").to_string(),
+        quit: tl!("Quit Barid").to_string(),
         minimize: tl!("Minimize").to_string(),
         zoom: tl!("Zoom").to_string(),
     }

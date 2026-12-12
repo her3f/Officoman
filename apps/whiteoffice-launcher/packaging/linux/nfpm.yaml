@@ -17,11 +17,9 @@ vendor: White Office
 homepage: https://github.com/her3f/officoman
 license:  
 description: |-
-  Install, update and launch the Craft App Suite.
-  White Office Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,
-  VectorCraft, Sheaf, EffectCraft, Nib, Podium, Tally, CADCraft,
-  SoundCraft and FigCraft, installs the right build for this computer and keeps
-  them up to date from GitHub releases. It can live in the system tray.
+  Install, update and launch the White Office apps.
+  White Office Launcher includes Tansiq, Khanat, Minbar, Masfufa and Barid.
+  It keeps the apps up to date and can stay in the system tray.
 
 # The binary links only glibc and libgcc_s directly. Windowing (X11/Wayland, xkbcommon) and the
 # GPU (Vulkan, EGL/GL) are loaded at runtime with dlopen, so they aren't ELF NEEDED entries and

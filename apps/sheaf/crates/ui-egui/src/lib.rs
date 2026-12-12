@@ -9,15 +9,18 @@
 // The settings object in `persist` is one `json!` literal past the default limit of 128.
 #![recursion_limit = "256"]
 
-/// Sheaf as craft-update knows it, with its 128 px icon and accent colour: the update
-/// prompt shows both, and an AppImage's menu entry gets the icon.
+/// The updater uses this name to find the existing app bundle, install directory and profile.
 #[cfg(not(target_arch = "wasm32"))]
 pub const UPDATE_APP: craft_update::app::App = craft_update::app::App {
     icon_png: Some(include_bytes!("../../../assets/app-icon/hicolor/128x128/apps/io.github.her3f.sheaf.png")),
     accent: Some([0x6b, 0x4e, 0x9e]),
     developer: "White Office",
+    former_names: &[DISPLAY_NAME],
     ..craft_update::app::App::new("sheaf", "Sheaf", "Reading, organizing and protecting PDFs", "her3f/officoman")
 };
+
+mod brand;
+pub use brand::DISPLAY_NAME;
 
 use crate::control::Host as _;
 

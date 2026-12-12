@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="brand/whiteoffice-wordmark.svg" alt="White Office" width="300">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/whiteoffice-wordmark-white.svg">
+    <img src="brand/whiteoffice-wordmark.svg" alt="White Office" width="300">
+  </picture>
   <p><strong>Five office tools. One suite.</strong></p>
 </div>
 
@@ -11,17 +14,19 @@ presentations, PDFs, and email and scheduling.
 > [!IMPORTANT]
 > **Status: early desktop builds.** The download page lists packaged releases. Source updates
 > become releases after the builds are verified and packaged. Keep backups of important files
-> when trying a new version, including Courier mailboxes.
+> when trying a new version, including Barid mailboxes.
 
 ## The apps
 
 | | App | Role | Files |
 |:-:|---|---|---|
-| <img src="apps/nib/assets/app-icon/hicolor/64x64/apps/io.github.her3f.nib.png" width="28" alt=""> | **[Nib](apps/nib)** | Word processing and documents | `.docx`, `.doc`, `.odt`, `.rtf`, `.md`, `.tex` |
-| <img src="apps/tally/assets/app-icon/hicolor/64x64/apps/io.github.her3f.tally.png" width="28" alt=""> | **[Tally](apps/tally)** | Spreadsheets and data | `.xlsx`, `.xls` |
-| <img src="apps/podium/assets/app-icon/hicolor/64x64/apps/io.github.her3f.podium.png" width="28" alt=""> | **[Podium](apps/podium)** | Presentations and slide shows | `.pptx`, PDF/PNG/JPEG export |
-| <img src="apps/sheaf/assets/app-icon/hicolor/64x64/apps/io.github.her3f.sheaf.png" width="28" alt=""> | **[Sheaf](apps/sheaf)** | Reading, organizing and protecting PDFs | PDF |
-| <img src="apps/courier/assets/app-icon/hicolor/64x64/apps/io.github.her3f.courier.png" width="28" alt=""> | **[Courier](apps/courier)** | Email, calendar, contacts and tasks | `.courier`, `.eml`, `.ics`, `.vcf` |
+| <img src="apps/nib/assets/app-icon/hicolor/64x64/apps/io.github.her3f.nib.png" width="28" alt=""> | **[تنسيق · Tansiq](apps/nib)** | Word processing and documents | `.docx`, `.doc`, `.odt`, `.rtf`, `.md`, `.tex` |
+| <img src="apps/tally/assets/app-icon/hicolor/64x64/apps/io.github.her3f.tally.png" width="28" alt=""> | **[خانات · Khanat](apps/tally)** | Spreadsheets and data | `.xlsx`, `.xls` |
+| <img src="apps/podium/assets/app-icon/hicolor/64x64/apps/io.github.her3f.podium.png" width="28" alt=""> | **[مِنبر · Minbar](apps/podium)** | Presentations and slide shows | `.pptx`, PDF/PNG/JPEG export |
+| <img src="apps/sheaf/assets/app-icon/hicolor/64x64/apps/io.github.her3f.sheaf.png" width="28" alt=""> | **[مصفوفة · Masfufa](apps/sheaf)** | Reading, organizing and protecting PDFs | PDF |
+| <img src="apps/courier/assets/app-icon/hicolor/64x64/apps/io.github.her3f.courier.png" width="28" alt=""> | **[بريد · Barid](apps/courier)** | Email, calendar, contacts and tasks | `.courier`, `.eml`, `.ics`, `.vcf` |
+
+[View the five app logos and their Arabic names](brand/preview.html)
 
 ### The launcher
 
@@ -98,13 +103,13 @@ selects the latest packaged version for each app.
 ## Repository layout
 
 ```
-apps/nib/        Nib — documents          (own Cargo workspace)
-apps/tally/      Tally — spreadsheets     (own Cargo workspace)
-apps/podium/     Podium — presentations   (own Cargo workspace)
-apps/sheaf/      Sheaf — PDF              (own Cargo workspace)
-apps/courier/    Courier - email, calendar, contacts and tasks
+apps/nib/        Tansiq — documents          (own Cargo workspace)
+apps/tally/      Khanat — spreadsheets     (own Cargo workspace)
+apps/podium/     Minbar — presentations   (own Cargo workspace)
+apps/sheaf/      Masfufa — PDF              (own Cargo workspace)
+apps/courier/    Barid — email, calendar, contacts and tasks
 apps/whiteoffice-launcher/   Launcher - installs and updates the suite
-brand/           White Office marks, palette, proposal page
+brand/           White Office marks, palette, logo gallery
 docs/            The generated website
 tools/           The scripts that produced this tree
 NOTICE           Upstream attribution — required, read it
@@ -149,7 +154,7 @@ These scripts document the original import and branding process.
 | Script | What it does |
 |---|---|
 | [`tools/rebrand.py`](tools/rebrand.py) | Copies each upstream repo into `apps/<name>`, renames every product name, moves bundle identifiers to `io.github.her3f.*`, rewrites links, removes the upstream brand assets |
-| [`tools/make_icons.py`](tools/make_icons.py) | Draws every app icon — PNG set, `.ico`, `.icns` and the scalable SVG |
+| [`tools/make_icons.py`](tools/make_icons.py) | Packages five app logos for the desktop, the launcher and Barid for Android |
 | [`tools/build_docs.py`](tools/build_docs.py) | Generates the website from app descriptions, templates and a tracked release catalog |
 
 For future upgrades, prepare the upstream changes in a separate working directory and merge
@@ -157,8 +162,8 @@ them into the existing app. The original rebrand scripts replace the destination
 
 ## Where this comes from
 
-Nib, Tally, Podium, Sheaf, and the launcher are adapted from [Storytold's projects](https://github.com/storytold).
-Courier is adapted from [MailCraft](https://github.com/UCSLabs/mailcraft). Upstream credits and
+Tansiq, Khanat, Minbar, Masfufa, and the launcher are adapted from [Storytold's projects](https://github.com/storytold).
+Barid is adapted from [MailCraft](https://github.com/UCSLabs/mailcraft). Upstream credits and
 license texts are in each application's files and the repository [NOTICE](NOTICE).
 
 ## License

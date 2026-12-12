@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: White Office contributors
+  SPDX-License-Identifier: MIT OR Apache-2.0
+-->
+<resources>
+    <string name="app_name">بريد</string>
+    <string name="start_failed">تعذّر فتح صندوق البريد.</string>
+    <string name="starting">جارٍ فتح صندوق البريد.</string>
+</resources>

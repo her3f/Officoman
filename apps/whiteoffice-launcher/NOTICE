@@ -3,10 +3,10 @@ Copyright (c) 2026 White Office Team and the White Office Launcher contributors.
 Licensed under the MIT License or the Apache License, Version 2.0, at your option
 (LICENSE-MIT, LICENSE-APACHE).
 
-The White Office name, wordmark, logo and "A" mark (docs/brand/) are trademarks of the White Office Team.
-They are NOT  and are NOT covered by the   license above. This includes
-everywhere White Office Launcher shows them: the app icon (assets/app-icon/, the blue "A" mark), the
-White Office logo in the window header and the "A" mark used as the tray / menu-bar icon
+The White Office name, wordmark, logo and "W" mark (docs/brand/) are trademarks of the White Office Team.
+They are outside the code license above. This includes
+everywhere White Office Launcher shows them: the app icon (assets/app-icon/, the folded "W" mark), the
+White Office logo in the window header and the "W" mark used as the tray / menu-bar icon
 (docs/brand/whiteoffice-mark-64.png, whiteoffice-mark-black-44.png).
 Their terms are in docs/brand/LICENSE-brand.txt; forks and modified versions must remove them.
 

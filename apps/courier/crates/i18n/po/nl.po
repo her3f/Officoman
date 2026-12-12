@@ -335,8 +335,8 @@ msgstr "2 jaar"
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
 #, fuzzy
-msgid "2. When they have approved Courier, come back here and sign in again."
-msgstr "2. Wanneer de beheerder Courier heeft goedgekeurd, komt u hier terug en meldt u zich opnieuw aan."
+msgid "2. When they have approved Barid, come back here and sign in again."
+msgstr "2. Wanneer de beheerder Barid heeft goedgekeurd, komt u hier terug en meldt u zich opnieuw aan."
 
 #. android, interface, name
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/SettingsModel.kt crates/model/src/offline.rs crates/ui-egui/src/keep_offline.rs
@@ -471,8 +471,8 @@ msgstr "Een datum"
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "A desktop alert for the mail this rule acts on as it arrives, while Courier isn't the window in front, even when the one for new mail is off in File › Options"
-msgstr "Een bureaubladmelding voor de e-mail waarop deze regel bij aankomst werkt, wanneer Courier niet het voorste venster is, ook als die voor nieuwe e-mail uit staat in Bestand › Opties"
+msgid "A desktop alert for the mail this rule acts on as it arrives, while Barid isn't the window in front, even when the one for new mail is off in File › Options"
+msgstr "Een bureaubladmelding voor de e-mail waarop deze regel bij aankomst werkt, wanneer Barid niet het voorste venster is, ook als die voor nieuwe e-mail uit staat in Bestand › Opties"
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/ShareLoad.kt
@@ -597,8 +597,8 @@ msgstr "Een bericht met het verzoek om af te melden gaat van {from} naar {to}, v
 #. interface
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
-msgid "A new version is downloaded in the background, kept only when Courier's own release signature says it is ours, and installed when you restart to update or quit."
-msgstr "Een nieuwe versie wordt op de achtergrond gedownload, alleen bewaard wanneer de eigen releasesignatuur van Courier aangeeft dat die van ons is, en geïnstalleerd wanneer u opnieuw start om bij te werken of wanneer u afsluit."
+msgid "A new version is downloaded in the background, kept only when Barid's own release signature says it is ours, and installed when you restart to update or quit."
+msgstr "Een nieuwe versie wordt op de achtergrond gedownload, alleen bewaard wanneer de eigen releasesignatuur van Barid aangeeft dat die van ons is, en geïnstalleerd wanneer u opnieuw start om bij te werken of wanneer u afsluit."
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs crates/ui-egui/src/meeting_dialogs.rs crates/ui-egui/src/reading/invitation.rs
@@ -627,8 +627,8 @@ msgstr "A bovenaan"
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "A part of this key is RSA (a subkey for encryption, perhaps), which Courier doesn't use by itself: keep the key in GnuPG, whose agent Courier signs with, and leave it out of here."
-msgstr "Een deel van deze sleutel is RSA (misschien een subsleutel voor versleuteling), wat Courier niet zelf gebruikt: bewaar de sleutel in GnuPG, waarvan Courier de agent gebruikt om te ondertekenen, en laat hem hier weg."
+msgid "A part of this key is RSA (a subkey for encryption, perhaps), which Barid doesn't use by itself: keep the key in GnuPG, whose agent Barid signs with, and leave it out of here."
+msgstr "Een deel van deze sleutel is RSA (misschien een subsleutel voor versleuteling), wat Barid niet zelf gebruikt: bewaar de sleutel in GnuPG, waarvan Barid de agent gebruikt om te ondertekenen, en laat hem hier weg."
 
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
@@ -711,8 +711,8 @@ msgstr "Een reeks die de server van het account bewaart, kan vanaf hier niet naa
 #. what a command says
 #: crates/engine/src/cmd/auto_replies.rs
 #, fuzzy
-msgid "A shared mailbox's automatic replies are set by whoever manages it; Courier sets only your own account's"
-msgstr "De automatische antwoorden van een gedeeld postvak worden ingesteld door degene die het beheert; Courier stelt alleen die van uw eigen account in"
+msgid "A shared mailbox's automatic replies are set by whoever manages it; Barid sets only your own account's"
+msgstr "De automatische antwoorden van een gedeeld postvak worden ingesteld door degene die het beheert; Barid stelt alleen die van uw eigen account in"
 
 #. interface
 #: crates/ui-egui/src/ribbon.rs
@@ -735,8 +735,8 @@ msgstr "Een gedeelde postbus, gelezen met de aanmelding van {account}"
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "A short note with the link to that page, to paste into mail or chat. Courier sends nothing itself."
-msgstr "Een korte notitie met de link naar die pagina, om in e-mail of chat te plakken. Courier verstuurt zelf niets."
+msgid "A short note with the link to that page, to paste into mail or chat. Barid sends nothing itself."
+msgstr "Een korte notitie met de link naar die pagina, om in e-mail of chat te plakken. Barid verstuurt zelf niets."
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -765,16 +765,16 @@ msgstr "Info"
 #: crates/ui-egui/src/ribbon.rs
 msgid ""
 "About\n"
-"Courier"
+"Barid"
 msgstr ""
 "Info\n"
-"Courier"
+"Barid"
 
 #. interface, name
 #: crates/ui-egui/src/backstage.rs crates/ui-egui/src/dialogs.rs crates/ui-egui/src/menubar.rs
 #, fuzzy
-msgid "About Courier"
-msgstr "Info over Courier"
+msgid "About Barid"
+msgstr "Info over Barid"
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -1151,8 +1151,8 @@ msgstr "Toevoegen aan agenda"
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Added by a newer version of Courier: send and receive with it there"
-msgstr "Toegevoegd door een nieuwere versie van Courier: verzend en ontvang in die versie"
+msgid "Added by a newer version of Barid: send and receive with it there"
+msgstr "Toegevoegd door een nieuwere versie van Barid: verzend en ontvang in die versie"
 
 #. interface
 #: crates/ui-egui/src/address_book.rs
@@ -1339,6 +1339,18 @@ msgstr "Aan alle voorwaarden moet worden voldaan"
 msgid "Allow"
 msgstr "Toestaan"
 
+#. interface
+#: crates/ui-egui/src/server_sync.rs
+#, fuzzy
+msgid "Allow Barid to keep this mailbox in step with Outlook on the page that opened in your browser…"
+msgstr "Sta Barid op de pagina die in uw browser is geopend toe dit postvak gelijk te houden met Outlook…"
+
+#. interface
+#: crates/ui-egui/src/shared_mailboxes.rs
+#, fuzzy
+msgid "Allow Barid to read shared mailboxes on the page that opened in your browser…"
+msgstr "Barid toestaan gedeelde postvakken te lezen op de pagina die in uw browser is geopend…"
+
 #. command label
 #: crates/ui-egui/src/lib.rs
 msgid "Allow Changing Automatic Replies"
@@ -1353,18 +1365,6 @@ msgstr "Regels op de server bewaren toestaan"
 #: crates/ui-egui/src/lib.rs
 msgid "Allow Keeping Tasks in Step with Microsoft To Do"
 msgstr "Taken bijhouden met Microsoft To Do toestaan"
-
-#. interface
-#: crates/ui-egui/src/server_sync.rs
-#, fuzzy
-msgid "Allow Courier to keep this mailbox in step with Outlook on the page that opened in your browser…"
-msgstr "Sta Courier op de pagina die in uw browser is geopend toe dit postvak gelijk te houden met Outlook…"
-
-#. interface
-#: crates/ui-egui/src/shared_mailboxes.rs
-#, fuzzy
-msgid "Allow Courier to read shared mailboxes on the page that opened in your browser…"
-msgstr "Courier toestaan gedeelde postvakken te lezen op de pagina die in uw browser is geopend…"
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -1543,8 +1543,8 @@ msgstr "Een certificeringsautoriteit op de weg naar een vertrouwde staat het geb
 #. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
-msgid "An https:// or webcal:// address. Nothing is read until you press Subscribe. The calendar is listed under Other Calendars, read-only, and brought up to date from the web every hour and when you press Send/Receive; you can choose another time in File › Info. Its address is asked for over an encrypted connection, with nothing that says who you are. A private address holds a secret: it is kept like a password, in your system's credential store when you let Courier remember sign-ins, and otherwise until you quit."
-msgstr "Een https://- of webcal://-adres. Er wordt niets gelezen voordat u op Abonneren klikt. De agenda staat onder Andere agenda's, alleen-lezen, en wordt elk uur en bij Verzenden/Ontvangen vanaf het web bijgewerkt; u kunt een ander tijdstip kiezen in Bestand › Info. Het adres wordt opgevraagd via een versleutelde verbinding, zonder iets dat zegt wie u bent. Een privéadres bevat een geheim: het wordt bewaard als een wachtwoord, in de referentiekluis van uw systeem als u Courier aanmeldingen laat onthouden, en anders tot u afsluit."
+msgid "An https:// or webcal:// address. Nothing is read until you press Subscribe. The calendar is listed under Other Calendars, read-only, and brought up to date from the web every hour and when you press Send/Receive; you can choose another time in File › Info. Its address is asked for over an encrypted connection, with nothing that says who you are. A private address holds a secret: it is kept like a password, in your system's credential store when you let Barid remember sign-ins, and otherwise until you quit."
+msgstr "Een https://- of webcal://-adres. Er wordt niets gelezen voordat u op Abonneren klikt. De agenda staat onder Andere agenda's, alleen-lezen, en wordt elk uur en bij Verzenden/Ontvangen vanaf het web bijgewerkt; u kunt een ander tijdstip kiezen in Bestand › Info. Het adres wordt opgevraagd via een versleutelde verbinding, zonder iets dat zegt wie u bent. Een privéadres bevat een geheim: het wordt bewaard als een wachtwoord, in de referentiekluis van uw systeem als u Barid aanmeldingen laat onthouden, en anders tot u afsluit."
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -1581,8 +1581,8 @@ msgstr[1] "En nog {n} dergelijke koppelingen."
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
 #, fuzzy
-msgid "Android closed Courier while Microsoft's page was open, so that sign-in could not be finished. Nothing was added."
-msgstr "Android heeft Courier gesloten terwijl de pagina van Microsoft open stond, dus die aanmelding kon niet worden voltooid. Er is niets toegevoegd."
+msgid "Android closed Barid while Microsoft's page was open, so that sign-in could not be finished. Nothing was added."
+msgstr "Android heeft Barid gesloten terwijl de pagina van Microsoft open stond, dus die aanmelding kon niet worden voltooid. Er is niets toegevoegd."
 
 #. command label, interface
 #: crates/ui-egui/src/backstage.rs crates/ui-egui/src/lib.rs
@@ -1646,8 +1646,8 @@ msgstr "Elke andere e-mailserver"
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
-msgid "Anything still waiting to go to the server goes first: mail in the Outbox, and flags and moves made while you were offline. If Courier can't reach the server, the switch waits until it can."
-msgstr "Alles wat nog naar de server moet, gaat eerst: e-mail in Postvak UIT, en markeringen en verplaatsingen die u hebt gemaakt terwijl u offline was. Als Courier de server niet kan bereiken, wacht de overstap tot dat wel kan."
+msgid "Anything still waiting to go to the server goes first: mail in the Outbox, and flags and moves made while you were offline. If Barid can't reach the server, the switch waits until it can."
+msgstr "Alles wat nog naar de server moet, gaat eerst: e-mail in Postvak UIT, en markeringen en verplaatsingen die u hebt gemaakt terwijl u offline was. Als Barid de server niet kan bereiken, wacht de overstap tot dat wel kan."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -1987,8 +1987,8 @@ msgstr "Vraag de server van het account nu om de agenda rond deze vergadering."
 #. interface
 #: crates/ui-egui/src/reading/unsubscribe.rs
 #, fuzzy
-msgid "Ask the list to stop sending you its mail. Courier asks first and says how."
-msgstr "De lijst vragen u geen e-mail meer te sturen. Courier vraagt het eerst en zegt hoe."
+msgid "Ask the list to stop sending you its mail. Barid asks first and says how."
+msgstr "De lijst vragen u geen e-mail meer te sturen. Barid vraagt het eerst en zegt hoe."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -2236,8 +2236,8 @@ msgstr "Er worden automatische antwoorden verzonden voor {address}"
 #. what a command says
 #: crates/engine/src/cmd/auto_replies.rs
 #, fuzzy
-msgid "Automatic replies are kept on the mail server, and Courier can set them only for accounts that sign in with Microsoft so far: IMAP has no standard way to set them (Sieve vacation replies may come later)"
-msgstr "Automatische antwoorden blijven op de e-mailserver, en Courier kan ze tot nu toe alleen instellen voor accounts die zich aanmelden met Microsoft: IMAP heeft geen standaardmanier om ze in te stellen (vakantieantwoorden via Sieve kunnen later komen)"
+msgid "Automatic replies are kept on the mail server, and Barid can set them only for accounts that sign in with Microsoft so far: IMAP has no standard way to set them (Sieve vacation replies may come later)"
+msgstr "Automatische antwoorden blijven op de e-mailserver, en Barid kan ze tot nu toe alleen instellen voor accounts die zich aanmelden met Microsoft: IMAP heeft geen standaardmanier om ze in te stellen (vakantieantwoorden via Sieve kunnen later komen)"
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -2260,14 +2260,14 @@ msgstr "Automatische antwoorden zijn ingesteld voor de periode die u hebt gekoze
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
-msgid "Automatic replies: Courier may change them"
-msgstr "Automatische antwoorden: Courier mag ze wijzigen"
+msgid "Automatic replies: Barid may change them"
+msgstr "Automatische antwoorden: Barid mag ze wijzigen"
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
-msgid "Automatic replies: Courier needs you to sign in again to read them"
-msgstr "Automatische antwoorden: Courier heeft nodig dat u zich opnieuw aanmeldt om ze te lezen"
+msgid "Automatic replies: Barid needs you to sign in again to read them"
+msgstr "Automatische antwoorden: Barid heeft nodig dat u zich opnieuw aanmeldt om ze te lezen"
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -2338,8 +2338,8 @@ msgstr "Automatische antwoorden: bezig met lezen…"
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
-msgid "Automatic replies: your organisation doesn't let Courier change them"
-msgstr "Automatische antwoorden: uw organisatie staat Courier niet toe ze te wijzigen"
+msgid "Automatic replies: your organisation doesn't let Barid change them"
+msgstr "Automatische antwoorden: uw organisatie staat Barid niet toe ze te wijzigen"
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
@@ -2349,8 +2349,8 @@ msgstr "Automatische instelling (Autodiscover)"
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "Automatic setup can't sign in to this server. Type its address in Server settings and Courier will sign in with NTLM."
-msgstr "Automatische instelling kan zich niet aanmelden bij deze server. Typ het adres bij Serverinstellingen en Courier meldt zich aan met NTLM."
+msgid "Automatic setup can't sign in to this server. Type its address in Server settings and Barid will sign in with NTLM."
+msgstr "Automatische instelling kan zich niet aanmelden bij deze server. Typ het adres bij Serverinstellingen en Barid meldt zich aan met NTLM."
 
 #. interface
 #: crates/ui-egui/src/meeting_dialogs/share.rs
@@ -2391,6 +2391,310 @@ msgstr "Terug naar accountinstellingen"
 #: crates/ui-egui/src/ribbon.rs
 msgid "Bar on the Left"
 msgstr "Balk aan de linkerkant"
+
+#. interface
+#: crates/ui-egui/src/graph_switch.rs
+#, fuzzy
+msgid "Barid can now keep {account} in step with Microsoft through Microsoft Graph, the way Outlook on the web does, instead of IMAP. Your folders, flags, categories and drafts then match what you see in Outlook, and your mail keeps coming even where your organisation has turned IMAP off."
+msgstr "Barid kan {account} nu bijhouden bij Microsoft via Microsoft Graph, zoals Outlook op het web dat doet, in plaats van via IMAP. Uw mappen, markeringen, categorieën en concepten komen dan overeen met wat u in Outlook ziet, en uw e-mail blijft binnenkomen ook waar uw organisatie IMAP heeft uitgeschakeld."
+
+#. name
+#: crates/engine/src/cmd/rules.rs
+#, fuzzy
+msgid "Barid can't keep this account's rules on its server"
+msgstr "Barid kan de regels van dit account niet op de server ervan bewaren"
+
+#. interface
+#: crates/ui-egui/src/account_setup/exchange.rs
+#, fuzzy
+msgid "Barid can't sign in to this server this way yet (it wants Kerberos). Ask your administrator whether it can take a user name and password over an encrypted connection."
+msgstr "Barid kan zich nog niet op deze manier aanmelden bij deze server (de server wil Kerberos). Vraag uw beheerder of de server een gebruikersnaam en wachtwoord over een versleutelde verbinding accepteert."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
+#, fuzzy
+msgid "Barid carries the software below. The Rust libraries of its core are listed with their versions in the source repository."
+msgstr "Barid bevat de onderstaande software. De Rust-bibliotheken van de kern staan met hun versies in de broncode-repository."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+#, fuzzy
+msgid "Barid couldn't open a browser for Microsoft's page."
+msgstr "Barid kon geen browser openen voor de pagina van Microsoft."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+#, fuzzy
+msgid "Barid couldn't open a browser for Microsoft's page. Install or enable a browser, then try again."
+msgstr "Barid kon geen browser openen voor de pagina van Microsoft. Installeer of activeer een browser en probeer het opnieuw."
+
+#. interface
+#: crates/ui-egui/src/approval.rs
+#, fuzzy
+msgid "Barid couldn't open your browser for Microsoft's approval page. Copy the message instead: the link in it opens the same page."
+msgstr "Barid kon uw browser niet openen voor de goedkeuringspagina van Microsoft. Kopieer in plaats daarvan het bericht: de koppeling erin opent dezelfde pagina."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
+#, fuzzy
+msgid "Barid couldn't save your latest changes yet. It will try again; if the app closes first they may be lost."
+msgstr "Barid kon uw laatste wijzigingen nog niet opslaan. Het probeert het opnieuw; als de app eerder sluit, gaan ze mogelijk verloren."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
+#, fuzzy
+msgid "Barid couldn't set aside the saved mailbox it couldn't read, so changes aren't saved this time. Free up space and restart the app."
+msgstr "Barid kon de opgeslagen postbus die het niet kon lezen niet apart zetten, dus wijzigingen worden deze keer niet opgeslagen. Maak ruimte vrij en start de app opnieuw."
+
+#. what a command says
+#: crates/model/src/mailbox.rs
+msgid "Barid doesn't delete a JMAP account's folders yet: the next Send/Receive would bring them back"
+msgstr "Barid verwijdert nog geen mappen van een JMAP-account: de volgende Verzenden/ontvangen zou die terugbrengen"
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs
+#, fuzzy
+msgid "Barid doesn't know the settings for this address. The servers below are only a guess made from its domain: check them with your provider or administrator before you connect."
+msgstr "Barid kent de instellingen voor dit adres niet. De servers hieronder zijn alleen een gok op basis van het domein: controleer ze bij uw provider of beheerder voordat u verbinding maakt."
+
+#. what a command says
+#: crates/model/src/mailbox.rs
+#, fuzzy
+msgid "Barid doesn't rename or move a JMAP account's folders yet: its server wouldn't be told"
+msgstr "Barid hernoemt of verplaatst nog geen mappen van een JMAP-account: de server ervan zou dat niet te horen krijgen"
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs
+#, fuzzy
+msgid "Barid doesn't support POP yet. Use your provider's IMAP server instead (usually imap.<your domain>, port 993)."
+msgstr "Barid ondersteunt POP nog niet. Gebruik in plaats daarvan de IMAP-server van uw provider (meestal imap.<uw domein>, poort 993)."
+
+#. interface
+#: crates/ui-egui/src/software.rs
+#, fuzzy
+msgid "Barid is drawing without the graphics card, which uses a lot of processor time. Installing or updating the graphics driver usually fixes this."
+msgstr "Barid tekent zonder de grafische kaart, wat veel processortijd kost. Het installeren of bijwerken van het grafische stuurprogramma lost dit meestal op."
+
+#. interface
+#: crates/ui-egui/src/ribbon.rs
+#, fuzzy
+msgid "Barid is open source (MIT or Apache-2.0). Every button here runs a command that scripts and agents can run too: see Search Commands."
+msgstr "Barid is open source (MIT of Apache-2.0). Elke knop hier voert een opdracht uit die ook scripts en agents kunnen uitvoeren: zie Opdrachten zoeken."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
+#, fuzzy
+msgid "Barid is open source, under the MIT and Apache 2.0 licences."
+msgstr "Barid is open source, onder de MIT- en Apache 2.0-licenties."
+
+#. interface
+#: crates/ui-egui/src/credits.rs
+#, fuzzy
+msgid "Barid is tested on real mail, by people who use it every day and tell us what goes wrong. Thank you."
+msgstr "Barid wordt getest op echte e-mail, door mensen die het elke dag gebruiken en ons vertellen wat er misgaat. Dank u."
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid is up to date ({version})."
+msgstr "Barid is actueel ({version})."
+
+#. interface
+#: crates/ui-egui/src/open_shared.rs crates/ui-egui/src/shared_permission.rs
+#, fuzzy
+msgid "Barid isn't allowed to read other people's calendars yet."
+msgstr "Barid mag de agenda's van anderen nog niet lezen."
+
+#. interface
+#: crates/ui-egui/src/security.rs
+#, fuzzy
+msgid "Barid keeps at most {n} keys imported here, and has that many: remove one you don't use, then import this one."
+msgstr "Barid bewaart maximaal {n} hier geïmporteerde sleutels en heeft er zoveel: verwijder een sleutel die u niet gebruikt en importeer deze dan."
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs crates/ui-egui/src/dialogs.rs
+#, fuzzy
+msgid "Barid keeps it in memory until you close the app. It is never written to disk."
+msgstr "Barid houdt het in het geheugen totdat u de app sluit. Het wordt nooit naar schijf geschreven."
+
+#. interface
+#: crates/ui-egui/src/security.rs
+#, fuzzy
+msgid "Barid keeps the file, still protected by its passphrase, in the system's credential store. Only an ECDSA certificate (P-256 or P-384) is kept this way: an RSA one belongs on a smartcard or token (PKCS#11)."
+msgstr "Barid bewaart het bestand, nog steeds beschermd met de wachtwoordzin, in de referentieopslag van het systeem. Alleen een ECDSA-certificaat (P-256 of P-384) wordt zo bewaard: een RSA-certificaat hoort op een smartcard of token (PKCS#11)."
+
+#. interface
+#: crates/ui-egui/src/forms.rs
+#, fuzzy
+msgid "Barid keeps this account's rules on this computer: the rule runs while Barid is open."
+msgstr "Barid bewaart de regels van dit account op deze computer: de regel wordt uitgevoerd zolang Barid open is."
+
+#. what a command says
+#: crates/model/src/mailbox.rs crates/model/src/mailbox_bulk.rs
+msgid "Barid moves a JMAP account's mail only between the folders its server has: the next Send/Receive would bring it back"
+msgstr "Barid verplaatst e-mail van een JMAP-account alleen tussen de mappen die de server ervan heeft: de volgende Verzenden/ontvangen zou die terugbrengen"
+
+#. interface
+#: crates/ui-egui/src/auto_replies.rs
+#, fuzzy
+msgid "Barid needs you to sign in again to read your automatic replies: Microsoft's page opens in your browser. Mail and your calendar work as they are meanwhile."
+msgstr "Barid heeft nodig dat u zich opnieuw aanmeldt om uw automatische antwoorden te lezen: de pagina van Microsoft opent in uw browser. E-mail en uw agenda werken intussen zoals ze zijn."
+
+#. interface
+#: crates/ui-egui/src/auto_replies.rs
+#, fuzzy
+msgid "Barid needs your permission to change your automatic replies first: File › Info › Ask again."
+msgstr "Barid heeft eerst uw toestemming nodig om uw automatische antwoorden te wijzigen: Bestand › Info › Opnieuw vragen."
+
+#. interface
+#: crates/ui-egui/src/account_setup/help.rs
+#, fuzzy
+msgid "Barid needs your system browser to sign in. You can also use a Google app password."
+msgstr "Barid heeft uw systeembrowser nodig om aan te melden. U kunt ook een app-wachtwoord van Google gebruiken."
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid now installs its updates itself. Turn this off in File › About."
+msgstr "Barid installeert updates nu zelf. Schakel dit uit in Bestand › Info."
+
+#. name
+#: crates/engine/src/cmd/rules.rs
+#, fuzzy
+msgid "Barid reaches this account's rules on the server once it switches to Microsoft Graph"
+msgstr "Barid bereikt de regels van dit account op de server zodra het overstapt op Microsoft Graph"
+
+#. interface
+#: crates/ui-egui/src/security.rs
+#, fuzzy
+msgid "Barid reads the key without its passphrase and keeps the file, still protected by it, in the system's credential store. The key must have a passphrase and sign with Ed25519 or ECDSA; Barid asks for the passphrase when you sign."
+msgstr "Barid leest de sleutel zonder wachtwoordzin en bewaart het bestand, nog steeds ermee beschermd, in de referentieopslag van het systeem. De sleutel moet een wachtwoordzin hebben en ondertekenen met Ed25519 of ECDSA; Barid vraagt om de wachtwoordzin wanneer u ondertekent."
+
+#. interface
+#: crates/ui-egui/src/reading/unsubscribe.rs
+#, fuzzy
+msgid "Barid sends {host} the address this list gave for unsubscribing, which may identify you to it, and nothing else: no cookies, no sign-in. Like any connection, it also shows your internet address."
+msgstr "Barid stuurt {host} het adres dat deze lijst voor afmelden gaf, waarmee u bij de lijst herkenbaar kunt zijn, en verder niets: geen cookies, geen aanmelding. Zoals elke verbinding toont die ook uw internetadres."
+
+#. interface
+#: crates/ui-egui/src/opening.rs
+#, fuzzy
+msgid "Barid starts with an empty mailbox and leaves the file as it is."
+msgstr "Barid begint met een leeg postvak en laat het bestand zoals het is."
+
+#. interface
+#: crates/ui-egui/src/opening.rs
+#, fuzzy
+msgid "Barid stopped reading it before it was done."
+msgstr "Barid is gestopt met lezen voordat het klaar was."
+
+#. what a command says
+#: crates/engine/src/import_pst.rs
+#, fuzzy
+msgid "Barid stopped reading the .pst file before it was done: what came in is kept"
+msgstr "Barid stopte met het lezen van het .pst-bestand vóór het klaar was: wat er binnenkwam, wordt behouden"
+
+#. interface
+#: crates/ui-egui/src/account_setup/exchange.rs
+msgid "Barid tries the usual places for your address."
+msgstr "Barid probeert de gebruikelijke plaatsen voor uw adres."
+
+#. interface
+#: crates/ui-egui/src/lib.rs
+#, fuzzy
+msgid "Barid was started with {n} thing that isn't a mail link or a file it opens: it was left alone"
+msgid_plural "Barid was started with {n} things that aren't mail links or files it opens: they were left alone"
+msgstr[0] "Barid is gestart met {n} ding dat geen e-mailkoppeling is en geen bestand dat Barid opent: het is met rust gelaten"
+msgstr[1] "Barid is gestart met {n} dingen die geen e-mailkoppelingen zijn en geen bestanden die Barid opent: ze zijn met rust gelaten"
+
+#. interface
+#: crates/ui-egui/src/server_sync.rs
+#, fuzzy
+msgid "Barid wasn't allowed to keep this mailbox in step with Outlook: {error}"
+msgstr "Barid mocht dit postvak niet gelijk houden met Outlook: {error}"
+
+#. interface
+#: crates/ui-egui/src/dialogs.rs
+#, fuzzy
+msgid "Barid will have no account afterwards: File › Add Account sets one up again."
+msgstr "Barid heeft daarna geen account: met Bestand › Account toevoegen maakt u er weer een aan."
+
+#. interface
+#: crates/ui-egui/src/close_to_tray.rs
+msgid "Barid will keep running"
+msgstr "Barid blijft doorlopen"
+
+#. interface
+#: crates/ui-egui/src/dialogs.rs
+#, fuzzy
+msgid "Barid will make one appointment called \"Barid connection check\" in the calendar of {account}, a year from today. It reads it back, changes its time twice (the second time said in this computer's time zone), reads it back each time, and deletes it again. Nothing else in your calendar is read or changed, nobody is invited or written to, and no reminder is set. Afterwards you see what the server answered at each step, and whether what was sent is what the server has."
+msgstr "Barid maakt één afspraak met de naam „Barid connection check” in de agenda van {account}, een jaar na vandaag. Barid leest die terug, wijzigt de tijd twee keer (de tweede keer opgegeven in de tijdzone van deze computer), leest die telkens terug en verwijdert die daarna weer. Verder wordt niets in uw agenda gelezen of gewijzigd, niemand wordt uitgenodigd of aangeschreven en er wordt geen herinnering ingesteld. Daarna ziet u wat de server bij elke stap antwoordde, en of wat is verzonden ook is wat de server heeft."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+#, fuzzy
+msgid "Barid will read and change the shared mailboxes you have access to. Microsoft's page opens in your browser to ask you."
+msgstr "Barid gaat de gedeelde postbussen lezen en wijzigen waartoe u toegang hebt. De pagina van Microsoft opent in uw browser om het u te vragen."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+#, fuzzy
+msgid "Barid will read and change your Microsoft To Do lists and tasks. Microsoft's page opens in your browser to ask you. Until you say yes, your tasks stay on this phone."
+msgstr "Barid gaat uw Microsoft To Do-lijsten en -taken lezen en wijzigen. De pagina van Microsoft opent in uw browser om het u te vragen. Tot u ja zegt, blijven uw taken op deze telefoon."
+
+#. android
+#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
+#, fuzzy
+msgid "Barid will send mail from a shared mailbox, as it or on its behalf. Microsoft's page opens in your browser to ask you."
+msgstr "Barid gaat e-mail verzenden vanuit een gedeelde postbus, als de postbus of namens de postbus. De pagina van Microsoft opent in uw browser om het u te vragen."
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid {version} didn't start."
+msgstr "Barid {version} is niet gestart."
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid {version} is available"
+msgstr "Barid {version} is beschikbaar"
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid {version} is available and fixes a security problem"
+msgstr "Barid {version} is beschikbaar en verhelpt een beveiligingsprobleem"
+
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Barid {version} wasn't installed: this version is still the one here."
+msgstr "Barid {version} is niet geïnstalleerd: deze versie is nog steeds de versie hier."
+
+#. interface
+#: crates/ui-egui/src/account_setup.rs
+#, fuzzy
+msgid "Barid's Google Desktop registration is not yet configured for this build."
+msgstr "De registratie van Barid als Google-bureaubladtoepassing is nog niet geconfigureerd voor deze build."
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Barid's data has been removed already"
+msgstr "De gegevens van Barid zijn al verwijderd"
+
+#. interface
+#: crates/ui-egui/src/lib.rs
+#, fuzzy
+msgid "Barid's data has been removed: nothing is sent or received"
+msgstr "De gegevens van Barid zijn verwijderd: er wordt niets verzonden of ontvangen"
+
+#. interface
+#: crates/ui-egui/src/security.rs
+#, fuzzy
+msgid "Barid's search for your keys stopped without an answer. Try again."
+msgstr "De zoekopdracht van Barid naar uw sleutels is gestopt zonder antwoord. Probeer het opnieuw."
 
 #. interface
 #: crates/ui-egui/src/ews_setup.rs
@@ -2799,8 +3103,8 @@ msgstr "Categorieën van de server van {address}. Er wordt om uw toestemming gev
 #. interface
 #: crates/ui-egui/src/category_sync.rs
 #, fuzzy
-msgid "Categories from {address}'s server. Checking whether Courier may change them…"
-msgstr "Categorieën van de server van {address}. Er wordt gecontroleerd of Courier ze mag wijzigen…"
+msgid "Categories from {address}'s server. Checking whether Barid may change them…"
+msgstr "Categorieën van de server van {address}. Er wordt gecontroleerd of Barid ze mag wijzigen…"
 
 #. interface
 #: crates/ui-egui/src/category_sync.rs
@@ -2823,8 +3127,8 @@ msgstr "Categorieën van de server van {address}. Geen toestemming om ze te wijz
 #. interface
 #: crates/ui-egui/src/category_sync.rs
 #, fuzzy
-msgid "Categories from {address}'s server. Read-only here until Courier can check whether it may change them"
-msgstr "Categorieën van de server van {address}. Hier alleen-lezen tot Courier kan controleren of het ze mag wijzigen"
+msgid "Categories from {address}'s server. Read-only here until Barid can check whether it may change them"
+msgstr "Categorieën van de server van {address}. Hier alleen-lezen tot Barid kan controleren of het ze mag wijzigen"
 
 #. what a command says
 #: crates/engine/src/cmd/tasks/status.rs
@@ -2859,8 +3163,8 @@ msgstr "Categorieën: gelijk gehouden met Outlook"
 #. interface
 #: crates/ui-egui/src/category_sync.rs
 #, fuzzy
-msgid "Categories: read-only here (Courier may not change them)"
-msgstr "Categorieën: hier alleen-lezen (Courier mag ze niet wijzigen)"
+msgid "Categories: read-only here (Barid may not change them)"
+msgstr "Categorieën: hier alleen-lezen (Barid mag ze niet wijzigen)"
 
 #. interface
 #: crates/ui-egui/src/category_sync.rs
@@ -2871,8 +3175,8 @@ msgstr "Categorieën: hier alleen-lezen ({why})"
 #. interface
 #: crates/ui-egui/src/category_sync.rs
 #, fuzzy
-msgid "Categories: read-only here until Courier can check whether it may change them"
-msgstr "Categorieën: hier alleen-lezen tot Courier kan controleren of het ze mag wijzigen"
+msgid "Categories: read-only here until Barid can check whether it may change them"
+msgstr "Categorieën: hier alleen-lezen tot Barid kan controleren of het ze mag wijzigen"
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/RowActionsSheet.kt
@@ -3126,8 +3430,8 @@ msgstr "Controleer beide servers voordat u verbindt."
 #. interface
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
-msgid "Check daily for new versions of Courier, and download and install them when you quit? Only GitHub is asked; nothing about you or your mail is sent."
-msgstr "Wilt u dagelijks controleren op nieuwe versies van Courier, en die downloaden en installeren wanneer u afsluit? Alleen GitHub wordt geraadpleegd; er wordt niets over u of uw e-mail verzonden."
+msgid "Check daily for new versions of Barid, and download and install them when you quit? Only GitHub is asked; nothing about you or your mail is sent."
+msgstr "Wilt u dagelijks controleren op nieuwe versies van Barid, en die downloaden en installeren wanneer u afsluit? Alleen GitHub wordt geraadpleegd; er wordt niets over u of uw e-mail verzonden."
 
 #. command label
 #: crates/ui-egui/src/lib.rs
@@ -3394,16 +3698,16 @@ msgstr "Klembord"
 msgid "Close"
 msgstr "Sluiten"
 
+#. interface
+#: crates/ui-egui/src/updates.rs
+#, fuzzy
+msgid "Close Barid, install the new version and start it again. Otherwise it is installed when you quit."
+msgstr "Sluit Barid, installeer de nieuwe versie en start het programma opnieuw. Anders wordt die geïnstalleerd wanneer u afsluit."
+
 #. command label
 #: crates/ui-egui/src/lib.rs
 msgid "Close Dialog"
 msgstr "Dialoogvenster sluiten"
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Close Courier, install the new version and start it again. Otherwise it is installed when you quit."
-msgstr "Sluit Courier, installeer de nieuwe versie en start het programma opnieuw. Anders wordt die geïnstalleerd wanneer u afsluit."
 
 #. command label
 #: crates/engine/src/cmd/compose.rs
@@ -3689,8 +3993,8 @@ msgstr "Gekopieerd. Plak het in een e-mail of chat voor uw beheerder."
 #. name
 #: crates/engine/src/sync_driver/favorites.rs
 #, fuzzy
-msgid "Copies a short message with the address of Microsoft's page where an administrator of your organisation approves Courier, once for everybody. Nothing is sent: paste it into mail or chat yourself."
-msgstr "Kopieert een kort bericht met het adres van de pagina van Microsoft waarop een beheerder van uw organisatie Courier goedkeurt, eenmalig voor iedereen. Er wordt niets verzonden: plak het zelf in e-mail of chat."
+msgid "Copies a short message with the address of Microsoft's page where an administrator of your organisation approves Barid, once for everybody. Nothing is sent: paste it into mail or chat yourself."
+msgstr "Kopieert een kort bericht met het adres van de pagina van Microsoft waarop een beheerder van uw organisatie Barid goedkeurt, eenmalig voor iedereen. Er wordt niets verzonden: plak het zelf in e-mail of chat."
 
 #. command label, interface, name, ribbon
 #: crates/engine/src/cmd/format.rs crates/ui-egui/src/calendar_view.rs crates/ui-egui/src/dialogs.rs crates/ui-egui/src/lib.rs crates/ui-egui/src/menubar.rs crates/ui-egui/src/ribbon.rs crates/ui-egui/src/view_source.rs
@@ -3785,8 +4089,8 @@ msgstr "De geselecteerde items naar de map kopiëren:"
 #. interface
 #: crates/ui-egui/src/chrome.rs
 #, fuzzy
-msgid "Copy the version, the platform and the end of Courier's own record, to paste into a problem report. No message, address, password or token is in it, and nothing is sent."
-msgstr "Kopieer de versie, het platform en het einde van het eigen logboek van Courier, om dit in een probleemrapport te plakken. Er staat geen bericht, adres, wachtwoord of token in, en er wordt niets verzonden."
+msgid "Copy the version, the platform and the end of Barid's own record, to paste into a problem report. No message, address, password or token is in it, and nothing is sent."
+msgstr "Kopieer de versie, het platform en het einde van het eigen logboek van Barid, om dit in een probleemrapport te plakken. Er staat geen bericht, adres, wachtwoord of token in, en er wordt niets verzonden."
 
 #. command label, interface
 #: crates/engine/src/cmd/mail.rs crates/ui-egui/src/ribbon.rs
@@ -4469,8 +4773,8 @@ msgstr "Bureaubladmeldingen"
 #. interface
 #: crates/ui-egui/src/alerts.rs
 #, fuzzy
-msgid "Desktop alerts are turned off for Courier in System Settings."
-msgstr "Bureaubladmeldingen voor Courier zijn uitgeschakeld in Systeeminstellingen."
+msgid "Desktop alerts are turned off for Barid in System Settings."
+msgstr "Bureaubladmeldingen voor Barid zijn uitgeschakeld in Systeeminstellingen."
 
 #. interface
 #: crates/ui-egui/src/alerts.rs
@@ -4821,8 +5125,8 @@ msgstr "Automatisch gedownload"
 #. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
-msgid "Downloaded pictures and opened attachments can't be told apart by account: File › Info › Remove Courier's data from this computer clears them."
-msgstr "Gedownloade afbeeldingen en geopende bijlagen kunnen niet per account uit elkaar worden gehouden: Bestand › Info › Gegevens van Courier van deze computer verwijderen wist ze."
+msgid "Downloaded pictures and opened attachments can't be told apart by account: File › Info › Remove Barid's data from this computer clears them."
+msgstr "Gedownloade afbeeldingen en geopende bijlagen kunnen niet per account uit elkaar worden gehouden: Bestand › Info › Gegevens van Barid van deze computer verwijderen wist ze."
 
 #. interface
 #: crates/ui-egui/src/attachment_open.rs crates/ui-egui/src/files.rs
@@ -5368,8 +5672,8 @@ msgstr "Al het overige erin opent zoals gebruikelijk."
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "Everything else is gone. Courier quits when you close this."
-msgstr "Al het overige is weg. Courier wordt afgesloten wanneer u dit sluit."
+msgid "Everything else is gone. Barid quits when you close this."
+msgstr "Al het overige is weg. Barid wordt afgesloten wanneer u dit sluit."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -5672,8 +5976,8 @@ msgstr "Vingerafdruk:"
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountDialogs.kt
 #, fuzzy
-msgid "Finish on Microsoft's page in your browser. Courier is waiting."
-msgstr "Rond af op de pagina van Microsoft in uw browser. Courier wacht."
+msgid "Finish on Microsoft's page in your browser. Barid is waiting."
+msgstr "Rond af op de pagina van Microsoft in uw browser. Barid wacht."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/ComposeHost.kt
@@ -5690,8 +5994,8 @@ msgstr "Rond eerst het aanmelden af (uw browser wacht)"
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
 #, fuzzy
-msgid "Finish signing in on Microsoft's page in your browser. Courier is waiting."
-msgstr "Rond het aanmelden af op de pagina van Microsoft in uw browser. Courier wacht."
+msgid "Finish signing in on Microsoft's page in your browser. Barid is waiting."
+msgstr "Rond het aanmelden af op de pagina van Microsoft in uw browser. Barid wacht."
 
 #. interface
 #: crates/ui-egui/src/credits.rs
@@ -5882,8 +6186,8 @@ msgstr "Voor IMAP-accounts. Microsoft- en Exchange-serveraccounts bewaren e-mail
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "For a mail server your organisation runs itself. Courier looks for the server from your address, or you can type its address in Server settings. Nothing is sent until you press Connect."
-msgstr "Voor een e-mailserver die uw organisatie zelf beheert. Courier zoekt de server op aan de hand van uw adres, of u typt het adres bij Serverinstellingen. Er wordt niets verzonden tot u op Verbinden drukt."
+msgid "For a mail server your organisation runs itself. Barid looks for the server from your address, or you can type its address in Server settings. Nothing is sent until you press Connect."
+msgstr "Voor een e-mailserver die uw organisatie zelf beheert. Barid zoekt de server op aan de hand van uw adres, of u typt het adres bij Serverinstellingen. Er wordt niets verzonden tot u op Verbinden drukt."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -5894,8 +6198,8 @@ msgstr "Voor een relay die e-mail zonder wachtwoord aanneemt: uw wachtwoord word
 #. interface
 #: crates/ui-egui/src/favorites_sync.rs
 #, fuzzy
-msgid "For an account that signs in with Microsoft: the folders you keep under Favorites in Outlook, in the same order. They are read from the server and never changed there. Without this, the favourites you mark in Courier are shown."
-msgstr "Voor een account dat zich aanmeldt met Microsoft: de mappen die u onder favorieten in Outlook bewaart, in dezelfde volgorde. Ze worden van de server gelezen en daar nooit gewijzigd. Zonder dit worden de favorieten getoond die u in Courier markeert."
+msgid "For an account that signs in with Microsoft: the folders you keep under Favorites in Outlook, in the same order. They are read from the server and never changed there. Without this, the favourites you mark in Barid are shown."
+msgstr "Voor een account dat zich aanmeldt met Microsoft: de mappen die u onder favorieten in Outlook bewaart, in dezelfde volgorde. Ze worden van de server gelezen en daar nooit gewijzigd. Zonder dit worden de favorieten getoond die u in Barid markeert."
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
@@ -6228,14 +6532,14 @@ msgstr "De pagina van GitHub kan maar beperkt veel bevatten via een link: kopiee
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "GitHub's page is open: attach the diagnostics file there, then submit. Courier sent nothing."
-msgstr "De pagina van GitHub is open: voeg daar het diagnosebestand toe en dien het daarna in. Courier heeft niets verzonden."
+msgid "GitHub's page is open: attach the diagnostics file there, then submit. Barid sent nothing."
+msgstr "De pagina van GitHub is open: voeg daar het diagnosebestand toe en dien het daarna in. Barid heeft niets verzonden."
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "GitHub's page is open: check it, then submit. Courier sent nothing."
-msgstr "De pagina van GitHub is open: controleer die en dien hem daarna in. Courier heeft niets verzonden."
+msgid "GitHub's page is open: check it, then submit. Barid sent nothing."
+msgstr "De pagina van GitHub is open: controleer die en dien hem daarna in. Barid heeft niets verzonden."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -6368,8 +6672,8 @@ msgstr "Gaat naar {host}"
 #. interface
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
-msgid "Going back to Courier {version} didn't happen: this version is still the one here."
-msgstr "Teruggaan naar Courier {version} is niet gebeurd: deze versie is nog steeds de versie hier."
+msgid "Going back to Barid {version} didn't happen: this version is still the one here."
+msgstr "Teruggaan naar Barid {version} is niet gebeurd: deze versie is nog steeds de versie hier."
 
 #. interface
 #: crates/ui-egui/src/ribbon.rs
@@ -6402,14 +6706,14 @@ msgstr "OAuth-toegangstokens van Google mogen alleen naar de IMAP- en SMTP-serve
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
-msgid "Google blocked access to Courier"
-msgstr "Google heeft toegang tot Courier geblokkeerd"
+msgid "Google blocked access to Barid"
+msgstr "Google heeft toegang tot Barid geblokkeerd"
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Google did not authorize Courier. Your mailbox was not changed. You can retry or choose an app password."
-msgstr "Google heeft Courier niet gemachtigd. Uw postvak is niet gewijzigd. U kunt het opnieuw proberen of een app-wachtwoord kiezen."
+msgid "Google did not authorize Barid. Your mailbox was not changed. You can retry or choose an app password."
+msgstr "Google heeft Barid niet gemachtigd. Uw postvak is niet gewijzigd. U kunt het opnieuw proberen of een app-wachtwoord kiezen."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -6425,8 +6729,8 @@ msgstr "Google bevestigde dit ongewijzigde account niet. De vorige aanmelding en
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
-msgid "Google did not return to Courier. If you saw Error 403 or Access blocked because the app is in testing, ask the developer to add you as a test user. If your organization blocked it, ask its Workspace administrator. Otherwise, retry. Mail and settings are unchanged."
-msgstr "Google keerde niet terug naar Courier. Als u Fout 403 of Toegang geblokkeerd zag omdat de app in de testmodus is, vraag de ontwikkelaar u als testgebruiker toe te voegen. Als uw organisatie dit blokkeerde, vraag de Workspace-beheerder ervan. Probeer het anders opnieuw. E-mail en instellingen zijn ongewijzigd."
+msgid "Google did not return to Barid. If you saw Error 403 or Access blocked because the app is in testing, ask the developer to add you as a test user. If your organization blocked it, ask its Workspace administrator. Otherwise, retry. Mail and settings are unchanged."
+msgstr "Google keerde niet terug naar Barid. Als u Fout 403 of Toegang geblokkeerd zag omdat de app in de testmodus is, vraag de ontwikkelaar u als testgebruiker toe te voegen. Als uw organisatie dit blokkeerde, vraag de Workspace-beheerder ervan. Probeer het anders opnieuw. E-mail en instellingen zijn ongewijzigd."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -6465,8 +6769,8 @@ msgstr "Aanmelden met Google is niet geconfigureerd voor deze build. Gebruik een
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
-msgid "Google sign-in is open only to invited testers while Google reviews Courier."
-msgstr "Aanmelden bij Google is alleen open voor uitgenodigde testgebruikers zolang Google Courier beoordeelt."
+msgid "Google sign-in is open only to invited testers while Google reviews Barid."
+msgstr "Aanmelden bij Google is alleen open voor uitgenodigde testgebruikers zolang Google Barid beoordeelt."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -6585,7 +6889,7 @@ msgstr "Aangehouden:"
 msgid ""
 "Hello,\n"
 "\n"
-"I would like to use Courier with my work account. Courier is an open-source mail and calendar program that runs on my own computer. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
+"I would like to use Barid with my work account. Barid is an open-source mail and calendar program that runs on my own computer. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
 "\n"
 "{link}\n"
 "\n"
@@ -6595,7 +6899,7 @@ msgid ""
 msgstr ""
 "Hallo,\n"
 "\n"
-"Ik wil Courier graag gebruiken met mijn werkaccount. Courier is een open-sourceprogramma voor e-mail en agenda dat op mijn eigen computer draait. Onze organisatie laat alleen een beheerder een nieuw programma goedkeuren, dus het heeft eenmalig uw goedkeuring nodig, voor de hele organisatie. De pagina van Microsoft daarvoor is hier:\n"
+"Ik wil Barid graag gebruiken met mijn werkaccount. Barid is een open-sourceprogramma voor e-mail en agenda dat op mijn eigen computer draait. Onze organisatie laat alleen een beheerder een nieuw programma goedkeuren, dus het heeft eenmalig uw goedkeuring nodig, voor de hele organisatie. De pagina van Microsoft daarvoor is hier:\n"
 "\n"
 "{link}\n"
 "\n"
@@ -6609,7 +6913,7 @@ msgstr ""
 msgid ""
 "Hello,\n"
 "\n"
-"I would like to use Courier with my work account. Courier is an open-source mail and calendar program that runs on my own phone. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
+"I would like to use Barid with my work account. Barid is an open-source mail and calendar program that runs on my own phone. Our organisation lets only an administrator approve a new program, so it needs your approval once, for the whole organisation. Microsoft's page for that is here:\n"
 "\n"
 "{link}\n"
 "\n"
@@ -6619,7 +6923,7 @@ msgid ""
 msgstr ""
 "Hallo,\n"
 "\n"
-"Ik wil Courier gebruiken met mijn werkaccount. Courier is een opensourceprogramma voor e-mail en agenda dat op mijn eigen telefoon draait. Onze organisatie laat alleen een beheerder een nieuw programma goedkeuren, dus het heeft eenmalig uw goedkeuring nodig, voor de hele organisatie. De pagina van Microsoft daarvoor staat hier:\n"
+"Ik wil Barid gebruiken met mijn werkaccount. Barid is een opensourceprogramma voor e-mail en agenda dat op mijn eigen telefoon draait. Onze organisatie laat alleen een beheerder een nieuw programma goedkeuren, dus het heeft eenmalig uw goedkeuring nodig, voor de hele organisatie. De pagina van Microsoft daarvoor staat hier:\n"
 "\n"
 "{link}\n"
 "\n"
@@ -6638,6 +6942,12 @@ msgstr "Help"
 msgid "Hide"
 msgstr "Verbergen"
 
+#. interface
+#: crates/ui-egui/src/menubar.rs
+#, fuzzy
+msgid "Hide Barid"
+msgstr "Verberg Barid"
+
 #. command label
 #: crates/engine/src/cmd/calendar_opened.rs
 msgid "Hide Calendar Listed Twice"
@@ -6654,12 +6964,6 @@ msgstr "CC en BCC verbergen"
 #, fuzzy
 msgid "Hide Details"
 msgstr "Details verbergen"
-
-#. interface
-#: crates/ui-egui/src/menubar.rs
-#, fuzzy
-msgid "Hide Courier"
-msgstr "Verberg Courier"
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
@@ -6778,8 +7082,8 @@ msgstr "Hoeveel berichten elke map bevat en hoeveel ruimte ze innemen"
 
 #. command label
 #: crates/ui-egui/src/lib.rs
-msgid "I'm an Administrator: Approve Courier for My Organisation"
-msgstr "Ik ben beheerder: Courier voor mijn organisatie goedkeuren"
+msgid "I'm an Administrator: Approve Barid for My Organisation"
+msgstr "Ik ben beheerder: Barid voor mijn organisatie goedkeuren"
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
@@ -6795,14 +7099,14 @@ msgstr "Pictogrammen"
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "If Google says the app is in testing, ask the developer to add your email as a test user. If your organization blocks Courier, ask its Workspace administrator. Those pages may not return here: cancel, then retry when access is granted or use an app password if allowed."
-msgstr "Als Google zegt dat de app in de testmodus is, vraag de ontwikkelaar uw e-mailadres als testgebruiker toe te voegen. Als uw organisatie Courier blokkeert, vraag de Workspace-beheerder ervan. Die pagina's keren hier mogelijk niet terug: annuleer, en probeer het opnieuw wanneer toegang is verleend, of gebruik een app-wachtwoord als dat is toegestaan."
+msgid "If Barid is still in Google's testing mode, ask its developer to add this address to the Test users list. If your organization blocked access, ask your Google Workspace administrator. Your mailbox was not changed."
+msgstr "Als Barid nog in de testmodus van Google is, vraag de ontwikkelaar ervan dit adres op de lijst Testgebruikers te zetten. Als uw organisatie de toegang blokkeerde, vraag uw Google Workspace-beheerder. Uw postvak is niet gewijzigd."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "If Courier is still in Google's testing mode, ask its developer to add this address to the Test users list. If your organization blocked access, ask your Google Workspace administrator. Your mailbox was not changed."
-msgstr "Als Courier nog in de testmodus van Google is, vraag de ontwikkelaar ervan dit adres op de lijst Testgebruikers te zetten. Als uw organisatie de toegang blokkeerde, vraag uw Google Workspace-beheerder. Uw postvak is niet gewijzigd."
+msgid "If Google says the app is in testing, ask the developer to add your email as a test user. If your organization blocks Barid, ask its Workspace administrator. Those pages may not return here: cancel, then retry when access is granted or use an app password if allowed."
+msgstr "Als Google zegt dat de app in de testmodus is, vraag de ontwikkelaar uw e-mailadres als testgebruiker toe te voegen. Als uw organisatie Barid blokkeert, vraag de Workspace-beheerder ervan. Die pagina's keren hier mogelijk niet terug: annuleer, en probeer het opnieuw wanneer toegang is verleend, of gebruik een app-wachtwoord als dat is toegestaan."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
@@ -7081,8 +7385,8 @@ msgstr "{what} geïmporteerd; gestopt na {count}: het bestand vergt meer dan é�
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Imported: Courier keeps it in the system's credential store, still protected by its passphrase."
-msgstr "Geïmporteerd: Courier bewaart het in de referentieopslag van het systeem, nog steeds beschermd met de wachtwoordzin."
+msgid "Imported: Barid keeps it in the system's credential store, still protected by its passphrase."
+msgstr "Geïmporteerd: Barid bewaart het in de referentieopslag van het systeem, nog steeds beschermd met de wachtwoordzin."
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -7399,8 +7703,8 @@ msgstr "Het gaat als e-mail uit het Postvak UIT bij de volgende Verzenden/ontvan
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "It goes to the server once Courier may change the server's rules (File › Info › Ask again); until then it runs on this computer, while Courier is open."
-msgstr "Hij gaat naar de server zodra Courier de regels van de server mag wijzigen (Bestand › Info › Opnieuw vragen); tot dan wordt hij op deze computer uitgevoerd, zolang Courier open is."
+msgid "It goes to the server once Barid may change the server's rules (File › Info › Ask again); until then it runs on this computer, while Barid is open."
+msgstr "Hij gaat naar de server zodra Barid de regels van de server mag wijzigen (Bestand › Info › Opnieuw vragen); tot dan wordt hij op deze computer uitgevoerd, zolang Barid open is."
 
 #. interface
 #: crates/ui-egui/src/reading/unsubscribe.rs
@@ -7411,8 +7715,8 @@ msgstr "Het gaat mee met de volgende Verzenden/ontvangen; daarna haalt de lijst 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "It is an identifier, not a secret. Courier keeps it in its settings (File › Options)."
-msgstr "Het is een identificatie, geen geheim. Courier bewaart het in de instellingen (Bestand › Opties)."
+msgid "It is an identifier, not a secret. Barid keeps it in its settings (File › Options)."
+msgstr "Het is een identificatie, geen geheim. Barid bewaart het in de instellingen (Bestand › Opties)."
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -7459,26 +7763,26 @@ msgstr "Het wordt ook van de e-mailserver verwijderd, en dat kan niet ongedaan w
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "It is the same for an installed and a portable copy. Courier quits afterwards."
-msgstr "Het is hetzelfde voor een geïnstalleerde en een draagbare kopie. Courier sluit daarna af."
+msgid "It is the same for an installed and a portable copy. Barid quits afterwards."
+msgstr "Het is hetzelfde voor een geïnstalleerde en een draagbare kopie. Barid sluit daarna af."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "It runs on this computer, while Courier is open."
-msgstr "Hij wordt op deze computer uitgevoerd, zolang Courier open is."
+msgid "It runs on this computer, while Barid is open."
+msgstr "Hij wordt op deze computer uitgevoerd, zolang Barid open is."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "It runs there whether Courier is open or not, and shows in Outlook on the web and on your phone."
-msgstr "Hij wordt daar uitgevoerd, of Courier nu open is of niet, en verschijnt in Outlook op het web en op uw telefoon."
+msgid "It runs there whether Barid is open or not, and shows in Outlook on the web and on your phone."
+msgstr "Hij wordt daar uitgevoerd, of Barid nu open is of niet, en verschijnt in Outlook op het web en op uw telefoon."
 
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
 #, fuzzy
-msgid "It uses an algorithm Courier doesn't know."
-msgstr "Het gebruikt een algoritme dat Courier niet kent."
+msgid "It uses an algorithm Barid doesn't know."
+msgstr "Het gebruikt een algoritme dat Barid niet kent."
 
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
@@ -7681,6 +7985,11 @@ msgid "KB"
 msgstr "KB"
 
 #. interface
+#: crates/ui-egui/src/backstage.rs
+msgid "Keep Barid running for mail and reminders when you close its window. Click its icon beside the clock to show it again, or choose Quit from the icon's menu. If no system tray is available, closing exits Barid."
+msgstr "Laat Barid doorlopen voor e-mail en herinneringen wanneer u het venster sluit. Klik het pictogram naast de klok om het weer te tonen, of kies Afsluiten uit het menu van het pictogram. Als er geen systeemvak is, sluit u Barid af."
+
+#. interface
 #: crates/ui-egui/src/open_shared.rs
 #, fuzzy
 msgid "Keep Both"
@@ -7691,11 +8000,6 @@ msgstr "Beide behouden"
 #, fuzzy
 msgid "Keep Mail Within This Device's Limits"
 msgstr "E-mail binnen de limieten van dit apparaat houden"
-
-#. interface
-#: crates/ui-egui/src/backstage.rs
-msgid "Keep Courier running for mail and reminders when you close its window. Click its icon beside the clock to show it again, or choose Quit from the icon's menu. If no system tray is available, closing exits Courier."
-msgstr "Laat Courier doorlopen voor e-mail en herinneringen wanneer u het venster sluit. Klik het pictogram naast de klok om het weer te tonen, of kies Afsluiten uit het menu van het pictogram. Als er geen systeemvak is, sluit u Courier af."
 
 #. command label
 #: crates/engine/src/cmd/rules.rs
@@ -7765,14 +8069,14 @@ msgstr "Deze behouden"
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "Keep this rule on an account's server: choose which. It then runs there whether Courier is open or not, for that account's mail"
-msgstr "Deze regel op de server van een account bewaren: kies welk. Hij wordt dan daar uitgevoerd, of Courier nu open is of niet, voor de e-mail van dat account"
+msgid "Keep this rule on an account's server: choose which. It then runs there whether Barid is open or not, for that account's mail"
+msgstr "Deze regel op de server van een account bewaren: kies welk. Hij wordt dan daar uitgevoerd, of Barid nu open is of niet, voor de e-mail van dat account"
 
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "Keep this rule on the server of {address}: it then runs there whether Courier is open or not, for that account's mail"
-msgstr "Deze regel op de server van {address} bewaren: hij wordt dan daar uitgevoerd, of Courier nu open is of niet, voor de e-mail van dat account"
+msgid "Keep this rule on the server of {address}: it then runs there whether Barid is open or not, for that account's mail"
+msgstr "Deze regel op de server van {address} bewaren: hij wordt dan daar uitgevoerd, of Barid nu open is of niet, voor de e-mail van dat account"
 
 #. interface
 #: crates/ui-egui/src/updates.rs
@@ -7783,8 +8087,8 @@ msgstr "Deze versie behouden"
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
-msgid "Keep waiting, and the switch goes ahead by itself once Courier can reach the server. Or switch without them, if the server can't be reached any more (for example, your organisation has turned IMAP off):"
-msgstr "Blijf wachten; de overschakeling gaat vanzelf door zodra Courier de server kan bereiken. Of schakel over zonder die, als de server niet meer kan worden bereikt (bijvoorbeeld doordat uw organisatie IMAP heeft uitgeschakeld):"
+msgid "Keep waiting, and the switch goes ahead by itself once Barid can reach the server. Or switch without them, if the server can't be reached any more (for example, your organisation has turned IMAP off):"
+msgstr "Blijf wachten; de overschakeling gaat vanzelf door zodra Barid de server kan bereiken. Of schakel over zonder die, als de server niet meer kan worden bereikt (bijvoorbeeld doordat uw organisatie IMAP heeft uitgeschakeld):"
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
@@ -7819,8 +8123,8 @@ msgstr "Bewaard in"
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Kept in the system's credential store, never in the mailbox or its settings. Without it you sign in again each time Courier starts."
-msgstr "Bewaard in de referentieopslag van het systeem, nooit in het postvak of de instellingen ervan. Zonder dat meldt u zich telkens opnieuw aan wanneer Courier start."
+msgid "Kept in the system's credential store, never in the mailbox or its settings. Without it you sign in again each time Barid starts."
+msgstr "Bewaard in de referentieopslag van het systeem, nooit in het postvak of de instellingen ervan. Zonder dat meldt u zich telkens opnieuw aan wanneer Barid start."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -8248,8 +8552,8 @@ msgstr "Gemaakt door de bijdragers:"
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "Made in another program or on the web, with parts Courier can't show"
-msgstr "Gemaakt in een ander programma of op het web, met onderdelen die Courier niet kan tonen"
+msgid "Made in another program or on the web, with parts Barid can't show"
+msgstr "Gemaakt in een ander programma of op het web, met onderdelen die Barid niet kan tonen"
 
 #. android, command label, interface, name, ribbon location
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/MainActivity.kt apps/courier-android/app/src/main/kotlin/work/courier/android/Navigation.kt crates/engine/src/cmd/compose.rs crates/engine/src/cmd/graph_send.rs crates/engine/src/cmd/mail.rs crates/engine/src/cmd/send_later.rs crates/engine/src/cmd/view.rs crates/engine/src/session.rs crates/ui-egui/src/backstage.rs crates/ui-egui/src/lib.rs
@@ -8264,8 +8568,8 @@ msgstr "Op dit apparaat bewaarde e-mail"
 
 #. interface
 #: crates/ui-egui/src/close_to_tray.rs
-msgid "Mail and reminders will keep running. To bring the window back, click Courier's system tray icon and choose Show Courier. On Windows, the icon may be under the arrow for hidden icons beside the clock. On macOS, use the menu-bar icon or click Courier in the Dock. Choose Quit Courier from the icon's menu to exit."
-msgstr "E-mail en herinneringen blijven doorlopen. Om het venster terug te halen, klikt u het pictogram van Courier in het systeemvak en kiest u Courier tonen. Op Windows staat het pictogram misschien onder de pijl voor verborgen pictogrammen naast de klok. Op macOS gebruikt u het pictogram in de menubalk of klikt u Courier in het Dock. Kies Courier afsluiten uit het menu van het pictogram."
+msgid "Mail and reminders will keep running. To bring the window back, click Barid's system tray icon and choose Show Barid. On Windows, the icon may be under the arrow for hidden icons beside the clock. On macOS, use the menu-bar icon or click Barid in the Dock. Choose Quit Barid from the icon's menu to exit."
+msgstr "E-mail en herinneringen blijven doorlopen. Om het venster terug te halen, klikt u het pictogram van Barid in het systeemvak en kiest u Barid tonen. Op Windows staat het pictogram misschien onder de pijl voor verborgen pictogrammen naast de klok. Op macOS gebruikt u het pictogram in de menubalk of klikt u Barid in het Dock. Kies Barid afsluiten uit het menu van het pictogram."
 
 #. what a command says
 #: crates/engine/src/io.rs
@@ -8385,310 +8689,6 @@ msgstr "E-mail, agenda, personen en taken, van de grond af geschreven in Rust."
 #, fuzzy
 msgid "Mail, calendar, people and tasks, written from scratch in Rust. It runs natively on macOS, Windows, Linux and BSD, and in the browser."
 msgstr "E-mail, agenda, personen en taken, van de grond af geschreven in Rust. Het draait systeemeigen op macOS, Windows, Linux en BSD, en in de browser."
-
-#. interface
-#: crates/ui-egui/src/graph_switch.rs
-#, fuzzy
-msgid "Courier can now keep {account} in step with Microsoft through Microsoft Graph, the way Outlook on the web does, instead of IMAP. Your folders, flags, categories and drafts then match what you see in Outlook, and your mail keeps coming even where your organisation has turned IMAP off."
-msgstr "Courier kan {account} nu bijhouden bij Microsoft via Microsoft Graph, zoals Outlook op het web dat doet, in plaats van via IMAP. Uw mappen, markeringen, categorieën en concepten komen dan overeen met wat u in Outlook ziet, en uw e-mail blijft binnenkomen ook waar uw organisatie IMAP heeft uitgeschakeld."
-
-#. name
-#: crates/engine/src/cmd/rules.rs
-#, fuzzy
-msgid "Courier can't keep this account's rules on its server"
-msgstr "Courier kan de regels van dit account niet op de server ervan bewaren"
-
-#. interface
-#: crates/ui-egui/src/account_setup/exchange.rs
-#, fuzzy
-msgid "Courier can't sign in to this server this way yet (it wants Kerberos). Ask your administrator whether it can take a user name and password over an encrypted connection."
-msgstr "Courier kan zich nog niet op deze manier aanmelden bij deze server (de server wil Kerberos). Vraag uw beheerder of de server een gebruikersnaam en wachtwoord over een versleutelde verbinding accepteert."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
-#, fuzzy
-msgid "Courier carries the software below. The Rust libraries of its core are listed with their versions in the source repository."
-msgstr "Courier bevat de onderstaande software. De Rust-bibliotheken van de kern staan met hun versies in de broncode-repository."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-#, fuzzy
-msgid "Courier couldn't open a browser for Microsoft's page."
-msgstr "Courier kon geen browser openen voor de pagina van Microsoft."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-#, fuzzy
-msgid "Courier couldn't open a browser for Microsoft's page. Install or enable a browser, then try again."
-msgstr "Courier kon geen browser openen voor de pagina van Microsoft. Installeer of activeer een browser en probeer het opnieuw."
-
-#. interface
-#: crates/ui-egui/src/approval.rs
-#, fuzzy
-msgid "Courier couldn't open your browser for Microsoft's approval page. Copy the message instead: the link in it opens the same page."
-msgstr "Courier kon uw browser niet openen voor de goedkeuringspagina van Microsoft. Kopieer in plaats daarvan het bericht: de koppeling erin opent dezelfde pagina."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
-#, fuzzy
-msgid "Courier couldn't save your latest changes yet. It will try again; if the app closes first they may be lost."
-msgstr "Courier kon uw laatste wijzigingen nog niet opslaan. Het probeert het opnieuw; als de app eerder sluit, gaan ze mogelijk verloren."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
-#, fuzzy
-msgid "Courier couldn't set aside the saved mailbox it couldn't read, so changes aren't saved this time. Free up space and restart the app."
-msgstr "Courier kon de opgeslagen postbus die het niet kon lezen niet apart zetten, dus wijzigingen worden deze keer niet opgeslagen. Maak ruimte vrij en start de app opnieuw."
-
-#. what a command says
-#: crates/model/src/mailbox.rs
-msgid "Courier doesn't delete a JMAP account's folders yet: the next Send/Receive would bring them back"
-msgstr "Courier verwijdert nog geen mappen van een JMAP-account: de volgende Verzenden/ontvangen zou die terugbrengen"
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs
-#, fuzzy
-msgid "Courier doesn't know the settings for this address. The servers below are only a guess made from its domain: check them with your provider or administrator before you connect."
-msgstr "Courier kent de instellingen voor dit adres niet. De servers hieronder zijn alleen een gok op basis van het domein: controleer ze bij uw provider of beheerder voordat u verbinding maakt."
-
-#. what a command says
-#: crates/model/src/mailbox.rs
-#, fuzzy
-msgid "Courier doesn't rename or move a JMAP account's folders yet: its server wouldn't be told"
-msgstr "Courier hernoemt of verplaatst nog geen mappen van een JMAP-account: de server ervan zou dat niet te horen krijgen"
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs
-#, fuzzy
-msgid "Courier doesn't support POP yet. Use your provider's IMAP server instead (usually imap.<your domain>, port 993)."
-msgstr "Courier ondersteunt POP nog niet. Gebruik in plaats daarvan de IMAP-server van uw provider (meestal imap.<uw domein>, poort 993)."
-
-#. interface
-#: crates/ui-egui/src/software.rs
-#, fuzzy
-msgid "Courier is drawing without the graphics card, which uses a lot of processor time. Installing or updating the graphics driver usually fixes this."
-msgstr "Courier tekent zonder de grafische kaart, wat veel processortijd kost. Het installeren of bijwerken van het grafische stuurprogramma lost dit meestal op."
-
-#. interface
-#: crates/ui-egui/src/ribbon.rs
-#, fuzzy
-msgid "Courier is open source (MIT or Apache-2.0). Every button here runs a command that scripts and agents can run too: see Search Commands."
-msgstr "Courier is open source (MIT of Apache-2.0). Elke knop hier voert een opdracht uit die ook scripts en agents kunnen uitvoeren: zie Opdrachten zoeken."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
-#, fuzzy
-msgid "Courier is open source, under the MIT and Apache 2.0 licences."
-msgstr "Courier is open source, onder de MIT- en Apache 2.0-licenties."
-
-#. interface
-#: crates/ui-egui/src/credits.rs
-#, fuzzy
-msgid "Courier is tested on real mail, by people who use it every day and tell us what goes wrong. Thank you."
-msgstr "Courier wordt getest op echte e-mail, door mensen die het elke dag gebruiken en ons vertellen wat er misgaat. Dank u."
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier is up to date ({version})."
-msgstr "Courier is actueel ({version})."
-
-#. interface
-#: crates/ui-egui/src/open_shared.rs crates/ui-egui/src/shared_permission.rs
-#, fuzzy
-msgid "Courier isn't allowed to read other people's calendars yet."
-msgstr "Courier mag de agenda's van anderen nog niet lezen."
-
-#. interface
-#: crates/ui-egui/src/security.rs
-#, fuzzy
-msgid "Courier keeps at most {n} keys imported here, and has that many: remove one you don't use, then import this one."
-msgstr "Courier bewaart maximaal {n} hier geïmporteerde sleutels en heeft er zoveel: verwijder een sleutel die u niet gebruikt en importeer deze dan."
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Courier keeps it in memory until you close the app. It is never written to disk."
-msgstr "Courier houdt het in het geheugen totdat u de app sluit. Het wordt nooit naar schijf geschreven."
-
-#. interface
-#: crates/ui-egui/src/security.rs
-#, fuzzy
-msgid "Courier keeps the file, still protected by its passphrase, in the system's credential store. Only an ECDSA certificate (P-256 or P-384) is kept this way: an RSA one belongs on a smartcard or token (PKCS#11)."
-msgstr "Courier bewaart het bestand, nog steeds beschermd met de wachtwoordzin, in de referentieopslag van het systeem. Alleen een ECDSA-certificaat (P-256 of P-384) wordt zo bewaard: een RSA-certificaat hoort op een smartcard of token (PKCS#11)."
-
-#. interface
-#: crates/ui-egui/src/forms.rs
-#, fuzzy
-msgid "Courier keeps this account's rules on this computer: the rule runs while Courier is open."
-msgstr "Courier bewaart de regels van dit account op deze computer: de regel wordt uitgevoerd zolang Courier open is."
-
-#. what a command says
-#: crates/model/src/mailbox.rs crates/model/src/mailbox_bulk.rs
-msgid "Courier moves a JMAP account's mail only between the folders its server has: the next Send/Receive would bring it back"
-msgstr "Courier verplaatst e-mail van een JMAP-account alleen tussen de mappen die de server ervan heeft: de volgende Verzenden/ontvangen zou die terugbrengen"
-
-#. interface
-#: crates/ui-egui/src/auto_replies.rs
-#, fuzzy
-msgid "Courier needs you to sign in again to read your automatic replies: Microsoft's page opens in your browser. Mail and your calendar work as they are meanwhile."
-msgstr "Courier heeft nodig dat u zich opnieuw aanmeldt om uw automatische antwoorden te lezen: de pagina van Microsoft opent in uw browser. E-mail en uw agenda werken intussen zoals ze zijn."
-
-#. interface
-#: crates/ui-egui/src/auto_replies.rs
-#, fuzzy
-msgid "Courier needs your permission to change your automatic replies first: File › Info › Ask again."
-msgstr "Courier heeft eerst uw toestemming nodig om uw automatische antwoorden te wijzigen: Bestand › Info › Opnieuw vragen."
-
-#. interface
-#: crates/ui-egui/src/account_setup/help.rs
-#, fuzzy
-msgid "Courier needs your system browser to sign in. You can also use a Google app password."
-msgstr "Courier heeft uw systeembrowser nodig om aan te melden. U kunt ook een app-wachtwoord van Google gebruiken."
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier now installs its updates itself. Turn this off in File › About."
-msgstr "Courier installeert updates nu zelf. Schakel dit uit in Bestand › Info."
-
-#. name
-#: crates/engine/src/cmd/rules.rs
-#, fuzzy
-msgid "Courier reaches this account's rules on the server once it switches to Microsoft Graph"
-msgstr "Courier bereikt de regels van dit account op de server zodra het overstapt op Microsoft Graph"
-
-#. interface
-#: crates/ui-egui/src/security.rs
-#, fuzzy
-msgid "Courier reads the key without its passphrase and keeps the file, still protected by it, in the system's credential store. The key must have a passphrase and sign with Ed25519 or ECDSA; Courier asks for the passphrase when you sign."
-msgstr "Courier leest de sleutel zonder wachtwoordzin en bewaart het bestand, nog steeds ermee beschermd, in de referentieopslag van het systeem. De sleutel moet een wachtwoordzin hebben en ondertekenen met Ed25519 of ECDSA; Courier vraagt om de wachtwoordzin wanneer u ondertekent."
-
-#. interface
-#: crates/ui-egui/src/reading/unsubscribe.rs
-#, fuzzy
-msgid "Courier sends {host} the address this list gave for unsubscribing, which may identify you to it, and nothing else: no cookies, no sign-in. Like any connection, it also shows your internet address."
-msgstr "Courier stuurt {host} het adres dat deze lijst voor afmelden gaf, waarmee u bij de lijst herkenbaar kunt zijn, en verder niets: geen cookies, geen aanmelding. Zoals elke verbinding toont die ook uw internetadres."
-
-#. interface
-#: crates/ui-egui/src/opening.rs
-#, fuzzy
-msgid "Courier starts with an empty mailbox and leaves the file as it is."
-msgstr "Courier begint met een leeg postvak en laat het bestand zoals het is."
-
-#. interface
-#: crates/ui-egui/src/opening.rs
-#, fuzzy
-msgid "Courier stopped reading it before it was done."
-msgstr "Courier is gestopt met lezen voordat het klaar was."
-
-#. what a command says
-#: crates/engine/src/import_pst.rs
-#, fuzzy
-msgid "Courier stopped reading the .pst file before it was done: what came in is kept"
-msgstr "Courier stopte met het lezen van het .pst-bestand vóór het klaar was: wat er binnenkwam, wordt behouden"
-
-#. interface
-#: crates/ui-egui/src/account_setup/exchange.rs
-msgid "Courier tries the usual places for your address."
-msgstr "Courier probeert de gebruikelijke plaatsen voor uw adres."
-
-#. interface
-#: crates/ui-egui/src/lib.rs
-#, fuzzy
-msgid "Courier was started with {n} thing that isn't a mail link or a file it opens: it was left alone"
-msgid_plural "Courier was started with {n} things that aren't mail links or files it opens: they were left alone"
-msgstr[0] "Courier is gestart met {n} ding dat geen e-mailkoppeling is en geen bestand dat Courier opent: het is met rust gelaten"
-msgstr[1] "Courier is gestart met {n} dingen die geen e-mailkoppelingen zijn en geen bestanden die Courier opent: ze zijn met rust gelaten"
-
-#. interface
-#: crates/ui-egui/src/server_sync.rs
-#, fuzzy
-msgid "Courier wasn't allowed to keep this mailbox in step with Outlook: {error}"
-msgstr "Courier mocht dit postvak niet gelijk houden met Outlook: {error}"
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Courier will have no account afterwards: File › Add Account sets one up again."
-msgstr "Courier heeft daarna geen account: met Bestand › Account toevoegen maakt u er weer een aan."
-
-#. interface
-#: crates/ui-egui/src/close_to_tray.rs
-msgid "Courier will keep running"
-msgstr "Courier blijft doorlopen"
-
-#. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Courier will make one appointment called \"Courier connection check\" in the calendar of {account}, a year from today. It reads it back, changes its time twice (the second time said in this computer's time zone), reads it back each time, and deletes it again. Nothing else in your calendar is read or changed, nobody is invited or written to, and no reminder is set. Afterwards you see what the server answered at each step, and whether what was sent is what the server has."
-msgstr "Courier maakt één afspraak met de naam „Courier connection check” in de agenda van {account}, een jaar na vandaag. Courier leest die terug, wijzigt de tijd twee keer (de tweede keer opgegeven in de tijdzone van deze computer), leest die telkens terug en verwijdert die daarna weer. Verder wordt niets in uw agenda gelezen of gewijzigd, niemand wordt uitgenodigd of aangeschreven en er wordt geen herinnering ingesteld. Daarna ziet u wat de server bij elke stap antwoordde, en of wat is verzonden ook is wat de server heeft."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-#, fuzzy
-msgid "Courier will read and change the shared mailboxes you have access to. Microsoft's page opens in your browser to ask you."
-msgstr "Courier gaat de gedeelde postbussen lezen en wijzigen waartoe u toegang hebt. De pagina van Microsoft opent in uw browser om het u te vragen."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-#, fuzzy
-msgid "Courier will read and change your Microsoft To Do lists and tasks. Microsoft's page opens in your browser to ask you. Until you say yes, your tasks stay on this phone."
-msgstr "Courier gaat uw Microsoft To Do-lijsten en -taken lezen en wijzigen. De pagina van Microsoft opent in uw browser om het u te vragen. Tot u ja zegt, blijven uw taken op deze telefoon."
-
-#. android
-#: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
-#, fuzzy
-msgid "Courier will send mail from a shared mailbox, as it or on its behalf. Microsoft's page opens in your browser to ask you."
-msgstr "Courier gaat e-mail verzenden vanuit een gedeelde postbus, als de postbus of namens de postbus. De pagina van Microsoft opent in uw browser om het u te vragen."
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier {version} didn't start."
-msgstr "Courier {version} is niet gestart."
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier {version} is available"
-msgstr "Courier {version} is beschikbaar"
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier {version} is available and fixes a security problem"
-msgstr "Courier {version} is beschikbaar en verhelpt een beveiligingsprobleem"
-
-#. interface
-#: crates/ui-egui/src/updates.rs
-#, fuzzy
-msgid "Courier {version} wasn't installed: this version is still the one here."
-msgstr "Courier {version} is niet geïnstalleerd: deze versie is nog steeds de versie hier."
-
-#. interface
-#: crates/ui-egui/src/account_setup.rs
-#, fuzzy
-msgid "Courier's Google Desktop registration is not yet configured for this build."
-msgstr "De registratie van Courier als Google-bureaubladtoepassing is nog niet geconfigureerd voor deze build."
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-#, fuzzy
-msgid "Courier's data has been removed already"
-msgstr "De gegevens van Courier zijn al verwijderd"
-
-#. interface
-#: crates/ui-egui/src/lib.rs
-#, fuzzy
-msgid "Courier's data has been removed: nothing is sent or received"
-msgstr "De gegevens van Courier zijn verwijderd: er wordt niets verzonden of ontvangen"
-
-#. interface
-#: crates/ui-egui/src/security.rs
-#, fuzzy
-msgid "Courier's search for your keys stopped without an answer. Try again."
-msgstr "De zoekopdracht van Courier naar uw sleutels is gestopt zonder antwoord. Probeer het opnieuw."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs crates/ui-egui/src/folder_properties.rs crates/ui-egui/src/nav.rs
@@ -9033,8 +9033,8 @@ msgstr "Microsoft 365"
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "Microsoft 365 mail is added as a Microsoft account: you sign in on Microsoft's own page in your browser, and Courier never sees your password."
-msgstr "E-mail van Microsoft 365 wordt toegevoegd als een Microsoft-account: u meldt zich aan op de eigen pagina van Microsoft in uw browser, en Courier ziet uw wachtwoord nooit."
+msgid "Microsoft 365 mail is added as a Microsoft account: you sign in on Microsoft's own page in your browser, and Barid never sees your password."
+msgstr "E-mail van Microsoft 365 wordt toegevoegd als een Microsoft-account: u meldt zich aan op de eigen pagina van Microsoft in uw browser, en Barid ziet uw wachtwoord nooit."
 
 #. command label
 #: crates/ui-egui/src/lib.rs
@@ -9092,8 +9092,8 @@ msgstr "Microsoft accepteert uw aanmelding niet meer. Meld u opnieuw aan om uw a
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "Microsoft only lets a registered application show its sign-in page, and this build of Courier has no registration of its own yet."
-msgstr "Microsoft laat alleen een geregistreerde toepassing de aanmeldingspagina tonen, en deze build van Courier heeft nog geen eigen registratie."
+msgid "Microsoft only lets a registered application show its sign-in page, and this build of Barid has no registration of its own yet."
+msgstr "Microsoft laat alleen een geregistreerde toepassing de aanmeldingspagina tonen, en deze build van Barid heeft nog geen eigen registratie."
 
 #. interface
 #: crates/ui-egui/src/shared_mailboxes.rs
@@ -9512,8 +9512,8 @@ msgstr "Mijn adres staat niet in Aan"
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "My organisation has to approve Courier first: what to do"
-msgstr "Mijn organisatie moet Courier eerst goedkeuren: wat u moet doen"
+msgid "My organisation has to approve Barid first: what to do"
+msgstr "Mijn organisatie moet Barid eerst goedkeuren: wat u moet doen"
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -10603,8 +10603,8 @@ msgstr "Niet nu"
 #. interface
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
-msgid "Not now: it is installed when you quit Courier."
-msgstr "Niet nu: het wordt geïnstalleerd wanneer u Courier afsluit."
+msgid "Not now: it is installed when you quit Barid."
+msgstr "Niet nu: het wordt geïnstalleerd wanneer u Barid afsluit."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -10904,8 +10904,8 @@ msgstr "Op"
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
-msgid "On Wayland, restart Courier after enabling this option. A reachable X11/XWayland server and a system tray are required."
-msgstr "Op Wayland moet u Courier opnieuw starten na het inschakelen van deze optie. Een bereikbare X11- of XWayland-server en een systeemvak zijn nodig."
+msgid "On Wayland, restart Barid after enabling this option. A reachable X11/XWayland server and a system tray are required."
+msgstr "Op Wayland moet u Barid opnieuw starten na het inschakelen van deze optie. Een bereikbare X11- of XWayland-server en een systeemvak zijn nodig."
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -11198,8 +11198,8 @@ msgstr "Alleen wanneer ik erom vraag"
 #. interface
 #: crates/ui-egui/src/alerts.rs
 #, fuzzy
-msgid "Only while Courier isn't the window in front, and only for the Inboxes of your own accounts."
-msgstr "Alleen wanneer Courier niet het voorste venster is, en alleen voor de Postvakken IN van uw eigen accounts."
+msgid "Only while Barid isn't the window in front, and only for the Inboxes of your own accounts."
+msgstr "Alleen wanneer Barid niet het voorste venster is, en alleen voor de Postvakken IN van uw eigen accounts."
 
 #. android, interface, ribbon
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AttachmentsView.kt apps/courier-android/app/src/main/kotlin/work/courier/android/ReadingScreen.kt crates/ui-egui/src/attachment_open.rs crates/ui-egui/src/calendar_view.rs crates/ui-egui/src/dialogs.rs crates/ui-egui/src/reading.rs crates/ui-egui/src/ribbon.rs
@@ -11225,6 +11225,12 @@ msgstr "Openen & exporteren"
 msgid "Open Attachment"
 msgstr "Bijlage openen"
 
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Open Barid's data folder"
+msgstr "Gegevensmap van Barid openen"
+
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
 #, fuzzy
@@ -11245,12 +11251,6 @@ msgstr "Dialoogvenster openen"
 #: crates/engine/src/cmd/compose.rs crates/ui-egui/src/mail_view.rs
 msgid "Open Draft"
 msgstr "Concept openen"
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-#, fuzzy
-msgid "Open Courier's data folder"
-msgstr "Gegevensmap van Courier openen"
 
 #. command label
 #: crates/engine/src/cmd/file.rs crates/ui-egui/src/lib.rs
@@ -11435,8 +11435,8 @@ msgstr "De agenda van {name} is geopend. Die staat onder Gedeelde agenda's, alle
 #. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
-msgid "Opened with {owner}'s sign-in. It needs Full Access to the mailbox, which your organisation's administrator gives. Microsoft asks you once to let Courier read and change shared mailboxes. What you change in it goes to it. Mail you write in it is from its address, and sending as it needs Send As or Send on Behalf permission: Microsoft asks you once more at your first send."
-msgstr "Geopend met de aanmelding van {owner}. Er is Volledige toegang tot het postvak nodig, die de beheerder van uw organisatie verleent. Microsoft vraagt u één keer om Courier gedeelde postvakken te laten lezen en wijzigen. Wat u erin wijzigt, gaat ernaartoe. E-mail die u erin schrijft, is afkomstig van het adres ervan, en verzenden als dat postvak vereist de machtiging Verzenden als of Verzenden namens: Microsoft vraagt het u nog een keer bij uw eerste verzending."
+msgid "Opened with {owner}'s sign-in. It needs Full Access to the mailbox, which your organisation's administrator gives. Microsoft asks you once to let Barid read and change shared mailboxes. What you change in it goes to it. Mail you write in it is from its address, and sending as it needs Send As or Send on Behalf permission: Microsoft asks you once more at your first send."
+msgstr "Geopend met de aanmelding van {owner}. Er is Volledige toegang tot het postvak nodig, die de beheerder van uw organisatie verleent. Microsoft vraagt u één keer om Barid gedeelde postvakken te laten lezen en wijzigen. Wat u erin wijzigt, gaat ernaartoe. E-mail die u erin schrijft, is afkomstig van het adres ervan, en verzenden als dat postvak vereist de machtiging Verzenden als of Verzenden namens: Microsoft vraagt het u nog een keer bij uw eerste verzending."
 
 #. interface
 #: crates/ui-egui/src/attachment_open.rs
@@ -11483,8 +11483,8 @@ msgstr "Opent de pagina van GitHub in uw browser, al ingevuld: u controleert die
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Opens Microsoft's approval page in your browser. Sign in there with an administrator account and accept; Courier carries on by itself."
-msgstr "Opent de goedkeuringspagina van Microsoft in uw browser. Meld u daar aan met een beheerdersaccount en ga akkoord; Courier gaat daarna zelf verder."
+msgid "Opens Microsoft's approval page in your browser. Sign in there with an administrator account and accept; Barid carries on by itself."
+msgstr "Opent de goedkeuringspagina van Microsoft in uw browser. Meld u daar aan met een beheerdersaccount en ga akkoord; Barid gaat daarna zelf verder."
 
 #. interface
 #: crates/ui-egui/src/reading/sharing.rs
@@ -11625,8 +11625,8 @@ msgstr "Favorieten van Outlook"
 #. interface
 #: crates/ui-egui/src
 #, fuzzy
-msgid "Outlook's Favorites are now read through Microsoft Graph. To show Courier's own instead, turn them off in File › Options."
-msgstr "Favorieten van Outlook worden nu via Microsoft Graph gelezen. Om in plaats daarvan die van Courier te tonen, schakelt u ze uit in Bestand › Opties."
+msgid "Outlook's Favorites are now read through Microsoft Graph. To show Barid's own instead, turn them off in File › Options."
+msgstr "Favorieten van Outlook worden nu via Microsoft Graph gelezen. Om in plaats daarvan die van Barid te tonen, schakelt u ze uit in Bestand › Opties."
 
 #. interface
 #: crates/ui-egui/src/favorites_sync.rs
@@ -11637,8 +11637,8 @@ msgstr "Favorieten van Outlook zijn uitgeschakeld in Bestand › Opties"
 #. interface
 #: crates/ui-egui/src/nav.rs
 #, fuzzy
-msgid "Outlook's Favorites can't be shown for this account, so the ones kept in Courier are. File › Options can ask again."
-msgstr "Favorieten van Outlook kunnen voor dit account niet worden getoond, dus worden die van Courier getoond. Via Bestand › Opties kunt u opnieuw vragen."
+msgid "Outlook's Favorites can't be shown for this account, so the ones kept in Barid are. File › Options can ask again."
+msgstr "Favorieten van Outlook kunnen voor dit account niet worden getoond, dus worden die van Barid getoond. Via Bestand › Opties kunt u opnieuw vragen."
 
 #. name
 #: crates/ui-egui/src/account_setup.rs
@@ -11649,8 +11649,8 @@ msgstr "Outlook.com"
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
 #, fuzzy
-msgid "Outlook.com, Hotmail, and Microsoft 365 work or school accounts. You sign in on Microsoft's own page in your browser, so Courier never sees your password."
-msgstr "Outlook.com-, Hotmail- en Microsoft 365-werk- of schoolaccounts. U meldt zich aan op de eigen pagina van Microsoft in uw browser, zodat Courier nooit uw wachtwoord ziet."
+msgid "Outlook.com, Hotmail, and Microsoft 365 work or school accounts. You sign in on Microsoft's own page in your browser, so Barid never sees your password."
+msgstr "Outlook.com-, Hotmail- en Microsoft 365-werk- of schoolaccounts. U meldt zich aan op de eigen pagina van Microsoft in uw browser, zodat Barid nooit uw wachtwoord ziet."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -12324,8 +12324,8 @@ msgstr "Snelle toegang"
 #. interface
 #: crates/ui-egui/src/menubar.rs
 #, fuzzy
-msgid "Quit Courier"
-msgstr "Stop Courier"
+msgid "Quit Barid"
+msgstr "Stop Barid"
 
 #. command label
 #: crates/engine/src/cmd/followup.rs
@@ -12377,8 +12377,8 @@ msgstr "Favorieten uit Outlook nu opnieuw lezen"
 #. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
-msgid "Read with {owner}'s sign-in, for as long as you keep it: the person has to have shared their calendar with you. It is kept on this computer only: it won't appear in Outlook or on your other devices. Microsoft asks you once to let Courier read other people's calendars."
-msgstr "Lezen met de aanmelding van {owner}, zolang u die bewaart: de persoon moet diens agenda met u hebben gedeeld. De agenda wordt alleen op deze computer bewaard: die verschijnt niet in Outlook of op uw andere apparaten. Microsoft vraagt u één keer om Courier de agenda's van anderen te laten lezen."
+msgid "Read with {owner}'s sign-in, for as long as you keep it: the person has to have shared their calendar with you. It is kept on this computer only: it won't appear in Outlook or on your other devices. Microsoft asks you once to let Barid read other people's calendars."
+msgstr "Lezen met de aanmelding van {owner}, zolang u die bewaart: de persoon moet diens agenda met u hebben gedeeld. De agenda wordt alleen op deze computer bewaard: die verschijnt niet in Outlook of op uw andere apparaten. Microsoft vraagt u één keer om Barid de agenda's van anderen te laten lezen."
 
 #. interface
 #: crates/ui-egui/src/people_view.rs
@@ -12674,6 +12674,23 @@ msgstr "Bijlage verwijderen"
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
+msgid "Remove Barid's Data"
+msgstr "Gegevens van Barid verwijderen"
+
+#. command label
+#: crates/ui-egui/src/lib.rs
+msgid "Remove Barid's Data from This Computer"
+msgstr "Gegevens van Barid van deze computer verwijderen"
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Remove Barid's data from this computer…"
+msgstr "Gegevens van Barid van deze computer verwijderen…"
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
 msgid "Remove Everything"
 msgstr "Alles verwijderen"
 
@@ -12698,23 +12715,6 @@ msgstr "Geïmporteerde duplicaten verwijderen"
 #, fuzzy
 msgid "Remove Link"
 msgstr "Koppeling verwijderen"
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-#, fuzzy
-msgid "Remove Courier's Data"
-msgstr "Gegevens van Courier verwijderen"
-
-#. command label
-#: crates/ui-egui/src/lib.rs
-msgid "Remove Courier's Data from This Computer"
-msgstr "Gegevens van Courier van deze computer verwijderen"
-
-#. interface
-#: crates/ui-egui/src/data_removal.rs
-#, fuzzy
-msgid "Remove Courier's data from this computer…"
-msgstr "Gegevens van Courier van deze computer verwijderen…"
 
 #. command label
 #: crates/engine/src/cmd/offline.rs
@@ -12872,8 +12872,8 @@ msgstr "Deze uitzondering verwijderen"
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Remove your {format} key for {who} from this computer? It is deleted from the system's credential store, and Courier can't sign with it any more. Keep a copy of the file if you may need it again."
-msgstr "Uw {format}-sleutel voor {who} van deze computer verwijderen? Hij wordt verwijderd uit de referentieopslag van het systeem en Courier kan er niet meer mee ondertekenen. Bewaar een kopie van het bestand als u hem misschien opnieuw nodig hebt."
+msgid "Remove your {format} key for {who} from this computer? It is deleted from the system's credential store, and Barid can't sign with it any more. Keep a copy of the file if you may need it again."
+msgstr "Uw {format}-sleutel voor {who} van deze computer verwijderen? Hij wordt verwijderd uit de referentieopslag van het systeem en Barid kan er niet meer mee ondertekenen. Bewaar een kopie van het bestand als u hem misschien opnieuw nodig hebt."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/ComposerScreen.kt
@@ -12890,8 +12890,8 @@ msgstr "Verwijdert de e-mail, agenda’s, contactpersonen en taken die op deze t
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "Removing Courier's data isn't available here"
-msgstr "Het verwijderen van de gegevens van Courier is hier niet beschikbaar"
+msgid "Removing Barid's data isn't available here"
+msgstr "Het verwijderen van de gegevens van Barid is hier niet beschikbaar"
 
 #. interface
 #: crates/ui-egui/src/signatures.rs
@@ -13349,14 +13349,14 @@ msgstr "Regels nu uitvoeren"
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "Run by Courier as mail arrives, while it is open"
-msgstr "Door Courier uitgevoerd wanneer e-mail binnenkomt, zolang het open is"
+msgid "Run by Barid as mail arrives, while it is open"
+msgstr "Door Barid uitgevoerd wanneer e-mail binnenkomt, zolang het open is"
 
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "Run by the server as mail arrives, whether Courier is open or not"
-msgstr "Door de server uitgevoerd wanneer e-mail binnenkomt, of Courier nu open is of niet"
+msgid "Run by the server as mail arrives, whether Barid is open or not"
+msgstr "Door de server uitgevoerd wanneer e-mail binnenkomt, of Barid nu open is of niet"
 
 #. interface
 #: crates/ui-egui/src/forms.rs
@@ -13676,8 +13676,8 @@ msgstr "Zeg wat er moet worden geopend: `message` of `event` op het id, `compose
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "Say what went wrong. Courier sends nothing by itself: you check the report and send it."
-msgstr "Zeg wat er misging. Courier verzendt zelf niets: u controleert het rapport en verzendt het."
+msgid "Say what went wrong. Barid sends nothing by itself: you check the report and send it."
+msgstr "Zeg wat er misging. Barid verzendt zelf niets: u controleert het rapport en verzendt het."
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
@@ -13718,8 +13718,8 @@ msgstr "Zeg alleen ja als u de agent hierom hebt gevraagd. Tekst in een bericht 
 #. name
 #: crates/engine/src/sync_driver/favorites.rs
 #, fuzzy
-msgid "Says what you and your organisation's administrator can do, and lets an administrator approve Courier on Microsoft's page from here."
-msgstr "Geeft aan wat u en de beheerder van uw organisatie kunnen doen, en laat een beheerder Courier vanaf hier goedkeuren op de pagina van Microsoft."
+msgid "Says what you and your organisation's administrator can do, and lets an administrator approve Barid on Microsoft's page from here."
+msgstr "Geeft aan wat u en de beheerder van uw organisatie kunnen doen, en laat een beheerder Barid vanaf hier goedkeuren op de pagina van Microsoft."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -14382,8 +14382,8 @@ msgstr "Bezig met verzenden…"
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "Sends the report to the Courier team, as this window shows it."
-msgstr "Verzendt het rapport naar het Courier-team, zoals dit venster het toont."
+msgid "Sends the report to the Barid team, as this window shows it."
+msgstr "Verzendt het rapport naar het Barid-team, zoals dit venster het toont."
 
 #. name
 #: crates/ui-egui/src/forms.rs
@@ -14424,8 +14424,8 @@ msgstr "Verzonden aan"
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "Sent to the Courier team privately. If it's a real problem we may make it public on GitHub, with what you wrote and the diagnostics, so we can track it. Leave out anything private."
-msgstr "Privé naar het Courier-team verzonden. Als het een echt probleem is, maken we het mogelijk openbaar op GitHub, met wat u schreef en de diagnostische gegevens, zodat we het kunnen volgen. Laat alles weg wat privé is."
+msgid "Sent to the Barid team privately. If it's a real problem we may make it public on GitHub, with what you wrote and the diagnostics, so we can track it. Leave out anything private."
+msgstr "Privé naar het Barid-team verzonden. Als het een echt probleem is, maken we het mogelijk openbaar op GitHub, met wat u schreef en de diagnostische gegevens, zodat we het kunnen volgen. Laat alles weg wat privé is."
 
 #. what a command says
 #: crates/model/src/sync/progress.rs
@@ -14649,6 +14649,11 @@ msgstr ""
 msgid "Show As"
 msgstr "Weergeven als"
 
+#. interface
+#: crates/ui-egui/src/menubar.rs
+msgid "Show Barid"
+msgstr "Barid tonen"
+
 #. command label
 #: crates/engine/src/cmd/calendar.rs
 msgid "Show Calendar"
@@ -14670,11 +14675,6 @@ msgstr "Bijdragers weergeven"
 #, fuzzy
 msgid "Show Gmail's categories under the Inbox"
 msgstr "De categorieën van Gmail onder het Postvak IN tonen"
-
-#. interface
-#: crates/ui-egui/src/menubar.rs
-msgid "Show Courier"
-msgstr "Courier tonen"
 
 #. command label
 #: crates/ui-egui/src/lib.rs
@@ -14959,8 +14959,8 @@ msgstr "Toont {path}, met het postvak en de instellingen, in uw bestandsbeheerde
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "Shows {path}, which holds the mailbox open now, in your file manager. Courier's settings are in a folder of their own."
-msgstr "Toont {path}, met het postvak dat nu open is, in uw bestandsbeheerder. De instellingen van Courier staan in een eigen map."
+msgid "Shows {path}, which holds the mailbox open now, in your file manager. Barid's settings are in a folder of their own."
+msgstr "Toont {path}, met het postvak dat nu open is, in uw bestandsbeheerder. De instellingen van Barid staan in een eigen map."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -15044,32 +15044,32 @@ msgstr "Meld u aan op de pagina die in uw browser is geopend…"
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Sign in once more to let Courier read and change your mail, send, and show your calendar and contacts through Microsoft."
-msgstr "Meld u nog een keer aan zodat Courier via Microsoft uw e-mail kan lezen en wijzigen, kan verzenden, en uw agenda en contactpersonen kan weergeven."
+msgid "Sign in once more to let Barid read and change your mail, send, and show your calendar and contacts through Microsoft."
+msgstr "Meld u nog een keer aan zodat Barid via Microsoft uw e-mail kan lezen en wijzigen, kan verzenden, en uw agenda en contactpersonen kan weergeven."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Sign in once more to let Courier send through Microsoft and show your calendar and contacts. Mail works without it."
-msgstr "Meld u nog een keer aan zodat Courier via Microsoft kan verzenden en uw agenda en contactpersonen kan weergeven. E-mail werkt zonder dit."
+msgid "Sign in once more to let Barid send through Microsoft and show your calendar and contacts. Mail works without it."
+msgstr "Meld u nog een keer aan zodat Barid via Microsoft kan verzenden en uw agenda en contactpersonen kan weergeven. E-mail werkt zonder dit."
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
 #, fuzzy
-msgid "Sign in once more, so that Courier may read the categories and the working hours your mailbox has. Your calendar works as it is."
-msgstr "Meld u nog een keer aan, zodat Courier de categorieën en de werktijden van uw postvak mag lezen. Uw agenda werkt zoals die is."
+msgid "Sign in once more, so that Barid may read the categories and the working hours your mailbox has. Your calendar works as it is."
+msgstr "Meld u nog een keer aan, zodat Barid de categorieën en de werktijden van uw postvak mag lezen. Uw agenda werkt zoals die is."
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
 #, fuzzy
-msgid "Sign in once more, so that Courier may show and change your calendar"
-msgstr "Meld u nog een keer aan, zodat Courier uw agenda mag weergeven en wijzigen"
+msgid "Sign in once more, so that Barid may show and change your calendar"
+msgstr "Meld u nog een keer aan, zodat Barid uw agenda mag weergeven en wijzigen"
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "Sign in securely with Google in your browser. Your Google password is never entered in Courier."
-msgstr "Meld u veilig aan bij Google in uw browser. Uw wachtwoord van Google wordt nooit in Courier ingevoerd."
+msgid "Sign in securely with Google in your browser. Your Google password is never entered in Barid."
+msgstr "Meld u veilig aan bij Google in uw browser. Uw wachtwoord van Google wordt nooit in Barid ingevoerd."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
@@ -15116,8 +15116,8 @@ msgstr "Aanmelden met Microsoft"
 #. interface
 #: crates/ui-egui/src/favorites_sync.rs crates/ui-egui/src/nav.rs
 #, fuzzy
-msgid "Sign in with Microsoft once more to let Courier read the folders you keep under Favorites in Outlook. They are only read, never changed, and everything else stays as it is."
-msgstr "Meld u nog een keer aan met Microsoft zodat Courier de mappen mag lezen die u in Outlook onder Favorieten bewaart. Ze worden alleen gelezen, nooit gewijzigd, en al het overige blijft zoals het is."
+msgid "Sign in with Microsoft once more to let Barid read the folders you keep under Favorites in Outlook. They are only read, never changed, and everything else stays as it is."
+msgstr "Meld u nog een keer aan met Microsoft zodat Barid de mappen mag lezen die u in Outlook onder Favorieten bewaart. Ze worden alleen gelezen, nooit gewijzigd, en al het overige blijft zoals het is."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -15180,8 +15180,8 @@ msgstr "Ondertekend door:"
 #. interface
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
-msgid "Signed in, but Microsoft still won't let Courier read the mail of {account}. Try Send/Receive again later."
-msgstr "Aangemeld, maar Microsoft laat Courier de e-mail van {account} nog steeds niet lezen. Probeer Verzenden/ontvangen later opnieuw."
+msgid "Signed in, but Microsoft still won't let Barid read the mail of {account}. Try Send/Receive again later."
+msgstr "Aangemeld, maar Microsoft laat Barid de e-mail van {account} nog steeds niet lezen. Probeer Verzenden/ontvangen later opnieuw."
 
 #. interface
 #: crates/ui-egui/src/lib.rs
@@ -15356,8 +15356,8 @@ msgstr "Sommige tekens in dit bericht konden niet worden gelezen: het programma 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "Some of it is still there, as listed above. Courier quits when you close this."
-msgstr "Een deel ervan staat er nog, zoals hierboven vermeld. Courier wordt afgesloten wanneer u dit sluit."
+msgid "Some of it is still there, as listed above. Barid quits when you close this."
+msgstr "Een deel ervan staat er nog, zoals hierboven vermeld. Barid wordt afgesloten wanneer u dit sluit."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/ComposerScreen.kt
@@ -15883,8 +15883,8 @@ msgstr "Intrekken dat u het hebt geverifieerd"
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "Take everything Courier keeps here with you when you are done: for a shared or work computer, or before deleting a portable copy."
-msgstr "Neem alles wat Courier hier bewaart mee wanneer u klaar bent: voor een gedeelde of werkcomputer, of voordat u een draagbare kopie verwijdert."
+msgid "Take everything Barid keeps here with you when you are done: for a shared or work computer, or before deleting a portable copy."
+msgstr "Neem alles wat Barid hier bewaart mee wanneer u klaar bent: voor een gedeelde of werkcomputer, of voordat u een draagbare kopie verwijdert."
 
 #. interface
 #: crates/ui-egui/src/reading/invitation.rs
@@ -16000,8 +16000,8 @@ msgstr "Teams-vergadering"
 #. interface
 #: crates/ui-egui/src/chrome.rs
 #, fuzzy
-msgid "Tell Courier's makers what went wrong, on GitHub or by email. You check the report and send it yourself."
-msgstr "Vertel de makers van Courier wat er misging, op GitHub of per e-mail. U controleert het rapport en verzendt het zelf."
+msgid "Tell Barid's makers what went wrong, on GitHub or by email. You check the report and send it yourself."
+msgstr "Vertel de makers van Barid wat er misging, op GitHub of per e-mail. U controleert het rapport en verzendt het zelf."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -16073,8 +16073,8 @@ msgstr "Tekst om naar te zoeken"
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "Thank you. The Courier team has it under this reference."
-msgstr "Dank u. Het Courier-team heeft het onder deze referentie."
+msgid "Thank you. The Barid team has it under this reference."
+msgstr "Dank u. Het Barid-team heeft het onder deze referentie."
 
 #. interface
 #: crates/ui-egui/src/signatures.rs
@@ -16343,8 +16343,8 @@ msgstr "Het account is verdwenen"
 #. interface
 #: crates/ui-egui/src/approval.rs
 #, fuzzy
-msgid "The account that signed in on Microsoft's page is not an administrator of your organisation, so it could not approve Courier. Copy the message for an administrator instead."
-msgstr "Het account dat zich heeft aangemeld op de pagina van Microsoft, is geen beheerder van uw organisatie en kon Courier daarom niet goedkeuren. Kopieer in plaats daarvan het bericht voor een beheerder."
+msgid "The account that signed in on Microsoft's page is not an administrator of your organisation, so it could not approve Barid. Copy the message for an administrator instead."
+msgstr "Het account dat zich heeft aangemeld op de pagina van Microsoft, is geen beheerder van uw organisatie en kon Barid daarom niet goedkeuren. Kopieer in plaats daarvan het bericht voor een beheerder."
 
 #. what a command says
 #: crates/engine/src/cmd/calendar_opened.rs
@@ -16766,8 +16766,8 @@ msgstr "De diagnosegegevens zijn niet opgeslagen, dus de pagina van GitHub is ni
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
-msgid "The domain {domain} names a server for Exchange's automatic setup (Autodiscover), so this looks like an Exchange server account. Type your password and press Connect: Courier looks for the server and checks the account. Nothing is sent until then."
-msgstr "Het domein {domain} noemt een server voor de automatische instelling van Exchange (Autodiscover), dus dit lijkt op een Exchange-serveraccount. Typ uw wachtwoord en druk op Verbinden: Courier zoekt de server en controleert het account. Tot die tijd wordt er niets verzonden."
+msgid "The domain {domain} names a server for Exchange's automatic setup (Autodiscover), so this looks like an Exchange server account. Type your password and press Connect: Barid looks for the server and checks the account. Nothing is sent until then."
+msgstr "Het domein {domain} noemt een server voor de automatische instelling van Exchange (Autodiscover), dus dit lijkt op een Exchange-serveraccount. Typ uw wachtwoord en druk op Verbinden: Barid zoekt de server en controleert het account. Tot die tijd wordt er niets verzonden."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
@@ -16989,8 +16989,8 @@ msgstr "De lijst met afzenders is vol: verwijder er enkele via Bestand › Optie
 #. what a command says
 #: crates/mobile/src/core.rs
 #, fuzzy
-msgid "The list of sign-ins kept on this phone was damaged, so some older sign-ins may still be kept on it. The phone's own settings for Courier let you clear what it keeps."
-msgstr "De lijst met aanmeldingen op deze telefoon was beschadigd, dus mogelijk staan er nog oudere aanmeldingen op. Via de instellingen van de telefoon voor Courier kun je wissen wat er wordt bewaard."
+msgid "The list of sign-ins kept on this phone was damaged, so some older sign-ins may still be kept on it. The phone's own settings for Barid let you clear what it keeps."
+msgstr "De lijst met aanmeldingen op deze telefoon was beschadigd, dus mogelijk staan er nog oudere aanmeldingen op. Via de instellingen van de telefoon voor Barid kun je wissen wat er wordt bewaard."
 
 #. interface
 #: crates/ui-egui/src/reading/unsubscribe.rs
@@ -17115,14 +17115,14 @@ msgstr "Het bericht is er niet meer"
 #. interface
 #: crates/ui-egui/src/send_later.rs
 #, fuzzy
-msgid "The message waits in your Outbox, where you can change or cancel it. Courier sends it at that time; if Courier isn't running then, it goes the next time it runs."
-msgstr "Het bericht wacht in uw Postvak UIT, waar u het kunt wijzigen of annuleren. Courier verstuurt het op dat moment; draait Courier dan niet, dan gaat het bij de volgende keer."
+msgid "The message waits in your Outbox, where you can change or cancel it. Barid sends it at that time; if Barid isn't running then, it goes the next time it runs."
+msgstr "Het bericht wacht in uw Postvak UIT, waar u het kunt wijzigen of annuleren. Barid verstuurt het op dat moment; draait Barid dan niet, dan gaat het bij de volgende keer."
 
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
 #, fuzzy
-msgid "The message was downloaded before Courier kept the bytes it came as. Check Again downloads them."
-msgstr "Het bericht werd gedownload voordat Courier de bytes behield. Opnieuw controleren haalt ze opnieuw binnen."
+msgid "The message was downloaded before Barid kept the bytes it came as. Check Again downloads them."
+msgstr "Het bericht werd gedownload voordat Barid de bytes behield. Opnieuw controleren haalt ze opnieuw binnen."
 
 #. interface
 #: crates/ui-egui/src/opened_message.rs crates/ui-egui/src/windows.rs
@@ -17295,8 +17295,8 @@ msgstr "De poort; laat deze leeg voor de gebruikelijke"
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "The private key in this file isn't encrypted, so Courier doesn't keep it: export it again with its key encrypted (AES), protected by a passphrase."
-msgstr "De privésleutel in dit bestand is niet versleuteld, dus Courier bewaart hem niet: exporteer hem opnieuw met een versleutelde sleutel (AES), beschermd met een wachtwoordzin."
+msgid "The private key in this file isn't encrypted, so Barid doesn't keep it: export it again with its key encrypted (AES), protected by a passphrase."
+msgstr "De privésleutel in dit bestand is niet versleuteld, dus Barid bewaart hem niet: exporteer hem opnieuw met een versleutelde sleutel (AES), beschermd met een wachtwoordzin."
 
 #. interface
 #: crates/ui-egui/src/meeting_dialogs.rs
@@ -17361,8 +17361,8 @@ msgstr "De rapportservice werkt op dit moment niet. Probeer het later opnieuw, o
 #. interface
 #: crates/ui-egui/src/report_problem.rs
 #, fuzzy
-msgid "The report service's answer wasn't one Courier understands, so the report may have arrived. Try again later, or open it on GitHub."
-msgstr "Het antwoord van de rapportservice was er een die Courier niet begrijpt, dus het rapport is mogelijk aangekomen. Probeer het later opnieuw, of open het op GitHub."
+msgid "The report service's answer wasn't one Barid understands, so the report may have arrived. Try again later, or open it on GitHub."
+msgstr "Het antwoord van de rapportservice was er een die Barid niet begrijpt, dus het rapport is mogelijk aangekomen. Probeer het later opnieuw, of open het op GitHub."
 
 #. what a command says
 #: crates/engine/src/cmd/rules.rs
@@ -17391,8 +17391,8 @@ msgstr "De verzonden regels konden niet worden vastgelegd: {error}"
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
-msgid "The same page asks to read and send from the shared mailboxes you have access to and to read the calendars shared with you, so that Courier doesn't have to ask again."
-msgstr "Dezelfde pagina vraagt om de gedeelde postvakken waartoe u toegang hebt te lezen en eruit te verzenden en de met u gedeelde agenda's te lezen, zodat Courier het niet opnieuw hoeft te vragen."
+msgid "The same page asks to read and send from the shared mailboxes you have access to and to read the calendars shared with you, so that Barid doesn't have to ask again."
+msgstr "Dezelfde pagina vraagt om de gedeelde postvakken waartoe u toegang hebt te lezen en eruit te verzenden en de met u gedeelde agenda's te lezen, zodat Barid het niet opnieuw hoeft te vragen."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
@@ -17577,8 +17577,8 @@ msgstr "De server of de organisatie wilde de instellingen niet geven. Vraag uw b
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "The server sent the setup somewhere that isn't encrypted, which Courier never follows. Type the server's address in Server settings."
-msgstr "De server heeft de instelling naar een onversleutelde plaats gestuurd, en dat volgt Courier nooit. Typ het adres van de server bij Serverinstellingen."
+msgid "The server sent the setup somewhere that isn't encrypted, which Barid never follows. Type the server's address in Server settings."
+msgstr "De server heeft de instelling naar een onversleutelde plaats gestuurd, en dat volgt Barid nooit. Typ het adres van de server bij Serverinstellingen."
 
 #. interface
 #: crates/ui-egui/src/ews_setup.rs
@@ -17631,20 +17631,20 @@ msgstr "Het certificaat van de server is gewijzigd"
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "The server's certificate has expired, so Courier won't connect to it. Ask your administrator to renew it."
-msgstr "Het certificaat van de server is verlopen, dus Courier maakt er geen verbinding mee. Vraag uw beheerder het te vernieuwen."
+msgid "The server's certificate has expired, so Barid won't connect to it. Ask your administrator to renew it."
+msgstr "Het certificaat van de server is verlopen, dus Barid maakt er geen verbinding mee. Vraag uw beheerder het te vernieuwen."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "The server's certificate is for another server's name, so Courier won't connect to it. Check the address in Server settings."
-msgstr "Het certificaat van de server is voor de naam van een andere server, dus Courier maakt er geen verbinding mee. Controleer het adres bij Serverinstellingen."
+msgid "The server's certificate is for another server's name, so Barid won't connect to it. Check the address in Server settings."
+msgstr "Het certificaat van de server is voor de naam van een andere server, dus Barid maakt er geen verbinding mee. Controleer het adres bij Serverinstellingen."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
 #, fuzzy
-msgid "The server's certificate isn't valid yet, so Courier won't connect to it. Check this computer's date and time, or ask your administrator."
-msgstr "Het certificaat van de server is nog niet geldig, dus Courier maakt er geen verbinding mee. Controleer de datum en tijd van deze computer, of vraag het uw beheerder."
+msgid "The server's certificate isn't valid yet, so Barid won't connect to it. Check this computer's date and time, or ask your administrator."
+msgstr "Het certificaat van de server is nog niet geldig, dus Barid maakt er geen verbinding mee. Controleer de datum en tijd van deze computer, of vraag het uw beheerder."
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -17868,8 +17868,8 @@ msgstr "Begin en einde hebben een tijd nodig"
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
-msgid "The switch of {account} to Microsoft Graph waits until Courier can reach the server."
-msgstr "De overstap van {account} naar Microsoft Graph wacht tot Courier de server kan bereiken."
+msgid "The switch of {account} to Microsoft Graph waits until Barid can reach the server."
+msgstr "De overstap van {account} naar Microsoft Graph wacht tot Barid de server kan bereiken."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
@@ -17904,8 +17904,8 @@ msgstr "De taken konden niet worden gelezen."
 #. interface
 #: crates/ui-egui/src/calendar_sync.rs
 #, fuzzy
-msgid "The test appointment (\"Courier connection check\", a year from today) could not be deleted: please delete it in the calendar. Nothing else was read or changed."
-msgstr "De testafspraak („Courier connection check”, over een jaar vanaf vandaag) kon niet worden verwijderd: verwijder deze alstublieft in de agenda. Er is verder niets gelezen of gewijzigd."
+msgid "The test appointment (\"Barid connection check\", a year from today) could not be deleted: please delete it in the calendar. Nothing else was read or changed."
+msgstr "De testafspraak („Barid connection check”, over een jaar vanaf vandaag) kon niet worden verwijderd: verwijder deze alstublieft in de agenda. Er is verder niets gelezen of gewijzigd."
 
 #. interface
 #: crates/ui-egui/src/calendar_sync.rs
@@ -18017,8 +18017,8 @@ msgstr "Er is niet zo'n account"
 #. interface
 #: crates/ui-egui/src/reading/signature.rs
 #, fuzzy
-msgid "There's more in this Digital signature than Courier checks for one message."
-msgstr "Deze digitale ondertekening bevat meer dan Courier in één bericht controleert."
+msgid "There's more in this Digital signature than Barid checks for one message."
+msgstr "Deze digitale ondertekening bevat meer dan Barid in één bericht controleert."
 
 #. interface
 #: crates/ui-egui/src/open_shared.rs
@@ -18128,8 +18128,8 @@ msgstr "Dit account gebruikt geen aanmelding met Google."
 #. what a command says
 #: crates/engine/src/cmd/unsubscribe.rs
 #, fuzzy
-msgid "This account doesn't send mail from Courier, so it can't unsubscribe by mail."
-msgstr "Dit account verzendt geen e-mail vanuit Courier en kan zich dus niet per e-mail afmelden."
+msgid "This account doesn't send mail from Barid, so it can't unsubscribe by mail."
+msgstr "Dit account verzendt geen e-mail vanuit Barid en kan zich dus niet per e-mail afmelden."
 
 #. interface
 #: crates/ui-egui/src/approval.rs crates/ui-egui/src/calendar_sync.rs crates/ui-egui/src/favorites_sync.rs crates/ui-egui/src/lib.rs
@@ -18188,8 +18188,8 @@ msgstr "Dit account gebruikt geen app-wachtwoord meer"
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "This account was added by a newer version of Courier. This version keeps it as it is and doesn't send or receive with it: use the newer version for that, and to change its settings."
-msgstr "Dit account is toegevoegd door een nieuwere versie van Courier. Deze versie laat het zoals het is en verzendt of ontvangt er niet mee: gebruik daarvoor de nieuwere versie, en om de instellingen te wijzigen."
+msgid "This account was added by a newer version of Barid. This version keeps it as it is and doesn't send or receive with it: use the newer version for that, and to change its settings."
+msgstr "Dit account is toegevoegd door een nieuwere versie van Barid. Deze versie laat het zoals het is en verzendt of ontvangt er niet mee: gebruik daarvoor de nieuwere versie, en om de instellingen te wijzigen."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -18206,8 +18206,8 @@ msgstr "Dit account is verwijderd terwijl de aanmelding met Google open was"
 #. what a command says
 #: crates/engine/src/cmd/folder.rs
 #, fuzzy
-msgid "This account's Favorites come from Outlook and are changed there (File › Options can show the ones kept in Courier instead)"
-msgstr "De favorieten van dit account komen uit Outlook en worden daar gewijzigd (Bestand › Opties kan in plaats daarvan de favorieten weergeven die in Courier worden bewaard)"
+msgid "This account's Favorites come from Outlook and are changed there (File › Options can show the ones kept in Barid instead)"
+msgstr "De favorieten van dit account komen uit Outlook en worden daar gewijzigd (Bestand › Opties kan in plaats daarvan de favorieten weergeven die in Barid worden bewaard)"
 
 #. interface
 #: crates/ui-egui/src/calendar_sync.rs
@@ -18373,8 +18373,8 @@ msgstr "Deze categorie staat op meer afspraken in agenda's op een server dan er 
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "This certificate's key is of a kind Courier doesn't use: only ECDSA on P-256 or P-384 is imported here."
-msgstr "De sleutel van dit certificaat is van een soort die Courier niet gebruikt: hier wordt alleen ECDSA op P-256 of P-384 geïmporteerd."
+msgid "This certificate's key is of a kind Barid doesn't use: only ECDSA on P-256 or P-384 is imported here."
+msgstr "De sleutel van dit certificaat is van een soort die Barid niet gebruikt: hier wordt alleen ECDSA op P-256 of P-384 geïmporteerd."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
@@ -18409,14 +18409,14 @@ msgstr "Deze contactpersoon wordt definitief verwijderd."
 #. interface
 #: crates/ui-egui/src/updates.rs
 #, fuzzy
-msgid "This copy of Courier doesn't update itself."
-msgstr "Dit exemplaar van Courier werkt zichzelf niet bij."
+msgid "This copy of Barid doesn't update itself."
+msgstr "Dit exemplaar van Barid werkt zichzelf niet bij."
 
 #. interface
 #: crates/ui-egui/src/attachment_open.rs
 #, fuzzy
-msgid "This copy of Courier runs in a Flatpak sandbox, where it can't make sure that a file of this kind opens with the right program. Save it with Save As and open it yourself."
-msgstr "Deze kopie van Courier draait in een Flatpak-sandbox, waar ze niet kan garanderen dat een bestand van dit soort met het juiste programma wordt geopend. Sla het op met Opslaan als en open het zelf."
+msgid "This copy of Barid runs in a Flatpak sandbox, where it can't make sure that a file of this kind opens with the right program. Save it with Save As and open it yourself."
+msgstr "Deze kopie van Barid draait in een Flatpak-sandbox, waar ze niet kan garanderen dat een bestand van dit soort met het juiste programma wordt geopend. Sla het op met Opslaan als en open het zelf."
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -18561,14 +18561,14 @@ msgstr "Dit gaat alleen over het exemplaar op {day}."
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "This is an RSA certificate, which Courier doesn't use by itself on this system: put it on a smartcard or token (PKCS#11), where Courier finds it."
-msgstr "Dit is een RSA-certificaat, dat Courier op dit systeem niet zelf gebruikt: zet het op een smartcard of token (PKCS#11), waar Courier het vindt."
+msgid "This is an RSA certificate, which Barid doesn't use by itself on this system: put it on a smartcard or token (PKCS#11), where Barid finds it."
+msgstr "Dit is een RSA-certificaat, dat Barid op dit systeem niet zelf gebruikt: zet het op een smartcard of token (PKCS#11), waar Barid het vindt."
 
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "This is an RSA key, which Courier doesn't use by itself: keep it in GnuPG, whose agent Courier signs with, and leave it out of here."
-msgstr "Dit is een RSA-sleutel, die Courier niet zelf gebruikt: bewaar hem in GnuPG, waarvan Courier de agent gebruikt om te ondertekenen, en laat hem hier weg."
+msgid "This is an RSA key, which Barid doesn't use by itself: keep it in GnuPG, whose agent Barid signs with, and leave it out of here."
+msgstr "Dit is een RSA-sleutel, die Barid niet zelf gebruikt: bewaar hem in GnuPG, waarvan Barid de agent gebruikt om te ondertekenen, en laat hem hier weg."
 
 #. what a command says
 #: crates/engine/src/cmd/calendar/invitation.rs
@@ -18627,14 +18627,14 @@ msgstr "Deze sleutel kan geen digitale handtekeningen maken: geen van de sleutel
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "This key has no passphrase, so Courier doesn't keep it. Add one in GnuPG (gpg --edit-key <key>, then passwd) and import it again."
-msgstr "Deze sleutel heeft geen wachtwoordzin, dus Courier bewaart hem niet. Voeg er een toe in GnuPG (gpg --edit-key <key>, dan passwd) en importeer hem opnieuw."
+msgid "This key has no passphrase, so Barid doesn't keep it. Add one in GnuPG (gpg --edit-key <key>, then passwd) and import it again."
+msgstr "Deze sleutel heeft geen wachtwoordzin, dus Barid bewaart hem niet. Voeg er een toe in GnuPG (gpg --edit-key <key>, dan passwd) en importeer hem opnieuw."
 
 #. what a command says
 #: crates/engine/src/private_keys.rs
 #, fuzzy
-msgid "This key signs with an algorithm Courier doesn't use: only Ed25519 and ECDSA keys are imported here."
-msgstr "Deze sleutel ondertekent met een algoritme dat Courier niet gebruikt: hier worden alleen Ed25519- en ECDSA-sleutels geïmporteerd."
+msgid "This key signs with an algorithm Barid doesn't use: only Ed25519 and ECDSA keys are imported here."
+msgstr "Deze sleutel ondertekent met een algoritme dat Barid niet gebruikt: hier worden alleen Ed25519- en ECDSA-sleutels geïmporteerd."
 
 #. what a command says
 #: crates/mobile/src/sync.rs
@@ -18813,10 +18813,10 @@ msgstr "Dit bericht heeft een waarschuwing over de afzender: verplaats het naar 
 #. interface
 #: crates/ui-egui/src/send_warnings.rs
 #, fuzzy
-msgid "This message has more recipients than Courier checks: only the first one was looked at."
-msgid_plural "This message has more recipients than Courier checks: only the first {n} were looked at."
-msgstr[0] "Dit bericht heeft meer ontvangers dan Courier controleert: alleen de eerste is bekeken."
-msgstr[1] "Dit bericht heeft meer ontvangers dan Courier controleert: alleen de eerste {n} zijn bekeken."
+msgid "This message has more recipients than Barid checks: only the first one was looked at."
+msgid_plural "This message has more recipients than Barid checks: only the first {n} were looked at."
+msgstr[0] "Dit bericht heeft meer ontvangers dan Barid controleert: alleen de eerste is bekeken."
+msgstr[1] "Dit bericht heeft meer ontvangers dan Barid controleert: alleen de eerste {n} zijn bekeken."
 
 #. interface
 #: crates/ui-egui/src/reading/view.rs
@@ -18875,8 +18875,8 @@ msgstr "Dit bericht staat nog niet op deze computer. Het wordt gedownload wannee
 #. interface
 #: crates/ui-egui/src/reading/warnings.rs
 #, fuzzy
-msgid "This message lays itself out in more ways than Courier could check, so a link in one of them may go somewhere other than its text says."
-msgstr "Dit bericht kan zich in meer weergaven opmaken dan Courier kon controleren, dus een koppeling in een van die weergaven kan ergens anders naartoe gaan dan de tekst ervan zegt."
+msgid "This message lays itself out in more ways than Barid could check, so a link in one of them may go somewhere other than its text says."
+msgstr "Dit bericht kan zich in meer weergaven opmaken dan Barid kon controleren, dus een koppeling in een van die weergaven kan ergens anders naartoe gaan dan de tekst ervan zegt."
 
 #. interface
 #: crates/ui-egui/src/reading/warnings.rs
@@ -18987,8 +18987,8 @@ msgstr "Deze afbeelding is gedownload, maar kan niet worden weergegeven."
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "This removes everything Courier keeps on this computer: every account's mail, attachments, contacts, calendar and settings, the sign-ins remembered in the system's credential store, downloaded pictures, opened attachments and logs."
-msgstr "Hiermee verwijdert u alles wat Courier op deze computer bewaart: de e-mail, bijlagen, contactpersonen, agenda en instellingen van elk account, de aanmeldingen die in de referentieopslag van het systeem zijn onthouden, gedownloade afbeeldingen, geopende bijlagen en logboeken."
+msgid "This removes everything Barid keeps on this computer: every account's mail, attachments, contacts, calendar and settings, the sign-ins remembered in the system's credential store, downloaded pictures, opened attachments and logs."
+msgstr "Hiermee verwijdert u alles wat Barid op deze computer bewaart: de e-mail, bijlagen, contactpersonen, agenda en instellingen van elk account, de aanmeldingen die in de referentieopslag van het systeem zijn onthouden, gedownloade afbeeldingen, geopende bijlagen en logboeken."
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
@@ -18999,8 +18999,8 @@ msgstr "Dit rapport is te lang om te verzenden: kort in wat u schreef, of schake
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "This rule can't be kept on the server: {why}. It runs on this computer, while Courier is open."
-msgstr "Deze regel kan niet op de server worden bewaard: {why}. Hij wordt op deze computer uitgevoerd, zolang Courier open is."
+msgid "This rule can't be kept on the server: {why}. It runs on this computer, while Barid is open."
+msgstr "Deze regel kan niet op de server worden bewaard: {why}. Hij wordt op deze computer uitgevoerd, zolang Barid open is."
 
 #. what a command says
 #: crates/engine/src/cmd/calendar.rs
@@ -19029,14 +19029,14 @@ msgstr "Deze handtekening bevat een afbeelding of een eigen opmaak. Wijzig hem o
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
 #, fuzzy
-msgid "This sync needs about {needed}. This phone has {free} free, and Courier keeps some room for the phone to go on working. Sync anyway?"
-msgstr "Deze synchronisatie heeft ongeveer {needed} nodig. Deze telefoon heeft {free} vrij en Courier laat wat ruimte vrij zodat de telefoon kan blijven werken. Toch synchroniseren?"
+msgid "This sync needs about {needed}. This phone has {free} free, and Barid keeps some room for the phone to go on working. Sync anyway?"
+msgstr "Deze synchronisatie heeft ongeveer {needed} nodig. Deze telefoon heeft {free} vrij en Barid laat wat ruimte vrij zodat de telefoon kan blijven werken. Toch synchroniseren?"
 
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "This system has no place Courier knows for S/MIME certificates with a private key."
-msgstr "Dit systeem heeft geen plaats die Courier kent voor S/MIME-certificaten met een privésleutel."
+msgid "This system has no place Barid knows for S/MIME certificates with a private key."
+msgstr "Dit systeem heeft geen plaats die Barid kent voor S/MIME-certificaten met een privésleutel."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/TaskDraft.kt
@@ -19047,8 +19047,8 @@ msgstr "Deze taak kon niet worden gelezen."
 #. interface
 #: crates/ui-egui/src/address_book.rs
 #, fuzzy
-msgid "This version of Courier can't search an address list"
-msgstr "Deze versie van Courier kan geen adreslijst doorzoeken"
+msgid "This version of Barid can't search an address list"
+msgstr "Deze versie van Barid kan geen adreslijst doorzoeken"
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
@@ -19204,11 +19204,11 @@ msgstr "Om een ander adres van Google toe te voegen, gaat u terug en zet u een a
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To keep the automatic replies of {address} in step with Outlook, Courier needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the automatic replies of {address} in step with Outlook, Barid needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, your automatic replies aren't changed."
 msgstr ""
-"Om de automatische antwoorden van {address} gelijk te houden met Outlook, heeft Courier uw toestemming nodig om uw postvakinstellingen te wijzigen. De pagina van Microsoft wordt in uw browser geopend om het u eenmalig te vragen.\n"
+"Om de automatische antwoorden van {address} gelijk te houden met Outlook, heeft Barid uw toestemming nodig om uw postvakinstellingen te wijzigen. De pagina van Microsoft wordt in uw browser geopend om het u eenmalig te vragen.\n"
 "\n"
 "Tot u het toestaat, worden uw automatische antwoorden niet gewijzigd."
 
@@ -19216,11 +19216,11 @@ msgstr ""
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To keep the rules, automatic replies and categories of {address} in step with Outlook, Courier needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the rules, automatic replies and categories of {address} in step with Outlook, Barid needs your permission to change your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, rules stay on this computer and nothing of them is sent to Microsoft, your automatic replies aren't changed, and the categories of this mailbox can't be changed here."
 msgstr ""
-"Om de regels, automatische antwoorden en categorieën van {address} gelijk te houden met Outlook, heeft Courier uw toestemming nodig om uw postvakinstellingen te wijzigen. De pagina van Microsoft wordt in uw browser geopend om het u eenmalig te vragen.\n"
+"Om de regels, automatische antwoorden en categorieën van {address} gelijk te houden met Outlook, heeft Barid uw toestemming nodig om uw postvakinstellingen te wijzigen. De pagina van Microsoft wordt in uw browser geopend om het u eenmalig te vragen.\n"
 "\n"
 "Tot u het toestaat, blijven regels op deze computer en wordt er niets van naar Microsoft verzonden, worden uw automatische antwoorden niet gewijzigd en kunnen de categorieën van dit postvak hier niet worden gewijzigd."
 
@@ -19228,11 +19228,11 @@ msgstr ""
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To keep the tasks and automatic replies of {address} in step with Outlook, Courier needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the tasks and automatic replies of {address} in step with Outlook, Barid needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, tasks stay on this computer and nothing of them is sent to Microsoft, and your automatic replies aren't changed."
 msgstr ""
-"Om de taken en automatische antwoorden van {address} gelijk te houden met Outlook, heeft Courier uw toestemming nodig om uw To Do-lijsten en uw postvakinstellingen te wijzigen. De pagina van Microsoft wordt in uw browser geopend om het u eenmalig te vragen.\n"
+"Om de taken en automatische antwoorden van {address} gelijk te houden met Outlook, heeft Barid uw toestemming nodig om uw To Do-lijsten en uw postvakinstellingen te wijzigen. De pagina van Microsoft wordt in uw browser geopend om het u eenmalig te vragen.\n"
 "\n"
 "Tot u het toestaat, blijven taken op deze computer en wordt er niets van naar Microsoft verzonden, en worden uw automatische antwoorden niet gewijzigd."
 
@@ -19240,11 +19240,11 @@ msgstr ""
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To keep the tasks of {address} in step with Microsoft To Do, Courier needs your permission to read and change your To Do lists and tasks. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the tasks of {address} in step with Microsoft To Do, Barid needs your permission to read and change your To Do lists and tasks. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, tasks stay on this computer and nothing of them is sent to Microsoft."
 msgstr ""
-"Om de taken van {address} bij te houden met Microsoft To Do, heeft Courier uw toestemming nodig om uw To Do-lijsten en taken te lezen en te wijzigen. De pagina van Microsoft opent in uw browser om het u te vragen, één keer.\n"
+"Om de taken van {address} bij te houden met Microsoft To Do, heeft Barid uw toestemming nodig om uw To Do-lijsten en taken te lezen en te wijzigen. De pagina van Microsoft opent in uw browser om het u te vragen, één keer.\n"
 "\n"
 "Totdat u het toestaat, blijven taken op deze computer en wordt er niets van naar Microsoft verzonden."
 
@@ -19252,11 +19252,11 @@ msgstr ""
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To keep the tasks, rules, automatic replies and categories of {address} in step with Outlook, Courier needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
+"To keep the tasks, rules, automatic replies and categories of {address} in step with Outlook, Barid needs your permission to change your To Do lists and your mailbox settings. Microsoft's page opens in your browser to ask you, once.\n"
 "\n"
 "Until you allow it, tasks and rules stay on this computer and nothing of them is sent to Microsoft, your automatic replies aren't changed, and the categories of this mailbox can't be changed here."
 msgstr ""
-"Om de taken, regels, automatische antwoorden en categorieën van {address} gelijk te houden met Outlook, heeft Courier uw toestemming nodig om uw To Do-lijsten en uw postvakinstellingen te wijzigen. De pagina van Microsoft wordt in uw browser geopend om het u eenmalig te vragen.\n"
+"Om de taken, regels, automatische antwoorden en categorieën van {address} gelijk te houden met Outlook, heeft Barid uw toestemming nodig om uw To Do-lijsten en uw postvakinstellingen te wijzigen. De pagina van Microsoft wordt in uw browser geopend om het u eenmalig te vragen.\n"
 "\n"
 "Tot u het toestaat, blijven taken en regels op deze computer en wordt er niets van naar Microsoft verzonden, worden uw automatische antwoorden niet gewijzigd en kunnen de categorieën van dit postvak hier niet worden gewijzigd."
 
@@ -19269,18 +19269,18 @@ msgstr "Aan mij"
 #. interface
 #: crates/ui-egui/src/attachment_open.rs
 #, fuzzy
-msgid "To open an attachment, Courier first asks the desktop what kind of file it is, and neither gio (from GLib) nor kmimetypefinder (from KDE) is installed. Install one of them, or save the attachment with Save As."
-msgstr "Om een bijlage te openen vraagt Courier eerst aan de desktop wat voor bestand het is, en noch gio (van GLib) noch kmimetypefinder (van KDE) is geïnstalleerd. Installeer een van beide, of sla de bijlage op met Opslaan als."
+msgid "To open an attachment, Barid first asks the desktop what kind of file it is, and neither gio (from GLib) nor kmimetypefinder (from KDE) is installed. Install one of them, or save the attachment with Save As."
+msgstr "Om een bijlage te openen vraagt Barid eerst aan de desktop wat voor bestand het is, en noch gio (van GLib) noch kmimetypefinder (van KDE) is geïnstalleerd. Installeer een van beide, of sla de bijlage op met Opslaan als."
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
 msgid ""
-"To read and send from the shared mailboxes you open with {address}, and to show the calendars shared with you, Courier needs your permission. Microsoft's page opens in your browser to ask you, once, for everything Courier uses that you haven't allowed yet.\n"
+"To read and send from the shared mailboxes you open with {address}, and to show the calendars shared with you, Barid needs your permission. Microsoft's page opens in your browser to ask you, once, for everything Barid uses that you haven't allowed yet.\n"
 "\n"
 "Until you allow it, nothing of those mailboxes and calendars is read, mail and meeting answers from a shared mailbox wait on this computer, and nothing is sent from your own address in their place."
 msgstr ""
-"Om de gedeelde postvakken die u met {address} opent te lezen en eruit te verzenden, en om de met u gedeelde agenda's te tonen, heeft Courier uw toestemming nodig. De pagina van Microsoft wordt in uw browser geopend om u één keer te vragen naar alles wat Courier gebruikt en wat u nog niet hebt toegestaan.\n"
+"Om de gedeelde postvakken die u met {address} opent te lezen en eruit te verzenden, en om de met u gedeelde agenda's te tonen, heeft Barid uw toestemming nodig. De pagina van Microsoft wordt in uw browser geopend om u één keer te vragen naar alles wat Barid gebruikt en wat u nog niet hebt toegestaan.\n"
 "\n"
 "Totdat u het toestaat, wordt er niets van die postvakken en agenda's gelezen, wachten e-mail en antwoorden op vergaderingen uit een gedeeld postvak op deze computer, en wordt er in hun plaats niets vanaf uw eigen adres verzonden."
 
@@ -19500,14 +19500,14 @@ msgstr "Typ wat u wilt doen"
 #. interface
 #: crates/ui-egui/src/account_setup.rs
 #, fuzzy
-msgid "Type your address. Courier finds your mail servers and how you sign in."
-msgstr "Typ uw adres. Courier zoekt uw e-mailservers en hoe u zich aanmeldt."
+msgid "Type your address. Barid finds your mail servers and how you sign in."
+msgstr "Typ uw adres. Barid zoekt uw e-mailservers en hoe u zich aanmeldt."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Type your e-mail address and Courier finds the rest: Microsoft 365, Outlook.com, Google and other providers, or a mailbox on this device only"
-msgstr "Typ uw e-mailadres en Courier zoekt de rest: Microsoft 365, Outlook.com, Google en andere providers, of een postvak alleen op dit apparaat"
+msgid "Type your e-mail address and Barid finds the rest: Microsoft 365, Outlook.com, Google and other providers, or a mailbox on this device only"
+msgstr "Typ uw e-mailadres en Barid zoekt de rest: Microsoft 365, Outlook.com, Google en andere providers, of een postvak alleen op dit apparaat"
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -19830,8 +19830,8 @@ msgstr "Systeeminstelling gebruiken"
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
-msgid "Use system setting follows Animation effects in Windows' settings. Where Courier can't read the system's setting yet, animations play until you choose Never play."
-msgstr "De systeeminstelling volgt de animatie-instellingen van Windows. In gevallen waar Courier de systeeminstelling nog niet kan lezen, worden animaties afgespeeld tot u Nooit afspelen kiest."
+msgid "Use system setting follows Animation effects in Windows' settings. Where Barid can't read the system's setting yet, animations play until you choose Never play."
+msgstr "De systeeminstelling volgt de animatie-instellingen van Windows. In gevallen waar Barid de systeeminstelling nog niet kan lezen, worden animaties afgespeeld tot u Nooit afspelen kiest."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -19983,8 +19983,8 @@ msgstr "Wachten"
 #. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
-msgid "Waiting for Courier's Google registration"
-msgstr "Wacht op de registratie van Courier bij Google"
+msgid "Waiting for Barid's Google registration"
+msgstr "Wacht op de registratie van Barid bij Google"
 
 #. interface
 #: crates/ui-egui/src/approval.rs
@@ -20041,8 +20041,8 @@ msgstr "Week begint op"
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AboutPages.kt
 #, fuzzy
-msgid "What Courier sends, and to whom"
-msgstr "Wat Courier verstuurt en naar wie"
+msgid "What Barid sends, and to whom"
+msgstr "Wat Barid verstuurt en naar wie"
 
 #. interface
 #: crates/ui-egui/src/report_problem.rs
@@ -20094,8 +20094,8 @@ msgstr "Wat van de genodigden wordt gevraagd, is aan de organisator."
 
 #. command label
 #: crates/ui-egui/src/lib.rs
-msgid "What to Do When Your Organisation Has to Approve Courier"
-msgstr "Wat te doen wanneer uw organisatie Courier moet goedkeuren"
+msgid "What to Do When Your Organisation Has to Approve Barid"
+msgstr "Wat te doen wanneer uw organisatie Barid moet goedkeuren"
 
 #. android, interface, name
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt crates/engine/src/sync_driver/favorites.rs crates/ui-egui/src/account_setup/help.rs
@@ -20203,8 +20203,8 @@ msgstr "Waar"
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Where the card says the key is: Courier doesn't fetch it."
-msgstr "Waar de kaart zegt dat de sleutel is: Courier haalt hem niet op."
+msgid "Where the card says the key is: Barid doesn't fetch it."
+msgstr "Waar de kaart zegt dat de sleutel is: Barid haalt hem niet op."
 
 #. interface
 #: crates/ui-egui/src/merge_contacts.rs
@@ -20221,8 +20221,8 @@ msgstr "Of het online plaatsvindt, is aan de organisator."
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Which keys your GnuPG trusts fully, last read: {when}. It is read again when Courier comes back to the front, and by Refresh."
-msgstr "Welke sleutels uw GnuPG volledig vertrouwt, laatst gelezen: {when}. Ze worden opnieuw gelezen wanneer Courier weer op de voorgrond komt, en door Vernieuwen."
+msgid "Which keys your GnuPG trusts fully, last read: {when}. It is read again when Barid comes back to the front, and by Refresh."
+msgstr "Welke sleutels uw GnuPG volledig vertrouwt, laatst gelezen: {when}. Ze worden opnieuw gelezen wanneer Barid weer op de voorgrond komt, en door Vernieuwen."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -20261,14 +20261,14 @@ msgstr "Windows-certificaatopslag"
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Windows keeps the certificate and its private key in your certificate store, and asks you before Courier uses it."
-msgstr "Windows bewaart het certificaat en de privésleutel ervan in uw certificaatopslag en vraagt u om toestemming voordat Courier het gebruikt."
+msgid "Windows keeps the certificate and its private key in your certificate store, and asks you before Barid uses it."
+msgstr "Windows bewaart het certificaat en de privésleutel ervan in uw certificaatopslag en vraagt u om toestemming voordat Barid het gebruikt."
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
 #, fuzzy
-msgid "Without this, the calendar uses the working hours your Microsoft 365 mailbox has, once Courier may read them. The ones above are used until then."
-msgstr "Zonder dit gebruikt de agenda de werktijden van uw Microsoft 365-postvak, zodra Courier die mag lezen. Tot die tijd worden de bovenstaande gebruikt."
+msgid "Without this, the calendar uses the working hours your Microsoft 365 mailbox has, once Barid may read them. The ones above are used until then."
+msgstr "Zonder dit gebruikt de agenda de werktijden van uw Microsoft 365-postvak, zodra Barid die mag lezen. Tot die tijd worden de bovenstaande gebruikt."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -20520,8 +20520,8 @@ msgstr "U hebt deze sleutel als geverifieerd gemarkeerd."
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
-msgid "You may be asked to sign in with Microsoft again, to let Courier read and change your mail there."
-msgstr "U wordt mogelijk gevraagd zich opnieuw aan te melden bij Microsoft, zodat Courier uw e-mail daar kan lezen en wijzigen."
+msgid "You may be asked to sign in with Microsoft again, to let Barid read and change your mail there."
+msgstr "U wordt mogelijk gevraagd zich opnieuw aan te melden bij Microsoft, zodat Barid uw e-mail daar kan lezen en wijzigen."
 
 #. interface
 #: crates/ui-egui/src/meeting_dialogs.rs
@@ -20614,8 +20614,8 @@ msgstr "De DNS van uw domein kon niet worden gevraagd. Controleer de netwerkverb
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
-msgid "Your domain's DNS names no server for automatic setup. Courier still tries the usual places for your address."
-msgstr "De DNS van uw domein noemt geen server voor de automatische instelling. Courier probeert nog de gebruikelijke plaatsen voor uw adres."
+msgid "Your domain's DNS names no server for automatic setup. Barid still tries the usual places for your address."
+msgstr "De DNS van uw domein noemt geen server voor de automatische instelling. Barid probeert nog de gebruikelijke plaatsen voor uw adres."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
@@ -20625,8 +20625,8 @@ msgstr "De DNS van uw domein wijst de autodiscovernaam naar {host}, maar noemt d
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Your keychain keeps the certificate and its private key, and macOS asks you before Courier uses it."
-msgstr "Uw sleutelhanger bewaart het certificaat en de privésleutel ervan, en macOS vraagt u om toestemming voordat Courier het gebruikt."
+msgid "Your keychain keeps the certificate and its private key, and macOS asks you before Barid uses it."
+msgstr "Uw sleutelhanger bewaart het certificaat en de privésleutel ervan, en macOS vraagt u om toestemming voordat Barid het gebruikt."
 
 #. what a command says
 #: crates/mobile/src/sync.rs
@@ -20655,8 +20655,8 @@ msgstr "Uw e-mailserver heeft gecontroleerd waar dit bericht vandaan kwam, en de
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
 #, fuzzy
-msgid "Your mail server didn't confirm that this message came from {sender}, so Courier won't remember them: a sender's address can be faked."
-msgstr "Uw e-mailserver heeft niet bevestigd dat dit bericht van {sender} kwam, dus Courier onthoudt deze afzender niet: het adres van een afzender kan vervalst zijn."
+msgid "Your mail server didn't confirm that this message came from {sender}, so Barid won't remember them: a sender's address can be faked."
+msgstr "Uw e-mailserver heeft niet bevestigd dat dit bericht van {sender} kwam, dus Barid onthoudt deze afzender niet: het adres van een afzender kan vervalst zijn."
 
 #. what a command says
 #: crates/engine/src/cmd/unsubscribe.rs
@@ -20709,56 +20709,56 @@ msgstr "Uw organisatie staat Exchange Web Services voor dit account niet toe. Vr
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
-msgid "Your organisation doesn't let Courier change your automatic replies. Ask your administrator."
-msgstr "Uw organisatie staat Courier niet toe uw automatische antwoorden te wijzigen. Vraag het uw beheerder."
+msgid "Your organisation doesn't let Barid change your automatic replies. Ask your administrator."
+msgstr "Uw organisatie staat Barid niet toe uw automatische antwoorden te wijzigen. Vraag het uw beheerder."
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
-msgid "Your organisation doesn't let Courier keep this mailbox in step with Outlook"
-msgstr "Uw organisatie staat Courier niet toe dit postvak gelijk te houden met Outlook"
+msgid "Your organisation doesn't let Barid keep this mailbox in step with Outlook"
+msgstr "Uw organisatie staat Barid niet toe dit postvak gelijk te houden met Outlook"
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs crates/ui-egui/src/shared_permission.rs
 #, fuzzy
-msgid "Your organisation doesn't let Courier read shared mailboxes and the calendars shared with you"
-msgstr "Uw organisatie staat niet toe dat Courier gedeelde postvakken en de met u gedeelde agenda's leest"
+msgid "Your organisation doesn't let Barid read shared mailboxes and the calendars shared with you"
+msgstr "Uw organisatie staat niet toe dat Barid gedeelde postvakken en de met u gedeelde agenda's leest"
 
 #. interface
 #: crates/ui-egui/src/approval.rs
 #, fuzzy
-msgid "Your organisation has approved Courier"
-msgstr "Uw organisatie heeft Courier goedgekeurd"
+msgid "Your organisation has approved Barid"
+msgstr "Uw organisatie heeft Barid goedgekeurd"
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Your organisation has approved Courier. Now sign in with your own account."
-msgstr "Uw organisatie heeft Courier goedgekeurd. Meld u nu aan met uw eigen account."
+msgid "Your organisation has approved Barid. Now sign in with your own account."
+msgstr "Uw organisatie heeft Barid goedgekeurd. Meld u nu aan met uw eigen account."
 
 #. what a command says
 #: crates/mobile/src/sync_api.rs
 #, fuzzy
-msgid "Your organisation has to approve Courier before you can sign in. Ask an administrator."
-msgstr "Uw organisatie moet Courier goedkeuren voordat u zich kunt aanmelden. Vraag het een beheerder."
+msgid "Your organisation has to approve Barid before you can sign in. Ask an administrator."
+msgstr "Uw organisatie moet Barid goedkeuren voordat u zich kunt aanmelden. Vraag het een beheerder."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Your organisation has to approve Courier first"
-msgstr "Uw organisatie moet Courier eerst goedkeuren"
+msgid "Your organisation has to approve Barid first"
+msgstr "Uw organisatie moet Barid eerst goedkeuren"
 
 #. interface
 #: crates/ui-egui/src/nav.rs
 #, fuzzy
-msgid "Your organisation keeps this permission for its administrators to give. Once one of them has approved it, choose it again here. Until then the Favorites kept in Courier are shown."
-msgstr "Uw organisatie laat deze machtiging alleen door haar beheerders verlenen. Zodra een van hen die heeft goedgekeurd, kiest u die hier opnieuw. Tot die tijd worden de favorieten die in Courier zijn opgeslagen, weergegeven."
+msgid "Your organisation keeps this permission for its administrators to give. Once one of them has approved it, choose it again here. Until then the Favorites kept in Barid are shown."
+msgstr "Uw organisatie laat deze machtiging alleen door haar beheerders verlenen. Zodra een van hen die heeft goedgekeurd, kiest u die hier opnieuw. Tot die tijd worden de favorieten die in Barid zijn opgeslagen, weergegeven."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
 #, fuzzy
-msgid "Your organisation lets only an administrator approve a new program, and none has approved Courier yet. Nothing is wrong with your account or your password."
-msgstr "Uw organisatie laat alleen een beheerder een nieuw programma goedkeuren, en nog niemand heeft Courier goedgekeurd. Er is niets mis met uw account of uw wachtwoord."
+msgid "Your organisation lets only an administrator approve a new program, and none has approved Barid yet. Nothing is wrong with your account or your password."
+msgstr "Uw organisatie laat alleen een beheerder een nieuw programma goedkeuren, en nog niemand heeft Barid goedgekeurd. Er is niets mis met uw account of uw wachtwoord."
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
@@ -20775,8 +20775,8 @@ msgstr "Uw organisatie heeft hier eerst de goedkeuring van een beheerder voor no
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/AccountScreens.kt
 #, fuzzy
-msgid "Your organisation needs to approve Courier"
-msgstr "Uw organisatie moet Courier goedkeuren"
+msgid "Your organisation needs to approve Barid"
+msgstr "Uw organisatie moet Barid goedkeuren"
 
 #. interface
 #: crates/ui-egui/src/account_setup/help.rs
@@ -20787,14 +20787,14 @@ msgstr "Uw organisatie laat daarna alleen een beheerder een nieuw programma goed
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
-msgid "Your organisation's administrator has to approve Courier keeping this mailbox in step with Outlook once: File › Info"
-msgstr "De beheerder van uw organisatie moet eenmalig goedkeuren dat Courier dit postvak gelijk houdt met Outlook: Bestand › Info"
+msgid "Your organisation's administrator has to approve Barid keeping this mailbox in step with Outlook once: File › Info"
+msgstr "De beheerder van uw organisatie moet eenmalig goedkeuren dat Barid dit postvak gelijk houdt met Outlook: Bestand › Info"
 
 #. interface
 #: crates/ui-egui/src/server_sync.rs
 #, fuzzy
-msgid "Your organisation's administrator has to approve Courier reading shared mailboxes and calendars once: File › Info"
-msgstr "De beheerder van uw organisatie moet één keer goedkeuren dat Courier gedeelde postvakken en agenda's leest: Bestand › Info"
+msgid "Your organisation's administrator has to approve Barid reading shared mailboxes and calendars once: File › Info"
+msgstr "De beheerder van uw organisatie moet één keer goedkeuren dat Barid gedeelde postvakken en agenda's leest: Bestand › Info"
 
 #. interface
 #: crates/ui-egui/src
@@ -20805,20 +20805,20 @@ msgstr "De beheerder van uw organisatie moet dit één keer goedkeuren"
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
 #, fuzzy
-msgid "Your organisation's rules (Conditional Access) don't allow Courier to sign you in on this phone. This is your organisation's policy, not a fault in Courier or in your phone. Ask the people who run your organisation's mail whether sign-in from this kind of app can be allowed."
-msgstr "De regels van uw organisatie (voorwaardelijke toegang) staan niet toe dat Courier u op deze telefoon aanmeldt. Dit is het beleid van uw organisatie, geen fout in Courier of in uw telefoon. Vraag de mensen die de e-mail van uw organisatie beheren of aanmelden vanuit dit soort app kan worden toegestaan."
+msgid "Your organisation's rules (Conditional Access) don't allow Barid to sign you in on this phone. This is your organisation's policy, not a fault in Barid or in your phone. Ask the people who run your organisation's mail whether sign-in from this kind of app can be allowed."
+msgstr "De regels van uw organisatie (voorwaardelijke toegang) staan niet toe dat Barid u op deze telefoon aanmeldt. Dit is het beleid van uw organisatie, geen fout in Barid of in uw telefoon. Vraag de mensen die de e-mail van uw organisatie beheren of aanmelden vanuit dit soort app kan worden toegestaan."
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
 #, fuzzy
-msgid "Your organisation's rules don't allow this for your account. This is your organisation's policy, not a fault in Courier."
-msgstr "De regels van uw organisatie staan dit niet toe voor uw account. Dit is het beleid van uw organisatie, geen fout in Courier."
+msgid "Your organisation's rules don't allow this for your account. This is your organisation's policy, not a fault in Barid."
+msgstr "De regels van uw organisatie staan dit niet toe voor uw account. Dit is het beleid van uw organisatie, geen fout in Barid."
 
 #. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
-msgid "Your own certificates and keys are used by Courier's desktop program: here Digital signatures are checked, and nothing is signed or decrypted."
-msgstr "Uw eigen certificaten en sleutels worden gebruikt door het desktopprogramma van Courier: hier worden digitale handtekeningen gecontroleerd en wordt niets ondertekend of ontsleuteld."
+msgid "Your own certificates and keys are used by Barid's desktop program: here Digital signatures are checked, and nothing is signed or decrypted."
+msgstr "Uw eigen certificaten en sleutels worden gebruikt door het desktopprogramma van Barid: hier worden digitale handtekeningen gecontroleerd en wordt niets ondertekend of ontsleuteld."
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -20951,8 +20951,8 @@ msgstr "de server en het adres van een JMAP-account kunnen niet meer worden gewi
 #. what a command says
 #: crates/engine/src/cmd/senders.rs
 #, fuzzy
-msgid "a Microsoft or Exchange account sends from other addresses only as its server allows, which Courier doesn't ask for yet"
-msgstr "een Microsoft- of Exchange-account verzendt alleen vanaf andere adressen als de server het toestaat, en daar vraagt Courier nog niet om"
+msgid "a Microsoft or Exchange account sends from other addresses only as its server allows, which Barid doesn't ask for yet"
+msgstr "een Microsoft- of Exchange-account verzendt alleen vanaf andere adressen als de server het toestaat, en daar vraagt Barid nog niet om"
 
 #. why a mail server couldn't be used
 #: crates/net/src/sync.rs
@@ -21390,8 +21390,8 @@ msgstr "verzameld uit e-mail"
 #. why a command can't run
 #: crates/engine/src/gmail.rs
 #, fuzzy
-msgid "comes once Google has reviewed Courier"
-msgstr "komt zodra Google Courier heeft beoordeeld"
+msgid "comes once Google has reviewed Barid"
+msgstr "komt zodra Google Barid heeft beoordeeld"
 
 #. why a mail server couldn't be used
 #: crates/proto/src/lib.rs
@@ -21601,14 +21601,14 @@ msgstr "ligt buiten de map die wordt leeggemaakt: ongemoeid gelaten"
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "is part of a mailbox you opened from outside Courier's own folder: it is yours and was not touched"
-msgstr "maakt deel uit van een postvak dat u buiten de eigen map van Courier hebt geopend: het is van u en is niet aangeraakt"
+msgid "is part of a mailbox you opened from outside Barid's own folder: it is yours and was not touched"
+msgstr "maakt deel uit van een postvak dat u buiten de eigen map van Barid hebt geopend: het is van u en is niet aangeraakt"
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
-msgid "isn't a folder Courier keeps its data in: left alone"
-msgstr "is geen map waarin Courier de gegevens bewaart: ongemoeid gelaten"
+msgid "isn't a folder Barid keeps its data in: left alone"
+msgstr "is geen map waarin Barid de gegevens bewaart: ongemoeid gelaten"
 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
@@ -22509,8 +22509,8 @@ msgstr "dat is niet het wachtwoord van dit .pst-bestand: er werd niets geïmport
 #. interface
 #: crates/ui-egui/src
 #, fuzzy
-msgid "that mailbox is open in another Courier window; close it there first"
-msgstr "dat postvak is geopend in een ander Courier-venster; sluit het daar eerst"
+msgid "that mailbox is open in another Barid window; close it there first"
+msgstr "dat postvak is geopend in een ander Barid-venster; sluit het daar eerst"
 
 #. what a command says
 #: crates/engine/src/cmd/graph_send.rs
@@ -22795,8 +22795,8 @@ msgstr "de download is gestopt voordat die klaar was"
 #. why a mail server couldn't be used
 #: crates/proto/src/line.rs
 #, fuzzy
-msgid "the encrypted connection was damaged on the way (this is usually antivirus or firewall software that scans mail connections: turn off its mail or SSL scanning for Courier, or ask the mail provider)"
-msgstr "de versleutelde verbinding is onderweg beschadigd (meestal komt dit door antivirus- of firewallsoftware die mailverbindingen scant: schakel de mail- of SSL-scan voor Courier uit of vraag het aan de mailprovider)"
+msgid "the encrypted connection was damaged on the way (this is usually antivirus or firewall software that scans mail connections: turn off its mail or SSL scanning for Barid, or ask the mail provider)"
+msgstr "de versleutelde verbinding is onderweg beschadigd (meestal komt dit door antivirus- of firewallsoftware die mailverbindingen scant: schakel de mail- of SSL-scan voor Barid uit of vraag het aan de mailprovider)"
 
 #. what a command says
 #: crates/engine/src/cmd/calendar.rs crates/engine/src/cmd/calendar_extra.rs crates/engine/src/cmd/zones.rs
@@ -23169,8 +23169,8 @@ msgstr "de server accepteerde een wachtwoord dat niet was verzonden"
 #. why a mail server couldn't be used
 #: crates/net/src/transport.rs
 #, fuzzy
-msgid "the server and Courier found no encryption in common; often the server offers only older encryption (CBC suites) that Courier doesn't use, and its administrator can turn on the AES-GCM suites"
-msgstr "de server en Courier vonden geen gemeenschappelijke versleuteling; vaak biedt de server alleen oudere versleuteling (CBC-suites) die Courier niet gebruikt, en kan de beheerder de AES-GCM-suites inschakelen"
+msgid "the server and Barid found no encryption in common; often the server offers only older encryption (CBC suites) that Barid doesn't use, and its administrator can turn on the AES-GCM suites"
+msgstr "de server en Barid vonden geen gemeenschappelijke versleuteling; vaak biedt de server alleen oudere versleuteling (CBC-suites) die Barid niet gebruikt, en kan de beheerder de AES-GCM-suites inschakelen"
 
 #. why a mail server couldn't be used
 #: crates/proto/src/imap/idle.rs crates/proto/src/imap/mod.rs crates/proto/src/imap/status.rs
@@ -23372,8 +23372,8 @@ msgstr "de server biedt geen manier om met een toegangstoken aan te melden"
 #. why a mail server couldn't be used
 #: crates/net/src/transport.rs
 #, fuzzy
-msgid "the server offers only older encryption (CBC suites) that Courier doesn't use; its administrator can turn on the AES-GCM suites"
-msgstr "de server biedt alleen oudere versleuteling (CBC-suites) die Courier niet gebruikt; de beheerder kan de AES-GCM-suites inschakelen"
+msgid "the server offers only older encryption (CBC suites) that Barid doesn't use; its administrator can turn on the AES-GCM suites"
+msgstr "de server biedt alleen oudere versleuteling (CBC-suites) die Barid niet gebruikt; de beheerder kan de AES-GCM-suites inschakelen"
 
 #. why a mail server couldn't be used
 #: crates/net/src/transport.rs
@@ -23450,14 +23450,14 @@ msgstr "de server stuurde te veel als antwoord op één opdracht"
 #. why a mail server couldn't be used
 #: crates/proto/src/imap/mod.rs
 #, fuzzy
-msgid "the server sent {claimed} bytes in one piece, more than the {mb} MB Courier accepts"
-msgstr "de server stuurde {claimed} bytes in één stuk, meer dan de {mb} MB die Courier accepteert"
+msgid "the server sent {claimed} bytes in one piece, more than the {mb} MB Barid accepts"
+msgstr "de server stuurde {claimed} bytes in één stuk, meer dan de {mb} MB die Barid accepteert"
 
 #. why a mail server couldn't be used
 #: crates/proto/src/line.rs
 #, fuzzy
-msgid "the server sent {n} bytes in one piece, more than Courier accepts"
-msgstr "de server stuurde {n} bytes in één stuk, meer dan Courier accepteert"
+msgid "the server sent {n} bytes in one piece, more than Barid accepts"
+msgstr "de server stuurde {n} bytes in één stuk, meer dan Barid accepteert"
 
 #. why a mail server couldn't be used
 #: crates/net/src/transport.rs
@@ -24044,15 +24044,15 @@ msgstr "die de e-mail verzendt: verzend dit bericht vanaf een ander account, of 
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
 msgctxt "why automatic replies weren't changed"
-msgid "Courier needs your permission first (File › Info › Ask again)."
-msgstr "Courier heeft eerst uw toestemming nodig (Bestand › Info › Opnieuw vragen)."
+msgid "Barid needs your permission first (File › Info › Ask again)."
+msgstr "Barid heeft eerst uw toestemming nodig (Bestand › Info › Opnieuw vragen)."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
 msgctxt "why automatic replies weren't changed"
-msgid "Courier wasn't allowed to change them."
-msgstr "Courier mocht ze niet wijzigen."
+msgid "Barid wasn't allowed to change them."
+msgstr "Barid mocht ze niet wijzigen."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -24065,8 +24065,8 @@ msgstr "Microsoft accepteert uw aanmelding niet meer."
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
 msgctxt "why automatic replies weren't changed"
-msgid "sign in again to let Courier read them (File › Info)."
-msgstr "meld u opnieuw aan zodat Courier ze kan lezen (Bestand › Info)."
+msgid "sign in again to let Barid read them (File › Info)."
+msgstr "meld u opnieuw aan zodat Barid ze kan lezen (Bestand › Info)."
 
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
@@ -24079,8 +24079,8 @@ msgstr "u werkt offline."
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
 msgctxt "why automatic replies weren't changed"
-msgid "your organisation doesn't let Courier change them."
-msgstr "uw organisatie staat Courier niet toe ze te wijzigen."
+msgid "your organisation doesn't let Barid change them."
+msgstr "uw organisatie staat Barid niet toe ze te wijzigen."
 
 #. interface
 #: crates/ui-egui/src/alerts.rs
@@ -24093,15 +24093,15 @@ msgstr "geen meldingsservice antwoordt op dit bureaublad."
 #: crates/ui-egui/src/alerts.rs
 #, fuzzy
 msgctxt "why desktop alerts can't be shown"
-msgid "this copy doesn't run from the Courier app."
-msgstr "dit exemplaar wordt niet vanuit de Courier-app uitgevoerd."
+msgid "this copy doesn't run from the Barid app."
+msgstr "dit exemplaar wordt niet vanuit de Barid-app uitgevoerd."
 
 #. interface
 #: crates/ui-egui/src/alerts.rs
 #, fuzzy
 msgctxt "why desktop alerts can't be shown"
-msgid "this copy of Courier wasn't installed with its installer (.msi), so Windows doesn't know it."
-msgstr "dit exemplaar van Courier is niet met het installatieprogramma (.msi) geïnstalleerd, waardoor Windows het niet herkent."
+msgid "this copy of Barid wasn't installed with its installer (.msi), so Windows doesn't know it."
+msgstr "dit exemplaar van Barid is niet met het installatieprogramma (.msi) geïnstalleerd, waardoor Windows het niet herkent."
 
 #. interface
 #: crates/ui-egui/src/send_later.rs
@@ -24142,8 +24142,8 @@ msgstr "{account} kon niet overschakelen naar Microsoft Graph: {why}"
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
 #, fuzzy
-msgid "{account} is switching to Microsoft Graph, but Courier can't reach its IMAP server to send what is waiting there first."
-msgstr "{account} schakelt over naar Microsoft Graph, maar Courier kan de IMAP-server niet bereiken om eerst te verzenden wat daar wacht."
+msgid "{account} is switching to Microsoft Graph, but Barid can't reach its IMAP server to send what is waiting there first."
+msgstr "{account} schakelt over naar Microsoft Graph, maar Barid kan de IMAP-server niet bereiken om eerst te verzenden wat daar wacht."
 
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
@@ -24441,8 +24441,8 @@ msgstr "{large} grote berichten worden gedownload bij openen"
 #. interface
 #: crates/ui-egui/src/auto_replies.rs
 #, fuzzy
-msgid "{line} · Courier may change them"
-msgstr "{line} · Courier mag ze wijzigen"
+msgid "{line} · Barid may change them"
+msgstr "{line} · Barid mag ze wijzigen"
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
@@ -24621,8 +24621,8 @@ msgstr "{name} is de naam van iemand die u kent, maar dit bericht kwam van {real
 #. what a command says
 #: crates/engine/src/cmd/file.rs
 #, fuzzy
-msgid "{name} isn't a Courier mailbox"
-msgstr "{name} is geen Courier-postvak"
+msgid "{name} isn't a Barid mailbox"
+msgstr "{name} is geen Barid-postvak"
 
 #. what a command says
 #: crates/engine/src/cmd/graph_switch.rs
@@ -24777,8 +24777,8 @@ msgstr "{name}: geen berichtbestand"
 #. what a command says
 #: crates/engine/src/io.rs
 #, fuzzy
-msgid "{name}: not a message, calendar or contact file Courier reads"
-msgstr "{name}: geen bericht-, agenda- of contactbestand dat Courier leest"
+msgid "{name}: not a message, calendar or contact file Barid reads"
+msgstr "{name}: geen bericht-, agenda- of contactbestand dat Barid leest"
 
 #. android
 #: apps/courier-android/app/src/main/kotlin/work/courier/android/Accounts.kt
@@ -25662,10 +25662,10 @@ msgstr[1] "{n} resultaten in {scope}"
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
-msgid "{n} rule deleted here is still on the server until Courier may change the server's rules (File › Info › Ask again)."
-msgid_plural "{n} rules deleted here are still on the server until Courier may change the server's rules (File › Info › Ask again)."
-msgstr[0] "{n} regel die hier is verwijderd, staat nog op de server tot Courier de regels van de server mag wijzigen (Bestand › Info › Opnieuw vragen)."
-msgstr[1] "{n} regels die hier zijn verwijderd, staan nog op de server tot Courier de regels van de server mag wijzigen (Bestand › Info › Opnieuw vragen)."
+msgid "{n} rule deleted here is still on the server until Barid may change the server's rules (File › Info › Ask again)."
+msgid_plural "{n} rules deleted here are still on the server until Barid may change the server's rules (File › Info › Ask again)."
+msgstr[0] "{n} regel die hier is verwijderd, staat nog op de server tot Barid de regels van de server mag wijzigen (Bestand › Info › Opnieuw vragen)."
+msgstr[1] "{n} regels die hier zijn verwijderd, staan nog op de server tot Barid de regels van de server mag wijzigen (Bestand › Info › Opnieuw vragen)."
 
 #. interface
 #: crates/ui-egui/src/sync_panel.rs
@@ -25910,8 +25910,8 @@ msgstr "{said}; {left}{more}"
 #. interface
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
-msgid "{saving} · Courier closes when it is done"
-msgstr "{saving} · Courier sluit wanneer dat klaar is"
+msgid "{saving} · Barid closes when it is done"
+msgstr "{saving} · Barid sluit wanneer dat klaar is"
 
 #. interface
 #: crates/ui-egui/src/lib.rs
@@ -26010,8 +26010,8 @@ msgstr "{what} ({already})"
 #. what a command says
 #: crates/engine/src/cmd/account.rs
 #, fuzzy
-msgid "{who} was added by a newer version of Courier, {then}"
-msgstr "{who} is toegevoegd door een nieuwere versie van Courier, {then}"
+msgid "{who} was added by a newer version of Barid, {then}"
+msgstr "{who} is toegevoegd door een nieuwere versie van Barid, {then}"
 
 #. interface
 #: crates/ui-egui/src/import_pst.rs
@@ -26022,8 +26022,8 @@ msgstr "{why} Wat er eerder binnenkwam, blijft; importeer het bestand opnieuw vo
 #. interface
 #: crates/ui-egui/src/lib.rs
 #, fuzzy
-msgid "{why}, so sign-ins aren't remembered: Courier asks again each time it starts."
-msgstr "{why}, waardoor aanmeldingen niet worden onthouden: Courier vraagt het opnieuw telkens wanneer het start."
+msgid "{why}, so sign-ins aren't remembered: Barid asks again each time it starts."
+msgstr "{why}, waardoor aanmeldingen niet worden onthouden: Barid vraagt het opnieuw telkens wanneer het start."
 
 #. interface
 #: crates/ui-egui/src/shared_mailboxes.rs

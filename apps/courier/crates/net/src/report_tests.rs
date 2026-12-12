@@ -14,7 +14,7 @@ use crate::fake::{FakeHttp, json_answer};
 use crate::report::*;
 
 fn report() -> ProblemReport {
-    ProblemReport::new("Search stops", "I searched and it stopped", "0.9.0", "testos testarch", "@octocat", Some("### Courier diagnostics\n"))
+    ProblemReport::new("Search stops", "I searched and it stopped", "0.9.0", "testos testarch", "@octocat", Some("### Barid diagnostics\n"))
 }
 
 /// The stand-in relay, answering every request with `status` and `body`.
@@ -46,7 +46,7 @@ fn an_accepted_report_answers_its_reference_and_sends_the_report_alone() {
     assert_eq!(json["version"], "0.9.0");
     assert_eq!(json["platform"], "testos testarch");
     assert_eq!(json["username"], "octocat");
-    assert_eq!(json["diagnostics"], "### Courier diagnostics\n");
+    assert_eq!(json["diagnostics"], "### Barid diagnostics\n");
     assert_eq!(json["website"], "");
     assert_eq!(json.as_object().unwrap().len(), 7);
 }

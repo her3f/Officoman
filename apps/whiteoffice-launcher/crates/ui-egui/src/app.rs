@@ -1179,7 +1179,13 @@ impl LauncherUi {
                 self.in_filter(e, self.settings.filter)
                     && !(self.settings.hide_community_apps && e.app.kind == whiteoffice_launcher_core::catalog::AppKind::Community)
                     && self.platform.is_none_or(|p| e.app.runs_on(p.os))
-                    && (needle.is_empty() || e.app.name.to_lowercase().contains(&needle) || e.app.tagline.to_lowercase().contains(&needle))
+                    && (needle.is_empty()
+                        || e.app.names().any(|name| name.to_lowercase().contains(&needle))
+                        || e.app.arabic_name.is_some_and(|name| {
+                            name.contains(&needle)
+                                || name.replace(|ch: char| matches!(ch, '\u{064B}'..='\u{065F}'), "").contains(&needle)
+                        })
+                        || e.app.tagline.to_lowercase().contains(&needle))
             })
             .collect();
         let platform = self.platform;
@@ -1428,9 +1434,29 @@ mod tests {
     /// Apps a search hides are left out of the download order, and come back once it is cleared.
     fn the_download_order_follows_the_search() {
         let (mut launcher, sent, _ctx) = launcher();
-        launcher.search = "tally".into();
-        launcher.configure();
-        assert_eq!(last_order(&sent).expect("an order is sent"), ["tally"]);
+        let start = sent.borrow().len();
+        for (search, id) in [
+            ("Khanat", "tally"),
+            ("tally", "tally"),
+            ("خانات", "tally"),
+            ("مِنبر", "podium"),
+            ("منبر", "podium"),
+            ("Barid", "courier"),
+            ("Courier", "courier"),
+            ("بريد", "courier"),
+        ] {
+            launcher.search = search.into();
+            assert_eq!(launcher.visible_ids(), [id], "search {search:?}");
+            launcher.configure();
+        }
+        let orders = sent.borrow()[start..]
+            .iter()
+            .filter_map(|command| match command {
+                Command::DownloadOrder(order) => Some(order.clone()),
+                _ => None,
+            })
+            .collect::<Vec<_>>();
+        assert_eq!(orders, [["tally"], ["podium"], ["courier"]]);
         launcher.search.clear();
         launcher.configure();
         assert_eq!(last_order(&sent).expect("an order is sent"), launcher.visible_ids());

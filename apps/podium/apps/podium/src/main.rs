@@ -128,7 +128,7 @@ fn services(native_wayland: bool) -> Services {
                 "theme" => d.add_filter("Themes and presentations", &["thmx", "pptx", "potx", "ppsx"]).add_filter("Office Theme", &["thmx"]),
                 _ => d
                     .add_filter("Presentations", &["podium", "pptx", "potx", "ppsx", "ppt", "pot", "pps"])
-                    .add_filter("Podium", &["podium"])
+                    .add_filter("Minbar Presentation", &["podium"])
                     .add_filter("PowerPoint", &["pptx", "potx", "ppsx"])
                     .add_filter("PowerPoint 97-2003", &["ppt", "pot", "pps"])
                     .add_filter("Outline", &["txt", "md"]),
@@ -216,6 +216,7 @@ fn prepare_launch() -> Option<Vec<std::ffi::OsString>> {
     let argv: Vec<_> = std::env::args_os().skip(1).collect();
     // Plain `--version`, or the Launcher's `--launch-profile nightly-v1 --profile-root <dir>
     // --version`: answered before root validation, process identity, IPC or any window.
+    // The probe prefix remains the machine identity expected by older Launchers.
     if build_flavor::COMPILED == build_flavor::BuildFlavor::NightlyV1 && (build_flavor::version_query(&argv) || launch_profile::version_query(&argv))
     {
         use std::io::Write as _;
@@ -266,18 +267,18 @@ fn refusal_dialog(flavor: build_flavor::BuildFlavor, desktop_session: bool, maco
 }
 
 fn report_launch_profile_error(error: &str) {
-    eprintln!("Podium launch profile: {error}");
+    eprintln!("Minbar launch profile: {error}");
     let desktop_session = cfg!(windows)
         || cfg!(target_os = "macos")
         || (cfg!(target_os = "linux") && ["DISPLAY", "WAYLAND_DISPLAY"].into_iter().any(|key| std::env::var_os(key).is_some_and(|v| !v.is_empty())));
     if refusal_dialog(build_flavor::COMPILED, desktop_session, cfg!(target_os = "macos")) {
         if let Err(error) = initialize_nightly_process_identity() {
-            eprintln!("Podium launch profile: {error}");
+            eprintln!("Minbar launch profile: {error}");
             return;
         }
         #[cfg(any(windows, target_os = "linux", target_os = "macos"))]
         let _ = rfd::MessageDialog::new()
-            .set_title("Podium Nightly")
+            .set_title("Minbar Nightly")
             .set_description(error)
             .set_level(rfd::MessageLevel::Error)
             .set_buttons(rfd::MessageButtons::Ok)
@@ -297,7 +298,7 @@ fn main() -> eframe::Result {
         option_env!("PODIUM_BUILD_SHA"),
     )
     .unwrap_or_else(|error| {
-        eprintln!("Podium Nightly session state: {error}");
+        eprintln!("Minbar Nightly session state: {error}");
         (None, false)
     });
     let previous_unclean = watch.as_ref().is_some_and(nightly_session::Session::previous_unclean);
@@ -313,7 +314,7 @@ fn main() -> eframe::Result {
         && let Some(done) = craft_update::self_update::finish(&podium_ui_egui::UPDATE_APP, &std::env::args_os().skip(1).collect::<Vec<_>>())
     {
         if let Err(e) = done {
-            eprintln!("Podium update helper failed: {e}");
+            eprintln!("Minbar update helper failed: {e}");
             std::process::exit(1);
         }
         return Ok(());
@@ -332,7 +333,7 @@ fn main() -> eframe::Result {
         }
         Startup::Run { control_port, files, sample, show } => (control_port, files, sample, show),
     };
-    log::info!("Podium {} ({} {})", podium_ui_egui::flavor::version(), std::env::consts::OS, std::env::consts::ARCH);
+    log::info!("{} {} ({} {})", podium_ui_egui::flavor::app_name(), podium_ui_egui::flavor::version(), std::env::consts::OS, std::env::consts::ARCH);
 
     // The log file lives under the settings directory; opened after the arguments, so `--help` and
     // `--version` leave no file behind. Records logged until now are written to it first.
@@ -368,7 +369,7 @@ fn main() -> eframe::Result {
         display::Choice::None => {
             // winit's own error says little to someone who started Podium from a console.
             log::error!("no display: DISPLAY and WAYLAND_DISPLAY are not set");
-            eprintln!("Podium needs a graphical session: neither DISPLAY nor WAYLAND_DISPLAY is set.");
+            eprintln!("Minbar needs a graphical session: neither DISPLAY nor WAYLAND_DISPLAY is set.");
             false
         }
     };
@@ -431,9 +432,9 @@ fn main() -> eframe::Result {
                 podium_engine::spell::set_user_dictionary_path(dictionary);
             }
             if session_unavailable {
-                app.set_status("Another Podium Nightly window owns this profile: its session health is unavailable here.");
+                app.set_status("Another Minbar Nightly window owns this profile: its session health is unavailable here.");
             } else if previous_unclean {
-                app.set_status("Podium Nightly closed unexpectedly last time.");
+                app.set_status("Minbar Nightly closed unexpectedly last time.");
                 creator_notice.store(true, std::sync::atomic::Ordering::Relaxed);
             }
             app.integrated_titlebar = cfg!(target_os = "macos");
@@ -544,7 +545,7 @@ mod tests {
     #[test]
     fn both_crates_agree_on_the_compiled_channel() {
         assert_eq!(build_flavor::COMPILED == build_flavor::BuildFlavor::NightlyV1, podium_ui_egui::flavor::is_nightly());
-        assert_eq!(podium_ui_egui::os_window::name_for(podium_ui_egui::os_window::LaunchIdentity::NightlyV1), "Podium Nightly");
+        assert_eq!(podium_ui_egui::os_window::name_for(podium_ui_egui::os_window::LaunchIdentity::NightlyV1), "Minbar Nightly");
     }
 
     /// The exit hook (the Nightly session record) runs once, on the one exit path macOS has.

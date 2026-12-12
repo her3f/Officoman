@@ -27,9 +27,7 @@ pub struct Tray {
 }
 
 fn load_icon() -> Result<tray_icon::Icon, String> {
-    // The White Office "A" mark (an White Office trademark, not MIT/Apache: docs/brand/LICENSE-brand.txt).
-    // macOS tints the black mark to the menu bar's colours as a template image; elsewhere the
-    // blue mark is shown as supplied.
+    // macOS tints the monochrome W using its alpha mask. Other systems use the full-colour W.
     let bytes: &[u8] = if cfg!(target_os = "macos") {
         include_bytes!("../../../docs/brand/whiteoffice-mark-black-44.png")
     } else {

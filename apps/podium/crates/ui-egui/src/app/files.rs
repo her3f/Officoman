@@ -126,7 +126,7 @@ fn command_for(purpose: FilePurpose, name: &str, bytes: &[u8]) -> Result<&'stati
         FilePurpose::Open => open_command(name),
         FilePurpose::Infer => infer_command(name, bytes),
     };
-    cmd.ok_or_else(|| format!("{name}: Podium can't open this kind of file"))
+    cmd.ok_or_else(|| format!("{name}: Minbar can't open this kind of file"))
 }
 
 impl SlideApp {
@@ -203,7 +203,7 @@ impl SlideApp {
             "podium" => ("podium", "podium", false),
             "gif" => ("gif", "gif", false),
             other => {
-                self.set_status(format!("Podium can't export “{other}”"));
+                self.set_status(format!("Minbar can't export “{other}”"));
                 return false;
             }
         };

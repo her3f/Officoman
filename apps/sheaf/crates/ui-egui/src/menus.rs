@@ -20,9 +20,6 @@ use crate::{RightPanel, SheafApp};
 
 pub(super) mod tab_context;
 
-/// The app's name in the menus the layouts write (About, Hide, Quit).
-pub(crate) const APP_NAME: &str = "Sheaf";
-
 /// The top bar's width after the menus: the mode tabs, the search box and the buttons.
 const ROW_AFTER_MENUS: f32 = 720.0;
 /// The narrowest the menu bar gets: one "Menu" title.
@@ -272,7 +269,7 @@ fn translate(english: &'static str) -> String {
 
 /// The layouts' own labels (About, Quit, Window…) through the app's translations.
 pub(crate) fn layout_options() -> LayoutOptions<'static> {
-    LayoutOptions { label: &translate, ..LayoutOptions::new(APP_NAME) }
+    LayoutOptions { label: &translate, ..LayoutOptions::new(crate::i18n::current().app_name()) }
 }
 
 impl SheafApp {

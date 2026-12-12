@@ -1144,6 +1144,495 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7f8f80099a98041a3d1622845c271458a2d73e688351bf3cb999266764b81d48"
 
 [[package]]
+name = "courier"
+version = "0.15.0"
+dependencies = [
+ "apple-native-keyring-store",
+ "arboard",
+ "base64 0.23.1",
+ "block2 0.6.2",
+ "courier-assuan",
+ "courier-charset",
+ "courier-control-key",
+ "courier-engine",
+ "courier-ews",
+ "courier-host",
+ "courier-jmap",
+ "courier-link",
+ "courier-model",
+ "courier-names",
+ "courier-net",
+ "courier-proto",
+ "courier-time",
+ "courier-ui-egui",
+ "cryptoki",
+ "dispatch2",
+ "eframe",
+ "egui",
+ "encoding_rs",
+ "fmv-macos-events",
+ "image",
+ "keyring-core",
+ "ksni",
+ "log",
+ "muda",
+ "objc2 0.6.5",
+ "objc2-app-kit 0.3.2",
+ "objc2-foundation 0.3.2",
+ "objc2-user-notifications 0.3.2",
+ "p256 0.14.0",
+ "p384 0.14.0",
+ "rfd",
+ "ring",
+ "rsa 0.10.0",
+ "security-framework",
+ "serde_json",
+ "sha2 0.11.1",
+ "spellkit",
+ "sysinfo",
+ "tempfile",
+ "tray-icon",
+ "windows",
+ "windows-native-keyring-store",
+ "winit",
+ "winreg",
+ "winresource",
+ "x11rb 0.14.0",
+ "x509-cert",
+ "zbus",
+ "zbus-secret-service-keyring-store",
+ "zeroize",
+]
+
+[[package]]
+name = "courier-assuan"
+version = "0.15.0"
+dependencies = [
+ "proptest",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "courier-ber"
+version = "0.15.0"
+
+[[package]]
+name = "courier-charset"
+version = "0.15.0"
+dependencies = [
+ "base64 0.23.1",
+ "encoding_rs",
+ "proptest",
+]
+
+[[package]]
+name = "courier-cli"
+version = "0.15.0"
+dependencies = [
+ "courier-charset",
+ "courier-engine",
+ "courier-jmap",
+ "courier-mcp",
+ "courier-model",
+ "courier-net",
+ "courier-pst",
+ "courier-time",
+ "serde_json",
+]
+
+[[package]]
+name = "courier-control-key"
+version = "0.15.0"
+dependencies = [
+ "ring",
+]
+
+[[package]]
+name = "courier-dav"
+version = "0.15.0"
+dependencies = [
+ "courier-ical",
+ "courier-link",
+ "courier-model",
+ "courier-time",
+ "courier-vcard",
+ "proptest",
+ "quick-xml 0.42.0",
+]
+
+[[package]]
+name = "courier-engine"
+version = "0.15.0"
+dependencies = [
+ "courier-charset",
+ "courier-engine",
+ "courier-html",
+ "courier-i18n",
+ "courier-ical",
+ "courier-mime",
+ "courier-mime-model",
+ "courier-model",
+ "courier-names",
+ "courier-openpgp",
+ "courier-pst",
+ "courier-smime",
+ "courier-time",
+ "courier-vcard",
+ "image",
+ "libc",
+ "log",
+ "proptest",
+ "ring",
+ "serde",
+ "serde_json",
+ "sysinfo",
+ "thiserror 2.0.21",
+ "unicode-segmentation",
+]
+
+[[package]]
+name = "courier-ews"
+version = "0.15.0"
+dependencies = [
+ "courier-mime-model",
+ "courier-model",
+ "courier-time",
+ "hmac 0.13.0",
+ "log",
+ "md-5 0.11.0",
+ "md4",
+ "proptest",
+ "quick-xml 0.42.0",
+]
+
+[[package]]
+name = "courier-host"
+version = "0.15.0"
+dependencies = [
+ "courier-engine",
+ "courier-i18n",
+ "courier-model",
+ "courier-net",
+ "courier-time",
+ "log",
+ "serde_json",
+]
+
+[[package]]
+name = "courier-html"
+version = "0.15.0"
+dependencies = [
+ "courier-link",
+ "courier-names",
+ "proptest",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "courier-i18n"
+version = "0.15.0"
+dependencies = [
+ "proptest",
+]
+
+[[package]]
+name = "courier-ical"
+version = "0.15.0"
+dependencies = [
+ "courier-model",
+ "courier-time",
+ "proptest",
+]
+
+[[package]]
+name = "courier-jmap"
+version = "0.15.0"
+dependencies = [
+ "courier-charset",
+ "courier-jmap-types",
+ "courier-mime-model",
+ "courier-model",
+ "courier-time",
+ "log",
+ "proptest",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "courier-jmap-types"
+version = "0.15.0"
+dependencies = [
+ "proptest",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "courier-link"
+version = "0.15.0"
+dependencies = [
+ "courier-names",
+ "proptest",
+]
+
+[[package]]
+name = "courier-mcp"
+version = "0.15.0"
+dependencies = [
+ "courier-control-key",
+ "courier-engine",
+ "courier-names",
+ "log",
+ "proptest",
+ "serde_json",
+ "unicode-general-category",
+]
+
+[[package]]
+name = "courier-mime"
+version = "0.15.0"
+dependencies = [
+ "courier-ber",
+ "courier-charset",
+ "courier-html",
+ "courier-time",
+ "courier-tnef",
+ "proptest",
+ "serde_json",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "courier-mime-model"
+version = "0.15.0"
+dependencies = [
+ "courier-html",
+ "courier-mime",
+ "courier-model",
+ "courier-time",
+ "proptest",
+ "serde_json",
+]
+
+[[package]]
+name = "courier-mobile"
+version = "0.15.0"
+dependencies = [
+ "courier-charset",
+ "courier-engine",
+ "courier-host",
+ "courier-html",
+ "courier-i18n",
+ "courier-link",
+ "courier-mime",
+ "courier-model",
+ "courier-names",
+ "courier-net",
+ "courier-time",
+ "jni",
+ "log",
+ "rustls-platform-verifier",
+ "serde",
+ "serde_json",
+ "uniffi",
+]
+
+[[package]]
+name = "courier-model"
+version = "0.15.0"
+dependencies = [
+ "courier-charset",
+ "courier-i18n",
+ "courier-link",
+ "courier-names",
+ "courier-time",
+ "proptest",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "courier-names"
+version = "0.15.0"
+dependencies = [
+ "proptest",
+]
+
+[[package]]
+name = "courier-net"
+version = "0.15.0"
+dependencies = [
+ "courier-charset",
+ "courier-i18n",
+ "courier-mime",
+ "courier-mime-model",
+ "courier-model",
+ "courier-proto",
+ "courier-time",
+ "cryptoki",
+ "flate2",
+ "log",
+ "proptest",
+ "quick-xml 0.42.0",
+ "rcgen",
+ "ring",
+ "rustls",
+ "rustls-platform-verifier",
+ "schannel",
+ "serde_json",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "courier-openpgp"
+version = "0.15.0"
+dependencies = [
+ "courier-names",
+ "ed25519-dalek",
+ "pgp",
+ "proptest",
+ "rand 0.8.8",
+ "rsa 0.9.10",
+ "sha1 0.10.7",
+ "sha2 0.10.9",
+ "sha3",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "courier-proto"
+version = "0.15.0"
+dependencies = [
+ "courier-charset",
+ "courier-i18n",
+ "log",
+ "proptest",
+]
+
+[[package]]
+name = "courier-pst"
+version = "0.15.0"
+dependencies = [
+ "courier-charset",
+ "proptest",
+]
+
+[[package]]
+name = "courier-smime"
+version = "0.15.0"
+dependencies = [
+ "aes 0.9.4",
+ "cbc",
+ "cms",
+ "const-oid 0.10.3",
+ "courier-ber",
+ "courier-charset",
+ "courier-model",
+ "courier-time",
+ "der 0.8.3",
+ "des 0.9.0",
+ "hmac 0.13.0",
+ "p256 0.14.0",
+ "p384 0.14.0",
+ "pbkdf2",
+ "pkcs12",
+ "proptest",
+ "rcgen",
+ "ring",
+ "rsa 0.10.0",
+ "sha1 0.11.0",
+ "sha2 0.11.1",
+ "spki 0.8.1",
+ "thiserror 2.0.21",
+ "x509-cert",
+ "zeroize",
+]
+
+[[package]]
+name = "courier-time"
+version = "0.15.0"
+dependencies = [
+ "jiff",
+ "js-sys",
+ "proptest",
+ "serde",
+]
+
+[[package]]
+name = "courier-tnef"
+version = "0.15.0"
+dependencies = [
+ "courier-charset",
+ "courier-pst",
+ "proptest",
+]
+
+[[package]]
+name = "courier-ui-egui"
+version = "0.15.0"
+dependencies = [
+ "courier-engine",
+ "courier-host",
+ "courier-html",
+ "courier-i18n",
+ "courier-link",
+ "courier-mime-model",
+ "courier-model",
+ "courier-names",
+ "courier-net",
+ "courier-pst",
+ "courier-time",
+ "egui",
+ "egui_kittest",
+ "epaint",
+ "image",
+ "js-sys",
+ "log",
+ "serde",
+ "serde_json",
+ "skrifa 0.50.0",
+ "tempfile",
+ "toml",
+ "zeroize",
+]
+
+[[package]]
+name = "courier-vcard"
+version = "0.15.0"
+dependencies = [
+ "courier-charset",
+ "courier-model",
+ "courier-names",
+ "courier-time",
+ "proptest",
+]
+
+[[package]]
+name = "courier-web"
+version = "0.15.0"
+dependencies = [
+ "courier-engine",
+ "courier-html",
+ "courier-jmap",
+ "courier-link",
+ "courier-model",
+ "courier-time",
+ "courier-ui-egui",
+ "eframe",
+ "egui",
+ "js-sys",
+ "log",
+ "rfd",
+ "serde_json",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
+ "web-sys",
+]
+
+[[package]]
 name = "cpubits"
 version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3092,495 +3581,6 @@ name = "log"
 version = "0.4.35"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
-
-[[package]]
-name = "courier"
-version = "0.15.0"
-dependencies = [
- "apple-native-keyring-store",
- "arboard",
- "base64 0.23.1",
- "block2 0.6.2",
- "cryptoki",
- "dispatch2",
- "eframe",
- "egui",
- "encoding_rs",
- "fmv-macos-events",
- "image",
- "keyring-core",
- "ksni",
- "log",
- "courier-assuan",
- "courier-charset",
- "courier-control-key",
- "courier-engine",
- "courier-ews",
- "courier-host",
- "courier-jmap",
- "courier-link",
- "courier-model",
- "courier-names",
- "courier-net",
- "courier-proto",
- "courier-time",
- "courier-ui-egui",
- "muda",
- "objc2 0.6.5",
- "objc2-app-kit 0.3.2",
- "objc2-foundation 0.3.2",
- "objc2-user-notifications 0.3.2",
- "p256 0.14.0",
- "p384 0.14.0",
- "rfd",
- "ring",
- "rsa 0.10.0",
- "security-framework",
- "serde_json",
- "sha2 0.11.1",
- "spellkit",
- "sysinfo",
- "tempfile",
- "tray-icon",
- "windows",
- "windows-native-keyring-store",
- "winit",
- "winreg",
- "winresource",
- "x11rb 0.14.0",
- "x509-cert",
- "zbus",
- "zbus-secret-service-keyring-store",
- "zeroize",
-]
-
-[[package]]
-name = "courier-assuan"
-version = "0.15.0"
-dependencies = [
- "proptest",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "courier-ber"
-version = "0.15.0"
-
-[[package]]
-name = "courier-charset"
-version = "0.15.0"
-dependencies = [
- "base64 0.23.1",
- "encoding_rs",
- "proptest",
-]
-
-[[package]]
-name = "courier-cli"
-version = "0.15.0"
-dependencies = [
- "courier-charset",
- "courier-engine",
- "courier-jmap",
- "courier-mcp",
- "courier-model",
- "courier-net",
- "courier-pst",
- "courier-time",
- "serde_json",
-]
-
-[[package]]
-name = "courier-control-key"
-version = "0.15.0"
-dependencies = [
- "ring",
-]
-
-[[package]]
-name = "courier-dav"
-version = "0.15.0"
-dependencies = [
- "courier-ical",
- "courier-link",
- "courier-model",
- "courier-time",
- "courier-vcard",
- "proptest",
- "quick-xml 0.42.0",
-]
-
-[[package]]
-name = "courier-engine"
-version = "0.15.0"
-dependencies = [
- "image",
- "libc",
- "log",
- "courier-charset",
- "courier-engine",
- "courier-html",
- "courier-i18n",
- "courier-ical",
- "courier-mime",
- "courier-mime-model",
- "courier-model",
- "courier-names",
- "courier-openpgp",
- "courier-pst",
- "courier-smime",
- "courier-time",
- "courier-vcard",
- "proptest",
- "ring",
- "serde",
- "serde_json",
- "sysinfo",
- "thiserror 2.0.21",
- "unicode-segmentation",
-]
-
-[[package]]
-name = "courier-ews"
-version = "0.15.0"
-dependencies = [
- "hmac 0.13.0",
- "log",
- "courier-mime-model",
- "courier-model",
- "courier-time",
- "md-5 0.11.0",
- "md4",
- "proptest",
- "quick-xml 0.42.0",
-]
-
-[[package]]
-name = "courier-host"
-version = "0.15.0"
-dependencies = [
- "log",
- "courier-engine",
- "courier-i18n",
- "courier-model",
- "courier-net",
- "courier-time",
- "serde_json",
-]
-
-[[package]]
-name = "courier-html"
-version = "0.15.0"
-dependencies = [
- "courier-link",
- "courier-names",
- "proptest",
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "courier-i18n"
-version = "0.15.0"
-dependencies = [
- "proptest",
-]
-
-[[package]]
-name = "courier-ical"
-version = "0.15.0"
-dependencies = [
- "courier-model",
- "courier-time",
- "proptest",
-]
-
-[[package]]
-name = "courier-jmap"
-version = "0.15.0"
-dependencies = [
- "log",
- "courier-charset",
- "courier-jmap-types",
- "courier-mime-model",
- "courier-model",
- "courier-time",
- "proptest",
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "courier-jmap-types"
-version = "0.15.0"
-dependencies = [
- "proptest",
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "courier-link"
-version = "0.15.0"
-dependencies = [
- "courier-names",
- "proptest",
-]
-
-[[package]]
-name = "courier-mcp"
-version = "0.15.0"
-dependencies = [
- "log",
- "courier-control-key",
- "courier-engine",
- "courier-names",
- "proptest",
- "serde_json",
- "unicode-general-category",
-]
-
-[[package]]
-name = "courier-mime"
-version = "0.15.0"
-dependencies = [
- "courier-ber",
- "courier-charset",
- "courier-html",
- "courier-time",
- "courier-tnef",
- "proptest",
- "serde_json",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "courier-mime-model"
-version = "0.15.0"
-dependencies = [
- "courier-html",
- "courier-mime",
- "courier-model",
- "courier-time",
- "proptest",
- "serde_json",
-]
-
-[[package]]
-name = "courier-mobile"
-version = "0.15.0"
-dependencies = [
- "jni",
- "log",
- "courier-charset",
- "courier-engine",
- "courier-host",
- "courier-html",
- "courier-i18n",
- "courier-link",
- "courier-mime",
- "courier-model",
- "courier-names",
- "courier-net",
- "courier-time",
- "rustls-platform-verifier",
- "serde",
- "serde_json",
- "uniffi",
-]
-
-[[package]]
-name = "courier-model"
-version = "0.15.0"
-dependencies = [
- "courier-charset",
- "courier-i18n",
- "courier-link",
- "courier-names",
- "courier-time",
- "proptest",
- "serde",
- "serde_json",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "courier-names"
-version = "0.15.0"
-dependencies = [
- "proptest",
-]
-
-[[package]]
-name = "courier-net"
-version = "0.15.0"
-dependencies = [
- "cryptoki",
- "flate2",
- "log",
- "courier-charset",
- "courier-i18n",
- "courier-mime",
- "courier-mime-model",
- "courier-model",
- "courier-proto",
- "courier-time",
- "proptest",
- "quick-xml 0.42.0",
- "rcgen",
- "ring",
- "rustls",
- "rustls-platform-verifier",
- "schannel",
- "serde_json",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "courier-openpgp"
-version = "0.15.0"
-dependencies = [
- "ed25519-dalek",
- "courier-names",
- "pgp",
- "proptest",
- "rand 0.8.8",
- "rsa 0.9.10",
- "sha1 0.10.7",
- "sha2 0.10.9",
- "sha3",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "courier-proto"
-version = "0.15.0"
-dependencies = [
- "log",
- "courier-charset",
- "courier-i18n",
- "proptest",
-]
-
-[[package]]
-name = "courier-pst"
-version = "0.15.0"
-dependencies = [
- "courier-charset",
- "proptest",
-]
-
-[[package]]
-name = "courier-smime"
-version = "0.15.0"
-dependencies = [
- "aes 0.9.4",
- "cbc",
- "cms",
- "const-oid 0.10.3",
- "der 0.8.3",
- "des 0.9.0",
- "hmac 0.13.0",
- "courier-ber",
- "courier-charset",
- "courier-model",
- "courier-time",
- "p256 0.14.0",
- "p384 0.14.0",
- "pbkdf2",
- "pkcs12",
- "proptest",
- "rcgen",
- "ring",
- "rsa 0.10.0",
- "sha1 0.11.0",
- "sha2 0.11.1",
- "spki 0.8.1",
- "thiserror 2.0.21",
- "x509-cert",
- "zeroize",
-]
-
-[[package]]
-name = "courier-time"
-version = "0.15.0"
-dependencies = [
- "jiff",
- "js-sys",
- "proptest",
- "serde",
-]
-
-[[package]]
-name = "courier-tnef"
-version = "0.15.0"
-dependencies = [
- "courier-charset",
- "courier-pst",
- "proptest",
-]
-
-[[package]]
-name = "courier-ui-egui"
-version = "0.15.0"
-dependencies = [
- "egui",
- "egui_kittest",
- "epaint",
- "image",
- "js-sys",
- "log",
- "courier-engine",
- "courier-host",
- "courier-html",
- "courier-i18n",
- "courier-link",
- "courier-mime-model",
- "courier-model",
- "courier-names",
- "courier-net",
- "courier-pst",
- "courier-time",
- "serde",
- "serde_json",
- "skrifa 0.50.0",
- "tempfile",
- "toml",
- "zeroize",
-]
-
-[[package]]
-name = "courier-vcard"
-version = "0.15.0"
-dependencies = [
- "courier-charset",
- "courier-model",
- "courier-names",
- "courier-time",
- "proptest",
-]
-
-[[package]]
-name = "courier-web"
-version = "0.15.0"
-dependencies = [
- "eframe",
- "egui",
- "js-sys",
- "log",
- "courier-engine",
- "courier-html",
- "courier-jmap",
- "courier-link",
- "courier-model",
- "courier-time",
- "courier-ui-egui",
- "rfd",
- "serde_json",
- "wasm-bindgen",
- "wasm-bindgen-futures",
- "web-sys",
-]
 
 [[package]]
 name = "md-5"
@@ -7684,9 +7684,9 @@ checksum = "e450f9b2ed1dff33c94c12589a87338689467b9c4f5d8a5710bd09a847d2c8a7"
 name = "xtask"
 version = "0.15.0"
 dependencies = [
- "image",
  "courier-charset",
  "courier-i18n",
+ "image",
  "resvg",
  "ring",
  "serde_json",

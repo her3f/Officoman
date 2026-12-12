@@ -543,7 +543,7 @@ fn mcp(args: &[String]) -> Result<(), String> {
             let addr = control_addr(c);
             Box::new(
                 Remote::connect(&addr)
-                    .map_err(|e| format!("cannot connect to the Tally app at {addr}: {e} (start it with `tally --control PORT`)"))?,
+                    .map_err(|e| format!("cannot connect to the Khanat app at {addr}: {e} (start it with `tally --control PORT`)"))?,
             )
         }
         None => {
@@ -579,7 +579,7 @@ fn send(args: &[String]) -> Result<(), String> {
     }
     let addr = control_addr(port);
     let mut r = Remote::connect(&addr)
-        .map_err(|e| format!("cannot connect to the Tally app at {addr}: {e} (start it with `tally --control {port}`)"))?;
+        .map_err(|e| format!("cannot connect to the Khanat app at {addr}: {e} (start it with `tally --control {port}`)"))?;
     let v = r.call(method, params)?;
     outln!("{}", pretty(&v));
     Ok(())

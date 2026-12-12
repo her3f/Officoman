@@ -53,7 +53,7 @@ public static class TallyMsiPreview {
             if (owner != process) return true;
             var title = new StringBuilder(128);
             GetWindowText(window, title, title.Capacity);
-            if (title.ToString() != "Tally Setup") return true;
+            if (title.ToString() != "Khanat Setup") return true;
             found = window;
             return false;
         }, IntPtr.Zero);

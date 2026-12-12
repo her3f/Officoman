@@ -22,6 +22,10 @@ def esc(value: object) -> str:
 
 def page(title: str, body: str, path: str, description: str) -> str:
     root = "../" if path.startswith("apps/") else ""
+    if path.startswith("apps/") and path != "apps/index.html":
+        icon, icon_type = f"icons/{Path(path).stem}.png", "image/png"
+    else:
+        icon, icon_type = "whiteoffice-mark.svg", "image/svg+xml"
     active = "apps" if path.startswith("apps/") else path.removesuffix(".html")
     current = ' aria-current="page"'
     nav = "".join(f'<a href="{root}{href}"'
@@ -36,7 +40,7 @@ def page(title: str, body: str, path: str, description: str) -> str:
 <link rel="canonical" href="{SITE_URL}/{path}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}">
 <meta property="og:type" content="website"><meta property="og:url" content="{SITE_URL}/{path}">
-<link rel="icon" href="{root}assets/whiteoffice-mark.svg" type="image/svg+xml">
+<link rel="icon" href="{root}assets/{icon}" type="{icon_type}">
 <link rel="stylesheet" href="{root}assets/style.css"><script src="{root}assets/site.js" defer></script>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
@@ -71,8 +75,8 @@ def build(apps: list[dict], site: Path, catalog: dict) -> None:
         shutil.copyfile(ROOT / "brand" / name, site / "assets" / name)
     for a in apps:
         shutil.copyfile(ROOT / "apps" / a['slug'] / "assets" / "app-icon" / "hicolor" / "256x256" / "apps" / f"io.github.her3f.{a['slug']}.png", site / "assets" / "icons" / f"{a['slug']}.png")
-    pages = [("index.html", "White Office — A little more room for your work", home(apps), "Four independent apps for documents, spreadsheets, presentations and PDF. Explore White Office and download builds for Windows, macOS and Linux."),
-             ("apps/index.html", "The apps — White Office", apps_page(apps), "Meet Nib, Tally, Podium and Sheaf: the four independent White Office applications."),
+    pages = [("index.html", "White Office — A little more room for your work", home(apps), "Five independent apps for documents, spreadsheets, presentations, PDF and mail. Explore White Office and download builds for Windows, macOS and Linux."),
+             ("apps/index.html", "The apps — White Office", apps_page(apps), "Meet Tansiq, Khanat, Minbar, Masfufa and Barid from White Office."),
              ("download.html", "Download — White Office", downloads(apps, catalog), "Choose White Office packages for Windows, macOS and Linux, with installers and portable downloads.")]
     pages += [(f'apps/{a["slug"]}.html', f'{a["name"]} — White Office', app_page(a, apps), a['tagline']) for a in apps]
     for path, title, body, description in pages:

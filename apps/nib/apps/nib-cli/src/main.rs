@@ -1,4 +1,4 @@
-//! `nib-cli`: Nib from the command line.
+//! `nib-cli`: Tansiq from the command line.
 #![deny(clippy::unwrap_used, clippy::expect_used, clippy::panic, clippy::unimplemented, clippy::todo, clippy::unreachable)]
 
 mod automation_args;
@@ -14,7 +14,7 @@ use serde_json::{Value, json};
 use nib_engine::{CmdError, Session};
 
 const USAGE: &str = "\
-nib-cli — Nib from the command line
+nib-cli — Tansiq from the command line
 
 USAGE:
   nib-cli convert <in> <out> [--markup] [--update-fields] [--strict] [--format wordml2003|flatopc]
@@ -738,7 +738,7 @@ fn run<S: AsRef<OsStr>>(args: &[S]) -> Result<(), Failure> {
                     }
                     match nib_mcp::Remote::connect(&addr) {
                         Ok(remote) => {
-                            eprintln!("nib-cli mcp: connected to Nib at {addr}");
+                            eprintln!("nib-cli mcp: connected to Tansiq at {addr}");
                             if let Some(w) = remote.key_warning() {
                                 eprintln!("nib-cli: {w}");
                             }
@@ -748,7 +748,7 @@ fn run<S: AsRef<OsStr>>(args: &[S]) -> Result<(), Failure> {
                         // first call, or the client marks the server failed for its whole session
                         // (#4078).
                         Err(e) => {
-                            eprintln!("nib-cli mcp: Nib is not reachable at {addr} yet ({e}); will retry on each call");
+                            eprintln!("nib-cli mcp: Tansiq is not reachable at {addr} yet ({e}); will retry on each call");
                             Box::new(nib_mcp::Remote::lazy(&addr))
                         }
                     }

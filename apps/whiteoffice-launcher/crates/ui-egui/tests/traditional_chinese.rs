@@ -184,11 +184,11 @@ fn traditional_chinese_switches_persists_and_keeps_install_actions() {
     assert_eq!(restored.language, "zh-TW");
     h.get_by_label("完成").click();
     h.run_steps(3);
-    h.get_by_label("Nib");
+    h.get_by_label("Tansiq");
     h.get_by_label_contains("上次檢查：3 分鐘前");
     h.get_by_label("更新至 0.5.0");
     // Product names stay in English.
-    assert!(h.query_by_label("Launcher").is_none());
+    h.get_by_label("Launcher");
     snapshot(&mut h, "grid-zh-tw-dark");
     h.get_by_label("全部更新（2）").click();
     h.run_steps(2);

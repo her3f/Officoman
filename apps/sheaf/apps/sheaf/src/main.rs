@@ -65,13 +65,13 @@ const APP_ICON_PNG: &[u8] = include_bytes!("../../../assets/app-icon/hicolor/256
 const USAGE: &str = "\
 Usage: sheaf [options] [files…]
 
-Opens the files in the Sheaf desktop app.
+Opens the files in the Masfufa desktop app.
 
 Options:
   --two-paged                 open command-line PDFs in noncontinuous two-page view
-  --new-window                open a window of its own instead of passing the files to a running Sheaf
+  --new-window                open a window of its own instead of passing the files to a running Masfufa
   --create-images [images…]   put the images in one PDF and ask for the page DPI
-  --combine files…            add the files to the Combine files tab, of a running Sheaf if there is one
+  --combine files…            add the files to the Combine files tab, of a running Masfufa if there is one
   --control <file>            enable the UI control channel (sheaf-cli ui --control <file> …)
   --page N, --zoom 150, --layout continuous, --theme dark, …
                               view settings applied once the files are open
@@ -345,7 +345,7 @@ fn retry_with_gl(choice: RendererChoice, app_started: bool) -> bool {
 /// The window and renderer settings for one run.
 fn native_options(integrated: bool, app_frame: bool, renderer: eframe::Renderer) -> eframe::NativeOptions {
     let mut viewport = egui::ViewportBuilder::default()
-        .with_title("Sheaf")
+        .with_title(sheaf_ui_egui::DISPLAY_NAME)
         .with_inner_size([1440.0, 920.0])
         .with_min_inner_size(sheaf_ui_egui::MIN_WINDOW_SIZE)
         .with_drag_and_drop(true)
@@ -561,7 +561,7 @@ fn app_creator<'a>(
 /// `unsafe` calls.
 fn notify_software_renderer(app: &mut SheafApp, device_type: eframe::wgpu::DeviceType) {
     if device_type == eframe::wgpu::DeviceType::Cpu {
-        app.notify_tr("Sheaf is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.");
+        app.notify_tr("Masfufa is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.");
     }
 }
 

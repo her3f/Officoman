@@ -20,6 +20,8 @@ pub struct CraftApp {
     pub id: &'static str,
     /// Display name (`PhotoCraft`).
     pub name: &'static str,
+    /// Arabic spelling of the product name, when supplied.
+    pub arabic_name: Option<&'static str>,
     /// What it's for, in a few words (English; the UI translates it by app id).
     pub tagline: &'static str,
     /// Brand colour (sRGB), for surfaces: whiteoffice.whitebearom.com's `--app`.
@@ -45,6 +47,8 @@ pub struct CraftApp {
     pub publisher: &'static str,
     /// The publisher its Windows installer names, when it isn't White Office's (`White Office`).
     pub msi_publisher: Option<&'static str>,
+    /// Existing Windows installation directory when it differs from the display name.
+    pub msi_folder_name: Option<&'static str>,
     /// The bundle id when it isn't `io.github.her3f.<id>` (a community app brings its own).
     pub bundle: Option<&'static str>,
     /// Older bundle ids its Flatpak shipped under (`SolidCraft` was `io.github.her3f.solidcraft`).
@@ -133,6 +137,10 @@ impl CraftApp {
         std::iter::once(self.name).chain(self.former_names.iter().copied())
     }
 
+    pub fn msi_folder_name(&self) -> &'static str {
+        self.msi_folder_name.unwrap_or(self.name)
+    }
+
     /// The primary `.app` bundle stem on macOS (`White Office` or `PhotoCraft`).
     pub fn mac_bundle_name(&self) -> &'static str {
         self.mac_bundle_name.unwrap_or(self.name)
@@ -161,6 +169,7 @@ const fn app(
     CraftApp {
         id,
         name,
+        arabic_name: None,
         tagline,
         color,
         ink_light,
@@ -173,6 +182,7 @@ const fn app(
         kind: AppKind::Official,
         publisher: "White Office",
         msi_publisher: Some("White Office"),
+        msi_folder_name: None,
         bundle: None,
         former_bundles: &[],
         site: None,
@@ -277,8 +287,20 @@ mod tests {
 
     #[test]
     fn suite_contains_the_five_white_office_apps() {
-        assert_eq!(SUITE.map(|app| app.id), ["nib", "tally", "podium", "sheaf", "courier"]);
-        for app in SUITE {
+        let expected = [
+            ("nib", "Tansiq", Some("تنسيق"), "Nib"),
+            ("tally", "Khanat", Some("خانات"), "Tally"),
+            ("podium", "Minbar", Some("مِنبر"), "Podium"),
+            ("sheaf", "Masfufa", Some("مصفوفة"), "Sheaf"),
+            ("courier", "Barid", Some("بريد"), "Courier"),
+        ];
+        assert_eq!(SUITE.len(), expected.len());
+        for (app, (id, display_name, arabic_name, folder_name)) in SUITE.into_iter().zip(expected) {
+            assert_eq!((app.id, app.name, app.arabic_name), (id, display_name, arabic_name));
+            assert_eq!(app.msi_folder_name(), folder_name);
+            assert_eq!(app.mac_bundle_name(), folder_name);
+            assert!(app.names().any(|name| name == folder_name));
+            assert_eq!(app.stems().collect::<Vec<_>>(), [id]);
             assert_eq!(app.repo, LAUNCHER_REPO);
             assert_eq!(app.kind, AppKind::Official);
             assert_eq!(app.bundle_id(), format!("io.github.her3f.{}", app.id));
@@ -290,13 +312,13 @@ mod tests {
     /// Apps can specify custom macOS bundle names and platform support.
     #[test]
     fn mac_bundle_names_and_platform_support() {
-        let photo = CraftApp::by_id("nib").unwrap();
-        assert_eq!(photo.mac_bundle_name(), "Nib");
-        assert_eq!(photo.mac_bundle_names().collect::<Vec<_>>(), ["Nib"]);
-        assert!(photo.runs_on(crate::Os::FreeBsd));
-        assert!(photo.runs_on(crate::Os::Linux));
-        assert!(photo.runs_on(crate::Os::MacOs));
-        assert!(photo.runs_on(crate::Os::Windows));
+        let document = CraftApp::by_id("nib").unwrap();
+        assert_eq!(document.mac_bundle_name(), "Nib");
+        assert_eq!(document.mac_bundle_names().collect::<Vec<_>>(), ["Nib", "Tansiq"]);
+        assert!(document.runs_on(crate::Os::FreeBsd));
+        assert!(document.runs_on(crate::Os::Linux));
+        assert!(document.runs_on(crate::Os::MacOs));
+        assert!(document.runs_on(crate::Os::Windows));
 
         let custom = CraftApp {
             former_names: &["White Office"],

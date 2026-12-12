@@ -63,7 +63,7 @@ pub fn install_headless(ctx: &egui::Context) {
 /// Who Podium is to the framework's dialogs (the update dialogs show its name and icon).
 pub(crate) fn host() -> Arc<Host> {
     Arc::new(
-        Host::builder(AppInfo { id: "podium", name: "Podium", version: env!("CARGO_PKG_VERSION") })
+        Host::builder(AppInfo { id: "podium", name: crate::flavor::app_name(), version: env!("CARGO_PKG_VERSION") })
             .icon_png(include_bytes!("../../../assets/app-icon/hicolor/128x128/apps/io.github.her3f.podium.png"))
             .build(),
     )

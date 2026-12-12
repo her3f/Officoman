@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/app-icon/hicolor/128x128/apps/io.github.her3f.nib.png" width="88" height="88" alt="Nib">
+  <img src="assets/app-icon/hicolor/128x128/apps/io.github.her3f.nib.png" width="88" height="88" alt="Tansiq">
 </p>
 
-<h1 align="center">Nib</h1>
+<h1 align="center">Tansiq · <span lang="ar">تنسيق</span></h1>
 
 <p align="center"><b>Word processing, without the waiting.</b></p>
 
@@ -39,11 +39,11 @@ A WebAssembly build of the web front end is published as a separate artifact.
 
 ## Status
 
-Nib is under active development. Keep a copy of important files when trying a new build.
+Tansiq is under active development. Keep a copy of important files when trying a new build.
 
 ## Provenance and licence
 
-Nib is White Office's rebrand of [WordCraft](https://github.com/storytold/wordcraft), copyright
+Tansiq is White Office's rebrand of [WordCraft](https://github.com/storytold/wordcraft), copyright
 (c) 2026 White Office Team and the Nib contributors. The code is dual-licensed under
 [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
 

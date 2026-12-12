@@ -9,8 +9,6 @@
     <issue id="NewerVersionAvailable" severity="ignore" />
     <issue id="AndroidGradlePluginVersion" severity="ignore" />
     <issue id="OldTargetApi" severity="ignore" />
-    <!-- The program draws no launcher icon from any vendor's art; one drawn in code comes later. -->
-    <issue id="MissingApplicationIcon" severity="ignore" />
     <!-- Hand-picked never-crash checks, as errors: -->
     <issue id="Range" severity="fatal" />
     <issue id="NewApi" severity="fatal" />

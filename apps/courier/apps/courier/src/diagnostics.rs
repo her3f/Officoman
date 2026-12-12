@@ -20,7 +20,7 @@ const MAX_LINE: usize = 400;
 /// The whole copy: header, then the redacted tails of `courier.log` and `courier.1.log` in
 /// `log_dir` (none without one: runs without preferences).
 pub fn report(version: &str, build: &str, log_dir: Option<&Path>) -> String {
-    let mut out = String::from("### Courier diagnostics\n\n");
+    let mut out = String::from("### Barid diagnostics\n\n");
     out.push_str(&format!("- Version: {version} ({build})\n"));
     out.push_str(&format!("- Platform: {}\n", platform()));
     out.push_str("- Addresses, names, paths, hosts, links, ids and quoted text are taken out of the log.\n");
@@ -267,7 +267,7 @@ mod tests {
 
     fn log() -> String {
         [
-            "2026-10-15T10:00:00.000Z INFO  [main] courier: Courier 0.3.0 (abcdef12), log file /home/owner/.config/courier/logs/courier.log",
+            "2026-10-15T10:00:00.000Z INFO  [main] courier: Barid 0.3.0 (abcdef12), log file /home/owner/.config/courier/logs/courier.log",
             "2026-10-15T10:00:01.000Z WARN  [send/receive] courier_net::sync: send/receive, account 3: NO [TRYCREATE] \"Branding/Advertising\" doesn't exist",
             "2026-10-15T10:00:02.000Z WARN  [send/receive] courier_net::smtp: 550 5.1.1 <someone@example.org>: recipient rejected",
             "2026-10-15T10:00:03.000Z INFO  [send/receive] courier_net::transport: connecting to outlook.office365.com:993 (Imap, tls) from 192.0.2.7 and 2001:db8::1",

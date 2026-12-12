@@ -1,6 +1,7 @@
 {
   "id": "tally",
-  "name": "Tally",
+  "name": "Khanat",
+  "installationName": "Tally",
   "upgradeCode": "5511327B-F305-41BE-92D0-EB84944E7C4D",
   "sources": [
     "tally.wxs"
@@ -23,7 +24,7 @@
       "-1",
       "Software\\Classes\\Tally.Workbook",
       "",
-      "Tally Workbook"
+      "Khanat Workbook"
     ],
     [
       "-1",
@@ -41,7 +42,7 @@
       "-1",
       "Software\\Classes\\Tally.TextData",
       "",
-      "Tally Text Data"
+      "Khanat Text Data"
     ],
     [
       "-1",
@@ -95,13 +96,13 @@
       "-1",
       "Software\\Tally\\Capabilities",
       "ApplicationName",
-      "Tally"
+      "Khanat"
     ],
     [
       "-1",
       "Software\\Tally\\Capabilities",
       "ApplicationDescription",
-      " spreadsheet for .xlsx, CSV and TSV files"
+      "Khanat spreadsheet for .xlsx, CSV and TSV files"
     ],
     [
       "-1",

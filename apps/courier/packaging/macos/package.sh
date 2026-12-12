@@ -62,7 +62,7 @@ else
   warn "macOS: APPLE_ID / APPLE_PASSWORD / APPLE_TEAM_ID incomplete; signed but not notarized"
 fi
 
-echo "==> Courier $VERSION for macOS ($ARCH), identity: $IDENTITY, notarize: $NOTARIZE"
+echo "==> Barid $VERSION for macOS ($ARCH), identity: $IDENTITY, notarize: $NOTARIZE"
 
 # ---- build -------------------------------------------------------------------------------------
 if [[ $SKIP_BUILD == 0 ]]; then
@@ -118,9 +118,10 @@ notarize() {
 # ---- Courier.app ----------------------------------------------------------------------------
 echo "==> assembling $APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
-# Executable and icon carry the display name (CFBundleExecutable / CFBundleIconFile).
+# Keep legacy executable and icon filenames so existing installations can update in place.
 cp "$WORK/bin/courier" "$APP/Contents/MacOS/Courier"
 cp "$ROOT/assets/app-icon/courier.icns" "$APP/Contents/Resources/Courier.icns"
+cp -R "$HERE/en.lproj" "$HERE/ar.lproj" "$APP/Contents/Resources/"
 # Licences of the embedded craft-fonts fonts (only when built with CRAFT_FONTS_DIR).
 copy_font_licences "$APP/Contents/Resources"
 sed -e "s/@VERSION@/$VERSION/g" -e "s/@SHORT_VERSION@/$SHORT_VERSION/g" \
@@ -150,8 +151,7 @@ mkdir -p "$STAGE"
 ditto "$APP" "$STAGE/Courier.app"
 ln -s /Applications "$STAGE/Applications"
 # Finder window layout: background, icon size and positions (packaging/macos/dmg/README.md).
-# Courier has no DMG artwork yet (packaging/macos/dmg/README.md): without it the DMG opens as a
-# plain Finder window.
+# Without both optional assets, the DMG opens as a plain Finder window.
 if [[ -f "$HERE/dmg/background.tiff" ]] && [[ -f "$HERE/dmg/dmg-layout.DS_Store" ]]; then
   mkdir -p "$STAGE/.background"
   cp "$HERE/dmg/background.tiff" "$STAGE/.background/background.tiff"

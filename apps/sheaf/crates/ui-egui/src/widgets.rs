@@ -691,7 +691,7 @@ pub fn progress_notice(app: &SheafApp, ctx: &egui::Context) -> bool {
     cancel
 }
 
-/// The White Office wordmark (Storyteller's brand, docs/brand/; not ), sized to `height`.
+/// The White Office wordmark for the current theme, sized to `height`.
 pub fn whiteoffice_logo(ui: &mut egui::Ui, height: f32) -> Response {
     let dark = ui.visuals().dark_mode;
     let (uri, bytes): (&str, &'static [u8]) = if dark {
@@ -702,7 +702,7 @@ pub fn whiteoffice_logo(ui: &mut egui::Ui, height: f32) -> Response {
     ui.add(egui::Image::from_bytes(uri, bytes).max_height(height).alt_text("White Office"))
 }
 
-/// The White Office mark (brand blue, works on light and dark), `size` points square.
+/// The folded W mark, `size` points square.
 pub fn whiteoffice_mark(ui: &mut egui::Ui, size: f32) -> Response {
     ui.add(
         egui::Image::from_bytes("bytes://whiteoffice-mark.svg", include_bytes!("../../../docs/brand/whiteoffice-mark.svg"))

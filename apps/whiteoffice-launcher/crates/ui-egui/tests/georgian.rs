@@ -182,11 +182,11 @@ fn georgian_switches_persists_and_keeps_install_actions() {
     // doesn't depend on where the button was last drawn.
     h.get_by_label("მზადაა").click_accesskit();
     h.run_steps(3);
-    h.get_by_label("Nib");
+    h.get_by_label("Tansiq");
     h.get_by_label_contains("შემოწმდა 3 წუთის წინ · წყარო: White Office API");
     h.get_by_label("განახლება ვერსიამდე 0.5.0");
     // Product names stay in English.
-    assert!(h.query_by_label("Launcher").is_none());
+    h.get_by_label("Launcher");
     snapshot(&mut h, "grid-ka-dark");
     h.get_by_label("ყველას განახლება (2)").click();
     h.run_steps(2);

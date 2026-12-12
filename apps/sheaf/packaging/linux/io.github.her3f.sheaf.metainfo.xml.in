@@ -5,14 +5,15 @@
   <id>io.github.her3f.sheaf</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license> </project_license>
-  <name>Sheaf</name>
+  <name>Masfufa</name>
+  <name xml:lang="ar">مصفوفة</name>
   <summary>Read, organize, combine, split and secure PDFs</summary>
   <developer id="io.github.her3f">
     <name>White Office</name>
   </developer>
   <description>
     <p>
-      Sheaf is an  PDF workbench. Read, comment on, fill in and sign PDFs;
+      Masfufa is a PDF workbench. Read, comment on, fill in and sign PDFs;
       organize, combine and split pages; edit, redact, protect and export documents.
     </p>
   </description>

@@ -4195,7 +4195,7 @@ fn the_print_preview_fills_the_pane_zooms_and_scrolls_both_ways() {
 #[test]
 fn the_default_app_button_shows_only_with_the_hosts_hook() {
     use egui_kittest::kittest::Queryable;
-    const LABEL: &str = "Make Nib the default for Word documents…";
+    const LABEL: &str = "Make Tansiq the default for Word documents…";
     for hook in [false, true] {
         let calls = std::rc::Rc::new(std::cell::Cell::new(0));
         let mut a = app();

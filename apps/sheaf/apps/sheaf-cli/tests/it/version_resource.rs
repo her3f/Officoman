@@ -33,8 +33,8 @@ fn the_exe_has_version_info_with_the_package_version() {
     let start = find(&exe, &utf16("VS_VERSION_INFO")).expect("no version resource");
     let resource = &exe[start..];
     for (key, value) in [
-        ("ProductName", "Sheaf"),
-        ("FileDescription", "Sheaf command-line tool"),
+        ("ProductName", "Masfufa"),
+        ("FileDescription", "Masfufa command-line tool"),
         ("LegalCopyright", "Copyright (c) the Sheaf contributors.  ."),
         ("OriginalFilename", "sheaf-cli.exe"),
         ("InternalName", "sheaf-cli"),

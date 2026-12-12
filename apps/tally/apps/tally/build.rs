@@ -14,8 +14,8 @@ fn main() {
     }
     let mut res = winresource::WindowsResource::new();
     res.set_icon("../../assets/app-icon/tally.ico")
-        .set("ProductName", "Tally")
-        .set("FileDescription", "Tally spreadsheet")
+        .set("ProductName", "Khanat")
+        .set("FileDescription", "Khanat spreadsheet")
         .set("CompanyName", "White Office")
         .set("LegalCopyright", "Copyright (c) the Tally authors.  .")
         .set("OriginalFilename", "tally.exe")

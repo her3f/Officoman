@@ -24,11 +24,11 @@ ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 
 NAMES = {
-    "nib": "Nib",
-    "tally": "Tally",
-    "podium": "Podium",
-    "sheaf": "Sheaf",
-    "courier": "Courier",
+    "nib": "Tansiq",
+    "tally": "Khanat",
+    "podium": "Minbar",
+    "sheaf": "Masfufa",
+    "courier": "Barid",
     "whiteoffice-launcher": "White Office Launcher",
 }
 

@@ -258,12 +258,12 @@ fn validate_for(
         // Flatpak (packaging/linux/flatpak-bundle.sh) is the one allowed instance, matched by its
         // exact id; the stable id and any other app are refused.
         if platform == Platform::Windows || id != NIGHTLY_FLATPAK_ID {
-            return Err("nightly-v1 accepts only the Podium Nightly Flatpak instance; launch through the native Launcher".into());
+            return Err("nightly-v1 accepts only the Minbar Nightly Flatpak instance; launch through the native Launcher".into());
         }
     }
     let chosen = canonical_future(root)?;
     if is_portable_layout(root, platform) || is_portable_layout(&chosen, platform) {
-        return Err("the nightly root must not use a portable Podium copy or its PodiumData settings folder".into());
+        return Err("the nightly root must not use a portable Minbar copy or its PodiumData settings folder".into());
     }
     let exe = absolute(exe.ok_or("cannot establish the installation boundary")?.to_path_buf(), "the executable")?;
     let forbidden = forbidden_roots(platform, &env, &exe)?;

@@ -1,0 +1,1 @@
+- Courier is now **Barid (بريد)**. Existing mailboxes, settings and file associations keep working under the new name.

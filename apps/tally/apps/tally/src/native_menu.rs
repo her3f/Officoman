@@ -184,7 +184,7 @@ fn tree() -> Vec<(&'static str, Vec<Entry>)> {
                 ("Check for Updates…", "app.checkForUpdates", None),
                 ("Agent Control (MCP)…", "dialog:agents", None),
                 ("Contributors…", "dialog:about:Contributors", None),
-                ("Tally on whiteoffice.whitebearom.com", "url:https://whiteoffice.whitebearom.com/apps/tally.html", None),
+                ("Khanat on whiteoffice.whitebearom.com", "url:https://whiteoffice.whitebearom.com/apps/tally.html", None),
             ],
         ),
     ]
@@ -221,8 +221,8 @@ fn select_theme(app: &mut SheetApp, id: &str) -> bool {
 impl NativeMenu {
     pub fn install(ctx: &egui::Context) -> NativeMenu {
         let menu = Menu::new();
-        let app_menu = Submenu::new("Tally", true);
-        let about = MenuItem::with_id("dialog:about", "About Tally", true, None);
+        let app_menu = Submenu::new(tally_ui_egui::PRODUCT_NAME, true);
+        let about = MenuItem::with_id("dialog:about", "About Khanat", true, None);
         let _ = app_menu.append_items(&[
             &about,
             &PredefinedMenuItem::separator(),
@@ -232,7 +232,7 @@ impl NativeMenu {
             &PredefinedMenuItem::hide_others(None),
             &PredefinedMenuItem::show_all(None),
             &PredefinedMenuItem::separator(),
-            &MenuItem::with_id(QUIT, "Quit Tally", true, Accelerator::from_str("CMD+Q").ok()),
+            &MenuItem::with_id(QUIT, "Quit Khanat", true, Accelerator::from_str("CMD+Q").ok()),
         ]);
         let _ = menu.append(&app_menu);
         let mut theme_items = Vec::new();

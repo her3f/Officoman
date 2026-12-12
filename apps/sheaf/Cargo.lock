@@ -4924,617 +4924,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "sheaf"
-version = "0.22.0"
-dependencies = [
- "chrono",
- "craft-update",
- "eframe",
- "egui",
- "fmv-macos-events",
- "log",
- "sheaf-engine",
- "sheaf-platform",
- "sheaf-ui-egui",
- "pollster 1.0.1",
- "raw-window-handle",
- "serde_json",
- "uds_windows",
- "wayland-client",
- "wayland-protocols",
- "windows",
- "winit",
- "winresource",
- "winsafe",
-]
-
-[[package]]
-name = "sheaf-a11y"
-version = "0.22.0"
-dependencies = [
- "sheaf-content",
- "sheaf-cos",
- "sheaf-fonts",
- "sheaf-model",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "sheaf-annot"
-version = "0.22.0"
-dependencies = [
- "hayro-syntax",
- "sheaf-cos",
- "sheaf-fonts",
- "sheaf-geom",
- "sheaf-model",
- "proptest",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "sheaf-audit"
-version = "0.22.0"
-dependencies = [
- "sheaf-content",
- "sheaf-cos",
- "sheaf-edit",
- "sheaf-model",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "sheaf-automation"
-version = "0.22.0"
-dependencies = [
- "base64 0.23.1",
- "craft-cms 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
- "craft-docx",
- "craft-image-codecs",
- "craft-jsonrpc",
- "craft-mcp-server",
- "craft-prc",
- "craft-wordmodel 0.1.0 (git+https://github.com/storytold/craft-libs?rev=b8eaa8e2f3561f9fa27fcf3b7f67ce915e93caa3)",
- "flate2",
- "sheaf-cos",
- "sheaf-engine",
- "sheaf-fonts",
- "sheaf-model",
- "sheaf-organize",
- "sheaf-platform",
- "sheaf-prc-render",
- "sheaf-render",
- "sheaf-xfa",
- "rustix 1.1.6",
- "serde_json",
- "sha2 0.11.1",
- "tempfile",
-]
-
-[[package]]
-name = "sheaf-cli"
-version = "0.22.0"
-dependencies = [
- "base64 0.23.1",
- "craft-image-codecs",
- "sheaf-audit",
- "sheaf-automation",
- "sheaf-cos",
- "sheaf-engine",
- "sheaf-platform",
- "sheaf-preflight",
- "sheaf-render",
- "rustix 1.1.6",
- "serde_json",
- "winresource",
-]
-
-[[package]]
-name = "sheaf-compare"
-version = "0.22.0"
-
-[[package]]
-name = "sheaf-content"
-version = "0.22.0"
-dependencies = [
- "craft-pdf",
- "hayro-syntax",
-]
-
-[[package]]
-name = "sheaf-cos"
-version = "0.22.0"
-dependencies = [
- "craft-pdf",
- "hayro-syntax",
- "sheaf-crypt",
- "sheaf-filters",
- "sheaf-oracle",
- "sheaf-testkit",
- "proptest",
- "serde_json",
-]
-
-[[package]]
-name = "sheaf-create"
-version = "0.22.0"
-dependencies = [
- "craft-image-codecs",
- "craft-jpeg 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
- "craft-tiff 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
- "encoding_rs",
- "hayro-ccitt",
- "hayro-syntax",
- "image",
- "sheaf-cos",
- "sheaf-filters",
- "sheaf-fonts",
- "sheaf-model",
- "sheaf-xfa",
- "rustix 1.1.6",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "sheaf-crypt"
-version = "0.22.0"
-dependencies = [
- "craft-pdf",
- "proptest",
-]
-
-[[package]]
-name = "sheaf-edit"
-version = "0.22.0"
-dependencies = [
- "hayro-syntax",
- "icu_segmenter",
- "kurbo 0.13.1",
- "sheaf-annot",
- "sheaf-content",
- "sheaf-cos",
- "sheaf-fonts",
- "sheaf-model",
- "sheaf-render",
- "proptest",
- "sha2 0.11.1",
- "thiserror 2.0.21",
- "unicode-bidi",
-]
-
-[[package]]
-name = "sheaf-engine"
-version = "0.22.0"
-dependencies = [
- "chrono",
- "craft-cms 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
- "craft-docpath",
- "craft-image-codecs",
- "craft-tiff 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
- "getrandom 0.4.3",
- "icu_properties",
- "idna",
- "image",
- "sheaf-a11y",
- "sheaf-annot",
- "sheaf-audit",
- "sheaf-compare",
- "sheaf-content",
- "sheaf-cos",
- "sheaf-create",
- "sheaf-edit",
- "sheaf-export",
- "sheaf-filters",
- "sheaf-fonts",
- "sheaf-forms",
- "sheaf-geom",
- "sheaf-js",
- "sheaf-measure",
- "sheaf-model",
- "sheaf-ocr",
- "sheaf-optimize",
- "sheaf-organize",
- "sheaf-preflight",
- "sheaf-print",
- "sheaf-redact",
- "sheaf-render",
- "sheaf-sign",
- "sheaf-testkit",
- "sheaf-xfa",
- "sheaf-xfdf",
- "rustix 1.1.6",
- "thiserror 2.0.21",
- "unicode-segmentation",
- "url",
-]
-
-[[package]]
-name = "sheaf-export"
-version = "0.22.0"
-dependencies = [
- "craft-docx",
- "craft-html 0.1.0 (git+https://github.com/storytold/craft-libs?rev=1546550b0d4b79b8156a1fefaac8b3b317a4aee0)",
- "craft-markdown",
- "craft-mime 0.1.0 (git+https://github.com/storytold/craft-libs?rev=b8eaa8e2f3561f9fa27fcf3b7f67ce915e93caa3)",
- "craft-pptx",
- "craft-rtf",
- "craft-wordmodel 0.1.0 (git+https://github.com/storytold/craft-libs?rev=b8eaa8e2f3561f9fa27fcf3b7f67ce915e93caa3)",
- "craft-xml 0.1.0 (git+https://github.com/storytold/craft-libs?rev=1546550b0d4b79b8156a1fefaac8b3b317a4aee0)",
- "craft-zip 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
- "flate2",
- "image",
-]
-
-[[package]]
-name = "sheaf-filters"
-version = "0.22.0"
-dependencies = [
- "craft-pdf",
- "proptest",
- "weezl 0.2.1",
-]
-
-[[package]]
-name = "sheaf-fonts"
-version = "0.22.0"
-dependencies = [
- "craft-pdf",
- "harfrust",
- "sheaf-cos",
- "skrifa 0.44.0",
- "unicode-bidi",
-]
-
-[[package]]
-name = "sheaf-forms"
-version = "0.22.0"
-dependencies = [
- "hayro-syntax",
- "sheaf-content",
- "sheaf-cos",
- "sheaf-fonts",
- "sheaf-model",
- "proptest",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "sheaf-geom"
-version = "0.22.0"
-
-[[package]]
-name = "sheaf-js"
-version = "0.22.0"
-dependencies = [
- "boa_engine",
- "chrono",
-]
-
-[[package]]
-name = "sheaf-measure"
-version = "0.22.0"
-dependencies = [
- "sheaf-annot",
- "sheaf-content",
- "sheaf-cos",
- "sheaf-model",
- "sheaf-testkit",
- "serde",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "sheaf-model"
-version = "0.22.0"
-dependencies = [
- "sheaf-cos",
-]
-
-[[package]]
-name = "sheaf-ocr"
-version = "0.22.0"
-dependencies = [
- "craft-image-codecs",
- "ocrs",
- "sheaf-fonts",
- "rten",
- "rten-imageproc",
- "serde_json",
- "sha2 0.11.1",
- "tempfile",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "sheaf-ocr-worker"
-version = "0.22.0"
-dependencies = [
- "js-sys",
- "sheaf-ocr",
- "wasm-bindgen",
- "web-sys",
-]
-
-[[package]]
-name = "sheaf-optimize"
-version = "0.22.0"
-dependencies = [
- "craft-image-codecs",
- "craft-jpeg 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
- "image",
- "sheaf-annot",
- "sheaf-content",
- "sheaf-cos",
- "sheaf-filters",
- "sheaf-model",
- "sheaf-render",
- "proptest",
- "thiserror 2.0.21",
- "thread-priority",
-]
-
-[[package]]
-name = "sheaf-oracle"
-version = "0.22.0"
-
-[[package]]
-name = "sheaf-organize"
-version = "0.22.0"
-dependencies = [
- "hayro-syntax",
- "sheaf-content",
- "sheaf-cos",
- "sheaf-oracle",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "sheaf-platform"
-version = "0.22.0"
-dependencies = [
- "async-channel",
- "futures-lite",
- "log",
- "rustix 1.1.6",
- "zbus",
-]
-
-[[package]]
-name = "sheaf-prc-render"
-version = "0.22.0"
-dependencies = [
- "craft-prc",
- "flate2",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "sheaf-preflight"
-version = "0.22.0"
-dependencies = [
- "craft-cms 0.1.0 (git+https://github.com/storytold/craft-libs?rev=8503f24cb845268f47f97e829491114fe9ad1bfa)",
- "craft-xml 0.1.0 (git+https://github.com/storytold/craft-libs?rev=1546550b0d4b79b8156a1fefaac8b3b317a4aee0)",
- "flate2",
- "sheaf-content",
- "sheaf-cos",
- "sheaf-model",
-]
-
-[[package]]
-name = "sheaf-print"
-version = "0.22.0"
-dependencies = [
- "craft-cms 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
- "craft-print",
- "log",
- "sheaf-content",
- "sheaf-cos",
- "sheaf-model",
- "sheaf-render",
- "skrifa 0.44.0",
- "thiserror 2.0.21",
- "winprint 0.2.1 (git+https://github.com/storytold/winprint.rs?rev=5f80b9baf6b58937c401656634e42d33f00ddf49)",
-]
-
-[[package]]
-name = "sheaf-redact"
-version = "0.22.0"
-dependencies = [
- "aho-corasick",
- "craft-xml 0.1.0 (git+https://github.com/storytold/craft-libs?rev=1546550b0d4b79b8156a1fefaac8b3b317a4aee0)",
- "sheaf-annot",
- "sheaf-content",
- "sheaf-cos",
- "sheaf-edit",
- "sheaf-filters",
- "sheaf-fonts",
- "sheaf-forms",
- "sheaf-geom",
- "sheaf-model",
- "sheaf-render",
- "sheaf-testkit",
- "sheaf-xfa",
- "regex",
- "sha2 0.11.1",
- "thiserror 2.0.21",
- "unicode-normalization",
-]
-
-[[package]]
-name = "sheaf-render"
-version = "0.22.0"
-dependencies = [
- "bytemuck",
- "craft-pdf",
- "flate2",
- "getrandom 0.4.3",
- "hayro",
- "hayro-syntax",
- "kurbo 0.13.1",
- "log",
- "lopdf",
- "sheaf-content",
- "sheaf-cos",
- "sheaf-fonts",
- "sheaf-geom",
- "sheaf-testkit",
- "serde",
- "skrifa 0.44.0",
- "thiserror 2.0.21",
- "unicode-bidi",
- "url",
-]
-
-[[package]]
-name = "sheaf-sign"
-version = "0.22.0"
-dependencies = [
- "aes",
- "aws-lc-rs",
- "base64 0.23.1",
- "bp256",
- "bp384",
- "cbc",
- "chrono",
- "craft-pkcs7",
- "crypto-bigint",
- "des",
- "ecdsa",
- "ed25519-dalek",
- "getrandom 0.4.3",
- "hmac",
- "p256",
- "p384",
- "p521",
- "pbkdf2",
- "sheaf-annot",
- "sheaf-content",
- "sheaf-cos",
- "sheaf-fonts",
- "sheaf-model",
- "sheaf-testkit",
- "rc2",
- "ripemd",
- "rsa",
- "rustls-cng",
- "security-framework",
- "sha1 0.11.0",
- "sha2 0.11.1",
- "sha3",
- "thiserror 2.0.21",
- "zeroize",
-]
-
-[[package]]
-name = "sheaf-testkit"
-version = "0.22.0"
-
-[[package]]
-name = "sheaf-ui-egui"
-version = "0.22.0"
-dependencies = [
- "arboard",
- "base64 0.23.1",
- "block2 0.6.2",
- "bytemuck",
- "chrono",
- "craft-i18n",
- "craft-image-codecs",
- "craft-keymap",
- "craft-menu",
- "craft-quit",
- "craft-ui",
- "craft-update",
- "edit-session",
- "eframe",
- "egui",
- "egui_extras",
- "egui_kittest",
- "flate2",
- "fontconfig-parser",
- "getrandom 0.4.3",
- "image",
- "js-sys",
- "log",
- "objc2 0.6.5",
- "objc2-app-kit 0.3.2",
- "objc2-foundation 0.3.2",
- "sheaf-content",
- "sheaf-cos",
- "sheaf-engine",
- "sheaf-fonts",
- "sheaf-model",
- "sheaf-ocr",
- "sheaf-platform",
- "sheaf-render",
- "sheaf-xfa",
- "plist",
- "pollster 1.0.1",
- "proptest",
- "rfd",
- "rustix 1.1.6",
- "serde",
- "serde_json",
- "skrifa 0.44.0",
- "sys-locale",
- "tempfile",
- "toml",
- "unicode-bidi",
- "wasm-bindgen",
- "wasm-bindgen-futures",
- "web-sys",
- "web-time",
- "winsafe",
- "xattr",
- "zeroize",
-]
-
-[[package]]
-name = "sheaf-web"
-version = "0.22.0"
-dependencies = [
- "craft-web-api",
- "craft-web-host",
- "eframe",
- "egui",
- "js-sys",
- "sheaf-ui-egui",
- "serde_json",
- "wasm-bindgen-futures",
- "web-sys",
-]
-
-[[package]]
-name = "sheaf-xfa"
-version = "0.22.0"
-dependencies = [
- "base64 0.23.1",
- "craft-image-codecs",
- "craft-xfa",
- "craft-xml 0.1.0 (git+https://github.com/storytold/craft-libs?rev=1546550b0d4b79b8156a1fefaac8b3b317a4aee0)",
- "sheaf-cos",
- "sheaf-fonts",
- "sha2 0.11.1",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "sheaf-xfdf"
-version = "0.22.0"
-dependencies = [
- "base64 0.23.1",
- "craft-csv",
- "craft-xfdf",
- "craft-xml 0.1.0 (git+https://github.com/storytold/craft-libs?rev=1546550b0d4b79b8156a1fefaac8b3b317a4aee0)",
- "sheaf-annot",
- "sheaf-cos",
- "sheaf-forms",
- "sheaf-model",
- "proptest",
- "thiserror 2.0.21",
-]
-
-[[package]]
 name = "pem"
 version = "3.0.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -6997,6 +6386,617 @@ dependencies = [
  "digest 0.11.3",
  "keccak",
  "sponge-cursor",
+]
+
+[[package]]
+name = "sheaf"
+version = "0.22.0"
+dependencies = [
+ "chrono",
+ "craft-update",
+ "eframe",
+ "egui",
+ "fmv-macos-events",
+ "log",
+ "pollster 1.0.1",
+ "raw-window-handle",
+ "serde_json",
+ "sheaf-engine",
+ "sheaf-platform",
+ "sheaf-ui-egui",
+ "uds_windows",
+ "wayland-client",
+ "wayland-protocols",
+ "windows",
+ "winit",
+ "winresource",
+ "winsafe",
+]
+
+[[package]]
+name = "sheaf-a11y"
+version = "0.22.0"
+dependencies = [
+ "sheaf-content",
+ "sheaf-cos",
+ "sheaf-fonts",
+ "sheaf-model",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "sheaf-annot"
+version = "0.22.0"
+dependencies = [
+ "hayro-syntax",
+ "proptest",
+ "sheaf-cos",
+ "sheaf-fonts",
+ "sheaf-geom",
+ "sheaf-model",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "sheaf-audit"
+version = "0.22.0"
+dependencies = [
+ "sheaf-content",
+ "sheaf-cos",
+ "sheaf-edit",
+ "sheaf-model",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "sheaf-automation"
+version = "0.22.0"
+dependencies = [
+ "base64 0.23.1",
+ "craft-cms 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
+ "craft-docx",
+ "craft-image-codecs",
+ "craft-jsonrpc",
+ "craft-mcp-server",
+ "craft-prc",
+ "craft-wordmodel 0.1.0 (git+https://github.com/storytold/craft-libs?rev=b8eaa8e2f3561f9fa27fcf3b7f67ce915e93caa3)",
+ "flate2",
+ "rustix 1.1.6",
+ "serde_json",
+ "sha2 0.11.1",
+ "sheaf-cos",
+ "sheaf-engine",
+ "sheaf-fonts",
+ "sheaf-model",
+ "sheaf-organize",
+ "sheaf-platform",
+ "sheaf-prc-render",
+ "sheaf-render",
+ "sheaf-xfa",
+ "tempfile",
+]
+
+[[package]]
+name = "sheaf-cli"
+version = "0.22.0"
+dependencies = [
+ "base64 0.23.1",
+ "craft-image-codecs",
+ "rustix 1.1.6",
+ "serde_json",
+ "sheaf-audit",
+ "sheaf-automation",
+ "sheaf-cos",
+ "sheaf-engine",
+ "sheaf-platform",
+ "sheaf-preflight",
+ "sheaf-render",
+ "winresource",
+]
+
+[[package]]
+name = "sheaf-compare"
+version = "0.22.0"
+
+[[package]]
+name = "sheaf-content"
+version = "0.22.0"
+dependencies = [
+ "craft-pdf",
+ "hayro-syntax",
+]
+
+[[package]]
+name = "sheaf-cos"
+version = "0.22.0"
+dependencies = [
+ "craft-pdf",
+ "hayro-syntax",
+ "proptest",
+ "serde_json",
+ "sheaf-crypt",
+ "sheaf-filters",
+ "sheaf-oracle",
+ "sheaf-testkit",
+]
+
+[[package]]
+name = "sheaf-create"
+version = "0.22.0"
+dependencies = [
+ "craft-image-codecs",
+ "craft-jpeg 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
+ "craft-tiff 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
+ "encoding_rs",
+ "hayro-ccitt",
+ "hayro-syntax",
+ "image",
+ "rustix 1.1.6",
+ "sheaf-cos",
+ "sheaf-filters",
+ "sheaf-fonts",
+ "sheaf-model",
+ "sheaf-xfa",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "sheaf-crypt"
+version = "0.22.0"
+dependencies = [
+ "craft-pdf",
+ "proptest",
+]
+
+[[package]]
+name = "sheaf-edit"
+version = "0.22.0"
+dependencies = [
+ "hayro-syntax",
+ "icu_segmenter",
+ "kurbo 0.13.1",
+ "proptest",
+ "sha2 0.11.1",
+ "sheaf-annot",
+ "sheaf-content",
+ "sheaf-cos",
+ "sheaf-fonts",
+ "sheaf-model",
+ "sheaf-render",
+ "thiserror 2.0.21",
+ "unicode-bidi",
+]
+
+[[package]]
+name = "sheaf-engine"
+version = "0.22.0"
+dependencies = [
+ "chrono",
+ "craft-cms 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
+ "craft-docpath",
+ "craft-image-codecs",
+ "craft-tiff 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
+ "getrandom 0.4.3",
+ "icu_properties",
+ "idna",
+ "image",
+ "rustix 1.1.6",
+ "sheaf-a11y",
+ "sheaf-annot",
+ "sheaf-audit",
+ "sheaf-compare",
+ "sheaf-content",
+ "sheaf-cos",
+ "sheaf-create",
+ "sheaf-edit",
+ "sheaf-export",
+ "sheaf-filters",
+ "sheaf-fonts",
+ "sheaf-forms",
+ "sheaf-geom",
+ "sheaf-js",
+ "sheaf-measure",
+ "sheaf-model",
+ "sheaf-ocr",
+ "sheaf-optimize",
+ "sheaf-organize",
+ "sheaf-preflight",
+ "sheaf-print",
+ "sheaf-redact",
+ "sheaf-render",
+ "sheaf-sign",
+ "sheaf-testkit",
+ "sheaf-xfa",
+ "sheaf-xfdf",
+ "thiserror 2.0.21",
+ "unicode-segmentation",
+ "url",
+]
+
+[[package]]
+name = "sheaf-export"
+version = "0.22.0"
+dependencies = [
+ "craft-docx",
+ "craft-html 0.1.0 (git+https://github.com/storytold/craft-libs?rev=1546550b0d4b79b8156a1fefaac8b3b317a4aee0)",
+ "craft-markdown",
+ "craft-mime 0.1.0 (git+https://github.com/storytold/craft-libs?rev=b8eaa8e2f3561f9fa27fcf3b7f67ce915e93caa3)",
+ "craft-pptx",
+ "craft-rtf",
+ "craft-wordmodel 0.1.0 (git+https://github.com/storytold/craft-libs?rev=b8eaa8e2f3561f9fa27fcf3b7f67ce915e93caa3)",
+ "craft-xml 0.1.0 (git+https://github.com/storytold/craft-libs?rev=1546550b0d4b79b8156a1fefaac8b3b317a4aee0)",
+ "craft-zip 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
+ "flate2",
+ "image",
+]
+
+[[package]]
+name = "sheaf-filters"
+version = "0.22.0"
+dependencies = [
+ "craft-pdf",
+ "proptest",
+ "weezl 0.2.1",
+]
+
+[[package]]
+name = "sheaf-fonts"
+version = "0.22.0"
+dependencies = [
+ "craft-pdf",
+ "harfrust",
+ "sheaf-cos",
+ "skrifa 0.44.0",
+ "unicode-bidi",
+]
+
+[[package]]
+name = "sheaf-forms"
+version = "0.22.0"
+dependencies = [
+ "hayro-syntax",
+ "proptest",
+ "sheaf-content",
+ "sheaf-cos",
+ "sheaf-fonts",
+ "sheaf-model",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "sheaf-geom"
+version = "0.22.0"
+
+[[package]]
+name = "sheaf-js"
+version = "0.22.0"
+dependencies = [
+ "boa_engine",
+ "chrono",
+]
+
+[[package]]
+name = "sheaf-measure"
+version = "0.22.0"
+dependencies = [
+ "serde",
+ "sheaf-annot",
+ "sheaf-content",
+ "sheaf-cos",
+ "sheaf-model",
+ "sheaf-testkit",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "sheaf-model"
+version = "0.22.0"
+dependencies = [
+ "sheaf-cos",
+]
+
+[[package]]
+name = "sheaf-ocr"
+version = "0.22.0"
+dependencies = [
+ "craft-image-codecs",
+ "ocrs",
+ "rten",
+ "rten-imageproc",
+ "serde_json",
+ "sha2 0.11.1",
+ "sheaf-fonts",
+ "tempfile",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "sheaf-ocr-worker"
+version = "0.22.0"
+dependencies = [
+ "js-sys",
+ "sheaf-ocr",
+ "wasm-bindgen",
+ "web-sys",
+]
+
+[[package]]
+name = "sheaf-optimize"
+version = "0.22.0"
+dependencies = [
+ "craft-image-codecs",
+ "craft-jpeg 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
+ "image",
+ "proptest",
+ "sheaf-annot",
+ "sheaf-content",
+ "sheaf-cos",
+ "sheaf-filters",
+ "sheaf-model",
+ "sheaf-render",
+ "thiserror 2.0.21",
+ "thread-priority",
+]
+
+[[package]]
+name = "sheaf-oracle"
+version = "0.22.0"
+
+[[package]]
+name = "sheaf-organize"
+version = "0.22.0"
+dependencies = [
+ "hayro-syntax",
+ "sheaf-content",
+ "sheaf-cos",
+ "sheaf-oracle",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "sheaf-platform"
+version = "0.22.0"
+dependencies = [
+ "async-channel",
+ "futures-lite",
+ "log",
+ "rustix 1.1.6",
+ "zbus",
+]
+
+[[package]]
+name = "sheaf-prc-render"
+version = "0.22.0"
+dependencies = [
+ "craft-prc",
+ "flate2",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "sheaf-preflight"
+version = "0.22.0"
+dependencies = [
+ "craft-cms 0.1.0 (git+https://github.com/storytold/craft-libs?rev=8503f24cb845268f47f97e829491114fe9ad1bfa)",
+ "craft-xml 0.1.0 (git+https://github.com/storytold/craft-libs?rev=1546550b0d4b79b8156a1fefaac8b3b317a4aee0)",
+ "flate2",
+ "sheaf-content",
+ "sheaf-cos",
+ "sheaf-model",
+]
+
+[[package]]
+name = "sheaf-print"
+version = "0.22.0"
+dependencies = [
+ "craft-cms 0.1.0 (git+https://github.com/storytold/craft-libs?rev=e2dc681a3)",
+ "craft-print",
+ "log",
+ "sheaf-content",
+ "sheaf-cos",
+ "sheaf-model",
+ "sheaf-render",
+ "skrifa 0.44.0",
+ "thiserror 2.0.21",
+ "winprint 0.2.1 (git+https://github.com/storytold/winprint.rs?rev=5f80b9baf6b58937c401656634e42d33f00ddf49)",
+]
+
+[[package]]
+name = "sheaf-redact"
+version = "0.22.0"
+dependencies = [
+ "aho-corasick",
+ "craft-xml 0.1.0 (git+https://github.com/storytold/craft-libs?rev=1546550b0d4b79b8156a1fefaac8b3b317a4aee0)",
+ "regex",
+ "sha2 0.11.1",
+ "sheaf-annot",
+ "sheaf-content",
+ "sheaf-cos",
+ "sheaf-edit",
+ "sheaf-filters",
+ "sheaf-fonts",
+ "sheaf-forms",
+ "sheaf-geom",
+ "sheaf-model",
+ "sheaf-render",
+ "sheaf-testkit",
+ "sheaf-xfa",
+ "thiserror 2.0.21",
+ "unicode-normalization",
+]
+
+[[package]]
+name = "sheaf-render"
+version = "0.22.0"
+dependencies = [
+ "bytemuck",
+ "craft-pdf",
+ "flate2",
+ "getrandom 0.4.3",
+ "hayro",
+ "hayro-syntax",
+ "kurbo 0.13.1",
+ "log",
+ "lopdf",
+ "serde",
+ "sheaf-content",
+ "sheaf-cos",
+ "sheaf-fonts",
+ "sheaf-geom",
+ "sheaf-testkit",
+ "skrifa 0.44.0",
+ "thiserror 2.0.21",
+ "unicode-bidi",
+ "url",
+]
+
+[[package]]
+name = "sheaf-sign"
+version = "0.22.0"
+dependencies = [
+ "aes",
+ "aws-lc-rs",
+ "base64 0.23.1",
+ "bp256",
+ "bp384",
+ "cbc",
+ "chrono",
+ "craft-pkcs7",
+ "crypto-bigint",
+ "des",
+ "ecdsa",
+ "ed25519-dalek",
+ "getrandom 0.4.3",
+ "hmac",
+ "p256",
+ "p384",
+ "p521",
+ "pbkdf2",
+ "rc2",
+ "ripemd",
+ "rsa",
+ "rustls-cng",
+ "security-framework",
+ "sha1 0.11.0",
+ "sha2 0.11.1",
+ "sha3",
+ "sheaf-annot",
+ "sheaf-content",
+ "sheaf-cos",
+ "sheaf-fonts",
+ "sheaf-model",
+ "sheaf-testkit",
+ "thiserror 2.0.21",
+ "zeroize",
+]
+
+[[package]]
+name = "sheaf-testkit"
+version = "0.22.0"
+
+[[package]]
+name = "sheaf-ui-egui"
+version = "0.22.0"
+dependencies = [
+ "arboard",
+ "base64 0.23.1",
+ "block2 0.6.2",
+ "bytemuck",
+ "chrono",
+ "craft-i18n",
+ "craft-image-codecs",
+ "craft-keymap",
+ "craft-menu",
+ "craft-quit",
+ "craft-ui",
+ "craft-update",
+ "edit-session",
+ "eframe",
+ "egui",
+ "egui_extras",
+ "egui_kittest",
+ "flate2",
+ "fontconfig-parser",
+ "getrandom 0.4.3",
+ "image",
+ "js-sys",
+ "log",
+ "objc2 0.6.5",
+ "objc2-app-kit 0.3.2",
+ "objc2-foundation 0.3.2",
+ "plist",
+ "pollster 1.0.1",
+ "proptest",
+ "rfd",
+ "rustix 1.1.6",
+ "serde",
+ "serde_json",
+ "sheaf-content",
+ "sheaf-cos",
+ "sheaf-engine",
+ "sheaf-fonts",
+ "sheaf-model",
+ "sheaf-ocr",
+ "sheaf-platform",
+ "sheaf-render",
+ "sheaf-xfa",
+ "skrifa 0.44.0",
+ "sys-locale",
+ "tempfile",
+ "toml",
+ "unicode-bidi",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
+ "web-sys",
+ "web-time",
+ "winsafe",
+ "xattr",
+ "zeroize",
+]
+
+[[package]]
+name = "sheaf-web"
+version = "0.22.0"
+dependencies = [
+ "craft-web-api",
+ "craft-web-host",
+ "eframe",
+ "egui",
+ "js-sys",
+ "serde_json",
+ "sheaf-ui-egui",
+ "wasm-bindgen-futures",
+ "web-sys",
+]
+
+[[package]]
+name = "sheaf-xfa"
+version = "0.22.0"
+dependencies = [
+ "base64 0.23.1",
+ "craft-image-codecs",
+ "craft-xfa",
+ "craft-xml 0.1.0 (git+https://github.com/storytold/craft-libs?rev=1546550b0d4b79b8156a1fefaac8b3b317a4aee0)",
+ "sha2 0.11.1",
+ "sheaf-cos",
+ "sheaf-fonts",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "sheaf-xfdf"
+version = "0.22.0"
+dependencies = [
+ "base64 0.23.1",
+ "craft-csv",
+ "craft-xfdf",
+ "craft-xml 0.1.0 (git+https://github.com/storytold/craft-libs?rev=1546550b0d4b79b8156a1fefaac8b3b317a4aee0)",
+ "proptest",
+ "sheaf-annot",
+ "sheaf-cos",
+ "sheaf-forms",
+ "sheaf-model",
+ "thiserror 2.0.21",
 ]
 
 [[package]]
@@ -9241,11 +9241,11 @@ dependencies = [
  "chrono",
  "craft-image-codecs",
  "lopdf",
- "sheaf-cos",
- "sheaf-oracle",
  "serde",
  "serde_json",
  "sha2 0.11.1",
+ "sheaf-cos",
+ "sheaf-oracle",
  "toml",
 ]
 

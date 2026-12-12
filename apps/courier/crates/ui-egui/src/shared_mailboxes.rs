@@ -284,7 +284,7 @@ impl MailApp {
         // (A sign-in that couldn't start doesn't leave the mailbox for another one.)
         self.shared_next = None;
         begun?;
-        self.session.sync_status = tl!("Allow Courier to read shared mailboxes on the page that opened in your browser…").to_string();
+        self.session.sync_status = tl!("Allow Barid to read shared mailboxes on the page that opened in your browser…").to_string();
         Ok(())
     }
 

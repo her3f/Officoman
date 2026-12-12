@@ -21,6 +21,9 @@ pub fn about(_app: &mut SlideApp, ui: &mut Ui) {
         let (r, _) = ui.allocate_exact_size(vec2(64.0, 64.0), Sense::hover());
         paint_logo(ui.painter(), r);
         ui.label(egui::RichText::new(crate::flavor::app_name()).font(theme::bold(22.0)));
+        if let Some(name) = crate::flavor::arabic_app_name(ui.ctx()) {
+            ui.label(egui::RichText::new(name).color(t.text_dim));
+        }
         ui.label(egui::RichText::new(version_line()).color(t.text_dim));
         ui.add_space(6.0);
         ui.label("Presentations and slide shows, rebuilt from scratch in pure Rust.");
@@ -96,6 +99,7 @@ mod about_credits_tests {
             );
         h.run_steps(4);
         assert_eq!(tab_of(&h), "about");
+        h.get_by_label(crate::flavor::app_name());
         for label in ["Contributors", "Models", "About", "Models", "Contributors"] {
             h.get_by_label(label).click();
             h.run_steps(3);

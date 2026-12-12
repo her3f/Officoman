@@ -819,8 +819,8 @@ fn open_page(app: &mut WordApp, ui: &mut Ui) {
     // doesn't show up, Nib's own browser is always one click away.
     #[cfg(all(unix, not(target_os = "macos"), not(target_arch = "wasm32")))]
     if ui
-        .button(egui::RichText::new(tl!("Browse in Nib…")).font(medium(14.0)))
-        .on_hover_text(tl!("Open a file with Nib's own browser when the system file dialog doesn't appear."))
+        .button(egui::RichText::new(crate::i18n::branded("Browse in Nib…")).font(medium(14.0)))
+        .on_hover_text(crate::i18n::branded("Open a file with Nib's own browser when the system file dialog doesn't appear."))
         .clicked()
     {
         let _ = app.run("ui.fileBrowser", json!({}));
@@ -843,7 +843,7 @@ fn save_as_page(app: &mut WordApp, ui: &mut Ui) {
     }
     // Linux and the BSDs (#3535): Nib's own browser when the system dialog doesn't appear.
     #[cfg(all(unix, not(target_os = "macos"), not(target_arch = "wasm32")))]
-    if ui.button(egui::RichText::new(tl!("Browse in Nib…")).font(medium(14.0))).clicked() {
+    if ui.button(egui::RichText::new(crate::i18n::branded("Browse in Nib…")).font(medium(14.0))).clicked() {
         let _ = app.run("ui.fileBrowser", json!({"purpose": "save"}));
     }
     // A Word template in the user templates folder, which File › New lists under Personal (#2852).

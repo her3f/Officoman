@@ -6,19 +6,18 @@
   <metadata_license>CC0-1.0</metadata_license>
   <project_license> </project_license>
   <name>White Office Launcher</name>
-  <summary>Install, update and launch the Craft App Suite</summary>
+  <summary>Install, update and launch the White Office apps</summary>
   <developer id="io.github.her3f">
     <name>White Office</name>
   </developer>
   <description>
     <p>
-      White Office Launcher lists every app in the Craft App Suite (PhotoCraft, LightCraft, FilmCraft,
-      DesignCraft, VectorCraft, Sheaf, EffectCraft, Nib, Podium, Tally, CADCraft,
-      SoundCraft and FigCraft), installs the right build for your computer, and keeps them up to date.
+      White Office Launcher includes Tansiq, Khanat, Minbar, Masfufa and Barid.
+      It installs the right build for your computer and keeps the apps up to date.
     </p>
     <ul>
-      <li>One place to find, install and open every Craft app</li>
-      <li>Checks GitHub releases for updates and installs them for you</li>
+      <li>One place to find, install and open every White Office app</li>
+      <li>Checks White Office releases for updates and installs them for you</li>
       <li>Lives in the system tray and tells you when updates are ready</li>
     </ul>
   </description>

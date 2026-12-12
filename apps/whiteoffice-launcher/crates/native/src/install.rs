@@ -585,7 +585,7 @@ fn destination(
         return Err("custom install folders aren't supported on this system".into());
     }
     let parent = selected_folder(folder, kind != PackageKind::Msi)?;
-    Ok(Some(if kind == PackageKind::Msi { parent.join(app.name) } else { parent }))
+    Ok(Some(if kind == PackageKind::Msi { parent.join(app.msi_folder_name()) } else { parent }))
 }
 
 /// The folder a new install goes inside when the person hasn't chosen one, so the UI can show
@@ -3894,11 +3894,11 @@ mod tests {
     fn arch_packages_from_a_repository_are_updated_with_the_system() {
         let app = whiteoffice_launcher_core::CraftApp::by_id("nib").unwrap();
         let hint = pacman_update_hint(app, "nib-bin", Some("omarchy"));
-        assert!(hint.starts_with("Nib was installed from the omarchy repository or the AUR (nib-bin)."));
+        assert!(hint.starts_with("Tansiq was installed from the omarchy repository or the AUR (nib-bin)."));
         assert!(hint.ends_with("or sudo pacman -Syu"));
 
         let aur_hint = pacman_update_hint(app, "nib-bin", None);
-        assert!(aur_hint.starts_with("Nib was installed from the AUR (nib-bin)."));
+        assert!(aur_hint.starts_with("Tansiq was installed from the AUR (nib-bin)."));
 
         let si = "Repository      : omarchy\nName            : nib-bin\nVersion         : 0.6.1-1\n";
         assert_eq!(parse_pacman_repo(si).as_deref(), Some("omarchy"));

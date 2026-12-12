@@ -1,10 +1,8 @@
 #!/usr/bin/env bash
-# Regenerate every app icon: the PNGs, the Windows .ico, the macOS .icns, the Linux hicolor tree
-# and its scalable SVG.
-#
-# The source is assets/app-icon/source/courier.svg, rendered in Rust (xtask/src/icon.rs), so this needs
-# nothing but cargo. The outputs are committed, so builds and packaging never need to run it. Change
-# the SVG, run this, and commit what changed (every file is listed in ATTRIBUTION.md).
+# In White Office, xtask runs tools/make_icons.py --app courier from the suite root.
+# Edit assets/app-icon/courier-1024.png, then run this with Python 3 and Pillow
+# installed. Set PYTHON to select a specific interpreter. A standalone Courier
+# checkout keeps the original Rust SVG renderer. Builds use the committed exports.
 #
 #   packaging/icons.sh
 set -euo pipefail

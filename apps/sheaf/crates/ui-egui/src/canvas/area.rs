@@ -234,7 +234,7 @@ pub(super) fn run_button(app: &mut SheafApp, index: usize, name: &str, identity:
         }
         B::Alert(m) => app.notify(m),
         B::Submit(url) => app.notify_fmt(
-            "{name} submits the form to {url}; Sheaf doesn't send form data. Save the document to keep your entries.",
+            "{name} submits the form to {url}; Masfufa doesn't send form data. Save the document to keep your entries.",
             &[("name", name), ("url", &url)],
         ),
         B::ImportIcon => app.choose_field_image_target(app.views[index].id, name, Some(identity)),

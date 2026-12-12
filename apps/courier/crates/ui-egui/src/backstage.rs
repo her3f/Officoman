@@ -129,7 +129,7 @@ pub(crate) fn account_detail(app: &MailApp, a: &courier_model::Account) -> Strin
         // An Exchange server account names its server, and says why it isn't kept in step.
         AccountKind::Exchange => ews_line(app, a),
         // Kept as its file has it: this version neither sends nor receives with it.
-        AccountKind::Unknown => tl!("Added by a newer version of Courier: send and receive with it there").to_string(),
+        AccountKind::Unknown => tl!("Added by a newer version of Barid: send and receive with it there").to_string(),
         AccountKind::Imap => {
             let servers = format!(
                 "{} · {}",
@@ -198,11 +198,11 @@ fn info(app: &mut MailApp, ui: &mut Ui, t: &Tokens) {
             // An account kept in step through Graph gets its mail that way too: without it, none.
             let link = if a.kind == AccountKind::Microsoft {
                 ui.link(tl!("Connect to Microsoft (mail, calendar and contacts)")).on_hover_text(tl!(
-                    "Sign in once more to let Courier read and change your mail, send, and show your calendar and contacts through Microsoft."
+                    "Sign in once more to let Barid read and change your mail, send, and show your calendar and contacts through Microsoft."
                 ))
             } else {
                 ui.link(tl!("Connect calendar and contacts")).on_hover_text(tl!(
-                    "Sign in once more to let Courier send through Microsoft and show your calendar and contacts. Mail works without it."
+                    "Sign in once more to let Barid send through Microsoft and show your calendar and contacts. Mail works without it."
                 ))
             };
             if link.clicked() {
@@ -349,7 +349,7 @@ fn info(app: &mut MailApp, ui: &mut Ui, t: &Tokens) {
         "account",
         tl!("Add Account"),
         tl!(
-            "Type your e-mail address and Courier finds the rest: Microsoft 365, Outlook.com, Google and other providers, or a mailbox on this device only"
+            "Type your e-mail address and Barid finds the rest: Microsoft 365, Outlook.com, Google and other providers, or a mailbox on this device only"
         ),
         t,
     ) {
@@ -727,14 +727,14 @@ fn options(app: &mut MailApp, ui: &mut Ui, t: &Tokens) {
     {
         let mut on = app.ui.close_to_tray;
         let switch = ui.checkbox(&mut on, tl!("Close to system tray")).on_hover_text(tl!(
-            "Keep Courier running for mail and reminders when you close its window. Click its icon beside the clock to show it again, or choose Quit from the icon's menu. If no system tray is available, closing exits Courier."
+            "Keep Barid running for mail and reminders when you close its window. Click its icon beside the clock to show it again, or choose Quit from the icon's menu. If no system tray is available, closing exits Barid."
         ));
         app.hit.add("optionCloseToTray", 0, switch.rect);
         if switch.changed() {
             let _ = app.run("ui.closeToTray", json!({"value": on}));
         }
         #[cfg(any(target_os = "linux", target_os = "freebsd"))]
-        ui.label(tl!("On Wayland, restart Courier after enabling this option. A reachable X11/XWayland server and a system tray are required."));
+        ui.label(tl!("On Wayland, restart Barid after enabling this option. A reachable X11/XWayland server and a system tray are required."));
     }
     row(ui, tl!("Interface theme"), |ui| {
         let cur = app.ui.theme;
@@ -786,7 +786,7 @@ fn options(app: &mut MailApp, ui: &mut Ui, t: &Tokens) {
         });
         animations = combo.response.rect;
         combo.response.on_hover_text(tl!(
-            "Use system setting follows Animation effects in Windows' settings. Where Courier can't read the system's setting yet, animations play until you choose Never play."
+            "Use system setting follows Animation effects in Windows' settings. Where Barid can't read the system's setting yet, animations play until you choose Never play."
         ));
     });
     app.hit.add("optionAnimations", 0, animations);
@@ -939,7 +939,7 @@ fn options(app: &mut MailApp, ui: &mut Ui, t: &Tokens) {
     if ui
         .checkbox(&mut remember, tl!("Remember passwords and sign-ins on this computer"))
         .on_hover_text(tl!(
-            "Kept in the system's credential store, never in the mailbox or its settings. Without it you sign in again each time Courier starts."
+            "Kept in the system's credential store, never in the mailbox or its settings. Without it you sign in again each time Barid starts."
         ))
         .changed()
     {
@@ -963,7 +963,7 @@ fn options(app: &mut MailApp, ui: &mut Ui, t: &Tokens) {
     row(ui, tl!("Google Desktop application ID"), |ui| {
         let mut id = app.ui.google_client_id.clone();
         let hint = if app.services.google_client_id.is_empty() {
-            tl!("Waiting for Courier's Google registration")
+            tl!("Waiting for Barid's Google registration")
         } else {
             tl!("The one this build came with")
         };
@@ -1120,8 +1120,20 @@ pub(crate) fn contributors(ui: &mut Ui) {
     });
 }
 
+/// The bundled UI fonts rely on a system fallback for Arabic.
+pub(crate) fn arabic_product_name(ui: &mut Ui, t: &Tokens) {
+    let font = regular(18.0);
+    let name = "بريد";
+    if ui.fonts_mut(|fonts| fonts.has_glyphs(&font, name)) {
+        ui.label(egui::RichText::new(name).font(font).color(t.accent_text));
+    }
+}
+
 fn about(app: &mut MailApp, ui: &mut Ui, t: &Tokens) {
-    heading(ui, tl!("About Courier"), t);
+    ui.horizontal(|ui| {
+        heading(ui, tl!("About Barid"), t);
+        arabic_product_name(ui, t);
+    });
     ui.label(egui::RichText::new(crate::i18n::fmt(tl!("Version {version}"), &[("version", env!("CARGO_PKG_VERSION"))])).color(t.text_dim));
     ui.label(tl!(
         "Mail, calendar, people and tasks, written from scratch in Rust. It runs natively on macOS, Windows, Linux and BSD, and in the browser."

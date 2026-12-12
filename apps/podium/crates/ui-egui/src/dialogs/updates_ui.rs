@@ -12,7 +12,7 @@ use crate::SlideApp;
 const VERSION: &str = env!("CARGO_PKG_VERSION");
 
 /// What Help > Check for Updates… answers in Nightly, which White Office Launcher updates.
-pub(crate) const NIGHTLY_UPDATES: &str = "Podium Nightly is updated by White Office Launcher";
+pub(crate) const NIGHTLY_UPDATES: &str = "Minbar Nightly is updated by White Office Launcher";
 
 pub(crate) struct Runtime {
     updater: Updater,

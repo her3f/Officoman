@@ -18,6 +18,9 @@ use std::fmt::Write as _;
 
 use serde_json::Value;
 
+#[path = "src/brand.rs"]
+mod brand;
+
 fn main() {
     let dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../contributors");
     let json = read(&dir.join("contributors.json"), "the About window shows no contributors", |t| {
@@ -66,10 +69,38 @@ fn craft_i18n() -> String {
     for (code, shared, app) in entries {
         // `{:?}` escapes the path (Windows backslashes) as a Rust string literal.
         let shared = shared.map_or_else(|| "\"\"".to_string(), |p| format!("include_str!({p:?})"));
-        let _ = writeln!(o, "    ({code:?}, {shared}, include_str!({app:?})),");
+        match std::fs::read_to_string(&app) {
+            Ok(text) => {
+                let catalog = brand_catalog(&text, &code);
+                let _ = writeln!(o, "    ({code:?}, {shared}, {catalog:?}),");
+            }
+            Err(e) => println!("cargo::error=reading {}: {e}", app.display()),
+        }
     }
     o.push_str("];\n");
     o
+}
+
+/// Keep upstream catalog keys and localized product mentions in sync with this build's branding.
+fn brand_catalog(text: &str, locale: &str) -> String {
+    fn rename(text: &str, name: &str) -> String {
+        text.replace("PdfCraft", name).replace("PDFCraft", name).replace("Sheaf", name)
+    }
+
+    let mut catalog = String::with_capacity(text.len());
+    for line in text.lines() {
+        let mut columns = line.splitn(3, '\t');
+        if let (Some(context), Some(source), Some(translation)) = (columns.next(), columns.next(), columns.next())
+            && !context.starts_with('#')
+        {
+            let key = if context == "@id" { source.to_owned() } else { rename(source, brand::DISPLAY_NAME) };
+            let value = rename(translation, brand::display_name(locale));
+            let _ = writeln!(catalog, "{context}\t{key}\t{value}");
+        } else {
+            let _ = writeln!(catalog, "{line}");
+        }
+    }
+    catalog
 }
 
 /// One embedded locale: its code, its `common.tsv` if it has one, and its Sheaf catalog.
@@ -90,7 +121,10 @@ fn locales(dir: &std::path::Path) -> Result<Vec<Locale>, String> {
     for entry in list.flatten() {
         let path = entry.path();
         let Some(code) = path.file_name().and_then(|n| n.to_str()).map(str::to_string) else { continue };
-        let app = path.join(APP_CATALOG);
+        let mut app = path.join(APP_CATALOG);
+        if !app.is_file() {
+            app = path.join("pdfcraft.tsv");
+        }
         if !app.is_file() {
             continue;
         }

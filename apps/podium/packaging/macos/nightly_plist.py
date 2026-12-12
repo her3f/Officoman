@@ -33,8 +33,8 @@ def render(template: bytes, version: str, commit: str) -> bytes:
     for key in ASSOCIATIONS:
         data.pop(key, None)
     data.update(
-        CFBundleDisplayName="Podium Nightly",
-        CFBundleName="Podium Nightly",
+        CFBundleDisplayName="Minbar Nightly",
+        CFBundleName="Minbar Nightly",
         CFBundleIdentifier=IDENTIFIER,
         CFBundleExecutable="Podium",
         CFBundleIconFile="podium-nightly",

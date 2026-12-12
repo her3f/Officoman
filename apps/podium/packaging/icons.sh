@@ -4,7 +4,7 @@
 #   assets/app-icon/podium.ico    Windows (16–256 px, from hicolor/*)
 #   assets/app-icon/podium.icns   macOS (16–1024 px, from podium-1024.png; needs sips + iconutil)
 #
-# The PNGs themselves are rendered by Podium from assets/app-icon/icon-source.podium.
+# For all Minbar exports run python3 tools/make_icons.py --app podium at the suite root.
 # The outputs are committed, so builds and packaging never need these tools; package scripts
 # call this only when an output is missing.
 #

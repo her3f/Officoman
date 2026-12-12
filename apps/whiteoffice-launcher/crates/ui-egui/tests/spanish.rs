@@ -78,7 +78,7 @@ fn events() -> Vec<Event> {
     ev.push(Event::Progress { app: "podium".into(), phase: JobPhase::Verifying });
     ev.push(Event::CheckFinished { at: NOW - 180, source: Source::Feed, rate_limited_until: None });
     // A backend message, translated through its `@msg` template where it's shown.
-    ev.push(Event::JobFinished { app: "tally".into(), result: Ok("Tally updated to 0.5.0".into()) });
+    ev.push(Event::JobFinished { app: "tally".into(), result: Ok("Khanat updated to 0.5.0".into()) });
     ev
 }
 
@@ -120,13 +120,13 @@ fn spanish_ui_translates_labels_dates_and_messages() {
     h.run_steps(8);
     snapshot(&mut h, "grid-es-dark");
     // Product names stay in English.
-    assert!(h.query_by_label("Launcher").is_none());
-    h.get_by_label("Craft App Suite");
-    h.get_by_label("Nib");
+    h.get_by_label("Launcher");
+    assert!(h.query_by_label("Craft App Suite").is_none());
+    h.get_by_label("Tansiq");
     h.get_by_label("Actualizar a 0.5.0");
     h.get_by_label_contains("Verificando la suma de comprobación…");
     h.get_by_label_contains("Comprobado hace 3 min · con White Office API");
-    h.get_by_label("Tally actualizada a 0.5.0");
+    h.get_by_label("Khanat actualizada a 0.5.0");
 
     let mut table = harness(ViewMode::Table);
     table.run_steps(8);

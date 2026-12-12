@@ -173,7 +173,9 @@ impl LauncherUi {
         let t = Tokens::get(ui.ctx());
         let h = HEADER_H;
         let channel_width = self.channel_navigation_width(ui);
-        let logo = vec2(14.0 * crate::icons::WHITEOFFICE_LOGO_ASPECT, 14.0);
+        // Keep the complete lockup at half its 270 by 72 intrinsic size.
+        let logo_height = 36.0;
+        let logo = vec2(logo_height * crate::icons::WHITEOFFICE_LOGO_ASPECT, logo_height);
         // The Settings gear and the announcements bell are each one h-wide cell.
         let reserved = h
             + h
@@ -181,7 +183,7 @@ impl LauncherUi {
             + theme::PAD
             + if bar == TitleBar::Custom { widgets::window_buttons_width() } else { 0.0 }
             + if bar == TitleBar::MacOs { TRAFFIC_LIGHTS_W } else { 0.0 };
-        let compact_brand = channel_width.is_some() && logo.x + 40.0 + reserved > ui.available_width();
+        let compact_brand = logo.x + 40.0 + reserved > ui.available_width();
         if bar != TitleBar::Native {
             widgets::title_bar_drag(ui);
         }
@@ -190,12 +192,12 @@ impl LauncherUi {
             if bar == TitleBar::MacOs {
                 ui.add_space(TRAFFIC_LIGHTS_W);
             }
-            // The White Office wordmark exactly as supplied, in its own cell.
+            // The standalone W occupies a square cell when the full wordmark would crowd the controls.
             let (cell, _) = ui.allocate_exact_size(vec2(if compact_brand { h } else { logo.x + 40.0 }, h), Sense::hover());
             if compact_brand {
                 egui::Image::new(crate::icons::whiteoffice_mark())
                     .alt_text(tl!("White Office"))
-                    .paint_at(ui, Rect::from_center_size(cell.center(), vec2(28.0, 28.0)));
+                    .paint_at(ui, Rect::from_center_size(cell.center(), vec2(logo_height, logo_height)));
             } else {
                 egui::Image::new(crate::icons::whiteoffice_logo(t.dark))
                     .alt_text(tl!("White Office"))
@@ -216,10 +218,10 @@ impl LauncherUi {
                 }
                 // The controls reserve their actual widths before the secondary text gets space.
                 ui.with_layout(egui::Layout::left_to_right(egui::Align::Center), |ui| {
-                    if ui.available_width() >= 17.0 + widgets::hud_galley(ui, tl!("Craft App Suite"), t.muted).size().x {
+                    if ui.available_width() >= 17.0 + widgets::hud_galley(ui, tl!("Launcher"), t.muted).size().x {
                         widgets::rule(ui, h);
                         ui.add_space(16.0);
-                        widgets::hud(ui, tl!("Craft App Suite"), t.muted);
+                        widgets::hud(ui, tl!("Launcher"), t.muted);
                     }
                 });
             });
@@ -1554,9 +1556,9 @@ enum PinDropAxis {
     Vertical,
 }
 
-/// The pages the toolbar's toggle offers, in order: the Craft App Suite, then Fonts (desktop only).
+/// The toolbar offers White Office apps first, then Fonts on desktop.
 fn pages() -> Vec<(Page, widgets::Cell<'static>)> {
-    let mut pages = vec![(Page::Apps, widgets::Cell { label: tl!("Apps"), tip: tl!("Craft App Suite"), count: None })];
+    let mut pages = vec![(Page::Apps, widgets::Cell { label: tl!("Apps"), tip: tl!("White Office"), count: None })];
     if cfg!(not(target_arch = "wasm32")) {
         pages.push((Page::Fonts, widgets::Cell { label: tl!("Fonts"), tip: tl!("Fonts for every Craft app"), count: None }));
     }

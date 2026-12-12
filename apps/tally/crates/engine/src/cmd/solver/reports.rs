@@ -102,7 +102,7 @@ pub(super) struct ReportInput<'a> {
 }
 
 pub(super) fn title(out: &mut Lines, kind: ReportKind, sheet: &str) -> u32 {
-    out.push((0, 0, Value::text(format!("Tally {} Report", kind.title())), true));
+    out.push((0, 0, Value::text(format!("Khanat {} Report", kind.title())), true));
     out.push((1, 0, Value::text(format!("Worksheet: {sheet}")), false));
     3
 }

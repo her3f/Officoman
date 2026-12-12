@@ -1,82 +1,97 @@
-# White Office Launcher catalog — the four apps, our own data.
+# White Office Launcher catalog.
 # Read by crates/core/build.rs and compiled into the binary.
 
 [[apps]]
 id = "nib"
-name = "Nib"
+name = "Tansiq"
+arabic_name = "تنسيق"
 tagline = "Documents"
 color = [51, 67, 155]
 ink_light = [36, 47, 112]
 ink_dark = [124, 140, 222]
 repo = "her3f/officoman"
 former_ids = []
-former_names = []
+former_names = ["Nib"]
 kind = "official"
 publisher = "White Office"
 msi_publisher = "White Office"
+msi_folder_name = "Nib"
+mac_bundle_name = "Nib"
 former_bundles = []
 site = "https://whiteoffice.whitebearom.com/apps/nib.html"
 
 [[apps]]
 id = "tally"
-name = "Tally"
+name = "Khanat"
+arabic_name = "خانات"
 tagline = "Spreadsheets"
 color = [31, 122, 107]
 ink_light = [21, 87, 76]
 ink_dark = [104, 182, 166]
 repo = "her3f/officoman"
 former_ids = []
-former_names = []
+former_names = ["Tally"]
 kind = "official"
 publisher = "White Office"
 msi_publisher = "White Office"
+msi_folder_name = "Tally"
+mac_bundle_name = "Tally"
 former_bundles = []
 site = "https://whiteoffice.whitebearom.com/apps/tally.html"
 
 [[apps]]
 id = "podium"
-name = "Podium"
+name = "Minbar"
+arabic_name = "مِنبر"
 tagline = "Presentations"
 color = [180, 80, 46]
 ink_light = [130, 55, 30]
 ink_dark = [233, 140, 105]
 repo = "her3f/officoman"
 former_ids = []
-former_names = []
+former_names = ["Podium"]
 kind = "official"
 publisher = "White Office"
 msi_publisher = "White Office"
+msi_folder_name = "Podium"
+mac_bundle_name = "Podium"
 former_bundles = []
 site = "https://whiteoffice.whitebearom.com/apps/podium.html"
 
 [[apps]]
 id = "sheaf"
-name = "Sheaf"
+name = "Masfufa"
+arabic_name = "مصفوفة"
 tagline = "PDF"
 color = [107, 78, 158]
 ink_light = [76, 54, 115]
 ink_dark = [168, 140, 215]
 repo = "her3f/officoman"
 former_ids = []
-former_names = []
+former_names = ["Sheaf"]
 kind = "official"
 publisher = "White Office"
 msi_publisher = "White Office"
+msi_folder_name = "Sheaf"
+mac_bundle_name = "Sheaf"
 former_bundles = []
 site = "https://whiteoffice.whitebearom.com/apps/sheaf.html"
 
 [[apps]]
 id = "courier"
-name = "Courier"
+name = "Barid"
+arabic_name = "بريد"
 tagline = "Mail"
 color = [176, 62, 88]
 ink_light = [126, 44, 63]
 ink_dark = [226, 119, 142]
 repo = "her3f/officoman"
 former_ids = []
-former_names = []
+former_names = ["Courier"]
 kind = "official"
 publisher = "White Office"
 msi_publisher = "White Office"
+msi_folder_name = "Courier"
+mac_bundle_name = "Courier"
 former_bundles = []
 site = "https://whiteoffice.whitebearom.com/apps/courier.html"

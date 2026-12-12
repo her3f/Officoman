@@ -50,7 +50,7 @@ export SHEAF_MAINTAINER="${SHEAF_MAINTAINER:-Sheaf maintainers <sheaf@storytelle
 LABEL_SUFFIX="${SHEAF_BUILD_LABEL:+-$SHEAF_BUILD_LABEL}"
 BASENAME="sheaf-$VERSION$LABEL_SUFFIX-linux-$ARCH"
 
-echo "==> Sheaf $VERSION$LABEL_SUFFIX for Linux $ARCH ($FORMATS)"
+echo "==> Masfufa $VERSION$LABEL_SUFFIX for Linux $ARCH ($FORMATS)"
 
 if [[ "$SKIP_BUILD" = 0 ]]; then
   if [[ -n "${CROSS_TARGET:-}" ]]; then

@@ -436,10 +436,10 @@ pub const COMMANDS: &[CommandSpec] = &[
     c("prepress.hairlines", "Fix hairlines…", None, None, Modification, "minus"),
     c("page.properties", "Page properties…", PAGES, None, Modification, "info"),
     c("help.shortcuts", "Keyboard shortcuts", HELP, None, Nothing, "circle-help"),
-    c("help.app_page", "Sheaf web page", HELP, None, Nothing, "globe"),
+    c("help.app_page", "Masfufa web page", HELP, None, Nothing, "globe"),
     c("help.website", "White Office website", HELP, None, Nothing, "external-link"),
     c("help.check_updates", "Check for updates…", HELP, None, Nothing, "cloud"),
-    c("help.about", "About Sheaf", HELP, None, Nothing, "info"),
+    c("help.about", "About Masfufa", HELP, None, Nothing, "info"),
 ];
 
 pub fn command(id: &str) -> Option<&'static CommandSpec> {

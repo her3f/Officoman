@@ -22,7 +22,7 @@ pub struct Link {
 
 /// Public product pages, in the order shown in Help and About.
 pub const LINKS: &[Link] = &[
-    Link { command: "help.app_page", label: "Sheaf web page", url: APP_PAGE, icon: "globe" },
+    Link { command: "help.app_page", label: "Masfufa web page", url: APP_PAGE, icon: "globe" },
     Link { command: "help.website", label: "White Office website", url: WEBSITE, icon: "external-link" },
 ];
 

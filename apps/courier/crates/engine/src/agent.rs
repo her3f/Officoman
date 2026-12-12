@@ -3233,7 +3233,7 @@ fn what_it_does(s: &Session, id: &str, params: &Value) -> String {
                 };
                 match s.mailbox.account(r.account).filter(|_| !here) {
                     Some(a) => {
-                        format!("{made}, kept on the server of {} where it runs whether Courier is open or not{beside}", quoted(&plain(&a.email)))
+                        format!("{made}, kept on the server of {} where it runs whether Barid is open or not{beside}", quoted(&plain(&a.email)))
                     }
                     None => format!("{made}{beside}"),
                 }
@@ -3318,7 +3318,7 @@ fn what_it_does(s: &Session, id: &str, params: &Value) -> String {
             let to = account.map(|a| quoted(&plain(&a.email))).unwrap_or_else(|| "a Microsoft account".to_string());
             match r {
                 Some(r) => format!(
-                    "keep the rule {} on the server of {to}, where it runs whether Courier is open or not: {}{}",
+                    "keep the rule {} on the server of {to}, where it runs whether Barid is open or not: {}{}",
                     quoted(&r.name),
                     rule_words(s, r),
                     beside
@@ -3538,7 +3538,7 @@ fn what_it_does(s: &Session, id: &str, params: &Value) -> String {
                     Some(true) if !account.outgoing_without_sign_in => {
                         text.push_str("; the outgoing server needs no sign-in (the password is never sent to it)");
                     }
-                    Some(false) if account.outgoing_without_sign_in => text.push_str("; Courier signs in to the outgoing server again"),
+                    Some(false) if account.outgoing_without_sign_in => text.push_str("; Barid signs in to the outgoing server again"),
                     _ => {}
                 }
                 text.push_str(&rules);
@@ -3571,7 +3571,7 @@ fn what_it_does(s: &Session, id: &str, params: &Value) -> String {
                 "the tasks and automatic replies"
             };
             format!(
-                "open Microsoft's page in the browser to ask for permission to keep {what} of {} in step with Outlook: Courier may then change its To Do lists and its mailbox settings, read and send mail from the shared mailboxes and read the calendars shared with it, and change shared mail and calendars where the owner has write access",
+                "open Microsoft's page in the browser to ask for permission to keep {what} of {} in step with Outlook: Barid may then change its To Do lists and its mailbox settings, read and send mail from the shared mailboxes and read the calendars shared with it, and change shared mail and calendars where the owner has write access",
                 clip(account.email.trim(), 80)
             )
         }
@@ -3714,7 +3714,7 @@ fn rule_words(s: &Session, r: &courier_model::Rule) -> String {
         then.push("show a desktop alert".to_string());
     }
     if let Some(server) = r.server.as_ref().filter(|s| !s.unknown.is_empty()) {
-        then.push(format!("and more that Courier can't show ({})", some(&server.unknown, 6)));
+        then.push(format!("and more that Barid can't show ({})", some(&server.unknown, 6)));
     }
     let then = then.join(", ");
     if except.is_empty() { format!("when {when}: {then}") } else { format!("when {when}, except if {except}: {then}") }
@@ -3725,7 +3725,7 @@ fn rule_text(s: &Session, params: &Value) -> String {
         Ok(r) if r.keep == courier_model::Keep::Server => {
             let on = s.mailbox.account(r.account).map(|a| quoted(&plain(&a.email))).unwrap_or_default();
             format!(
-                "create the rule {}, kept on the server of {on} where it runs whether Courier is open or not: {}",
+                "create the rule {}, kept on the server of {on} where it runs whether Barid is open or not: {}",
                 quoted(&r.name),
                 rule_words(s, &r)
             )

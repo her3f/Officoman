@@ -57,14 +57,14 @@ pub(crate) fn question(app: &MailApp, p: &Value) -> Option<(String, String, Stri
 /// program that says what kind of file it is (`gio`, `kmimetypefinder`) is installed: the host
 /// opens a file only once the desktop has said it is the kind its name says.
 pub fn no_kind_teller_text() -> String {
-    tl!("To open an attachment, Courier first asks the desktop what kind of file it is, and neither gio (from GLib) nor kmimetypefinder (from KDE) is installed. Install one of them, or save the attachment with Save As.").to_string()
+    tl!("To open an attachment, Barid first asks the desktop what kind of file it is, and neither gio (from GLib) nor kmimetypefinder (from KDE) is installed. Install one of them, or save the attachment with Save As.").to_string()
 }
 
 /// What the owner is told when an attachment of a kind whose name has several types (a `.png`
 /// can be two kinds of picture) isn't opened from the Flatpak sandbox: the computer outside types
 /// it again, and may tell them apart by what is in the file.
 pub fn sandbox_kind_text() -> String {
-    tl!("This copy of Courier runs in a Flatpak sandbox, where it can't make sure that a file of this kind opens with the right program. Save it with Save As and open it yourself.").to_string()
+    tl!("This copy of Barid runs in a Flatpak sandbox, where it can't make sure that a file of this kind opens with the right program. Save it with Save As and open it yourself.").to_string()
 }
 
 /// `mail.openAttachment` from the window, the control channel or a test.

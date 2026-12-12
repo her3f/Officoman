@@ -11,6 +11,7 @@
   <key>CFBundleLocalizations</key>
   <array>
     <string>en</string>
+    <string>ar</string>
     <string>cs</string>
     <string>de</string>
     <string>el</string>
@@ -30,10 +31,11 @@
     <string>vi</string>
     <string>zh-Hans</string>
   </array>
+  <!-- Finder checks this base value against Tally.app before loading the visible localized name. -->
   <key>CFBundleDisplayName</key>
   <string>Tally</string>
   <key>CFBundleName</key>
-  <string>Tally</string>
+  <string>Khanat</string>
   <key>CFBundleExecutable</key>
   <string>Tally</string>
   <key>CFBundleIdentifier</key>

@@ -13,11 +13,11 @@ release: 1
 section: mail
 priority: optional
 maintainer: ${COURIER_MAINTAINER}
-vendor: Courier contributors
+vendor: White Office
 homepage: https://github.com/her3f/officoman
 license: MIT OR Apache-2.0
 description: |-
-  Open-source, native mail, calendar, contacts and tasks program that works the way Outlook users expect.
+  Barid combines email, a calendar, contacts and tasks in one native application.
   Mail with folders, rules, flags and categories; a calendar with recurring
   events; contacts and tasks. Talks to IMAP and SMTP servers and reads and writes
   .eml, .mbox, .ics and .vcf. Includes courier-cli, a headless importer,

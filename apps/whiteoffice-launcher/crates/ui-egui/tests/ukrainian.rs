@@ -82,7 +82,7 @@ fn events() -> Vec<Event> {
     ev.push(Event::Progress { app: "podium".into(), phase: JobPhase::Verifying });
     ev.push(Event::CheckFinished { at: NOW - 180, source: Source::Feed, rate_limited_until: None });
     // A backend message, translated through its `@msg` template where it's shown.
-    ev.push(Event::JobFinished { app: "tally".into(), result: Ok("Tally updated to 0.5.0".into()) });
+    ev.push(Event::JobFinished { app: "tally".into(), result: Ok("Khanat updated to 0.5.0".into()) });
     ev
 }
 
@@ -127,13 +127,13 @@ fn ukrainian_ui_translates_labels_dates_and_messages() {
     h.run_steps(8);
     snapshot(&mut h, "grid-uk-dark");
     // Product names stay in English.
-    assert!(h.query_by_label("Launcher").is_none());
-    h.get_by_label("Craft App Suite");
-    h.get_by_label("Nib");
+    h.get_by_label("Launcher");
+    assert!(h.query_by_label("Craft App Suite").is_none());
+    h.get_by_label("Tansiq");
     h.get_by_label("Оновити до 0.5.0");
     h.get_by_label_contains("Перевірка контрольної суми…");
     h.get_by_label_contains("Перевірено 3 хвилини тому · джерела: White Office API");
-    h.get_by_label("Застосунок Tally оновлено до 0.5.0");
+    h.get_by_label("Застосунок Khanat оновлено до 0.5.0");
 
     let mut table = harness(ViewMode::Table);
     table.run_steps(8);

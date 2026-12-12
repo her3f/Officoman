@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build and package Courier for Linux (<arch> is x86_64 or aarch64, or riscv64 when cross-compiling):
+# Build and package Barid for Linux (<arch> is x86_64 or aarch64, or riscv64 when cross-compiling):
 #
 #   $DIST/courier-<version>-linux-<arch>.AppImage  any distro with glibc >= the build host's
 #   $DIST/courier-<version>-linux-<arch>.AppImage.zsync  delta updates (needs zsyncmake)
@@ -41,7 +41,7 @@ esac
 export COURIER_MAINTAINER="${COURIER_MAINTAINER:-Courier maintainers <systems@ucscaregroup.co.uk>}"
 BASENAME="courier-$VERSION-linux-$ARCH"
 
-echo "==> Courier $VERSION for Linux $ARCH ($FORMATS)"
+echo "==> Barid $VERSION for Linux $ARCH ($FORMATS)"
 
 if [[ $SKIP_BUILD == 0 ]]; then
   if [[ -n "${CROSS_TARGET:-}" ]]; then

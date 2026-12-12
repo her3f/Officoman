@@ -97,26 +97,22 @@ Copy-Item (Join-Path $Bin $Exe) $Stage
 & (Join-Path $PSScriptRoot 'sign.ps1') (Join-Path $Stage $Exe)
 
 # ---- MSI ---------------------------------------------------------------------------------------
-# The setup wizard's art, drawn here (System.Drawing) in whiteoffice.whitebearom.com's style so the MSI shows
-# White Office rather than WiX's stock bitmaps. Both must be 24-bit BMPs:
-#   - dialog, 493x312: the Welcome and Finish pages' backdrop. Their text sits on the right, so
-#     that stays white; the left panel is ours: the blue White Office mark, the white wordmark, a mono
-#     "Launcher" label and the Craft apps' icons in a hairline grid.
-#   - banner, 493x58: across the top of the inner pages. The page title is drawn over its left
-#     side, so that stays white; the right end is a dark cell with the mark.
-# The White Office mark and wordmark are drawn as supplied (docs/brand/LICENSE-brand.txt).
+# WiX needs two 24-bit BMPs. Leave the page title area white in the 493x58 banner
+# and the body text area white on the right of the 493x312 welcome and finish pages.
 function New-InstallerArt([string] $BannerOut, [string] $DialogOut) {
   Add-Type -AssemblyName System.Drawing
   $ink = [System.Drawing.ColorTranslator]::FromHtml('#121316')
   $accent = [System.Drawing.ColorTranslator]::FromHtml('#2d81ff')
   $muted = [System.Drawing.Color]::FromArgb(153, 242, 241, 238)
   $line = [System.Drawing.Color]::FromArgb(38, 242, 241, 238)
-  # The Craft App Suite, in the launcher's order (crates/core/src/catalog.rs).
-  $apps = 'photocraft', 'vectorcraft', 'filmcraft', 'lightcraft', 'sheaf', 'effectcraft',
-    'anicraft', 'designcraft', 'figcraft', 'nib', 'soundcraft', 'podium', 'cadcraft', 'tally', 'craft-anything', 'texturecraft', 'materialcraft'
+  # Use the launcher's catalog order and the stable file names of the bundled icons.
+  $apps = @(foreach ($row in Get-Content -LiteralPath (Join-Path $Root 'crates\core\catalog.toml')) {
+    if ($row -match '^\s*id\s*=\s*"([a-z0-9-]+)"\s*$') { $Matches[1] }
+  })
+  if ($apps.Count -eq 0) { throw 'No app IDs found in the launcher catalog' }
   $mark = [System.Drawing.Image]::FromFile((Join-Path $Root 'assets\app-icon\hicolor\256x256\apps\io.github.her3f.whiteoffice-launcher.png'))
   $wordmark = [System.Drawing.Image]::FromFile((Join-Path $Root 'docs\brand\whiteoffice-logo-white.png'))
-  $icons = $apps | ForEach-Object { [System.Drawing.Image]::FromFile((Join-Path $Root "assets\app-icons\$_.png")) }
+  $icons = @($apps | ForEach-Object { [System.Drawing.Image]::FromFile((Join-Path $Root "assets\app-icons\$_.png")) })
   # The site's label face; GDI+ draws a variable font at its default instance (Regular).
   $fonts = New-Object System.Drawing.Text.PrivateFontCollection
   $fonts.AddFontFile((Join-Path $Root 'assets\fonts\GeistMono-Variable.ttf'))
@@ -140,24 +136,28 @@ function New-InstallerArt([string] $BannerOut, [string] $DialogOut) {
         } else {
           $g.FillRectangle($panel, 0, 0, 164, 312)
           $g.FillRectangle($stripe, 162, 0, 2, 312)
-          $g.DrawImage($mark, 16, 18, 44, 44)
-          $g.DrawImage($wordmark, 22, 74, 120, [int](120 * $wordmark.Height / $wordmark.Width))
+          # The full lockup already contains the W. Its 270x72 artwork scales to 135x36.
+          $wordmarkHeight = [int](135 * $wordmark.Height / $wordmark.Width)
+          $g.DrawImage($wordmark, 14, 52, 135, $wordmarkHeight)
           # "LAUNCHER" in mono capitals, spaced like the site's labels (0.15 em).
           $brush = New-Object System.Drawing.SolidBrush $muted
-          $x = 22.0
+          $x = 55.0
           foreach ($ch in 'LAUNCHER'.ToCharArray()) {
-            $g.DrawString([string]$ch, $labelFont, $brush, $x, 94, [System.Drawing.StringFormat]::GenericTypographic)
+            $g.DrawString([string]$ch, $labelFont, $brush, $x, (64 + $wordmarkHeight), [System.Drawing.StringFormat]::GenericTypographic)
             $x += $g.MeasureString([string]$ch, $labelFont, 100, [System.Drawing.StringFormat]::GenericTypographic).Width + 1.35
           }
           $brush.Dispose()
-          # The seventeen apps in four columns of 30 px cells: x=22..142, y=118..268.
+          # Center each row, including the two icons on the second row of the five-app suite.
           $pen = New-Object System.Drawing.Pen $line, 1
-          $left = 22; $top = 118; $cell = 30; $columns = 4
+          $g.DrawLine($pen, 17, 135, 145, 135)
+          $cell = 44
+          $columns = 3
           for ($i = 0; $i -lt $icons.Count; $i++) {
-            $cx = $left + ($i % $columns) * $cell
-            $cy = $top + [math]::Floor($i / $columns) * $cell
-            $g.DrawRectangle($pen, $cx, $cy, $cell, $cell)
-            $g.DrawImage($icons[$i], $cx + 5, $cy + 5, $cell - 10, $cell - 10)
+            $row = [int][math]::Floor($i / $columns)
+            $count = [math]::Min($columns, $icons.Count - $row * $columns)
+            $cx = [int]((162 - $count * $cell) / 2) + ($i % $columns) * $cell
+            $cy = 162 + $row * $cell
+            $g.DrawImage($icons[$i], $cx + 4, $cy + 4, 36, 36)
           }
           $pen.Dispose()
         }

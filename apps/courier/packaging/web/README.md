@@ -1,4 +1,4 @@
-# Hosting Courier for the web
+# Hosting Barid for the web
 
 `courier-web-<version>.zip` (from the GitHub release, or `packaging/web/package.sh`) holds a
 static site in `courier-web-<version>/`:
@@ -35,7 +35,7 @@ content hash, so they can be cached forever. `index.html`, `NotoSansGeorgian-Reg
 - **HTTPS:** WebGPU (and the clipboard) only work in a secure context, which means `https://`
   or `http://localhost`. Over plain HTTP elsewhere, the app falls back to WebGL2.
 - **Opener isolation:** `Cross-Origin-Opener-Policy: same-origin` (in `_headers` and `.htaccess`)
-  cuts any page this one opens off from it. Courier doesn't use `SharedArrayBuffer`, so it
+  cuts any page this one opens off from it. Barid doesn't use `SharedArrayBuffer`, so it
   doesn't need `Cross-Origin-Embedder-Policy`. If your site already sends
   COEP `require-corp`, also send `Cross-Origin-Resource-Policy: same-origin` (or `cross-origin`
   when the files live on a CDN) on the app's files.
@@ -59,7 +59,7 @@ Local test: `python3 -m http.server 8765` inside the folder, then open http://lo
 ```html
 <iframe
   src="https://example.com/courier/"
-  title="Courier image editor"
+  title="Barid mail and calendar"
   style="width: 100%; height: 720px; border: 0;"
   allow="fullscreen; clipboard-read; clipboard-write"
   allowfullscreen>
@@ -86,11 +86,11 @@ in the preflight of `GET` and `POST`, and `Retry-After` exposed), and an account
 of its session resource itself: a page follows no redirect, so a `/.well-known/jmap` that sends the
 client on can't be used. A site that signs its users in itself can name their accounts, and hand
 over their credential, with `window.courierJmap`, set in `index.html` before the app's script;
-Courier then never asks for it.
+Barid then never asks for it.
 
 ## Renderer selection and fallback flags
 
-Courier renders with wgpu. It uses **WebGPU** when the browser has it and falls back to
+Barid renders with wgpu. It uses **WebGPU** when the browser has it and falls back to
 **WebGL2** on its own. URL query flags override this, and they work on the iframe `src` too:
 
 | Flag | Effect |

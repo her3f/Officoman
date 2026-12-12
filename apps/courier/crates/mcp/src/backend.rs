@@ -242,7 +242,7 @@ impl Remote {
 
     fn not_proved(&self) -> String {
         format!(
-            "the program at {} did not prove it is the Courier app that wrote the control key, so neither the key nor any request was sent to it (an older Courier that cannot answer the challenge, or another program on that port)",
+            "the program at {} did not prove it is the Barid app that wrote the control key, so neither the key nor any request was sent to it (an older Barid that cannot answer the challenge, or another program on that port)",
             self.addr
         )
     }
@@ -286,7 +286,7 @@ impl Remote {
     /// answer is replaced before anything is written on it. Once the line is written, no answer
     /// is an error: the app may have run the request, so it is never sent twice.
     fn exchange(&mut self, id: u64, method: &str, params: &Value) -> Result<Value, String> {
-        let unreachable = |addr: &str, e: std::io::Error| format!("Courier app at {addr} is not reachable: {e}");
+        let unreachable = |addr: &str, e: std::io::Error| format!("Barid app at {addr} is not reachable: {e}");
         let mut first = true;
         let reply = loop {
             if self.conn.as_ref().is_some_and(|(reader, stream)| !still_open(reader, stream)) {
@@ -321,13 +321,13 @@ impl Remote {
                 Err(Trip::Lost(e)) => {
                     self.conn = None;
                     return Err(format!(
-                        "the Courier app at {} did not answer ({e}): it may have run the request, so it was not sent again; look at the app before trying again",
+                        "the Barid app at {} did not answer ({e}): it may have run the request, so it was not sent again; look at the app before trying again",
                         self.addr
                     ));
                 }
                 Err(Trip::TooLong) => {
                     self.conn = None;
-                    return Err(format!("the answer of the Courier app at {} was too long, so the connection was dropped", self.addr));
+                    return Err(format!("the answer of the Barid app at {} was too long, so the connection was dropped", self.addr));
                 }
             }
         };
@@ -352,12 +352,7 @@ impl Backend for Remote {
         } else if unauthorized(&v) {
             self.conn = None;
             Err(self.key_warning().map_or_else(
-                || {
-                    format!(
-                        "unauthorized: the Courier app at {} refused the control key (from COURIER_CONTROL_KEY or the app's key file)",
-                        self.addr
-                    )
-                },
+                || format!("unauthorized: the Barid app at {} refused the control key (from COURIER_CONTROL_KEY or the app's key file)", self.addr),
                 |w| format!("unauthorized: {w}"),
             ))
         } else {
@@ -370,7 +365,7 @@ impl Backend for Remote {
     }
 
     fn describe(&self) -> String {
-        format!("connected to the Courier app at {}", self.addr)
+        format!("connected to the Barid app at {}", self.addr)
     }
 }
 

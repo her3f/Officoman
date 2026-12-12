@@ -1,4 +1,4 @@
-> **Courier has no DMG artwork yet.** WordCraft's background and Finder layout are its own artwork and were not carried over. Until someone draws `background.svg` for Courier (original work, listed in ATTRIBUTION.md) and runs `generate.py`, `package.sh` makes a plain DMG. The notes below describe the files once they exist.
+> **Barid uses the default Finder window.** WordCraft's background and Finder layout are its own artwork and were not carried over. Until someone draws `background.svg` for Barid (original work, listed in ATTRIBUTION.md) and runs `generate.py`, `package.sh` makes a plain DMG. The notes below describe the files once they exist.
 
 # macOS DMG window
 
@@ -11,7 +11,7 @@ and the app's signature doesn't hold with that.
 
 | File | What |
 |---|---|
-| `background.svg` | Source of the background, drawn for Courier round the app icon (`assets/app-icon/source/courier.svg`). Its text (Inter, JetBrains Mono) is outlined, so rendering it needs no fonts. No paper grain: noise doesn't compress, and this keeps `background.tiff` small. |
+| `background.svg` | Source of the background, drawn for Barid around the app icon (`assets/app-icon/courier-1024.png`). Its text (Inter, JetBrains Mono) is outlined, so rendering it needs no fonts. No paper grain: noise doesn't compress, and this keeps `background.tiff` small. |
 | `background.tiff` | The background at 1x (660 × 400 px, 72 dpi) and 2x (1320 × 800 px, 144 dpi) in one HiDPI TIFF (16-colour palette, Deflate, sRGB). Goes to `.background/background.tiff`. |
 | `dmg-layout.DS_Store` | Finder's view settings for the volume: window size, icon size 128, Courier.app at (326, 205), `Applications` at (574, 205), and the background. Goes to `.DS_Store` in the image; named so it isn't mistaken for (or ignored like) a Finder-generated `.DS_Store`. |
 | `generate.py` | Writes `background.tiff` and `dmg-layout.DS_Store` from the SVG and the layout above. |

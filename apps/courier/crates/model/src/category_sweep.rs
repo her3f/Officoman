@@ -201,7 +201,7 @@ impl Mailbox {
             said.push(format!("The server wouldn't say which {what} have the category \"{from}\": those not kept on this computer keep that name."));
         } else if renamed.denied {
             said.push(format!(
-                "The server doesn't let Courier see which {what} have the category \"{from}\": those not kept on this computer keep that name."
+                "The server doesn't let Barid see which {what} have the category \"{from}\": those not kept on this computer keep that name."
             ));
         }
         let kept = renamed.skipped.saturating_add(if given_up { renamed.stuck } else { 0 });
@@ -210,12 +210,12 @@ impl Mailbox {
         }
         if renamed.passed > 0 {
             said.push(format!(
-                "Courier left {n} of the {what} that have the category \"{from}\" as they are in Outlook: more categories than it changes at once (100), or one it can't write back.",
+                "Barid left {n} of the {what} that have the category \"{from}\" as they are in Outlook: more categories than it changes at once (100), or one it can't write back.",
                 n = renamed.passed
             ));
         }
         if renamed.more {
-            said.push(format!("Courier stopped looking there: more of the {what} may keep \"{from}\"."));
+            said.push(format!("Barid stopped looking there: more of the {what} may keep \"{from}\"."));
         }
         if renamed.lists_refused > 0 {
             said.push(format!(
@@ -225,7 +225,7 @@ impl Mailbox {
         }
         if unasked > 0 && !(renamed.refused || renamed.denied) {
             said.push(format!(
-                "Courier renames in {MAX_RENAMED_CALENDARS} of your calendars besides the main one: the events in {unasked} more keep the category \"{from}\"."
+                "Barid renames in {MAX_RENAMED_CALENDARS} of your calendars besides the main one: the events in {unasked} more keep the category \"{from}\"."
             ));
         }
         // Given up while the server kept failing at the question: what it never listed.
@@ -298,7 +298,7 @@ impl Mailbox {
             return None;
         }
         Some(format!(
-            "Courier isn't allowed this account's calendar, so events in Outlook keep the category {}; it stays on Outlook's list until the calendar is allowed (File \u{203a} Info).",
+            "Barid isn't allowed this account's calendar, so events in Outlook keep the category {}; it stays on Outlook's list until the calendar is allowed (File \u{203a} Info).",
             names.join(", ")
         ))
     }

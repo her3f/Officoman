@@ -1,6 +1,8 @@
 // SPDX-FileCopyrightText: Courier contributors
 // SPDX-License-Identifier: MIT OR Apache-2.0
-//! `cargo xtask icon`: write Courier's app icon in every size the platforms want.
+//! `cargo xtask icon`: package Barid's icon using the White Office generator.
+//! The suite owns the 1024 px PNG master, shared launcher and Android exports.
+//! Only a standalone Courier checkout uses the original SVG renderer below.
 //!
 //! The source is one vector drawing, `assets/app-icon/source/courier.svg`: an envelope that is
 //! also a calendar page, with its two ring tabs, in front of two tilted sheets, on a rounded tile
@@ -139,6 +141,15 @@ fn icns(entries: &[(&[u8; 4], Vec<u8>)]) -> Vec<u8> {
 }
 
 pub fn run(root: &Path) -> Result<(), String> {
+    // In the suite, never fall back to rendering the old SVG over the PNG master,
+    // even when the generator is missing or the interpreter exits with an error.
+    if root.ends_with("apps/courier") {
+        let python = std::env::var_os("PYTHON").unwrap_or_else(|| if cfg!(windows) { "python" } else { "python3" }.into());
+        let mut command = std::process::Command::new(python);
+        command.current_dir(root.join("../..")).args(["tools/make_icons.py", "--app", "courier"]);
+        return crate::run(command, "tools/make_icons.py --app courier");
+    }
+
     let dir = root.join("assets/app-icon");
     let write = |rel: &str, bytes: &[u8]| -> Result<(), String> {
         let path = dir.join(rel);
