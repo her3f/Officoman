@@ -66,7 +66,7 @@ jobs:
       - name: Package
         working-directory: .
         run: |
-          v=$(sed -n 's/^version *= *"\(.*\)"/\1/p' apps/whiteoffice-launcher/Cargo.toml | head -1)
+          v=$(sed -n 's/^version *= *"\(.*\)"/\1/p' apps/whiteoffice-launcher/Cargo.toml | head -1 | tr -d '\r')
           rel="apps/whiteoffice-launcher/target/release"
           if [ "${{ runner.os }}" = "macOS" ]; then plat="macos-universal"; else plat="linux-x86_64"; fi
           out="dist/whiteoffice-launcher-$v-$plat"
@@ -125,7 +125,7 @@ jobs:
       - name: Package
         working-directory: .
         run: |
-          v=$(sed -n 's/^version *= *"\(.*\)"/\1/p' "apps/${{ matrix.app }}/Cargo.toml" | head -1)
+          v=$(sed -n 's/^version *= *"\(.*\)"/\1/p' "apps/${{ matrix.app }}/Cargo.toml" | head -1 | tr -d '\r')
           rel="apps/${{ matrix.app }}/target/release"
           if [ "${{ runner.os }}" = "macOS" ]; then
             plat="macos-universal"
