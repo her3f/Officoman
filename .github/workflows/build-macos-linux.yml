@@ -1,5 +1,7 @@
 name: build-macos-linux
 
+# macOS builds are universal (arm64 + x86_64) merged with lipo.
+
 # Builds every app on macOS and Linux.
 #
 # Windows builds are produced locally with MinGW-w64 (see tools/build_windows.ps1);
