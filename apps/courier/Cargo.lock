@@ -1145,7 +1145,7 @@ checksum = "7f8f80099a98041a3d1622845c271458a2d73e688351bf3cb999266764b81d48"
 
 [[package]]
 name = "courier"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "apple-native-keyring-store",
  "arboard",
@@ -1206,7 +1206,7 @@ dependencies = [
 
 [[package]]
 name = "courier-assuan"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "proptest",
  "thiserror 2.0.21",
@@ -1214,11 +1214,11 @@ dependencies = [
 
 [[package]]
 name = "courier-ber"
-version = "0.15.1"
+version = "0.15.2"
 
 [[package]]
 name = "courier-charset"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "base64 0.23.1",
  "encoding_rs",
@@ -1227,7 +1227,7 @@ dependencies = [
 
 [[package]]
 name = "courier-cli"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-charset",
  "courier-engine",
@@ -1242,14 +1242,14 @@ dependencies = [
 
 [[package]]
 name = "courier-control-key"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "ring",
 ]
 
 [[package]]
 name = "courier-dav"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-ical",
  "courier-link",
@@ -1262,7 +1262,7 @@ dependencies = [
 
 [[package]]
 name = "courier-engine"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-charset",
  "courier-engine",
@@ -1292,7 +1292,7 @@ dependencies = [
 
 [[package]]
 name = "courier-ews"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-mime-model",
  "courier-model",
@@ -1307,7 +1307,7 @@ dependencies = [
 
 [[package]]
 name = "courier-host"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-engine",
  "courier-i18n",
@@ -1320,7 +1320,7 @@ dependencies = [
 
 [[package]]
 name = "courier-html"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-link",
  "courier-names",
@@ -1331,14 +1331,14 @@ dependencies = [
 
 [[package]]
 name = "courier-i18n"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "proptest",
 ]
 
 [[package]]
 name = "courier-ical"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-model",
  "courier-time",
@@ -1347,7 +1347,7 @@ dependencies = [
 
 [[package]]
 name = "courier-jmap"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-charset",
  "courier-jmap-types",
@@ -1362,7 +1362,7 @@ dependencies = [
 
 [[package]]
 name = "courier-jmap-types"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "proptest",
  "serde",
@@ -1371,7 +1371,7 @@ dependencies = [
 
 [[package]]
 name = "courier-link"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-names",
  "proptest",
@@ -1379,7 +1379,7 @@ dependencies = [
 
 [[package]]
 name = "courier-mcp"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-control-key",
  "courier-engine",
@@ -1392,7 +1392,7 @@ dependencies = [
 
 [[package]]
 name = "courier-mime"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-ber",
  "courier-charset",
@@ -1406,7 +1406,7 @@ dependencies = [
 
 [[package]]
 name = "courier-mime-model"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-html",
  "courier-mime",
@@ -1418,7 +1418,7 @@ dependencies = [
 
 [[package]]
 name = "courier-mobile"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-charset",
  "courier-engine",
@@ -1441,7 +1441,7 @@ dependencies = [
 
 [[package]]
 name = "courier-model"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-charset",
  "courier-i18n",
@@ -1456,14 +1456,14 @@ dependencies = [
 
 [[package]]
 name = "courier-names"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "proptest",
 ]
 
 [[package]]
 name = "courier-net"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-charset",
  "courier-i18n",
@@ -1488,7 +1488,7 @@ dependencies = [
 
 [[package]]
 name = "courier-openpgp"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-names",
  "ed25519-dalek",
@@ -1504,7 +1504,7 @@ dependencies = [
 
 [[package]]
 name = "courier-proto"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-charset",
  "courier-i18n",
@@ -1514,7 +1514,7 @@ dependencies = [
 
 [[package]]
 name = "courier-pst"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-charset",
  "proptest",
@@ -1522,7 +1522,7 @@ dependencies = [
 
 [[package]]
 name = "courier-smime"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "aes 0.9.4",
  "cbc",
@@ -1553,7 +1553,7 @@ dependencies = [
 
 [[package]]
 name = "courier-time"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "jiff",
  "js-sys",
@@ -1563,7 +1563,7 @@ dependencies = [
 
 [[package]]
 name = "courier-tnef"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-charset",
  "courier-pst",
@@ -1572,7 +1572,7 @@ dependencies = [
 
 [[package]]
 name = "courier-ui-egui"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-engine",
  "courier-host",
@@ -1601,7 +1601,7 @@ dependencies = [
 
 [[package]]
 name = "courier-vcard"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-charset",
  "courier-model",
@@ -1612,7 +1612,7 @@ dependencies = [
 
 [[package]]
 name = "courier-web"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-engine",
  "courier-html",
@@ -7682,7 +7682,7 @@ checksum = "e450f9b2ed1dff33c94c12589a87338689467b9c4f5d8a5710bd09a847d2c8a7"
 
 [[package]]
 name = "xtask"
-version = "0.15.1"
+version = "0.15.2"
 dependencies = [
  "courier-charset",
  "courier-i18n",

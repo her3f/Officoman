@@ -7,7 +7,7 @@ exclude = ["apps/courier-android"]
 default-members = ["crates/*", "apps/courier", "apps/courier-cli", "xtask"]
 
 [workspace.package]
-version = "0.15.1"
+version = "0.15.2"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 rust-version = "1.95"

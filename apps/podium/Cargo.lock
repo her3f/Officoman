@@ -4806,7 +4806,7 @@ dependencies = [
 
 [[package]]
 name = "podium"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "arboard",
  "chrono",
@@ -4830,7 +4830,7 @@ dependencies = [
 
 [[package]]
 name = "podium-anim"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "podium-geom",
  "podium-model",
@@ -4839,7 +4839,7 @@ dependencies = [
 
 [[package]]
 name = "podium-cli"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "podium-engine",
  "podium-mcp",
@@ -4849,14 +4849,14 @@ dependencies = [
 
 [[package]]
 name = "podium-color"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-drawingml",
 ]
 
 [[package]]
 name = "podium-engine"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "chrono",
  "craft-mime",
@@ -4884,7 +4884,7 @@ dependencies = [
 
 [[package]]
 name = "podium-fonts"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "epaint_default_fonts",
  "harfrust 0.13.3",
@@ -4896,7 +4896,7 @@ dependencies = [
 
 [[package]]
 name = "podium-format"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-rtf",
  "podium-model",
@@ -4908,7 +4908,7 @@ dependencies = [
 
 [[package]]
 name = "podium-geom"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-drawingml",
  "kurbo",
@@ -4917,7 +4917,7 @@ dependencies = [
 
 [[package]]
 name = "podium-mcp"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-mcp-server",
  "log",
@@ -4928,7 +4928,7 @@ dependencies = [
 
 [[package]]
 name = "podium-media"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-audio",
  "craft-media",
@@ -4941,7 +4941,7 @@ dependencies = [
 
 [[package]]
 name = "podium-model"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-drawingml",
  "podium-color",
@@ -4954,7 +4954,7 @@ dependencies = [
 
 [[package]]
 name = "podium-pdf"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-pdf",
  "hayro-syntax",
@@ -4972,7 +4972,7 @@ dependencies = [
 
 [[package]]
 name = "podium-ppt"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "image",
  "log",
@@ -4987,7 +4987,7 @@ dependencies = [
 
 [[package]]
 name = "podium-pptx"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-cfb",
  "craft-drawingml",
@@ -5007,7 +5007,7 @@ dependencies = [
 
 [[package]]
 name = "podium-render"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-metafile",
  "image",
@@ -5026,7 +5026,7 @@ dependencies = [
 
 [[package]]
 name = "podium-text"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "chrono",
  "podium-color",
@@ -5040,7 +5040,7 @@ dependencies = [
 
 [[package]]
 name = "podium-ui-egui"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-host",
  "craft-keymap",
@@ -5070,7 +5070,7 @@ dependencies = [
 
 [[package]]
 name = "podium-web"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-web-api",
  "craft-web-host",
@@ -8026,7 +8026,7 @@ checksum = "9440ea3e5aeabb0ac63af70daf835274065238cdd0cec83418f417eae38bacee"
 
 [[package]]
 name = "xtask"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "serde_json",
 ]

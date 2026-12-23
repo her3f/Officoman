@@ -57,7 +57,22 @@ jobs:
       - name: Build
         env:
           WHITEOFFICE_LAUNCHER_MIRROR: https://whiteoffice.whitebearom.com/dl/
-        run: cargo build --release -p whiteoffice-launcher
+        run: |
+          if [ "${{ runner.os }}" = "macOS" ]; then
+            rustup target add aarch64-apple-darwin x86_64-apple-darwin
+            cargo build --release --target aarch64-apple-darwin -p whiteoffice-launcher
+            cargo build --release --target x86_64-apple-darwin -p whiteoffice-launcher
+            mkdir -p target/release
+            lipo -create \
+              target/aarch64-apple-darwin/release/whiteoffice-launcher \
+              target/x86_64-apple-darwin/release/whiteoffice-launcher \
+              -output target/release/whiteoffice-launcher
+            lipo -info target/release/whiteoffice-launcher
+            lipo -info target/release/whiteoffice-launcher | grep -q x86_64
+            lipo -info target/release/whiteoffice-launcher | grep -q arm64
+          else
+            cargo build --release -p whiteoffice-launcher
+          fi
 
       - name: Ad-hoc sign (macOS)
         if: runner.os == 'macOS'
@@ -116,7 +131,22 @@ jobs:
           workspaces: apps/${{ matrix.app }}
 
       - name: Build
-        run: cargo build --release -p ${{ matrix.app }} -p ${{ matrix.app }}-cli
+        run: |
+          if [ "${{ runner.os }}" = "macOS" ]; then
+            rustup target add aarch64-apple-darwin x86_64-apple-darwin
+            for target in aarch64-apple-darwin x86_64-apple-darwin; do
+              cargo build --release --target "$target" -p ${{ matrix.app }} -p ${{ matrix.app }}-cli
+            done
+            mkdir -p target/release
+            for bin in ${{ matrix.app }} ${{ matrix.app }}-cli; do
+              lipo -create "target/aarch64-apple-darwin/release/$bin" "target/x86_64-apple-darwin/release/$bin" -output "target/release/$bin"
+              lipo -info "target/release/$bin"
+              lipo -info "target/release/$bin" | grep -q x86_64
+              lipo -info "target/release/$bin" | grep -q arm64
+            done
+          else
+            cargo build --release -p ${{ matrix.app }} -p ${{ matrix.app }}-cli
+          fi
 
       - name: Ad-hoc sign (macOS)
         if: runner.os == 'macOS'
@@ -167,7 +197,7 @@ jobs:
           tag_name: ci-${{ github.run_number }}
           name: "CI build ${{ github.run_number }} (macOS + Linux)"
           body: |
-            Automatic build of the four apps for macOS and Linux.
+            Automatic build of the five apps for macOS and Linux.
             Windows builds are produced locally and served from whiteoffice.whitebearom.com.
           files: out/*.tar.gz
           fail_on_unmatched_files: true
