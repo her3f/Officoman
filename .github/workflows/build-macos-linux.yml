@@ -1,6 +1,6 @@
 name: build-macos-linux
 
-# macOS builds are universal (arm64 + x86_64) merged with lipo, verified before upload.
+# macOS builds are universal (arm64 + x86_64) merged with lipo, verified before upload. Runner: macos-15-intel.
 
 # Builds every app on macOS and Linux.
 #
