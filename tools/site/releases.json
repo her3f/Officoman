@@ -2,6 +2,14 @@
   "whiteoffice-launcher": {
     "version": "0.20.6",
     "assets": {
+      "linux-x86_64.tar.gz": {
+        "name": "whiteoffice-launcher-0.20.6-linux-x86_64.tar.gz",
+        "size": 24663193
+      },
+      "macos-universal.tar.gz": {
+        "name": "whiteoffice-launcher-0.20.6-macos-universal.tar.gz",
+        "size": 40136069
+      },
       "windows-x64-portable.zip": {
         "name": "whiteoffice-launcher-0.20.6-windows-x64-portable.zip",
         "size": 20992041
@@ -15,6 +23,14 @@
   "nib": {
     "version": "0.19.3",
     "assets": {
+      "linux-x86_64.tar.gz": {
+        "name": "nib-0.19.3-linux-x86_64.tar.gz",
+        "size": 70136859
+      },
+      "macos-universal.tar.gz": {
+        "name": "nib-0.19.3-macos-universal.tar.gz",
+        "size": 125852818
+      },
       "windows-x64-portable.zip": {
         "name": "nib-0.19.3-windows-x64-portable.zip",
         "size": 71771773
@@ -28,6 +44,14 @@
   "tally": {
     "version": "0.19.3",
     "assets": {
+      "linux-x86_64.tar.gz": {
+        "name": "tally-0.19.3-linux-x86_64.tar.gz",
+        "size": 30480405
+      },
+      "macos-universal.tar.gz": {
+        "name": "tally-0.19.3-macos-universal.tar.gz",
+        "size": 51969241
+      },
       "windows-x64-portable.zip": {
         "name": "tally-0.19.3-windows-x64-portable.zip",
         "size": 29660519
@@ -41,6 +65,14 @@
   "podium": {
     "version": "0.20.2",
     "assets": {
+      "linux-x86_64.tar.gz": {
+        "name": "podium-0.20.2-linux-x86_64.tar.gz",
+        "size": 47548993
+      },
+      "macos-universal.tar.gz": {
+        "name": "podium-0.20.2-macos-universal.tar.gz",
+        "size": 83290548
+      },
       "windows-x64-portable.zip": {
         "name": "podium-0.20.2-windows-x64-portable.zip",
         "size": 48466215
@@ -54,6 +86,14 @@
   "sheaf": {
     "version": "0.22.2",
     "assets": {
+      "linux-x86_64.tar.gz": {
+        "name": "sheaf-0.22.2-linux-x86_64.tar.gz",
+        "size": 68602722
+      },
+      "macos-universal.tar.gz": {
+        "name": "sheaf-0.22.2-macos-universal.tar.gz",
+        "size": 125205743
+      },
       "windows-x64-portable.zip": {
         "name": "sheaf-0.22.2-windows-x64-portable.zip",
         "size": 65322318
@@ -67,6 +107,14 @@
   "courier": {
     "version": "0.15.2",
     "assets": {
+      "linux-x86_64.tar.gz": {
+        "name": "courier-0.15.2-linux-x86_64.tar.gz",
+        "size": 44593330
+      },
+      "macos-universal.tar.gz": {
+        "name": "courier-0.15.2-macos-universal.tar.gz",
+        "size": 77956761
+      },
       "windows-x64-portable.zip": {
         "name": "courier-0.15.2-windows-x64-portable.zip",
         "size": 43434755
